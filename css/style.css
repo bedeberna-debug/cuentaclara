@@ -1770,6 +1770,12 @@ body[data-module="normativa"] .content-scroll { scroll-padding-top: 24px; }
 @media (max-width: 768px) {
   /* Anchura del panel movil: prevalece sobre el estado minimizado de escritorio */
   .sidebar, .sidebar.collapsed, .sidebar.panel-open { width: min(260px, 84vw); }
+  /* Alejamiento uniforme del contenido de modulos en movil (equivale al ajuste del Home) */
+  body:not([data-module="home"]) .content-wrapper { zoom: 0.85; }
+  /* Arbol: niveles profundos mas compactos para evitar leyendas cortadas */
+  .tree-children { padding-left: 16px; }
+  .tree-toggle { width: 26px; height: 26px; }
+  .tree-row { padding: 4px 6px; gap: 6px; }
   .home-hero { padding: 18px 6px 14px; }
   .home-hero h1 { font-size: 22px; margin-bottom: 6px; }
   .hero-badge { font-size: 9.5px; padding: 4px 10px; margin-bottom: 10px; }
