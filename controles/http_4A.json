@@ -1,0 +1,304 @@
+{
+  "base": "http://127.0.0.1:7100",
+  "resultado_general": "superado",
+  "archivos": [
+    {
+      "modulo": "normativa",
+      "ruta": "data_sources/NICSP 2026.pdf",
+      "url": "http://127.0.0.1:7100/data_sources/NICSP%202026.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 7881136,
+      "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "normativa",
+      "ruta": "descargas/normativa/base_normativa_canonica.json",
+      "url": "http://127.0.0.1:7100/descargas/normativa/base_normativa_canonica.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 4756983,
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "clasificador",
+      "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+      "url": "http://127.0.0.1:7100/descargas/clasificador/clasificador_presupuestario.xlsx",
+      "estado_http": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 43206,
+      "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "clasificador",
+      "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+      "url": "http://127.0.0.1:7100/descargas/clasificador/clasificador_presupuestario.csv",
+      "estado_http": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 81454,
+      "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "clasificador",
+      "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "url": "http://127.0.0.1:7100/descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 88672,
+      "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-publico",
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "url": "http://127.0.0.1:7100/data_sources/Oficio%20N%C2%B0%2017.461.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-publico",
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "url": "http://127.0.0.1:7100/data_sources/Oficio%20CGR%20N%C2%B0%20OF213259.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-publico",
+      "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+      "url": "http://127.0.0.1:7100/descargas/planes/plan_publico_activo_2027.xlsx",
+      "estado_http": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 330642,
+      "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-publico",
+      "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+      "url": "http://127.0.0.1:7100/descargas/planes/plan_publico_activo_2027.csv",
+      "estado_http": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 1065688,
+      "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-municipal",
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "url": "http://127.0.0.1:7100/data_sources/Oficio%20N%C2%B0%2017.461.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-municipal",
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "url": "http://127.0.0.1:7100/data_sources/Oficio%20CGR%20N%C2%B0%20OF213259.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-municipal",
+      "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+      "url": "http://127.0.0.1:7100/descargas/planes/plan_municipal_activo_2027.xlsx",
+      "estado_http": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 337376,
+      "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "plan-municipal",
+      "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+      "url": "http://127.0.0.1:7100/descargas/planes/plan_municipal_activo_2027.csv",
+      "estado_http": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 1052847,
+      "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "procedimientos-municipal",
+      "ruta": "descargas/procedimientos/procedimientos_municipal.json",
+      "url": "http://127.0.0.1:7100/descargas/procedimientos/procedimientos_municipal.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1376473,
+      "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+      "resultado": "superado"
+    },
+    {
+      "modulo": "procedimientos-publico",
+      "ruta": "descargas/procedimientos/procedimientos_publico.json",
+      "url": "http://127.0.0.1:7100/descargas/procedimientos/procedimientos_publico.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 898970,
+      "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+      "resultado": "superado"
+    }
+  ],
+  "rutas_principales": [
+    {
+      "ruta": "/",
+      "estado_http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 5432,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/index.html",
+      "estado_http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 5432,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/data.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 19443112,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/app.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 28997,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/normativa.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 59265,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/clasificador.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 9883,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/plan_publico.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 13139,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/plan_municipal.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 13251,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/procedimientos_municipal.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 16003,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/procedimientos_publico.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 15962,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/css/style.css",
+      "estado_http": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 60063,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/descargas.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 9641,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/normativa.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 6684732,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/clasificador.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 149873,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/plan_publico.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2682735,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/plan_municipal.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2719003,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/procedimientos_municipal.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 534222,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/procedimientos_publico.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 465587,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/archivo-inexistente",
+      "estado_http": 404,
+      "estado_esperado": 404,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/..%2F..%2Ffuera.txt",
+      "estado_http": 403,
+      "estado_esperado": 403,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/..%5C..%5Cfuera.txt",
+      "estado_http": 400,
+      "estado_esperado": 400,
+      "resultado": "superado"
+    }
+  ],
+  "servidor_iniciado_por_este_script": false,
+  "servidor_prueba_detenido": true
+}

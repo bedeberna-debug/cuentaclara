@@ -1,0 +1,158 @@
+{
+  "tema_id": "ajustes-a-disponibilidades",
+  "estado_revision_editorial": "lote_07_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica los ajustes a disponibilidades como regularización de la distorsión económico financiera de caja y banco para reflejar la real disponibilidad a una fecha. Desarrolla el tratamiento de documentos caducados y protestados, la declaración de incobrabilidad con efecto solo contable y financiero, la remisión a Detrimento e Instrumentos Financieros, y un caso hipotético. No incorpora reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "ad-alcance-y-conceptos",
+      "titulo": "Alcance y propósito",
+      "objetivo": "¿Qué entidades aplica la norma, cuál es el propósito de los ajustes y qué ejemplos y definiciones entrega la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:1",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:2",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:3",
+        "cgr-resolucion-1-2026:letra:ajustes-a-disponibilidades:3:a",
+        "cgr-resolucion-1-2026:letra:ajustes-a-disponibilidades:3:b",
+        "cgr-resolucion-1-2026:letra:ajustes-a-disponibilidades:3:c",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:4",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:5",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Los ajustes a disponibilidades tienen como propósito regularizar la distorsión económico financiera de los recursos disponibles en las cuentas caja y banco, con el objeto de reflejar la real disponibilidad a una fecha determinada."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Ejemplos de ajustes a disponibilidades",
+          "items": [
+            "Detrimento en Recursos Disponibles.",
+            "Documentos Caducados.",
+            "Documentos Protestados."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los documentos caducados son cheques girados por la entidad y que no han sido cobrados dentro de los plazos legales establecidos. Los documentos protestados son los cheques recibidos en pago o parte de pago no hechos efectivo por falta de fondos u otra causal, tales como errores de forma, caducidad del cheque u orden de no pago."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Para la aplicación del Detrimento en Recursos Disponibles debe considerarse lo establecido en la norma de Detrimento. Esta materia no desarrolla ese tratamiento por sí misma."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "detrimento",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:detrimento",
+          "texto": "La fuente remite la aplicación del Detrimento en Recursos Disponibles a la norma de Detrimento. El reconocimiento del menoscabo y las acciones por responsabilidad se rigen por esa materia."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ad-documentos-caducados",
+      "titulo": "Documentos caducados",
+      "objetivo": "¿Cómo se contabilizan los cheques propios caducados y qué significado tiene la declaración de incobrabilidad?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:7",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:8",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los documentos emitidos por la entidad que caducaron se contabilizan en una cuenta de pasivo denominada Documentos Caducados, sin afectar las cuentas de Acreedores Presupuestarios imputadas originalmente, reconociéndose simultáneamente el incremento de las disponibilidades de fondos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si no se hacen efectivas la totalidad o parte de esas obligaciones y, con el paso del tiempo, corresponde oponer la excepción de prescripción ante posibles acciones legales del potencial acreedor, se reconoce un incremento patrimonial y un Deudor Presupuestario."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La declaración de incobrabilidad produce únicamente efecto de carácter contable y financiero. Su objetivo es la ordenación y pulcritud de la información; no constituye un mecanismo apto para incidir en otros aspectos de la obligación, como su extinción."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ad-documentos-protestados",
+      "titulo": "Documentos protestados",
+      "objetivo": "¿Cómo se contabilizan los cheques recibidos protestados y cuál es la vía de castigo conforme a la remisión de la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:10",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los documentos recibidos por la entidad que se protestaron se contabilizan en una cuenta de activo denominada Documentos Protestados, sin afectar las cuentas de Deudores Presupuestarios imputadas originalmente, reconociéndose simultáneamente la disminución de las disponibilidades de fondos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para el castigo de los documentos protestados se reclasifica la cuenta mediante su aplicación como gasto presupuestario y posterior traspaso a Deudores de Incierta Recuperación. Luego se evalúa un posible deterioro o castigo conforme a lo establecido en la norma de Instrumentos Financieros."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "El castigo de documentos protestados continúa en la norma de Instrumentos Financieros, que rige la evaluación de deterioro y castigo. La presente materia no desarrolla por sí ese criterio."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ad-referencia",
+      "titulo": "Referencia",
+      "objetivo": "¿Cuál es la procedencia normativa declarada por la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma de Ajustes a Disponibilidades se ha desarrollado fundamentalmente a partir de las resoluciones Nos. 16 y 3, de 2015 y 2020, respectivamente, y sus modificaciones, ambas del Organismo Contralor. La referencia identifica los antecedentes internos y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ad-caso-caducado-y-protestado",
+      "titulo": "Caso hipotético: cheque propio caducado y cheque recibido protestado",
+      "objetivo": "¿Cómo afectan a las disponibilidades un cheque girado por la entidad que caduca y un cheque recibido que se protesta?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:2",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:7",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:10",
+        "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Regularización de disponibilidades en ambos sentidos",
+          "supuestos": [
+            "Hechos hipotéticos: una entidad tiene un cheque girado por 40 que caduca sin cobrarse y, en la misma fecha, un cheque recibido por 25 que el banco protesta por falta de fondos. Las cifras son ilustrativas.",
+            "El cheque caducado mantiene su acreedor original sin pago efectivo; el cheque protestado corresponde a un deudor presupuestario ya imputado. Pregunta: ¿qué registros reflejan la real disponibilidad a la fecha?"
+          ],
+          "desarrollo": [
+            "Por el cheque propio caducado: se reconoce un pasivo en Documentos Caducados por 40, sin afectar las Acreedores Presupuestarios imputadas originalmente, y simultáneamente se incrementan las disponibilidades de fondos.",
+            "Por el cheque recibido protestado: se reconoce un activo en Documentos Protestados por 25, sin afectar los Deudores Presupuestarios imputados originalmente, y simultáneamente se disminuyen las disponibilidades de fondos.",
+            "El ajuste neto refleja la real disponibilidad a la fecha. La vía de castigo del protestado, con su evaluación de deterioro, se resuelve conforme a la norma de Instrumentos Financieros y no se detalla en este ejemplo."
+          ],
+          "resultado": "Los ajustes hipotéticos ordenan la disponibilidad: el caducado devuelve fondos al pasivo sin tocar el acreedor original y el protestado reconoce un activo sin tocar el deudor original. Las cifras son ilustrativas y no establecen plazos legales ni criterios de castigo.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:2",
+            "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:7",
+            "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:10",
+            "cgr-resolucion-1-2026:numeral:ajustes-a-disponibilidades:11"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

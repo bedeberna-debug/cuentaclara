@@ -1,0 +1,73 @@
+{
+  "estado": "ajustes_interaccion_y_vinculos_operativos",
+  "algoritmo": "js/cuentas.js — exacta, normalización sin separadores (puntos/espacios), unicidad de destino, sin truncamiento",
+  "linea_base_recalculada": true,
+  "sectores": {
+    "municipal": {
+      "citas_totales": 2116,
+      "resueltas": 2106,
+      "exactas": 168,
+      "normalizadas": 1938,
+      "pendientes_sin_cuenta_activa": 10,
+      "inactiva_en_plan_2027": 0,
+      "no_encontrada": 10,
+      "ambiguas": 0,
+      "pendientes_detalle": {
+        "12418": "no_encontrada",
+        "53858": "no_encontrada",
+        "46327": "no_encontrada",
+        "2311001": "no_encontrada",
+        "46401": "no_encontrada",
+        "56318": "no_encontrada",
+        "46318": "no_encontrada",
+        "46319": "no_encontrada"
+      },
+      "ambiguedades_detalle": {},
+      "coincide_con_referencia_encargo": true
+    },
+    "publico": {
+      "citas_totales": 1710,
+      "resueltas": 1680,
+      "exactas": 127,
+      "normalizadas": 1553,
+      "pendientes_sin_cuenta_activa": 30,
+      "inactiva_en_plan_2027": 0,
+      "no_encontrada": 30,
+      "ambiguas": 0,
+      "pendientes_detalle": {
+        "155": "no_encontrada",
+        "156": "no_encontrada",
+        "17101": "no_encontrada",
+        "15501": "no_encontrada",
+        "15601": "no_encontrada",
+        "15602": "no_encontrada",
+        "22602": "no_encontrada",
+        "46326": "no_encontrada",
+        "23110": "no_encontrada",
+        "46318": "no_encontrada",
+        "46319": "no_encontrada"
+      },
+      "ambiguedades_detalle": {},
+      "coincide_con_referencia_encargo": true
+    }
+  },
+  "cuenta_930": {
+    "municipal": "Otras Cuentas de Responsabilidades o Derechos Eventuales (excepción documental conservada)",
+    "publico": "OTRAS CUENTAS DE RESPONSABILIDADES O DERECHOS EVENTUALES (excepción documental conservada)"
+  },
+  "integridad_datos_sustantivos": {
+    "data/procedimientos_municipal.json": "inalterado",
+    "data/procedimientos_publico.json": "inalterado",
+    "data/clasificador.json": "inalterado",
+    "data/normativa.json": "inalterado",
+    "data/plan_municipal.json": "inalterado",
+    "data/plan_publico.json": "inalterado",
+    "data/lookup_municipal.json": "inalterado",
+    "data/lookup_publico.json": "inalterado"
+  },
+  "notas": [
+    "Las 10 citas municipales y 30 públicas sin enlace quedaron clasificadas como no_encontrada (no figuran en el resultado total); no se repararon.",
+    "No se procesó el Manual 2026 ni se actualizó el contenido documental de Procedimientos.",
+    "Toda correspondencia normalizada aceptada conduce a una única cuenta activa (0 ambiguas)."
+  ]
+}

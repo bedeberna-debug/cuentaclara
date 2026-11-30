@@ -1,0 +1,42 @@
+{
+  "rutasNav": [
+    "#/normativa/materia/marco-conceptual/seccion/marco-funcion-y-alcance",
+    "#/normativa/materia/marco-conceptual/seccion/marco-objetivo-y-usuarios",
+    "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados",
+    "#/normativa/materia/marco-conceptual/seccion/marco-principios-devengo-presupuesto",
+    "#/normativa/materia/marco-conceptual/seccion/marco-relevancia-representacion",
+    "#/normativa/materia/marco-conceptual/seccion/marco-cualidades-apoyo",
+    "#/normativa/materia/marco-conceptual/seccion/marco-consideraciones-informacion",
+    "#/normativa/materia/marco-conceptual/seccion/marco-entidad-contable",
+    "#/normativa/materia/marco-conceptual/seccion/marco-elementos-patrimoniales-presupuestarios",
+    "#/normativa/materia/marco-conceptual/seccion/marco-reconocimiento-elementos",
+    "#/normativa/materia/marco-conceptual/seccion/marco-valorizacion-y-valor-razonable",
+    "#/normativa/materia/marco-conceptual/seccion/marco-bases-medicion",
+    "#/normativa/materia/marco-conceptual/seccion/marco-integracion-transversal"
+  ],
+  "referenciaBaja": {
+    "scrollTop": 600,
+    "seccionActiva": "marco-funcion-y-alcance",
+    "hash": "#/normativa/materia/marco-conceptual",
+    "articuloId": "marco-funcion-y-alcance",
+    "enlacesNav": 13,
+    "quickHeader": false,
+    "enlacesOficial": 4,
+    "desplegables": 0
+  },
+  "trasCambiarSeccion": {
+    "scrollTop": 0,
+    "seccionActiva": "marco-objetivo-y-usuarios",
+    "hash": "#/normativa/materia/marco-conceptual/seccion/marco-objetivo-y-usuarios",
+    "articuloId": "marco-objetivo-y-usuarios",
+    "enlacesNav": 13,
+    "quickHeader": false,
+    "enlacesOficial": 28,
+    "desplegables": 0
+  },
+  "hallazgos": [
+    "Cambiar de sección explicativa reinicia el scroll: scrollTop 600 -> 0.",
+    "La navegación completa vuelve a renderizar toda la vista (router fija scrollTop=0), aunque solo cambia el panel central.",
+    "Las conexiones al texto oficial se listan siempre visibles (sin desplegable)."
+  ]
+}

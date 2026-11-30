@@ -1,0 +1,386 @@
+{
+  "anexo": "4A",
+  "estado": "descargas_4A_operativas_sin_actualizacion_documental_adicional",
+  "resultado_general": "superado",
+  "controles": [
+    {
+      "id": "manifiesto_15_enlaces",
+      "resultado": "superado",
+      "detalle": "15 enlaces declarados"
+    },
+    {
+      "id": "archivos_existencia_firma_tamano_hash",
+      "resultado": "superado",
+      "detalle": "15 enlaces resueltos; 13 rutas únicas; extensiones, firmas, tamaños y SHA-256 verificados"
+    },
+    {
+      "id": "copias_oficiales_y_canonica",
+      "resultado": "superado",
+      "detalle": "Cinco enlaces oficiales coinciden con las tres fuentes; la base de Normativa es copia byte por byte de base_estructurada.json"
+    },
+    {
+      "id": "xlsx_conciliacion_completa",
+      "resultado": "superado",
+      "detalle": "Tres XLSX: hoja única, encabezados, 451/1.354/1.294 filas, todos los valores, códigos de texto, cero fórmulas y excepción 930"
+    },
+    {
+      "id": "csv_conciliacion_completa",
+      "resultado": "superado",
+      "detalle": "Tres CSV: UTF-8 con BOM, CRLF, coma, encabezados y conciliación íntegra; excepción 930 conservada"
+    },
+    {
+      "id": "procedimientos_cinco_colecciones",
+      "resultado": "superado",
+      "detalle": "Municipal y Público reproducen exactamente las cinco colecciones y sus hashes fuente"
+    },
+    {
+      "id": "formatos_no_generados_delimitados",
+      "resultado": "superado",
+      "detalle": "Sin XLSX de Procedimientos para no aplanar relaciones anidadas; sin enlace al Manual 2026 ausente"
+    },
+    {
+      "id": "manifiesto_embebido",
+      "resultado": "superado",
+      "detalle": "DATA_descargas reproduce exactamente data/descargas.json"
+    },
+    {
+      "id": "fuentes_previas_sin_cambios",
+      "resultado": "superado",
+      "detalle": "Las 17 fuentes de datos y PDF registradas antes de 4A conservan sus hashes"
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": "9 archivos JavaScript superaron node --check"
+    },
+    {
+      "id": "integracion_anterior_19_controles",
+      "resultado": "superado",
+      "detalle": "Los 19 controles anteriores de integración permanecen superados"
+    },
+    {
+      "id": "puerta_xlsx_4A",
+      "resultado": "superado",
+      "detalle": "Evidencia xlsx_4A.json: resultado general superado, cobertura y vigencia comprobadas"
+    },
+    {
+      "id": "inspeccion_pdf_4A",
+      "resultado": "superado",
+      "detalle": "Evidencia pdf_4A.json: resultado general superado, cobertura y vigencia comprobadas"
+    },
+    {
+      "id": "http_descargas_4A",
+      "resultado": "superado",
+      "detalle": "Evidencia http_4A.json: resultado general superado, cobertura y vigencia comprobadas"
+    },
+    {
+      "id": "navegador_4A",
+      "resultado": "superado",
+      "detalle": "Evidencia navegador_4A.json: resultado general superado, cobertura y vigencia comprobadas"
+    },
+    {
+      "id": "offline_4A",
+      "resultado": "superado",
+      "detalle": "Evidencia offline_4A.json: resultado general superado, cobertura y vigencia comprobadas"
+    }
+  ],
+  "detalles": {
+    "archivos": [
+      {
+        "modulo": "normativa",
+        "ruta": "data_sources/NICSP 2026.pdf",
+        "bytes": 7881136,
+        "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "normativa",
+        "ruta": "descargas/normativa/base_normativa_canonica.json",
+        "bytes": 4756983,
+        "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "clasificador",
+        "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+        "bytes": 43206,
+        "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "clasificador",
+        "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+        "bytes": 81454,
+        "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "clasificador",
+        "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+        "bytes": 88672,
+        "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-publico",
+        "ruta": "data_sources/Oficio N° 17.461.pdf",
+        "bytes": 1363556,
+        "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-publico",
+        "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+        "bytes": 376870,
+        "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-publico",
+        "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+        "bytes": 330642,
+        "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-publico",
+        "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+        "bytes": 1065688,
+        "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-municipal",
+        "ruta": "data_sources/Oficio N° 17.461.pdf",
+        "bytes": 1363556,
+        "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-municipal",
+        "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+        "bytes": 376870,
+        "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-municipal",
+        "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+        "bytes": 337376,
+        "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "plan-municipal",
+        "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+        "bytes": 1052847,
+        "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "procedimientos-municipal",
+        "ruta": "descargas/procedimientos/procedimientos_municipal.json",
+        "bytes": 1376473,
+        "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      },
+      {
+        "modulo": "procedimientos-publico",
+        "ruta": "descargas/procedimientos/procedimientos_publico.json",
+        "bytes": 898970,
+        "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+        "firma_y_extension": true,
+        "resultado": "superado"
+      }
+    ],
+    "oficiales": [
+      {
+        "ruta": "data_sources/NICSP 2026.pdf",
+        "fuente": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\fuentes_oficiales_2026\\NICSP 2026.pdf",
+        "coincide": true
+      },
+      {
+        "ruta": "data_sources/Oficio N° 17.461.pdf",
+        "fuente": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\fuentes_oficiales_2026\\Oficio N° 17.461.pdf",
+        "coincide": true
+      },
+      {
+        "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+        "fuente": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\fuentes_oficiales_2026\\Oficio CGR N° OF213259.pdf",
+        "coincide": true
+      },
+      {
+        "ruta": "data_sources/Oficio N° 17.461.pdf",
+        "fuente": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\fuentes_oficiales_2026\\Oficio N° 17.461.pdf",
+        "coincide": true
+      },
+      {
+        "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+        "fuente": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\fuentes_oficiales_2026\\Oficio CGR N° OF213259.pdf",
+        "coincide": true
+      }
+    ],
+    "tabulares": [
+      {
+        "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+        "registros": 451,
+        "hojas": [
+          "Clasificador"
+        ],
+        "encabezados_y_valores": true,
+        "codigos_como_texto": true,
+        "formulas": 0,
+        "cuenta_930": true,
+        "resultado": "superado"
+      },
+      {
+        "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+        "registros": 451,
+        "utf8_bom_crlf_coma": true,
+        "encabezados_y_valores": true,
+        "cuenta_930": true,
+        "resultado": "superado"
+      },
+      {
+        "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+        "registros": 1354,
+        "hojas": [
+          "Plan activo 2027"
+        ],
+        "encabezados_y_valores": true,
+        "codigos_como_texto": true,
+        "formulas": 0,
+        "cuenta_930": true,
+        "resultado": "superado"
+      },
+      {
+        "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+        "registros": 1354,
+        "utf8_bom_crlf_coma": true,
+        "encabezados_y_valores": true,
+        "cuenta_930": true,
+        "resultado": "superado"
+      },
+      {
+        "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+        "registros": 1294,
+        "hojas": [
+          "Plan activo 2027"
+        ],
+        "encabezados_y_valores": true,
+        "codigos_como_texto": true,
+        "formulas": 0,
+        "cuenta_930": true,
+        "resultado": "superado"
+      },
+      {
+        "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+        "registros": 1294,
+        "utf8_bom_crlf_coma": true,
+        "encabezados_y_valores": true,
+        "cuenta_930": true,
+        "resultado": "superado"
+      }
+    ],
+    "procedimientos": [
+      {
+        "sector": "municipal",
+        "conteos": {
+          "procedimientos": 126,
+          "asientos_modelo": 624,
+          "notas_explicativas": 346,
+          "documentos_respaldo": 525,
+          "variantes_condicionales": 245
+        },
+        "colecciones_exactas": true,
+        "conteos_manifiesto": true,
+        "hashes_fuente": true
+      },
+      {
+        "sector": "publico",
+        "conteos": {
+          "procedimientos": 109,
+          "asientos_modelo": 429,
+          "notas_explicativas": 421,
+          "documentos_respaldo": 3,
+          "variantes_condicionales": 27
+        },
+        "colecciones_exactas": true,
+        "conteos_manifiesto": true,
+        "hashes_fuente": true
+      }
+    ],
+    "fuentes_preservadas": {
+      "data/normativa.json": true,
+      "data/clasificador.json": true,
+      "data/plan_publico.json": true,
+      "data/plan_municipal.json": true,
+      "data/procedimientos_municipal.json": true,
+      "data/procedimientos_publico.json": true,
+      "data/proc_municipal_asientos_modelo.json": true,
+      "data/proc_municipal_notas_explicativas.json": true,
+      "data/proc_municipal_documentos_respaldo.json": true,
+      "data/proc_municipal_variantes_condicionales.json": true,
+      "data/proc_publico_asientos_modelo.json": true,
+      "data/proc_publico_notas_explicativas.json": true,
+      "data/proc_publico_documentos_respaldo.json": true,
+      "data/proc_publico_variantes_condicionales.json": true,
+      "data_sources/NICSP 2026.pdf": true,
+      "data_sources/Oficio N° 17.461.pdf": true,
+      "data_sources/Oficio CGR N° OF213259.pdf": true
+    },
+    "evidencias": {
+      "puerta_xlsx_4A": {
+        "archivo": "xlsx_4A.json",
+        "elementos": 3,
+        "hash_vigente": true,
+        "resultado": "superado"
+      },
+      "inspeccion_pdf_4A": {
+        "archivo": "pdf_4A.json",
+        "elementos": 1,
+        "hash_vigente": true,
+        "resultado": "superado"
+      },
+      "http_descargas_4A": {
+        "archivo": "http_4A.json",
+        "elementos": 15,
+        "hash_vigente": true,
+        "resultado": "superado"
+      },
+      "navegador_4A": {
+        "archivo": "navegador_4A.json",
+        "elementos": 7,
+        "hash_vigente": true,
+        "resultado": "superado"
+      },
+      "offline_4A": {
+        "archivo": "offline_4A.json",
+        "elementos": 7,
+        "hash_vigente": true,
+        "resultado": "superado"
+      }
+    }
+  },
+  "formatos_no_generados": {
+    "procedimientos_xlsx": "No se generó: las fichas principales contienen colecciones relacionales anidadas; JSON evita aplanarlas o perder estructura.",
+    "manual_2026_pdf": "No se generó ni enlazó: el archivo no existe en las fuentes disponibles del espacio.",
+    "clasificador_pdf_oficial": "No se generó como oficial: no hay PDF oficial aportado; solo se ofrece una exportación de consulta rotulada como no oficial.",
+    "planes_resultado_total": "No se ofrecen como descargas adicionales; solo se exportan los conjuntos activos."
+  },
+  "alcance": "Validación técnica local del Anexo 4A; no implica actualización documental, validación jurídica ni publicación externa."
+}

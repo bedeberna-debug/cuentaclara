@@ -1,0 +1,202 @@
+{
+  "tema_id": "impuestos",
+  "estado_revision_editorial": "lote_07_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el reconocimiento de ingresos por impuestos desde el hecho imponible y los criterios de activo del Marco Conceptual. Desarrolla los tributos municipales, el ingreso bruto con gastos separados, intereses y multas en cuentas propias, medición legal, estimaciones de cierre, ajustes por cambios de estimación, anticipos, créditos tributarios, presentación neta y revelaciones. Incluye un caso hipotético y remite a Estimaciones Contables, Fondo Común Municipal e Ingresos de Transacciones con Contraprestación sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "im-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, cómo se define un impuesto y cuáles son los tributos municipales señalados por la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:impuestos:1",
+        "cgr-resolucion-1-2026:numeral:impuestos:2",
+        "cgr-resolucion-1-2026:numeral:impuestos:3",
+        "cgr-resolucion-1-2026:letra:impuestos:3:a",
+        "cgr-resolucion-1-2026:letra:impuestos:3:b",
+        "cgr-resolucion-1-2026:letra:impuestos:3:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Los impuestos son beneficios económicos o potencial de servicio pagados o por pagar obligatoriamente a entidades del Estado conforme a leyes o regulaciones. En general no tienen destino determinado, su pago es obligatorio y no provienen de una contraprestación directa de la entidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Impuestos municipales establecidos en el decreto ley N° 3.063, de 1979",
+          "items": [
+            "Impuesto anual por permiso de circulación.",
+            "Patentes municipales.",
+            "Impuesto territorial."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La ausencia de contraprestación directa diferencia el impuesto de una venta, tarifa u otro ingreso vinculado a un bien o servicio recibido. Esa distinción debe conservarse al elegir la materia aplicable."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "La definición de impuestos los separa de los ingresos que sí importan una contraprestación directa. Esta guía no traslada reglas de ingresos con contraprestación a tributos."
+        }
+      ]
+    },
+    {
+      "seccion_id": "im-reconocimiento",
+      "titulo": "Reconocimiento del ingreso y cuentas asociadas",
+      "objetivo": "¿En qué momento se reconoce el activo y el ingreso, cómo se presentan gastos e intereses o multas y qué particularidad tiene el impuesto territorial?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:impuestos:4",
+        "cgr-resolucion-1-2026:numeral:impuestos:5",
+        "cgr-resolucion-1-2026:numeral:impuestos:6",
+        "cgr-resolucion-1-2026:numeral:impuestos:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad encargada de la recaudación reconoce un activo y un ingreso cuando se realiza el hecho imponible. Este ocurre con el acto o hecho gravado que genera al contribuyente la obligación de pagar, siempre que se configuren las circunstancias indicadas por la ley y se cumplan los criterios de reconocimiento de activo del Marco Conceptual. Por razones prácticas, si existe desfase, el reconocimiento debe efectuarse en el mismo periodo en que ocurrió el hecho imponible."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de presentación y separación",
+          "items": [
+            "La entidad recaudadora reconoce como ingreso el monto bruto del tributo recaudado.",
+            "Cualquier gasto asociado a la percepción se registra separadamente como gasto.",
+            "Los intereses y multas originados por impuestos se registran cuando se produce el hecho económico, en cuentas separadas según su naturaleza."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el impuesto territorial, aunque el Sector Municipal no lo recauda directamente, percibe el rendimiento total. Cada municipalidad recibe el porcentaje establecido en la Ley de Rentas Municipales y la participación del Fondo Común Municipal que corresponda."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "marco-conceptual",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+          "texto": "El reconocimiento del activo por impuestos depende explícitamente de los criterios de reconocimiento del Marco Conceptual. La presente materia aplica esa puerta de entrada al caso tributario."
+        },
+        {
+          "tema_id": "fondo-comun-municipal",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:fondo-comun-municipal",
+          "texto": "La regla del impuesto territorial conecta la percepción municipal con el porcentaje legal y la participación del FCM. No se calcula aquí ese porcentaje ni la distribución final."
+        }
+      ]
+    },
+    {
+      "seccion_id": "im-valorizacion-y-presentacion",
+      "titulo": "Medición, estimaciones y presentación",
+      "objetivo": "¿Cómo se mide el ingreso, qué ocurre cuando hecho imponible y cobro no coinciden y cómo se tratan anticipos y créditos tributarios?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:impuestos:8",
+        "cgr-resolucion-1-2026:numeral:impuestos:9",
+        "cgr-resolucion-1-2026:numeral:impuestos:10",
+        "cgr-resolucion-1-2026:numeral:impuestos:11",
+        "cgr-resolucion-1-2026:letra:impuestos:11:a",
+        "cgr-resolucion-1-2026:letra:impuestos:11:b",
+        "cgr-resolucion-1-2026:letra:impuestos:11:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El ingreso por impuestos se mide por el monto determinado mediante la aplicación de las disposiciones legales respectivas. Cuando hecho imponible y cobro no ocurren en el mismo periodo, el ente recaudador debe medir al final del ejercicio el valor razonable del ingreso usando estimaciones, con el fin de reconocerlo en la contabilidad dentro del periodo del hecho gravado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si los montos estimados difieren de los determinados efectivamente en periodos posteriores, corresponde efectuar los ajustes conforme a la norma de Cambios en las Estimaciones Contables. La estimación no sustituye al reconocimiento dentro del periodo correcto; es el mecanismo previsto para tratar el desfase inicial."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Tratamientos específicos del Sector Público",
+          "items": [
+            "Percepción antes del hecho imponible: se reconoce un pasivo por un monto igual al activo recibido anticipadamente hasta que ocurra el hecho; entonces se disminuye el pasivo y se reconoce el ingreso.",
+            "Créditos a favor del contribuyente: el ente recaudador los reconoce como pasivo.",
+            "Presentación en estados financieros: los ingresos por impuestos se presentan netos con respecto a los créditos tributarios."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "Las diferencias entre montos estimados y montos efectivamente determinados posteriormente se ajustan según Cambios en las Estimaciones Contables. La presente materia no desarrolla por sí esa norma."
+        }
+      ]
+    },
+    {
+      "seccion_id": "im-informacion-y-referencia",
+      "titulo": "Información a revelar y referencia",
+      "objetivo": "¿Qué políticas, criterios, montos y saldos exige revelar la norma y cuál es la procedencia internacional declarada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:impuestos:12",
+        "cgr-resolucion-1-2026:letra:impuestos:12:a",
+        "cgr-resolucion-1-2026:letra:impuestos:12:b",
+        "cgr-resolucion-1-2026:letra:impuestos:12:c",
+        "cgr-resolucion-1-2026:letra:impuestos:12:d",
+        "cgr-resolucion-1-2026:letra:impuestos:12:e",
+        "cgr-resolucion-1-2026:letra:impuestos:12:f",
+        "cgr-resolucion-1-2026:numeral:impuestos:13"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "Políticas contables adoptadas para reconocer ingresos por impuestos.",
+            "Criterio usado para medir el valor razonable de la entrada de recursos en los principales tipos de ingresos.",
+            "Información sobre la naturaleza de los principales tipos que no puedan medirse con fiabilidad durante el periodo del hecho imponible.",
+            "Monto separado de ingresos por impuestos reconocidos durante el periodo según los principales tipos.",
+            "Monto de cuentas por cobrar reconocidas respecto de ingresos por impuestos.",
+            "Existencia de montos de cualquier cobro anticipado respecto de impuestos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma se ha desarrollado fundamentalmente a partir de la NICSP 23 Ingresos de Transacciones sin Contraprestación, edición 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "im-caso-hecho-imponible-y-estimacion",
+      "titulo": "Caso hipotético: hecho imponible, gasto separado y estimación de cierre",
+      "objetivo": "¿Cómo se reconoce el impuesto cuando el hecho imponible y el cobro no coinciden y existe un gasto asociado a su percepción?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:impuestos:4",
+        "cgr-resolucion-1-2026:numeral:impuestos:6",
+        "cgr-resolucion-1-2026:numeral:impuestos:8",
+        "cgr-resolucion-1-2026:numeral:impuestos:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Devengo de un tributo con cobro posterior",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad determina al cierre del año un tributo por 100 relacionado con un hecho imponible ocurrido ese mismo periodo. El cobro ocurrirá en el ejercicio siguiente. Las cifras son ilustrativas.",
+            "El costo directamente asociado a la percepción esperada es 3, y el monto final determinado en el periodo siguiente resulta 104. Pregunta: ¿cómo se reconocen ingreso, gasto y ajuste?"
+          ],
+          "desarrollo": [
+            "Al ocurrir el hecho imponible y cumplirse los criterios de reconocimiento, la municipalidad reconoce un activo e ingreso por 100 dentro del mismo periodo del hecho.",
+            "El ingreso se mide conforme a la aplicación de las disposiciones legales; en el supuesto, 100 es la estimación de valor razonable disponible al cierre.",
+            "El gasto asociado a la percepción, 3, no se deduce del ingreso bruto: se registra separadamente como gasto.",
+            "Cuando el periodo siguiente determina efectivamente 104, la diferencia de 4 se ajusta como cambio de estimación conforme a la norma remitida. El ejemplo no detalla ese asiento porque corresponde a la materia de Estimaciones Contables."
+          ],
+          "resultado": "El ingreso tributario hipotético se reconoce en el periodo del hecho imponible, el gasto de percepción se presenta separado y la diferencia posterior se trata como cambio de estimación. Las cifras son ilustrativas y no establecen tasas, topes ni tratamientos de cobranza.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:impuestos:4",
+            "cgr-resolucion-1-2026:numeral:impuestos:6",
+            "cgr-resolucion-1-2026:numeral:impuestos:8",
+            "cgr-resolucion-1-2026:numeral:impuestos:9"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

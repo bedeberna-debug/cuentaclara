@@ -1,0 +1,117 @@
+{
+  "tema_id": "estados-financieros",
+  "estado_revision_editorial": "lote_13_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre los estados financieros con propósito general: su concepto y objetivo, responsabilidad en su preparación, forma de presentación anual y comparativa, y los seis componentes que los integran.",
+  "secciones": [
+    {
+      "seccion_id": "ef-alcance-concepto-y-objetivo",
+      "titulo": "Alcance, concepto y objetivo de los estados financieros",
+      "objetivo": "Delimitar qué son los estados financieros, qué buscan informar y quién responde por su preparación y presentación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros:1",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:2",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:3",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:4",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:5",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Este acápite aplica al Gobierno Central y a las Municipalidades. Los estados financieros constituyen una representación estructurada de la situación financiera y del rendimiento financiero de una entidad, y su objetivo es proporcionar información útil para la toma de decisiones y constituir un medio para la rendición de cuentas de la entidad por los recursos que le han sido confiados. Para ello suministran información acerca de la posición financiera o balance general, del desempeño expresado en el estado de situación presupuestaria, de los cambios en la posición financiera expresados en el estado de flujos de efectivo y de la gestión expresada en el estado de resultados."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La responsabilidad en la preparación y presentación de los estados financieros corresponde conjuntamente a la autoridad superior de la entidad y al director de administración y finanzas, quienes son, para estos efectos, los funcionarios responsables de la representación fiel de la información financiera contenida en dichos estados."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El objetivo de la norma es establecer la forma de presentación de los estados financieros con propósito general, para asegurar su comparabilidad tanto con los estados financieros de ejercicios anteriores de la propia entidad como con los de otras entidades. Esta norma aplica a los estados financieros anuales."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ef-presentacion-y-componentes",
+      "titulo": "Presentación anual y componentes de los estados financieros",
+      "objetivo": "Explicar las modalidades de presentación, el período al que se refieren, las instrucciones y la moneda de presentación, y enumerar los seis estados que los integran.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros:7",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:8",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:9",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:10",
+        "cgr-resolucion-1-2026:numeral:estados-financieros:11",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:b",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:c",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:d",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:e",
+        "cgr-resolucion-1-2026:letra:estados-financieros:11:f"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los estados financieros que se presentan pueden ser estados financieros consolidados, separados e individuales, los que deberán ser preparados y presentados de acuerdo con lo que establece la normativa correspondiente. Deben presentarse en la moneda de curso legal en el país, pesos, y de forma comparativa con el ejercicio inmediatamente anterior; la información comparativa deberá incluirse también en las notas explicativas de tipo descriptivo y narrativo, para una adecuada comprensión de los estados financieros del período. La información que presenten dichos estados deberá ser el reflejo fidedigno e integral de los registros contables que le sirvan de soporte."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los estados financieros anuales deben presentarse respecto de cada período contable, el cual coincide con el año calendario. Así, la fecha del Estado de Situación Financiera será al 31 de diciembre de cada año, en tanto los Estados de Resultados, Flujos de Efectivo, Situación Presupuestaria y de Cambios en el Patrimonio comprenderán los datos acerca de la gestión desarrollada entre el 1 de enero y el 31 de diciembre del año que se informa."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Los estados financieros deben ser presentados de acuerdo con las Instrucciones sobre la Preparación y Presentación de estados financieros, impartidas anualmente por el Organismo Fiscalizador."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Componentes de los estados financieros",
+          "items": [
+            "Estado de Situación Financiera.",
+            "Estado de Resultados.",
+            "Estado de Situación Presupuestaria.",
+            "Estado de Flujos de Efectivo.",
+            "Estado de Cambios en el Patrimonio Neto.",
+            "Notas a los Estados Financieros."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: presentación comparativa anual",
+          "supuestos": [
+            "Con cifras ilustrativas, un municipio cierra su período contable el 31 de diciembre y prepara sus estados financieros anuales para el ejercicio recién terminado.",
+            "El equipo contable se pregunta qué información debe presentar en forma comparativa y en qué moneda."
+          ],
+          "desarrollo": [
+            "El Estado de Situación Financiera se presenta con fecha al 31 de diciembre, y los estados de gestión cubren del 1 de enero al 31 de diciembre del año informado.",
+            "Todos los estados se expresan en pesos, la moneda de curso legal, y se presentan de forma comparativa con el ejercicio inmediatamente anterior.",
+            "Las notas explicativas descriptivas y narrativas incorporan también la información comparativa para una adecuada comprensión."
+          ],
+          "resultado": "Hechos hipotéticos: los estados financieros quedan presentados en pesos y de forma comparativa, reflejando fielmente los registros contables que les sirven de soporte, y siguiendo las instrucciones anuales del Organismo Fiscalizador.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estados-financieros:8",
+            "cgr-resolucion-1-2026:numeral:estados-financieros:9",
+            "cgr-resolucion-1-2026:numeral:estados-financieros:10"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estados-financieros-consolidados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-consolidados",
+          "texto": "Los estados financieros consolidados son una de las modalidades de presentación, preparadas según su normativa correspondiente."
+        },
+        {
+          "tema_id": "estados-financieros-separados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-separados",
+          "texto": "Los estados financieros separados son una de las modalidades de presentación, preparados según su normativa correspondiente."
+        },
+        {
+          "tema_id": "notas-a-los-estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:notas-a-los-estados-financieros",
+          "texto": "Las Notas a los Estados Financieros integran los componentes de los estados financieros y recogen la información comparativa descriptiva y narrativa."
+        }
+      ]
+    }
+  ]
+}

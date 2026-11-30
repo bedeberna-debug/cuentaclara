@@ -1,0 +1,108 @@
+{
+  "base": "http://127.0.0.1:7100",
+  "resultado_general": "superado",
+  "controles": [
+    {
+      "ruta": "/",
+      "estado_http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4315,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/index.html",
+      "estado_http": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4315,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/data.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 17978777,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/app.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 19789,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/normativa.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 14696,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/plan_publico.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 12244,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/js/modules/plan_municipal.js",
+      "estado_http": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "bytes": 12345,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/css/style.css",
+      "estado_http": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 24275,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/normativa.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 6684732,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/plan_publico.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2682735,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data/plan_municipal.json",
+      "estado_http": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2719003,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/data_sources/NICSP%202026.pdf",
+      "estado_http": 200,
+      "content_type": "application/pdf",
+      "bytes": 7881136,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/archivo-inexistente",
+      "estado_http": 404,
+      "estado_esperado": 404,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/..%2F..%2Ffuera.txt",
+      "estado_http": 403,
+      "estado_esperado": 403,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "/..%5C..%5Cfuera.txt",
+      "estado_http": 400,
+      "estado_esperado": 400,
+      "resultado": "superado"
+    }
+  ]
+}

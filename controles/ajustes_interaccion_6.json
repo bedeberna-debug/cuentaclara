@@ -1,0 +1,326 @@
+{
+  "pruebas": [
+    {
+      "categoria": "http",
+      "prueba": "/",
+      "resultado": "superado",
+      "detalle": "5432 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/index.html",
+      "resultado": "superado",
+      "detalle": "5432 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/css/style.css",
+      "resultado": "superado",
+      "detalle": "60063 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/cuentas.js",
+      "resultado": "superado",
+      "detalle": "4445 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/app.js",
+      "resultado": "superado",
+      "detalle": "28997 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/data.js?v=6",
+      "resultado": "superado",
+      "detalle": "19443112 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/home.js",
+      "resultado": "superado",
+      "detalle": "2368 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/clasificador.js",
+      "resultado": "superado",
+      "detalle": "9883 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/plan_municipal.js",
+      "resultado": "superado",
+      "detalle": "13251 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/plan_publico.js",
+      "resultado": "superado",
+      "detalle": "13139 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/procedimientos_municipal.js",
+      "resultado": "superado",
+      "detalle": "16003 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/js/modules/procedimientos_publico.js",
+      "resultado": "superado",
+      "detalle": "15962 bytes"
+    },
+    {
+      "categoria": "http",
+      "prueba": "/data/normativa.json",
+      "resultado": "superado",
+      "detalle": "6684732 bytes"
+    },
+    {
+      "categoria": "dom_inicio",
+      "prueba": "boton toggle presente junto al titulo",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_inicio",
+      "prueba": "toggle aria-expanded true expandido",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_inicio",
+      "prueba": "nav items data-module-id x7",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_inicio",
+      "prueba": "tarjetas como enlaces semanticos",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_inicio",
+      "prueba": "swatches cromaticos visibles",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_clasificador",
+      "prueba": "filas con data-level",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_clasificador",
+      "prueba": "botones tree-toggle reales",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_clasificador",
+      "prueba": "aria-expanded presente",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_clasificador",
+      "prueba": "ING y GAS contraidas por defecto",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_plan_dirigido",
+      "prueba": "navegacion dirigida 11101 -> 111 01",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_plan_dirigido",
+      "prueba": "fila seleccionada canonica",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_plan_no_resuelta",
+      "prueba": "aviso cuenta 12418 sin enlace",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_plan_no_resuelta",
+      "prueba": "aviso cuenta 12418 publico",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "pills de cuentas municipal renderizadas",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "pill resuelta interactiva municipal",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "cita 12418 clasificada no_encontrada",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "pill sin cuenta: apariencia no interactiva",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "pills de cuentas publico renderizadas",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "popover visible con denominacion plan 2027",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_procedimientos",
+      "prueba": "popover con equivalencia citada->canonica",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_movil",
+      "prueba": "riel colapsado por defecto en movil",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_movil",
+      "prueba": "panel se abre con toggle (aria + backdrop)",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "dom_estrecho",
+      "prueba": "sin desbordamiento horizontal (768)",
+      "resultado": "superado",
+      "detalle": ""
+    },
+    {
+      "categoria": "visual",
+      "prueba": "01_inicio_escritorio.png",
+      "resultado": "superado",
+      "detalle": "133564 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "02_selector_minimizado.png",
+      "resultado": "superado",
+      "detalle": "111245 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "03_clasificador_ing_expandido.png",
+      "resultado": "superado",
+      "detalle": "87975 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "04_plan_municipal_dirigido.png",
+      "resultado": "superado",
+      "detalle": "86034 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "05_procedimientos_pills.png",
+      "resultado": "superado",
+      "detalle": "101164 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "06_popover_cuenta.png",
+      "resultado": "superado",
+      "detalle": "111225 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "07_inicio_escritorio_oscuro.png",
+      "resultado": "superado",
+      "detalle": "133992 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "08_selector_minimizado_oscuro.png",
+      "resultado": "superado",
+      "detalle": "111367 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "09_movil_riel.png",
+      "resultado": "superado",
+      "detalle": "46361 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "10_movil_panel_abierto.png",
+      "resultado": "superado",
+      "detalle": "50535 bytes"
+    },
+    {
+      "categoria": "visual",
+      "prueba": "11_estrecho_768.png",
+      "resultado": "superado",
+      "detalle": "67233 bytes"
+    }
+  ],
+  "total": 47,
+  "superados": 47,
+  "fallidos": 0,
+  "viewports": [
+    {
+      "nombre": "escritorio",
+      "ancho": 1366,
+      "alto": 900
+    },
+    {
+      "nombre": "estrecho_corte",
+      "ancho": 768,
+      "alto": 900
+    },
+    {
+      "nombre": "movil",
+      "ancho": 390,
+      "alto": 844
+    }
+  ],
+  "capturas": [
+    "01_inicio_escritorio.png",
+    "02_selector_minimizado.png",
+    "03_clasificador_ing_expandido.png",
+    "04_plan_municipal_dirigido.png",
+    "05_procedimientos_pills.png",
+    "06_popover_cuenta.png",
+    "07_inicio_escritorio_oscuro.png",
+    "08_selector_minimizado_oscuro.png",
+    "09_movil_riel.png",
+    "10_movil_panel_abierto.png",
+    "11_estrecho_768.png",
+    "12_clasificador_colores_nivel.png",
+    "13_clasificador_sin_color.png",
+    "14_plan_niveles_profundos.png",
+    "15_clasificador_colores_oscuro.png",
+    "16_clasificador_independencia_ing.png",
+    "17_procedimientos_todas_las_fichas.png",
+    "18_tarjeta_superior_modulo.png"
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "materia": "beneficios-a-los-empleados",
+  "base_http": "http://127.0.0.1:7319",
+  "navegador": "Microsoft Edge headless (CDP)",
+  "fecha": "2026-11-30",
+  "pruebas": [
+    {
+      "id": "portada_acceso_contadores_27_17",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "acceso": true,
+        "contadores": [
+          "3.005",
+          "27",
+          "17"
+        ]
+      }
+    },
+    {
+      "id": "captura_00_portada_27_17_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 107087
+      }
+    },
+    {
+      "id": "editorial_estado_indice_10_secciones_orden",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "Explicación detallada",
+        "enlaces": [
+          "be-alcance-y-concepto",
+          "be-clasificacion-y-reconocimiento-general",
+          "be-corto-plazo",
+          "be-post-empleo-y-tipos-de-plan",
+          "be-contribuciones-definidas",
+          "be-beneficios-definidos",
+          "be-otros-beneficios-a-largo-plazo",
+          "be-termino-anticipado",
+          "be-informacion-a-revelar",
+          "be-referencia"
+        ],
+        "resumen": "Explica el reconocimiento, valorización e información a revelar de los beneficios a los empleados en el sector público municipal y central: beneficios de corto plazo, beneficios post-empleo en sus dos tipos de plan (contribuciones definidas y beneficios definidos con medición actuarial), otros beneficios a largo plazo y beneficios por término anticipado del vínculo laboral, incluida la provisión por feriado legal y la Provisión por Incentivo al Retiro.",
+        "oficial": true,
+        "articulos": 1
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_be-corto-plazo",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-corto-plazo",
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 2,
+        "pregunta": true,
+        "resultado": "Al cierre existe un pasivo por el valor de los beneficios de corto plazo pendientes de pago, reconocido a su valor nominal, y el gasto del año refleja el consumo de los servicios del personal. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_be-contribuciones-definidas",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-contribuciones-definidas",
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 3,
+        "pregunta": true,
+        "resultado": "Al cierre existe un pasivo por contribuciones adeudadas: a valor nominal la porción de corto plazo y a valor actual la porción que vence después de doce meses. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_be-beneficios-definidos",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-beneficios-definidos",
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 5,
+        "pregunta": true,
+        "resultado": "Se reconoce un pasivo neto de 60 en el Balance General, determinado antes del término del año y sin modificaciones significativas de las variables del cálculo. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_be-termino-anticipado",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-termino-anticipado",
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 2,
+        "pregunta": true,
+        "resultado": "Al cierre se reconoce un pasivo por el incentivo adeudado a los empleados que comunicaron formalmente su renuncia, valorizado conforme a la legislación vigente. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "captura_01_ejemplo_termino_anticipado_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 109330
+      }
+    },
+    {
+      "id": "tabla_comparativa_contribuciones_vs_beneficios_definidos",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-post-empleo-y-tipos-de-plan",
+        "columnas": [
+          "Aspecto",
+          "Planes de contribuciones definidas",
+          "Planes de beneficios definidos"
+        ],
+        "filas": 4,
+        "fuentes": 5
+      }
+    },
+    {
+      "id": "pasos_medicion_actuarial_4_unidades",
+      "resultado": "superado",
+      "detalle": {
+        "pasos": 1,
+        "items": 4
+      }
+    },
+    {
+      "id": "alerta_editorial_nuevas_mediciones_resultado",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "be-otros-beneficios-a-largo-plazo",
+        "alertas": 1
+      }
+    },
+    {
+      "id": "captura_02_beneficios_definidos_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 124258
+      }
+    },
+    {
+      "id": "oficial_14_secciones_orden_carga_acotada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": [
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:alcance",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:concepto",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:clasificacion-reconocimiento-y-valorizacion",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:beneficios-a-los-empleados-a-corto-plazo",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:reconocimiento-y-valorizacion-de-los-beneficios-a-los-empleados-a-corto-plazo",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:beneficios-post-empleo",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:reconocimiento-y-valorizacion-de-los-planes-de-contribuciones-definidas",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:reconocimiento-y-valorizacion-de-los-planes-de-beneficios-definidos",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:otros-beneficios-a-los-empleados-a-largo-plazo",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:reconocimiento-y-valorizacion-de-otros-beneficios-a-largo-plazo",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:beneficios-por-termino-anticipado",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:reconocimiento-y-valorizacion-de-los-beneficios-por-termino-anticipado-del-vinculo-laboral",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:informacion-a-revelar",
+          "cgr-resolucion-1-2026:seccion:beneficios-a-los-empleados:referencia"
+        ],
+        "acapites": 1,
+        "montados": 15,
+        "infoAbierta": false
+      }
+    },
+    {
+      "id": "oficial_128_unidades_tipos_sin_duplicados",
+      "resultado": "superado",
+      "detalle": {
+        "total": 128,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 14,
+          "numeral": 41,
+          "letra": 62,
+          "numeral_romano": 10
+        },
+        "duplicados": 0
+      }
+    },
+    {
+      "id": "profunda_letra_17h_ancestros_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "letra",
+        "padre": "cgr-resolucion-1-2026:numeral:beneficios-a-los-empleados:17",
+        "numeralAbierto": true,
+        "definidosAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "h)\t Nuevas mediciones del pasivo (activo): son aquellas que comprenden las\nganancias y pérdidas actuariales; el rendimiento de los activos del plan, \nexcluyendo los montos incluidos en el interés neto sobre el pasivo (activo) por \nbeneficios definidos netos; y los cambios en el efecto del techo del activo, \nexcluyendo los montos incluidos en el interés neto sobre el pasivo (activo) por \nbeneficios definidos neto.",
+        "ficha": 1,
+        "duplicados": 1
+      }
+    },
+    {
+      "id": "profunda_romano_32_a_iii_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:beneficios-a-los-empleados:32:a",
+        "infoAbierta": true,
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "iii.\t Una descripción de cualquier otra responsabilidad de la entidad para el\ngobierno del plan.",
+        "ficha": 1,
+        "montados": 33
+      }
+    },
+    {
+      "id": "profunda_romano_34_c_iv_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:beneficios-a-los-empleados:34:c",
+        "infoAbierta": true,
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "iv.\t Los cambios en el efecto de limitar un activo por beneficios definidos\nneto al techo del activo, excluyendo los montos incluidos en los intereses \nde la letra b). La entidad también revelará la forma en que se determina \nel beneficio económico máximo disponible, es decir, si esos beneficios \nserían en forma de reembolsos, reducciones en contribuciones futuras o \nuna combinación de ambos.",
+        "ficha": 1,
+        "montados": 38
+      }
+    },
+    {
+      "id": "ficha_romano_pdf_119_enlace_y_carril",
+      "resultado": "superado",
+      "detalle": {
+        "unidad": "cgr-resolucion-1-2026:romano:beneficios-a-los-empleados:32:a:iii",
+        "pdf": [
+          "119"
+        ],
+        "profundo": "#/normativa/materia/beneficios-a-los-empleados/oficial/cgr-resolucion-1-2026%3Aromano%3Abeneficios-a-los-empleados%3A32%3Aa%3Aiii",
+        "lateral": true
+      }
+    },
+    {
+      "id": "captura_03_ficha_romano_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 114676
+      }
+    },
+    {
+      "id": "revelar_inicialmente_contraida",
+      "resultado": "superado",
+      "detalle": {
+        "abierta": false,
+        "n30Montado": false
+      }
+    },
+    {
+      "id": "revelar_primer_nivel_lazy_11_numerales",
+      "resultado": "superado",
+      "detalle": {
+        "abierta": true,
+        "hijos": 11
+      }
+    },
+    {
+      "id": "revelar_54_descendientes_navegables",
+      "resultado": "superado",
+      "detalle": {
+        "total": 54,
+        "tipos": {
+          "numeral": 11,
+          "letra": 33,
+          "numeral_romano": 10
+        }
+      }
+    },
+    {
+      "id": "captura_04_revelar_expandida_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 90152
+      }
+    },
+    {
+      "id": "sin_errores_consola",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "sin_errores_http",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    }
+  ],
+  "total": 25,
+  "superados": 25,
+  "fallidos": 0,
+  "errores_consola": [],
+  "errores_http": [],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_12/00_portada_27_17_1440.png",
+      "bytes": 107087
+    },
+    {
+      "archivo": "controles/visuales_12/01_ejemplo_termino_anticipado_1440.png",
+      "bytes": 109330
+    },
+    {
+      "archivo": "controles/visuales_12/02_beneficios_definidos_1440.png",
+      "bytes": 124258
+    },
+    {
+      "archivo": "controles/visuales_12/03_ficha_romano_1440.png",
+      "bytes": 114676
+    },
+    {
+      "archivo": "controles/visuales_12/04_revelar_expandida_1440.png",
+      "bytes": 90152
+    }
+  ],
+  "viewports": [
+    {
+      "ancho": 1440,
+      "alto": 1000,
+      "dispositivo": "escritorio"
+    }
+  ]
+}

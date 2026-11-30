@@ -1,0 +1,305 @@
+{
+  "tema_id": "transferencias",
+  "estado_revision_editorial": "lote_07_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica las transferencias como entradas y salidas de recursos monetarios o en especies entre organismos del Sector Público, otras entidades públicas o privadas, sin contraprestación directa y distintas de impuestos. Distingue condiciones y restricciones, control, activos transferidos, transferencias monetarias con o sin condiciones, donaciones en especies, aporte fiscal, revelaciones y referencia a la NICSP 23. Incluye un caso hipotético y separa relaciones con Fondos en Administración, Fondo Común Municipal e ingresos con contraprestación.",
+  "secciones": [
+    {
+      "seccion_id": "tr-alcance-concepto-y-estipulaciones",
+      "titulo": "Alcance, concepto y estipulaciones",
+      "objetivo": "¿Qué es una transferencia, qué formas puede adoptar y cómo se distingue una condición de una restricción?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:1",
+        "cgr-resolucion-1-2026:numeral:transferencias:2",
+        "cgr-resolucion-1-2026:numeral:transferencias:3",
+        "cgr-resolucion-1-2026:numeral:transferencias:4",
+        "cgr-resolucion-1-2026:numeral:transferencias:5",
+        "cgr-resolucion-1-2026:numeral:transferencias:6",
+        "cgr-resolucion-1-2026:numeral:transferencias:7",
+        "cgr-resolucion-1-2026:numeral:transferencias:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Las transferencias son entradas o salidas de recursos en dinero o especies entre organismos del Sector Público, entre estos y otras entidades públicas o privadas, o viceversa. No tienen contraprestación directa y se rigen por leyes, regulaciones, convenios y acuerdos vinculantes, distinguiéndose de los impuestos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comprenden, entre otras, subvenciones, subsidios, donaciones y aporte fiscal. Las donaciones son transferencias voluntarias de activos, incluyendo efectivo, otros activos monetarios, bienes en especie y servicios en especie, normalmente libres de estipulaciones."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Condición y restricción no son equivalentes",
+          "columnas": [
+            "Elemento",
+            "Efecto señalado por la fuente"
+          ],
+          "filas": [
+            [
+              "Condición",
+              "Requiere que la entidad receptora consuma los beneficios económicos o el potencial de servicio futuros del activo conforme a la estipulación. Su incumplimiento obliga a restituir los recursos según convenio, acuerdo vinculante o marco jurídico."
+            ],
+            [
+              "Restricción",
+              "Limita o dirige el propósito del uso del activo. Su incumplimiento no requiere reintegrar los recursos ni impone una obligación presente, aunque puede derivar finalmente en una sanción."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Para clasificar una estipulación debe considerarse su esencia y no únicamente su forma. La diferencia decide si puede surgir una obligación de restitución y si el ingreso o gasto debe diferirse."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "La propia definición excluye la contraprestación directa y diferencia esta materia de los ingresos por transacciones con contraprestación. Las reglas de reconocimiento no son intercambiables."
+        }
+      ]
+    },
+    {
+      "seccion_id": "tr-reconocimiento-y-control",
+      "titulo": "Reconocimiento y control del activo",
+      "objetivo": "¿Cuándo una entrada de recursos se reconoce como activo e ingreso, qué obligaciones puede generar el control y por qué la sola intención no basta?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:9",
+        "cgr-resolucion-1-2026:letra:transferencias:9:a",
+        "cgr-resolucion-1-2026:letra:transferencias:9:b",
+        "cgr-resolucion-1-2026:numeral:transferencias:10",
+        "cgr-resolucion-1-2026:numeral:transferencias:11",
+        "cgr-resolucion-1-2026:numeral:transferencias:12",
+        "cgr-resolucion-1-2026:numeral:transferencias:13",
+        "cgr-resolucion-1-2026:numeral:transferencias:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Requisitos de reconocimiento de la entrada de recursos",
+          "items": [
+            "Debe tratarse de una transacción sin contraprestación distinta de servicios en especie que cumpla la definición de activo.",
+            "Debe ser probable que fluyan a la entidad beneficios económicos o potencial de servicio futuros asociados con el activo.",
+            "El valor razonable del activo debe poder medirse con fiabilidad."
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Control y reconocimiento patrimonial",
+          "items": [
+            "La entidad beneficiaria reconoce el activo transferido a valor razonable cuando obtiene su control, incorporándolo al patrimonio mediante un ingreso patrimonial.",
+            "El control surge cuando la receptora puede usar o beneficiarse del activo, excluyendo o limitando a otros el acceso a sus beneficios económicos.",
+            "Los activos se reconocen como controlados cuando se realizan los actos administrativos necesarios para transferir los recursos.",
+            "La sola intención de transferir recursos no es suficiente para identificar o reconocer recursos como controlados por el receptor."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La obtención del control también puede generar obligaciones reconocidas como pasivo a favor del otorgante o de un tercero, como ocurre con las transferencias sujetas a condiciones. El ingreso no se decide por la sola expectativa de recibir recursos."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "tr-monetarias-con-condiciones",
+      "titulo": "Transferencias monetarias con condiciones",
+      "objetivo": "¿Cómo se reconocen inicialmente en el otorgante y en el receptor y cómo se mide la obligación pendiente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:15",
+        "cgr-resolucion-1-2026:numeral:transferencias:16",
+        "cgr-resolucion-1-2026:numeral:transferencias:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "titulo": "Reconocimiento inicial con condición",
+          "columnas": [
+            "Entidad",
+            "Registro inicial",
+            "Reconocimiento posterior"
+          ],
+          "filas": [
+            [
+              "Organismo otorgante",
+              "No reconoce gasto patrimonial inmediato; registra un activo denominado Deudor por Transferencia Reintegrable.",
+              "Reconoce gasto patrimonial a medida que se cumple la condición."
+            ],
+            [
+              "Organismo receptor",
+              "No reconoce ingreso patrimonial inmediato; registra un pasivo denominado Acreedor por Transferencia Reintegrable.",
+              "Reconoce ingreso patrimonial a medida que se cumple la condición."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El importe reconocido como pasivo es la mejor estimación del importe requerido para cancelar la obligación presente en la fecha de presentación. La condición suspende el reconocimiento patrimonial, pero no elimina la obligación de rendir el cumplimiento."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "tr-monetarias-sin-condiciones-y-aporte-fiscal",
+      "titulo": "Transferencias monetarias sin condiciones y aporte fiscal",
+      "objetivo": "¿Qué tratamiento reciben las transferencias sin condiciones y cómo se reconoce y mide el aporte fiscal del Gobierno Central?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:18",
+        "cgr-resolucion-1-2026:numeral:transferencias:19",
+        "cgr-resolucion-1-2026:numeral:transferencias:24",
+        "cgr-resolucion-1-2026:numeral:transferencias:25"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "titulo": "Reconocimiento sin condición",
+          "columnas": [
+            "Entidad",
+            "Momento",
+            "Medición"
+          ],
+          "filas": [
+            [
+              "Otorgante",
+              "Reconoce gasto patrimonial cuando la obligación sea exigible.",
+              "Valor nominal en la fecha de reconocimiento."
+            ],
+            [
+              "Receptor",
+              "Reconoce ingreso patrimonial cuando el derecho sea exigible.",
+              "Valor razonable en la fecha de reconocimiento."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El aporte fiscal destinado a financiar gastos de organismos públicos, sea de libre disposición o para servicio de la deuda, se contabiliza como gasto en el ente público otorgante y como ingreso en el organismo público beneficiario. En el reconocimiento se mide por su valor razonable en la fecha de recepción o entrega, según corresponda."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La fuente separa el aporte fiscal dentro de Transferencias y lo circunscribe al Gobierno Central como otorgante. Ese ámbito no se extiende automáticamente a todos los organismos receptores."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "tr-transferencias-en-especies",
+      "titulo": "Transferencias en especies y donaciones",
+      "objetivo": "¿Cómo se reconocen las donaciones en especies según el rol de la entidad y el origen público o privado de la donación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:20",
+        "cgr-resolucion-1-2026:numeral:transferencias:21",
+        "cgr-resolucion-1-2026:numeral:transferencias:22",
+        "cgr-resolucion-1-2026:numeral:transferencias:23"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de reconocimiento en especies",
+          "items": [
+            "En el organismo otorgante, las donaciones en especies se reconocen como gasto patrimonial conforme a su valor libro.",
+            "En el receptor, las donaciones en especies se reconocen como ingresos patrimoniales y los bienes se reconocen de acuerdo con su naturaleza.",
+            "Cuando la donación se efectúa entre entidades públicas, el receptor la reconoce al valor libro registrado en el otorgante más los desembolsos inherentes a la operación.",
+            "Si ese valor no es fiable o representativo del potencial de servicio de la especie recibida, se utiliza el valor razonable.",
+            "Cuando la donación proviene del Sector Privado, el receptor la reconoce al valor razonable según la información disponible a la fecha."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El valor libro del otorgante no es una regla universal para todas las especies. Solo gobierna la donación entre entidades públicas y cede ante el valor razonable si no es fiable o no representa el potencial de servicio."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "tr-informacion-y-referencia",
+      "titulo": "Información a revelar y referencia",
+      "objetivo": "¿Qué políticas, criterios, ingresos, pasivos, activos restringidos y anticipos debe revelar la entidad?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:26",
+        "cgr-resolucion-1-2026:letra:transferencias:26:a",
+        "cgr-resolucion-1-2026:letra:transferencias:26:b",
+        "cgr-resolucion-1-2026:letra:transferencias:26:c",
+        "cgr-resolucion-1-2026:letra:transferencias:26:d",
+        "cgr-resolucion-1-2026:letra:transferencias:26:e",
+        "cgr-resolucion-1-2026:letra:transferencias:26:f",
+        "cgr-resolucion-1-2026:letra:transferencias:26:g",
+        "cgr-resolucion-1-2026:letra:transferencias:26:h",
+        "cgr-resolucion-1-2026:numeral:transferencias:27"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "Políticas contables para reconocer ingresos por transferencias.",
+            "Criterio de medición del valor razonable para los principales tipos de ingresos por transferencias.",
+            "Naturaleza de las principales clases de legados, regalos y donaciones, separando los principales tipos de bienes en especie recibidos.",
+            "Montos de ingresos por transferencias reconocidos durante el periodo según las principales clases, mostrados por separado.",
+            "Monto de cuentas por cobrar reconocidas respecto de ingresos por transferencias.",
+            "Monto de pasivos reconocidos respecto de activos transferidos sujetos a condiciones.",
+            "Monto y naturaleza de los activos reconocidos que están sujetos a restricciones.",
+            "Existencia de montos de cualquier cobro anticipado respecto de transferencias."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma se desarrolló fundamentalmente a partir de la NICSP 23 Ingresos de Transacciones sin Contraprestación, edición 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "fondos-en-administracion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:fondos-en-administracion",
+          "texto": "Los Fondos en Administración tienen tratamiento propio para transferencias entre organismos públicos que no se incorporan al presupuesto del receptor. Esta materia ofrece las reglas generales y no sustituye ese circuito específico."
+        },
+        {
+          "tema_id": "fondo-comun-municipal",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:fondo-comun-municipal",
+          "texto": "El FCM utiliza cuentas de transferencias corrientes y distribución de recursos. La presente materia aporta el marco general, mientras el FCM conserva sus reglas especiales."
+        }
+      ]
+    },
+    {
+      "seccion_id": "tr-caso-transferencia-condicionada",
+      "titulo": "Caso hipotético: transferencia monetaria con condición",
+      "objetivo": "¿Cómo se reconoce inicialmente una transferencia condicionada y cómo se va reconociendo el ingreso a medida que se cumple?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:transferencias:15",
+        "cgr-resolucion-1-2026:numeral:transferencias:16",
+        "cgr-resolucion-1-2026:numeral:transferencias:17",
+        "cgr-resolucion-1-2026:numeral:transferencias:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Transferencia condicionada cumplida parcialmente",
+          "supuestos": [
+            "Hechos hipotéticos: un organismo público transfiere 100 a un municipio para financiar una finalidad determinada. La transferencia está sujeta a una condición que exige consumir los recursos en esa finalidad y restituir lo no cumplido. Las cifras son ilustrativas.",
+            "Durante el periodo, el municipio acredita el cumplimiento correspondiente a 70. El saldo de 30 aún no cumple la condición al cierre.",
+            "Pregunta: ¿qué reconocen otorgante y receptor, y qué monto permanece pendiente?"
+          ],
+          "desarrollo": [
+            "El otorgante no reconoce gasto patrimonial inmediato por 100; registra un Deudor por Transferencia Reintegrable.",
+            "El municipio receptor tampoco reconoce ingreso inmediato; registra un Acreedor por Transferencia Reintegrable por la obligación presente.",
+            "Con el cumplimiento acreditado de 70, el otorgante reconoce gasto patrimonial por ese monto y el receptor reconoce ingreso patrimonial por el mismo monto.",
+            "El saldo pendiente de 30 continúa como pasivo del receptor y como activo reintegrable del otorgante hasta cumplir la condición o restituir los recursos.",
+            "El pasivo se mide como la mejor estimación del importe requerido para cancelar la obligación presente en la fecha de presentación."
+          ],
+          "resultado": "La transferencia condicionada hipotética reconoce 70 en resultado al acreditarse el cumplimiento y mantiene 30 como obligación pendiente. Las cifras son ilustrativas y no determinan porcentajes de cumplimiento ni procedimientos administrativos.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:transferencias:15",
+            "cgr-resolucion-1-2026:numeral:transferencias:16",
+            "cgr-resolucion-1-2026:numeral:transferencias:17",
+            "cgr-resolucion-1-2026:numeral:transferencias:19"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

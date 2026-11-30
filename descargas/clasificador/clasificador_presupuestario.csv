@@ -1,0 +1,452 @@
+﻿SUB.,ITEM,ASIG.,DENOMINACIÓN,DETALLE,RUTA_JERARQUICA,VALIDACION
+01,,,IMPUESTOS,"Comprende los ingresos recaudados exclusivamente por el Estado, por vía tributaria, por concepto de impuestos directos e indirectos provenientes de transferencias obligatorias de agentes económicos, exigidas por la autoridad competente, sin ofrecer a cambio una contraprestación directa.",01,SUBTITULO
+01,01,,Impuestos a la Renta,"Corresponde al gravamen sobre el ingreso, las utilidades y las ganancias de capital, aplicado a las personas naturales y jurídicas, de acuerdo a lo dispuesto en el artículo 1° del decreto ley N° 824, de 1974.",01.01,ITEM
+01,01,001,Primera Categoría,,01.01.001,ASIGNACION
+01,01,002,"Segunda Categoría, Sueldos, Salarios y Pensiones",,01.01.002,ASIGNACION
+01,01,003,Global Complementario,,01.01.003,ASIGNACION
+01,01,004,Adicional,,01.01.004,ASIGNACION
+01,01,005,Tasa 40% DL N° 2.398 de 1978,,01.01.005,ASIGNACION
+01,01,006,Artículo 21 Ley Impuesto a la Renta,,01.01.006,ASIGNACION
+01,01,007,Término de Giro,,01.01.007,ASIGNACION
+01,02,,Impuesto al Valor Agregado,"Impuesto sobre los bienes y servicios recaudado en etapas por las empresas, pero cobrado en última instancia y en su totalidad a los compradores finales, de acuerdo a lo establecido en el decreto ley N° 825, de 1974.",01.02,ITEM
+01,02,001,Tasa General Débitos,,01.02.001,ASIGNACION
+01,02,002,Tasa General Créditos,,01.02.002,ASIGNACION
+01,02,101,Tasas Especiales Débitos,,01.02.101,ASIGNACION
+01,02,102,Tasas Especiales Créditos,,01.02.102,ASIGNACION
+01,02,201,Tasa General de Importaciones,,01.02.201,ASIGNACION
+01,03,,Impuestos a Productos Específicos,Impuestos selectivos que gravan a una gama limitada de productos.,01.03,ITEM
+01,03,001,"Tabacos, Cigarros y Cigarrillos",,01.03.001,ASIGNACION
+01,03,002,Derechos de Explotación ENAP,,01.03.002,ASIGNACION
+01,03,003,"Gasolinas, Petróleo Diesel y Otros",,01.03.003,ASIGNACION
+01,03,004,Derechos de Extracción Ley de Pesca,,01.03.004,ASIGNACION
+01,04,,Impuestos a los Actos Jurídicos,"Comprende los impuestos sobre la emisión, compra y venta de valores, los impuestos sobre los cheques y otras formas de pago y los impuestos sobre transacciones legales específicas, como la validación de contratos.",01.04,ITEM
+01,05,,Impuestos al Comercio Exterior,Corresponde a los ingresos provenientes de los impuestos que gravan el comercio exterior.,01.05,ITEM
+01,05,001,Derechos Específicos de Internación,,01.05.001,ASIGNACION
+01,05,002,Derechos Ad-Valorem,,01.05.002,ASIGNACION
+01,05,003,Otros,,01.05.003,ASIGNACION
+01,05,004,Sistemas de Pago,,01.05.004,ASIGNACION
+01,06,,Impuestos Varios,Incluye el ingreso procedente de los impuestos aplicados predominantemente sobre una base o bases diferentes de las descritas en las categorías de impuestos anteriores.,01.06,ITEM
+01,06,001,Herencias y Donaciones,,01.06.001,ASIGNACION
+01,06,002,Patentes Mineras,,01.06.002,ASIGNACION
+01,06,004,Juegos de Azar,,01.06.004,ASIGNACION
+01,06,006,Otros,,01.06.006,ASIGNACION
+01,07,,Otros Ingresos Tributarios,"Incluye los ingresos provenientes de la aplicación de factores de reajuste o actualización sobre los impuestos de declaración anual, y de la aplicación de intereses y multas sobre los impuestos no pagados en su oportunidad.",01.07,ITEM
+01,07,001,Reajuste de Impuestos de Declaración Anual,,01.07.001,ASIGNACION
+01,07,002,Multas e Intereses por Impuestos,,01.07.002,ASIGNACION
+01,09,,Sistema de Pago de Impuestos,Corresponde a los diferentes procedimientos contables implementados para el registro y administración del movimiento tributario del período.,01.09,ITEM
+01,09,001,Pagos Provisionales del Año,,01.09.001,ASIGNACION
+01,09,002,Créditos para Declaración Anual de Renta,,01.09.002,ASIGNACION
+01,09,003,Devoluciones Determinadas Declaración Anual de Renta,,01.09.003,ASIGNACION
+01,09,004,Devoluciones de Renta,,01.09.004,ASIGNACION
+01,09,005,Reintegro de Devoluciones de Renta,,01.09.005,ASIGNACION
+01,09,101,IVA Remanente Crédito del Período,,01.09.101,ASIGNACION
+01,09,102,IVA Remanente Crédito Períodos Anteriores,,01.09.102,ASIGNACION
+01,09,103,Devoluciones de IVA,,01.09.103,ASIGNACION
+01,09,104,Reintegro de Devoluciones de IVA,,01.09.104,ASIGNACION
+01,09,201,Devoluciones de Aduanas,,01.09.201,ASIGNACION
+01,09,202,Devoluciones de Otros Impuestos,,01.09.202,ASIGNACION
+01,09,301,Fluctuación Deudores del Período,,01.09.301,ASIGNACION
+01,09,302,Fluctuación Deudores de Períodos Anteriores,,01.09.302,ASIGNACION
+01,09,303,Reajuste por Pago Fuera de Plazo,,01.09.303,ASIGNACION
+01,09,401,Diferencias de Pago,,01.09.401,ASIGNACION
+01,09,501,Impuestos de Declaración y Pago Simultáneo Mensual de Empresas Constructoras,,01.09.501,ASIGNACION
+01,09,502,Recuperación Peajes Ley N° 19.764,,01.09.502,ASIGNACION
+01,09,601,Aplicación Artículo 8° Ley N° 18.566,,01.09.601,ASIGNACION
+01,09,701,Conversión de Pagos en Moneda Extranjera,,01.09.701,ASIGNACION
+03,,,TRIBUTOS SOBRE EL USO DE BIENES Y LA REALIZACION DE ACTIVIDADES,"Comprende los ingresos de naturaleza coercitiva, asociados a la propiedad que ejerce el Estado sobre determinados bienes y a las autorizaciones que otorga para la realización de ciertas actividades, que por su naturaleza requieren ser reguladas.",03,SUBTITULO
+03,01,,Patentes y Tasas por Derechos,"Son entradas, provenientes de la propiedad que el Estado ejerce sobre determinados bienes, por la autorización para el ejercicio de ciertas actividades, por la obtención de ciertos servicios estatales, etc.",03.01,ITEM
+03,01,001,Patentes Municipales,,03.01.001,ASIGNACION
+03,01,002,Derechos de Aseo,,03.01.002,ASIGNACION
+03,01,003,Otros derechos,,03.01.003,ASIGNACION
+03,01,004,Derechos de Explotación,,03.01.004,ASIGNACION
+03,01,999,Otras,,03.01.999,ASIGNACION
+03,02,,Permisos y Licencias,Corresponde a los ingresos provenientes del cobro por autorizaciones de carácter obligatorio para realizar ciertas actividades.,03.02,ITEM
+03,02,001,Permisos de Circulación,,03.02.001,ASIGNACION
+03,02,002,Licencias de Conducir y similares,,03.02.002,ASIGNACION
+03,02,999,Otros,,03.02.999,ASIGNACION
+03,03,,"Participación en Impuesto Territorial - Art. 37 D.L. N° 3.063, de 1979",,03.03,ITEM
+03,04,,SUPRIMIDO,,03.04,ITEM
+03,99,,Otros Tributos,Otros Tributos no especificados en las categorías anteriores.,03.99,ITEM
+04,,,IMPOSICIONES PREVISIONALES,"Comprende los ingresos que perciben los organismos públicos y los fondos de seguridad social, constituidos por los aportes que de acuerdo a la legislación previsional vigente corresponde enterar tanto a los empleadores como a los trabajadores, según corresponda, ya sean del sector público o privado.",04,SUBTITULO
+04,01,,Aportes del Empleador,"Son aquellos, que por ley le corresponde pagar directamente a los empleadores en nombre de sus empleados.",04.01,ITEM
+04,01,001,Cotizaciones para la Ley de Accidentes del Trabajo,,04.01.001,ASIGNACION
+04,01,999,Otros,,04.01.999,ASIGNACION
+04,02,,Aportes del Trabajador,Son aportes deducidos de los sueldos y salarios de los empleados y enterados por el empleador en nombre de ellos.,04.02,ITEM
+04,02,001,Cotizaciones para el Fondo de Pensiones,,04.02.001,ASIGNACION
+04,02,002,Cotizaciones para Salud,,04.02.002,ASIGNACION
+04,02,999,Otros,,04.02.999,ASIGNACION
+05,,,TRANSFERENCIAS CORRIENTES,"Corresponde a los ingresos que se perciben del sector privado, público y externo, sin efectuar contraprestación de bienes y/o servicios por parte de las entidades receptoras. Se destinan a financiar gastos corrientes, es decir, que no están vinculadas o condicionadas a la adquisición de un activo por parte del beneficiario.",05,SUBTITULO
+05,01,,Del Sector Privado,"Corresponde a las donaciones voluntarias de particulares, instituciones privadas sin fines de lucro, fundaciones no gubernamentales, empresas y otras fuentes.",05.01,ITEM
+05,02,,Del Gobierno Central,"Corresponde a los recursos provenientes de organismos incluidos en la Ley de Presupuestos del Sector Público, clasificados como gastos en el subtítulo 24 ítem 02, para efectos de consolidación.",05.02,ITEM
+05,03,,De Otras Entidades Públicas,Comprende las transferencias de otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a sus organismos y/o que constituyen fondos anexos con asignaciones globales de recursos.,05.03,ITEM
+05,04,,De Empresas Públicas no Financieras,"Comprende las transferencias de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",05.04,ITEM
+05,05,,De Empresas Públicas Financieras,"Comprende las transferencias de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",05.05,ITEM
+05,06,,De Gobiernos Extranjeros,Corresponde a las donaciones provenientes de gobiernos extranjeros.,05.06,ITEM
+05,07,,De Organismos Internacionales,Se refiere a las donaciones provenientes de organismos internacionales.,05.07,ITEM
+06,,,RENTAS DE LA PROPIEDAD,"Comprende los ingresos obtenidos por los organismos públicos cuando ponen activos que poseen, a disposición de otras entidades o personas naturales.",06,SUBTITULO
+06,01,,Arriendo de Activos No Financieros,"Considera el producto del arriendo de activos producidos por el hombre, como edificios, maquinarias, equipos, software, existencias, objetos de valor, etc; y el producto del arriendo de activos no producidos, es decir, no obtenidos por medio de un proceso productivo, como la renta de la propiedad proveniente de los arrendamientos de terrenos, activos del subsuelo y otros activos de origen natural.",06.01,ITEM
+06,02,,Dividendos,Corresponde a todas las distribuciones de utilidades por parte de sociedades o empresas a los accionistas o propietarios.,06.02,ITEM
+06,03,,Intereses,"Ingresos obtenidos por los organismos del sector público como acreedor, por permitir que un deudor utilice sus fondos, mediante activos financieros, a saber: depósitos, valores distintos de acciones, préstamos o cuentas por cobrar.",06.03,ITEM
+06,04,,Participación de Utilidades,Se refiere a las utilidades de empresas que no pueden distribuir ingresos en forma de dividendos.,06.04,ITEM
+06,99,,Otras Rentas de la Propiedad,Otras entradas de similar naturaleza que se perciban por efecto de capitales invertidos.,06.99,ITEM
+07,,,INGRESOS DE OPERACION,"Comprende los ingresos provenientes de la venta de bienes y/o servicios que son consecuencia de la actividad propia de cada organismo del sector público, o ventas incidentales relacionadas con las actividades sociales o comunitarias habituales de los ministerios y otras reparticiones de gobierno. Dichos ingresos incluirán todos los impuestos que graven las ventas del organismo, como asimismo cualquier otro recargo a que estén sujetas.",07,SUBTITULO
+07,01,,Venta de Bienes,"Incluye elementos tangibles sujetos a transacción, producidos y/o comercializados por el respectivo organismo.",07.01,ITEM
+07,02,,Venta de Servicios,"Comprende los servicios sujetos a tarifas tales como los pasaportes, entradas a parques o instalaciones culturales y recreativas del gobierno, inclusive aquellos servicios que no dan origen a un ticket o documento, como es el caso de la revisión de antecedentes o la validación de expedientes.",07.02,ITEM
+08,,,OTROS INGRESOS CORRIENTES,Corresponde a todos los otros ingresos corrientes que se perciban y que no puedan registrarse en las clasificaciones anteriores.,08,SUBTITULO
+08,01,,Recuperaciones y Reembolsos por Licencias Médicas,Corresponde a los ingresos provenientes de la recuperación de licencias médicas.,08.01,ITEM
+08,01,001,Reembolsos Art. 4° Ley N° 19.345 y Ley Nº 19.117 Art. Único,,08.01.001,ASIGNACION
+08,01,002,Recuperaciones Art. 12 Ley N° 18.196 y y Ley Nº 19.117 Art. Único,,08.01.002,ASIGNACION
+08,02,,Multas y Sanciones Pecuniarias,"Corresponden a ingresos provenientes de pagos obligatorios por parte de terceros, por el incumplimiento de las leyes, normas administrativas u obligaciones.",08.02,ITEM
+08,03,,"Participación del Fondo Común Municipal - Art. 38 D.L. N° 3.063, de 1979","Comprende el ingreso por concepto de la participación que se determine del 'Fondo Común Municipal', en conformidad a lo dispuesto en el artículo 38 del DL. N° 3.063, de 1979.",08.03,ITEM
+08,03,001,Participación Anual,,08.03.001,ASIGNACION
+08,03,002,Compensaciones Fondo Común Municipal,,08.03.002,ASIGNACION
+08,03,003,Aportes Extraordinarios,,08.03.003,ASIGNACION
+08,03,004,Compensación Ley N° 19.850,,08.03.004,ASIGNACION
+08,03,005,SUPRIMIDA,,08.03.005,ASIGNACION
+08,03,006,Aportes Fiscales Adicionales por Aplicación de la ley N° 21.591 sobre Royalty a la Minería,"Comprende los ingresos correspondientes a los aportes fiscales adicionales al Fondo Común Municipal que se disponen en los N°s 7 y 8 del artículo 14 del DFL Nº 1, de 2006, del Ministerio del Interior, incorporados por la ley Nº 21.591 sobre Royalty a la Minería.",08.03.006,ASIGNACION
+08,04,,Fondos de Terceros,Comprende los recursos que recaudan los organismos del sector público y que en virtud de disposiciones legales vigentes deben ser integrados a terceros.,08.04,ITEM
+08,99,,Otros,Otros Ingresos Corrientes no especificados en las categorías anteriores.,08.99,ITEM
+08,99,001,Devoluciones y Reintegros no Provenientes de Impuestos,,08.99.001,ASIGNACION
+08,99,002,SUPRIMIDA,,08.99.002,ASIGNACION
+08,99,003,Fondos en Administración en Banco Central,,08.99.003,ASIGNACION
+08,99,004,Integros Ley N° 19.030,,08.99.004,ASIGNACION
+08,99,100,Administradora del Fondo para Bonificación por Retiro,,08.99.100,ASIGNACION
+08,99,101,Ingresos por Cobro de Pagos en Exceso - GORES,,08.99.101,ASIGNACION
+08,99,102,Ingresos por Cobro de Pagos Duplicados - GORES,,08.99.102,ASIGNACION
+08,99,103,Ingresos por Saldos No Utilizados de Transferencias - GORES,,08.99.103,ASIGNACION
+08,99,104,Otros - GORES,,08.99.104,ASIGNACION
+08,99,105,Ingresos por Recuperación de Licencias Médicas - GORES,,08.99.105,ASIGNACION
+08,99,201,Ingresos por Cobro de Pagos en Exceso,,08.99.201,ASIGNACION
+08,99,202,Ingresos por Cobro de Pagos Duplicados,,08.99.202,ASIGNACION
+08,99,301,Recuperación Ley N°20.027 sobre Créditos de Educ. Sup. con Garantía Estatal (CAE),"Corresponde a los ingresos netos asociados a la recuperación proveniente de los deudores del Crédito para la Educación Superior con Garantía Estatal de la ley N°20.027, recuperados y percibidos durante el periodo.",08.99.301,ASIGNACION
+08,99,401,Fluctuación Deudores del Periodo de Otros Ingresos No Tributarios,"Comprende los registros correspondientes a la variación neta en los montos que los contribuyentes deben al Fisco, generados durante el periodo en el sistema de pago correspondiente a Otros Ingresos No Tributarios, en relación con deudas pendientes e Ingresos esperados.",08.99.401,ASIGNACION
+08,99,402,Fluctuación Deudores de Años Anteriores de Otros Ingresos No Tributarios,"Comprende los registros correspondientes a la variación neta en los montos que los contribuyentes deben al Fisco, generados durante años anteriores al periodo vigente en el sistema de pago correspondiente a Otros Ingresos No Tributarios, referidos a deudas pendientes e Ingresos esperados.",08.99.402,ASIGNACION
+09,,,APORTE FISCAL,,09,SUBTITULO
+09,01,,Libre,"Aporte complementario que otorga el Estado a través de la Ley de Presupuestos y sus modificaciones, destinado al financiamiento de gastos de los organismos públicos.",09.01,ITEM
+09,01,001,Remuneraciones,Comprende los fondos de aporte fiscal libre destinados a financiar los gastos en personal de las instituciones y organismos públicos.,09.01.001,ASIGNACION
+09,01,002,Resto,"Comprende los fondos de aporte fiscal libre destinados a financiar el resto de gastos de las instituciones y organismos públicos, con excepción de los que se paguen a través de la Plataforma de Pago Automatizado.",09.01.002,ASIGNACION
+09,01,003,Resto Plataforma Pago Automatizado,"Comprende los fondos de aporte fiscal libre que otorga el Fisco, por concepto de los pagos que realiza el Servicio de Tesorerías a través de la plataforma de pago automatizado (PPA) de documentos tributarios electrónicos (DTE) de proveedores asociados a obligaciones contraídas por las instituciones y organismos públicos.",09.01.003,ASIGNACION
+09,02,,Servicio de la Deuda Interna,"Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda interna de los organismos públicos.",09.02,ITEM
+09,03,,Servicio de la Deuda Externa,"Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda externa de los organismos públicos.",09.03,ITEM
+10,,,VENTA DE ACTIVOS NO FINANCIEROS,"Corresponde a ingresos provenientes de la venta de activos físicos de propiedad de los organismos del sector público, así como de la venta de activos intangibles, tales como patentes, marcas, programas informáticos, la información nueva o los conocimientos especializados, cuyo uso esté restringido al organismo que ha obtenido derechos de propiedad sobre la información.",10,SUBTITULO
+10,01,,Terrenos,,10.01,ITEM
+10,02,,Edificios,,10.02,ITEM
+10,03,,Vehículos,,10.03,ITEM
+10,04,,Mobiliario y Otros,,10.04,ITEM
+10,05,,Máquinas y Equipos,,10.05,ITEM
+10,06,,Equipos Informáticos,,10.06,ITEM
+10,07,,Programas Informáticos,,10.07,ITEM
+10,99,,Otros Activos no Financieros,,10.99,ITEM
+11,,,VENTA DE ACTIVOS FINANCIEROS,"Corresponde a los recursos originados por la venta de instrumentos financieros negociables como valores mobiliarios e instrumentos del mercado de capitales, que no se hubieren liquidado al 31 de diciembre del año anterior.",11,SUBTITULO
+11,01,,Venta o Rescate de Títulos y Valores,,11.01,ITEM
+11,01,001,Depósitos a Plazo,,11.01.001,ASIGNACION
+11,01,002,Pactos de Retrocompra,,11.01.002,ASIGNACION
+11,01,003,Cuotas de Fondos Mutuos,,11.01.003,ASIGNACION
+11,01,004,Bonos o Pagarés,,11.01.004,ASIGNACION
+11,01,005,Letras Hipotecarias,,11.01.005,ASIGNACION
+11,01,999,Otros,,11.01.999,ASIGNACION
+11,02,,Venta de Acciones y Participaciones de Capital,,11.02,ITEM
+11,03,,Operaciones de Cambio,Ingresos producidos por la conversión de monedas por traspasos entre los presupuestos en moneda nacional y extranjera.,11.03,ITEM
+11,99,,Otros Activos Financieros,,11.99,ITEM
+12,,,RECUPERACION DE PRESTAMOS,"Corresponde a los ingresos originados por la recuperación de préstamos concedidos en años anteriores, tanto a corto como a largo plazo.",12,SUBTITULO
+12,01,,De Asistencia Social,Corresponde a los recursos originados por recuperación de préstamos de carácter asistencial otorgados para cubrir total o parcialmente gastos de esa naturaleza.,12.01,ITEM
+12,02,,Hipotecarios,Corresponde a los recursos originados por recuperación de préstamos destinados al financiamiento de viviendas.,12.02,ITEM
+12,03,,Pignoraticios,Corresponde a las recuperaciones de préstamos con prenda otorgados por la Dirección General de Crédito Prendario.,12.03,ITEM
+12,04,,De Fomento,"Comprende las recuperaciones de préstamos otorgados con el fin de facilitar el desarrollo de determinadas actividades, como también aquellos préstamos otorgados para financiar estudios de pre y postgrado.",12.04,ITEM
+12,05,,Médicos,Corresponde a los recursos originados por recuperación de préstamos otorgados para cubrir total o parcialmente gastos de salud.,12.05,ITEM
+12,06,,Por Anticipos a Contratistas,"Comprende las recuperaciones por anticipos de recursos entregados a contratistas que, de conformidad a los reglamentos de contratación vigentes, se otorgan para la ejecución de estudios de preinversión y proyectos de inversión identificados en los presupuestos de los respectivos organismos.",12.06,ITEM
+12,07,,Por Anticipos por Cambio de Residencia,"Comprende los ingresos por concepto de amortizaciones de préstamos, otorgados al personal, que por razones de trabajo deba cambiar su lugar de residencia.",12.07,ITEM
+12,09,,Por Ventas a Plazo,"Comprende los ingresos por concepto de amortización de préstamos y cuotas de igual índole, por ventas a plazo de bienes, servicios y activos no financieros.",12.09,ITEM
+12,10,,Ingresos por Percibir,"Comprende los ingresos devengados y no percibidos al 31 de Diciembre del año anterior, en conformidad a lo dispuesto en el artículo N° 12 del D.L. N° 1.263 de 1975.",12.10,ITEM
+13,,,TRANSFERENCIAS PARA GASTOS DE CAPITAL,"Corresponden a donaciones u otras transferencias, no sujetas a la contraprestación de bienes y/o servicios, y que involucran la adquisición de activos por parte del beneficiario.",13,SUBTITULO
+13,01,,Del Sector Privado,"Comprende los recursos provenientes de transferencias por parte del sector privado, destinados a gastos de capital, tales como donaciones voluntarias de particulares, instituciones privadas sin fines de lucro, empresas, organismos no gubernamentales, etc.",13.01,ITEM
+13,02,,Del Gobierno Central,"Corresponde a los recursos provenientes de organismos incluidos en la Ley de Presupuestos del Sector Público, clasificados como gastos en el subtítulo 33 ítem 02, para efectos de consolidación.",13.02,ITEM
+13,03,,De Otras Entidades Públicas,Comprende las transferencias de otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a sus organismos y/o que constituyen fondos anexos con asignaciones globales de recursos.,13.03,ITEM
+13,04,,De Empresas Públicas no Financieras,"Comprende las transferencias de capital provenientes de empresas del Estado creadas por ley, y de aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",13.04,ITEM
+13,05,,De Empresas Públicas Financieras,"Comprende las transferencias de capital provenientes de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",13.05,ITEM
+13,06,,De Gobiernos Extranjeros,Corresponde a las transferencias de capital provenientes de gobiernos extranjeros.,13.06,ITEM
+13,07,,De Organismos Internacionales,Corresponde a las transferencias de capital provenientes de organismos internacionales.,13.07,ITEM
+14,,,ENDEUDAMIENTO,"Comprende los recursos provenientes de la colocación de valores, la obtención de préstamos y los créditos de proveedores, aprobados por las instancias públicas que correspondan.",14,SUBTITULO
+14,01,,Endeudamiento Interno,"Corresponde a la colocación de bonos o títulos públicos en el país, obtención de préstamos del sector privado y público, y créditos de proveedores, a corto y largo plazo.",14.01,ITEM
+14,01,001,Colocación de Valores,,14.01.001,ASIGNACION
+14,01,002,Empréstitos,,14.01.002,ASIGNACION
+14,01,003,Créditos de Proveedores,En esta asignación además se imputará el financiamiento de bienes adquiridos mediante operaciones de leasing.,14.01.003,ASIGNACION
+14,02,,Endeudamiento Externo,"Corresponde a los recursos originados en la colocación de bonos y otros títulos públicos en el exterior y de la obtención de préstamos de gobiernos extranjeros y de organismos e instituciones internacionales, a corto y largo plazo.",14.02,ITEM
+14,02,001,Colocación de Valores,,14.02.001,ASIGNACION
+14,02,002,Empréstitos,,14.02.002,ASIGNACION
+14,02,003,Créditos de Proveedores,,14.02.003,ASIGNACION
+15,,,SALDO INICIAL DE CAJA,"Corresponde a las disponibilidades netas en cuenta corriente bancaria y en efectivo de los organismos públicos, además de los fondos anticipados y no rendidos, excluyendo los depósitos de terceros, tanto en moneda nacional como extranjera, al 1° de enero.",15,SUBTITULO
+21,,,GASTOS EN PERSONAL,"Comprende todos los gastos que, por concepto de remuneraciones, aportes del empleador y otros gastos relativos al personal, consultan los organismos del sector público para el pago del personal en actividad.",21,SUBTITULO
+21,01,,Personal de Planta,,21.01,ITEM
+21,01,001,Sueldos y Sobresueldos,"Sueldo base y asignaciones adicionales, no asociados a desempeño individual o colectivo, asignados a los grados de las dotaciones permanentes fijadas por disposiciones legales generales o especiales vigentes.",21.01.001,ASIGNACION
+21,01,002,Aportes del Empleador,"Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.",21.01.002,ASIGNACION
+21,01,003,Asignaciones por Desempeño,"Considera las asignaciones adicionales al sueldo base, asociadas a desempeño institucional, individual y colectivo, asignadas a las dotaciones permanentes fijadas por disposiciones legales generales o especiales vigentes.",21.01.003,ASIGNACION
+21,01,004,Remuneraciones Variables,"Por concepto de trabajos extraordinarios, comisiones de servicio en el país y en el exterior y otras remuneraciones.",21.01.004,ASIGNACION
+21,01,005,Aguinaldos y Bonos,"Para el cumplimiento de la normativa legal, cuando sea procedente.",21.01.005,ASIGNACION
+21,02,,Personal a Contrata,,21.02,ITEM
+21,02,001,Sueldos y Sobresueldos,"Sueldos base y asignaciones adicionales, no asociados a desempeño individual o colectivo, asignados a los grados del personal a contrata que se consulten en calidad de transitorio, por mandato expreso de la ley o de la autoridad expresamente facultada para ello.",21.02.001,ASIGNACION
+21,02,002,Aportes del Empleador,"Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.",21.02.002,ASIGNACION
+21,02,003,Asignaciones por Desempeño,"Considera las asignaciones adicionales al sueldo base, asociadas a desempeño institucional, individual o colectivo, asignados al personal a contrata fijadas por disposiciones legales generales o especiales vigentes.",21.02.003,ASIGNACION
+21,02,004,Remuneraciones Variables,"Por concepto de trabajos extraordinarios, comisiones de servicio en el país y en el exterior y otras remuneraciones.",21.02.004,ASIGNACION
+21,02,005,Aguinaldos y Bonos,"Para el cumplimiento de la normativa legal, cuando sea procedente.",21.02.005,ASIGNACION
+21,03,,Otras Remuneraciones,,21.03,ITEM
+21,03,001,Honorarios a Suma Alzada - Personas Naturales,"Honorarios a profesionales, técnicos o expertos en determinadas materias y/o labores de asesoría altamente calificada, de acuerdo con las disposiciones vigentes.",21.03.001,ASIGNACION
+21,03,002,Honorarios Asimilados a Grados,,21.03.002,ASIGNACION
+21,03,003,Jornales,"Remuneraciones a trabajadores afectos al sistema de jornal. Incluye los salarios bases, las asignaciones adicionales que corresponda y las cotizaciones que procedan de cargo del empleador.",21.03.003,ASIGNACION
+21,03,004,Remuneraciones Reguladas por el Código del Trabajo,"Corresponde incluir en este ítem las remuneraciones brutas de los vigilantes privados a que se refiere el artículo 48 de la ley Nº 18.382, del personal señalado en los artículos 15 de la ley Nº 18.460 y 6° de la ley Nº 18.593 y de los señalados en otras disposiciones legales que permitan la contratación de personal adicional de acuerdo a las normas del Código del Trabajo.",21.03.004,ASIGNACION
+21,03,005,Suplencias y Reemplazos,Gastos por estos conceptos de acuerdo con las disposiciones legales vigentes. Incluye los sobresueldos correspondientes.,21.03.005,ASIGNACION
+21,03,006,Personal a Trato y/o Temporal,"Personal que preste servicios transitorios y/o temporales no comprendidos en asignaciones anteriores, tales como subvenciones a alumnos y aspirantes en Escuelas de Capacitación y otros análogos.",21.03.006,ASIGNACION
+21,03,007,Alumnos en Práctica,"Gastos por concepto de personal que preste servicios en forma transitoria, como parte de su formación técnica o profesional, no comprendidos en asignaciones anteriores.",21.03.007,ASIGNACION
+21,03,009,Remuneraciones conforme al Art. 38 bis de la CPR,"Comprende los gastos de remuneraciones, honorarios y dietas fijadas sobre el grupo de autoridades, funcionarios y personal regidos por el artículo 38 bis de la Constitución Política de la República, conforme lo establecido por la Comisión para la Fijación de Remuneraciones.",21.03.009,ASIGNACION
+21,03,999,Otras,Otras Remuneraciones no especificadas en las categorías anteriores.,21.03.999,ASIGNACION
+21,04,,Otros Gastos en Personal,,21.04,ITEM
+21,04,001,Asignación de Traslado,"Asignación por cambio de residencia y otros similares pagados a las dotaciones permanentes y al personal a contrata, de acuerdo con la legislación vigente.",21.04.001,ASIGNACION
+21,04,002,Dieta Parlamentaria,Comprende la aplicación del artículo 59 de la Constitución Política de la República de Chile.,21.04.002,ASIGNACION
+21,04,003,"Dietas a Juntas, Consejos y Comisiones","Son las retribuciones por concepto de asistencia a Juntas, Consejos, Comisiones y Concejos Municipales. Comprende, además, los pagos por concurrencia a fallos, audiencias, reuniones y sesiones, y la entrega de fondos para fines específicos, de acuerdo con las disposiciones legales vigentes.",21.04.003,ASIGNACION
+21,04,004,Prestaciones de Servicios en Programas Comunitarios,"Comprende la contratación de personas naturales sobre la base de honorarios, para la prestación de servicios ocasionales y/o transitorios, ajenos a la gestión administrativa interna de las respectivas municipalidades, que estén directamente asociados al desarrollo de programas en beneficio de la comunidad, en materias de carácter social, cultural, deportivo, de rehabilitación o para enfrentar situaciones de emergencia.",21.04.004,ASIGNACION
+22,,,BIENES Y SERVICIOS DE CONSUMO,"Comprende los gastos por adquisiciones de bienes de consumo y servicios no personales, necesarios para el cumplimiento de las funciones y actividades de los organismos del sector público. Asimismo, incluye los gastos derivados del pago de determinados impuestos, tasas, derechos y otros gravámenes de naturaleza similar, que en cada caso se indican en los ítem respectivos.",22,SUBTITULO
+22,01,,Alimentos y Bebidas,"Son los gastos que por estos conceptos se realizan para la alimentación de funcionarios, alumnos, reclusos y demás personas, con derecho a estos beneficios de acuerdo con las leyes y los reglamentos vigentes, a excepción de las raciones otorgadas en dinero, las que se imputarán al respectivo ítem de Gastos en Personal. Incluye, además, los gastos que por concepto de alimentación de animales, corresponda realizar.",22.01,ITEM
+22,01,001,Para Personas,Son los gastos por concepto de adquisiciones de alimentos destinados al consumo de seres humanos.,22.01.001,ASIGNACION
+22,01,002,Para Animales,Son los gastos por concepto de adquisiciones de alimentos para animales.,22.01.002,ASIGNACION
+22,02,,"Textiles, Vestuario y Calzado","Son los gastos por concepto de adquisiciones y/o confecciones de textiles, acabados textiles, vestuarios y sus accesorios, prendas diversas de vestir y calzado.",22.02,ITEM
+22,02,001,Textiles y Acabados Textiles,"Son los gastos por concepto de adquisiciones y/o confecciones de hilados y telas de cualquier naturaleza. Incluye, además, los gastos por concepto de teñidos de telas y similares.",22.02.001,ASIGNACION
+22,02,002,"Vestuario, Accesorios y Prendas Diversas","Son los gastos por concepto de adquisiciones y/o confecciones de uniformes, elementos de protección para el vestuario, prendas de vestir para usos agrícolas e industriales, ropa para escolares y demás artículos de naturaleza similar. Incluye gastos que origina la readaptación o transformación del vestuario.",22.02.002,ASIGNACION
+22,02,003,Calzado,"Son los gastos por concepto de adquisiciones y/o confecciones de calzado de cualquier naturaleza, incluidos los de tela, caucho y plástico. Incluye, además, las adquisiciones de los materiales necesarios para la reparación de calzado.",22.02.003,ASIGNACION
+22,03,,Combustibles y Lubricantes,"Son los gastos por concepto de adquisiciones de combustibles y lubricantes para el consumo de vehículos, maquinarias, equipos de producción, tracción y elevación, calefacción y otros usos.",22.03,ITEM
+22,03,001,Para Vehículos,,22.03.001,ASIGNACION
+22,03,002,"Para Maquinarias, Equipos de Producción, Tracción y Elevación",,22.03.002,ASIGNACION
+22,03,003,Para Calefacción,,22.03.003,ASIGNACION
+22,03,999,Para Otros,,22.03.999,ASIGNACION
+22,04,,Materiales de Uso o Consumo,"Son los gastos por concepto de adquisiciones de materiales de uso o consumo corriente, tales como materiales de oficina, materiales de enseñanza, productos químicos y farmacéuticos, materiales y útiles quirúrgicos y útiles de aseo, menaje para casinos y oficinas, insumos computacionales, materiales y repuestos y accesorios para mantenimientos y reparaciones, para la dotación de los organismos del sector público.",22.04,ITEM
+22,04,001,Materiales de Oficina,"Comprende los gastos por concepto de adquisiciones de productos de Papeles, Cartones e Impresos y, en general, todo tipo de formularios e impresos y demás productos de esta naturaleza necesarios para el uso o consumo de oficinas. Incluye, además, materiales para impresión, y en general, todo tipo de productos químicos necesarios para el uso o consumo de oficinas.",22.04.001,ASIGNACION
+22,04,002,Textos y Otros Materiales de Enseñanza,"Comprende los gastos por concepto de adquisiciones de materiales básicos de enseñanza, tales como cuadernos, papeles de dibujos, de impresión, calco, recortes, libros de estudios y para bibliotecas, láminas, mapas, y en general todo producto de naturaleza similar necesario para el uso o consumo de los establecimientos de educación en general. Incluye, asimismo, la adquisición de libros y revistas de carácter técnico, láminas, mapas y otros similares, para los organismos del sector público.",22.04.002,ASIGNACION
+22,04,003,Productos Químicos,"Son los gastos por concepto de adquisiciones de productos químicos inorgánicos, sulfato de cobre, soda cáustica, carbonato de sodio y otros compuestos químicos inorgánicos; productos químicos orgánicos, tales como alcoholes, glicerina, aguarrás y otros compuestos orgánicos.",22.04.003,ASIGNACION
+22,04,004,Productos Farmacéuticos,"Son los gastos por concepto de adquisiciones de vitaminas y preparados vitamínicos, productos bacteriológicos, sueros, vacunas, penicilina, estreptomicina y otros antibióticos, cafeína y otros alcaloides opiáceos; productos apoterápicos como plasma humano, insulina, hormonas, medicamentos preparados para uso interno y externo, productos para cirugía y mecánica dental, materiales de curación y otros medicamentos y productos farmacéuticos.",22.04.004,ASIGNACION
+22,04,005,Materiales y Utiles Quirúrgicos,"Son los gastos por concepto de adquisiciones de útiles menores médico-quirúrgicos, tales como jeringas, agujas, gasas, vendajes, material de sutura, guantes para cirujano, tela emplástica, material radiográfico y otros necesarios de naturaleza similar.",22.04.005,ASIGNACION
+22,04,006,"Fertilizantes, Insecticidas, Fungicidas y Otros","Son los gastos por concepto de adquisiciones de abonos naturales de origen animal o vegetal, salitre y otros productos semejantes, como DDT, naftalina, clordano, y otros productos químicos para combatir plagas, insectos, plantas dañinas, etc.",22.04.006,ASIGNACION
+22,04,007,Materiales y Utiles de Aseo,Son los gastos por concepto de adquisiciones de todo producto destinado a ser consumido o usado en el aseo de las reparticiones del sector público.,22.04.007,ASIGNACION
+22,04,008,"Menaje para Oficina, Casino y Otros","Son los gastos por concepto de adquisiciones de artículos tales como ceniceros, cuchillería, batería de cocina, candados, platos, vasos, botellas, azucareros, bandejas, alcuzas y demás artículos de esta naturaleza necesarios para el uso en oficinas, casinos y otras dependencias de las reparticiones públicas.",22.04.008,ASIGNACION
+22,04,009,"Insumos, Repuestos y Accesorios Computacionales","Son los gastos por adquisiciones de insumos y/o suministros necesarios para el funcionamiento de los equipos informáticos, tales como cintas, discos, disquetes, papel para impresoras, etc.",22.04.009,ASIGNACION
+22,04,010,Materiales para Mantenimiento y Reparaciones de Inmuebles,"Son los gastos por concepto de adquisiciones de artículos refractarios, vidrios, ladrillos, cemento, yeso, cal, baldosas, mosaicos, bloques y pastelones de cemento, codos, cañerías y fitting, materiales para pintar y barnizar, materiales de cerrajería, maderas, artículos eléctricos, productos aislantes y de impermeabilización, pegamentos, colas, anticorrosivos, desincrustantes, explosivos, papeles decorativos y, en general, todo artículo de naturaleza similar necesario para la mantención y reparación de las reparticiones de los organismos del sector público.",22.04.010,ASIGNACION
+22,04,011,Repuestos y Accesorios para Mantenimiento y Reparaciones de Vehículos,"Son los gastos por concepto de adquisiciones de neumáticos, cámaras, baterías, rodamientos, ejes, piñones, diferenciales, materiales eléctricos, pistones, bloques, motores, bujías, faroles, espejos, vidrios y, en general, todo material de esta naturaleza necesario para la mantención y reparación de vehículos motorizados.",22.04.011,ASIGNACION
+22,04,012,"Otros Materiales, Repuestos y Utiles Diversos","Son los gastos por concepto de adquisiciones de herramientas, materiales, repuestos y otros útiles necesarios para la mantención, seguridad y reparación de bienes inmuebles, instalaciones, maquinarias y equipos no incluidos en los rubros anteriores.",22.04.012,ASIGNACION
+22,04,013,Equipos Menores,Son los gastos por concepto de adquisiciones de equipos e implementos menores diversos para uso institucional.,22.04.013,ASIGNACION
+22,04,014,"Productos Elaborados de Cuero, Caucho y Plásticos","Son los gastos por concepto de adquisición de productos elaborados de cuero, caucho y plásticos, tales como pieles, cueros, curtidos y por curtir, bolsas, correas, monturas y otros productos de talabartería (a excepción de calzado, carteras y otras prendas de vestir), artículos de caucho tales como mangueras, cojines, etc. (a excepción de neumáticos y cámaras para vehículos motorizados), bolsas de polietileno y artículos de plásticos varios.",22.04.014,ASIGNACION
+22,04,015,Productos Agropecuarios y Forestales,"Son los gastos por concepto de adquisición de productos agropecuarios y forestales necesarios para la confección y mantenimiento de jardines, campos deportivos, y otros de similar naturaleza.",22.04.015,ASIGNACION
+22,04,016,Materias Primas y Semielaboradas,"Son los gastos por concepto de adquisición de materias primas y semielaboradas de origen agropecuario y forestal, minero e industrial que requieran los organismos del sector público, para la producción de bienes, a excepción de aquellos considerados como material de enseñanza.",22.04.016,ASIGNACION
+22,04,999,Otros,Son los gastos por concepto de adquisición de otros materiales de uso o consumo no contemplados en las asignaciones anteriores.,22.04.999,ASIGNACION
+22,05,,Servicios Básicos,"Son los gastos por concepto de consumos de energía eléctrica, agua potable, derechos de agua, compra de agua a particulares, gas de cañería y licuado, correo, servicios telefónicos y otros relacionados con la transmisión de voz y datos. Corresponde registrar aquí el interés que corresponda por la mora en el pago, cuando sea procedente.",22.05,ITEM
+22,05,001,Electricidad,"En esta asignación se incluirán, además, los gastos por concepto de los consumos de energía eléctrica del alumbrado público.",22.05.001,ASIGNACION
+22,05,002,Agua,"En esta asignación se imputarán, además, los gastos por concepto de consumos de agua potable, derechos de agua, compra de agua a particulares y otros análogos, destinados al regadío de parques y jardines de uso público, así como el gasto asociado a los consumos de grifos.",22.05.002,ASIGNACION
+22,05,003,Gas,,22.05.003,ASIGNACION
+22,05,004,Correo,,22.05.004,ASIGNACION
+22,05,005,Telefonía Fija,,22.05.005,ASIGNACION
+22,05,006,Telefonía Celular,,22.05.006,ASIGNACION
+22,05,007,Acceso a Internet,"Son los gastos por concepto de uso del servicio de Internet, referidos a cobros fijos o variables según el consumo.",22.05.007,ASIGNACION
+22,05,008,Enlaces de Telecomunicaciones,"Son los gastos por contratación de líneas de comunicación con redes o bases de datos públicos y privados, a través de microondas, radiofrecuencia, fibra óptica, satélite, etc. Incluye tanto los gastos de instalación como el costo fijo o variable determinado en el contrato.",22.05.008,ASIGNACION
+22,05,999,Otros,,22.05.999,ASIGNACION
+22,06,,Mantenimiento y Reparaciones,"Son los gastos por servicios que sean necesarios efectuar por concepto de reparaciones y mantenimiento de bienes muebles e inmuebles, instalaciones, construcciones menores y sus artículos complementarios como cortinajes, persianas, rejas de fierro, toldos y otros similares. En caso de que el cobro de la prestación de servicios incluya el valor de los materiales incorporados, el gasto total se imputará a este ítem, en la asignación que corresponda.",22.06,ITEM
+22,06,001,Mantenimiento y Reparación de Edificaciones,"Son los gastos por concepto de mantenimiento y reparación de edificios para oficinas públicas, escuelas, penitenciarias, centros asistenciales y otros análogos. Incluye también los gastos por los servicios adquiridos, para el mantenimiento y reparación de instalaciones como las eléctricas, ascensores, elevadores, agua, gas, aire acondicionado, telecomunicaciones, de radio y televisión.",22.06.001,ASIGNACION
+22,06,002,Mantenimiento y Reparación de Vehículos,"Son los gastos por concepto de mantenimiento y reparación de automóviles, autobuses, camiones, jeep, motos, vehículos de tres ruedas, de equipos ferroviarios, marítimos y aéreos, y de equipos de tracción animal y mecánica.",22.06.002,ASIGNACION
+22,06,003,Mantenimiento y Reparación de Mobiliarios y Otros,"Son los gastos por concepto de mantenimiento y reparación de mobiliario de oficinas y viviendas, muebles de instalaciones militares, policiales, educacionales, sanitarias y hospitalarias, de aduanas, puertos y aeropuertos, etc.",22.06.003,ASIGNACION
+22,06,004,Mantenimiento y Reparación de Máquinas y Equipos de Oficina,"Son los gastos por concepto de mantenimiento y reparación de máquinas calculadoras, contables, relojes de control, máquinas de cálculo electrónico, equipos de aire acondicionado, reguladores de temperatura, calentadores, cocinas, refrigeradores, radios, televisores, aspiradoras, enceradoras, grabadoras, dictáfonos, escritorios, muebles metálicos, kardex, sillas, sillones, muebles de casino, de enseñanza, tales como pizarrones, bancos escolares, etc.",22.06.004,ASIGNACION
+22,06,005,Mantenimiento y Reparación de Maquinaria y Equipos de Producción,"Son los gastos por concepto de mantenimiento y reparaciones de maquinarias y equipos agropecuarios, de maquinarias y equipos industriales, de equipos petroleros, de maquinarias y equipos de servicios productivos, de equipos para tratamiento de aguas, de equipos de refrigeración, etc.",22.06.005,ASIGNACION
+22,06,006,Mantenimiento y Reparación de Otras Maquinarias y Equipos,"Comprende los gastos por concepto de mantenimiento y reparaciones de: Equipos Médicos, Sanitarios y de Investigación; Mantenimiento y Reparación de Máquinas y Equipos Viales destinados a la construcción y/o mantenimiento de calles, caminos, construcción de puentes y otras obras; Mantenimiento y Reparación de Máquinas y Equipos de Construcción dedicados a la construcción de edificios, obras de infraestructura, instalaciones adheridas a edificios y al suelo.",22.06.006,ASIGNACION
+22,06,007,Mantenimiento y Reparación de Equipos Informáticos,"Son los gastos por concepto de reparación y mantenimiento de los equipos computacionales y los dispositivos de comunicación, equipos eléctricos, cableados de red e instalaciones eléctricas de exclusivo uso informático.",22.06.007,ASIGNACION
+22,06,999,Otros,Son los gastos por concepto de mantenimiento y reparación de otras máquinas y equipos no incluidos en las asignaciones anteriores.,22.06.999,ASIGNACION
+22,07,,Publicidad y Difusión,,22.07,ITEM
+22,07,001,Servicios de Publicidad,"Son los gastos por concepto de publicidad, difusión o relaciones públicas en general, tales como avisos, promoción en periódicos, radios, televisión, cines, teatros, revistas, contratos con agencias publicitarias, servicios de exposiciones y, en general, todo gasto similar que se destine a estos objetivos, sujeto a la normativa del artículo 3° de la ley N° 19.896.",22.07.001,ASIGNACION
+22,07,002,Servicios de Impresión,"Comprende los gastos por concepto de servicios de impresión de afiches, folletos, revistas y otros elementos que se destinen para estos fines, reproducción de memorias, instrucciones, manuales y otros similares.",22.07.002,ASIGNACION
+22,07,003,Servicios de Encuadernación y Empaste,"Comprende los gastos por concepto de servicios de encuadernación y empaste de documentos, informes, libros y similares.",22.07.003,ASIGNACION
+22,07,999,Otros,Son los gastos por concepto de otros servicios de publicidad y difusión no contemplados en las asignaciones anteriores.,22.07.999,ASIGNACION
+22,08,,Servicios Generales,,22.08,ITEM
+22,08,001,Servicios de Aseo,"Son los gastos por concepto de contratación de servicios de limpieza, lavandería, desinfección, extracción de basura, encerado y otros análogos. Incluye, además, los gastos por convenios de extracción de basura domiciliaria, de ferias libres y barrido de calles y derechos por uso de vertederos de basura, de cargo de las Municipalidades.",22.08.001,ASIGNACION
+22,08,002,Servicios de Vigilancia,"Son los gastos por concepto de contratación de servicios de guardias, cámaras de video, alarmas y otros implementos necesarios para resguardar el orden y la seguridad, de las personas y valores que se encuentren en un lugar físico determinado.",22.08.002,ASIGNACION
+22,08,003,Servicios de Mantención de Jardines,"Son los gastos por concepto de servicio de mantención de jardines y áreas verdes, de dependencias de los organismos del sector público y los de cargo de las Municipalidades.",22.08.003,ASIGNACION
+22,08,004,Servicios de Mantención de Alumbrado Público,,22.08.004,ASIGNACION
+22,08,005,Servicios de Mantención de Semáforos,,22.08.005,ASIGNACION
+22,08,006,Servicios de Mantención de Señalizaciones de Tránsito,,22.08.006,ASIGNACION
+22,08,007,"Pasajes, Fletes y Bodegajes","Son los gastos por concepto de movilización, locomoción, mudanzas, transportes, pago de permisos de circulación de vehículos y placas patentes para vehículos motorizados, peajes, embalajes, remesas de formularios, materiales, muebles, útiles, enseres, transporte de correspondencia, reembolso al personal por estos mismos conceptos por pagos efectuados de su propio peculio, gastos de carga y descarga, de arrumaje y otros análogos.",22.08.007,ASIGNACION
+22,08,008,Salas Cunas y/o Jardines Infantiles,"Son los gastos por concepto de contratación de servicios por estos conceptos, de acuerdo con las disposiciones legales vigentes.",22.08.008,ASIGNACION
+22,08,009,Servicios de Pago y Cobranza,"Son los gastos por concepto de contratación de servicios por el pago y/o recaudación de beneficios, y las notificaciones por mora.",22.08.009,ASIGNACION
+22,08,010,Servicios de Suscripción y Similares,"Son los gastos por concepto de suscripciones a revistas y diarios, y suscripciones o contrataciones de servicios nacionales e internacionales de información por medios electrónicos de transmisión de datos, textos o similares.",22.08.010,ASIGNACION
+22,08,011,Servicios de Producción y Desarrollo de Eventos,"Son los gastos por concepto de contratación de personas jurídicas, para la producción y desarrollo integral de eventos sociales, culturales y deportivos, que realizan en beneficio de la comunidad las municipalidades.",22.08.011,ASIGNACION
+22,08,999,Otros,Son los gastos por concepto de otros servicios generales no contemplados en las asignaciones anteriores.,22.08.999,ASIGNACION
+22,09,,Arriendos,,22.09,ITEM
+22,09,001,Arriendo de Terrenos,"Son los gastos por concepto de arriendo de terrenos con fines de estacionamientos, acopio, etc.",22.09.001,ASIGNACION
+22,09,002,Arriendo de Edificios,"Son los gastos por concepto de arriendo de edificios para oficina, escuela, habitación, etc. Incluye, además, el pago de gastos comunes y las asignaciones para arriendo de locales para oficinas, garantías de arriendo, derechos de llave y otros análogos.",22.09.002,ASIGNACION
+22,09,003,Arriendo de Vehículos,"Son los gastos por concepto de arriendo de vehículos motorizados y no motorizados para cumplimiento de las finalidades de la entidad, ya sean pactados por mes, horas o en otra forma. Incluye arrendamiento de animales cuando sea procedente.",22.09.003,ASIGNACION
+22,09,004,Arriendo de Mobiliario y Otros,"Son los gastos por concepto de arriendo de mobiliario de oficinas y viviendas, muebles de instalaciones militares, policiales, educacionales, sanitarias y hospitalarias, de aduanas, puertos y aeropuertos, etc.",22.09.004,ASIGNACION
+22,09,005,Arriendo de Máquinas y Equipos,"Son los gastos por concepto de arriendo de máquinas y equipos de oficina, agrícolas, industriales, de construcción, otras máquinas y equipos necesarios.",22.09.005,ASIGNACION
+22,09,006,Arriendo de Equipos Informáticos,"Son los gastos por concepto de arriendo de equipos computacionales, periféricos, adaptadores, accesorios, medios de respaldo y otros elementos complementarios, ubicados in situ o remotos. Incluye el arriendo de líneas y dispositivos de comunicaciones.",22.09.006,ASIGNACION
+22,09,999,Otros,Son los gastos por concepto de arriendo de otros bienes no contemplados en las asignaciones anteriores.,22.09.999,ASIGNACION
+22,10,,Servicios Financieros y de Seguros,,22.10,ITEM
+22,10,001,Gastos Financieros por Compra y Venta de Títulos y Valores,Son los gastos por concepto de prestaciones de servicios realizados por compra y venta de valores.,22.10.001,ASIGNACION
+22,10,002,Primas y Gastos de Seguros,"Son los gastos por concepto de primas de seguro contra daños y otros accidentes a la propiedad como incendios, colisión de vehículos, etc. Se excluye el valor del seguro de transporte internacional cuando se involucra en el costo de artículos, materiales y equipos importados sean o no facturados conjuntamente.",22.10.002,ASIGNACION
+22,10,003,Servicios de Giros y Remesas,Son los gastos por concepto de servicios de giros y remesas de dinero y valores financieros.,22.10.003,ASIGNACION
+22,10,004,Gastos Bancarios,"Corresponde a los gastos bancarios, no vinculados a los de la deuda interna y externa.",22.10.004,ASIGNACION
+22,10,999,Otros,Son los gastos por concepto de otros servicios financieros y de seguros no contemplados en las asignaciones anteriores.,22.10.999,ASIGNACION
+22,11,,Servicios Técnicos y Profesionales,,22.11,ITEM
+22,11,001,Estudios e Investigaciones,"Son los gastos por concepto de estudios e investigaciones contratados externamente, tales como servicios de análisis, interpretaciones de asuntos técnicos, económicos y sociales, contrataciones de investigaciones sociales, estadísticas, científicas, técnicas, económicas y otros análogos, que correspondan a aquellos inherentes a la institución que plantea el estudio. Con este ítem no se podrán pagar honorarios a suma alzada a personas naturales. No se incluirán en este ítem los estudios, investigaciones, informes u otros análogos que sirvan de base para decidir y llevar a cabo la ejecución futura de proyectos de inversión o que sean parte integrante de proyectos de inversión, los que corresponde imputar al ítem 31.02 'Proyectos'.",22.11.001,ASIGNACION
+22,11,002,Cursos de Capacitación,"Corresponde incluir en este rubro los gastos por la prestación de servicios de capacitación o perfeccionamiento necesarios para mejorar la gestión institucional. Tales prestaciones podrán ser convenidas con el personal propio o ajeno al Servicio, o a través de organismos externos de capacitación. Comprende: Pagos a Profesores y Monitores - Cursos contratados con Terceros. Los demás gastos correspondientes a la ejecución de los programas de capacitación que se aprueben, deberán imputarse a los rubros que correspondan a la naturaleza de éstos.",22.11.002,ASIGNACION
+22,11,003,Servicios Informáticos,Son los gastos por concepto de contratación de consultorías para la mantención o readecuación de los sistemas informáticos para mantener su vigencia o utilidad.,22.11.003,ASIGNACION
+22,11,999,Otros,Otros servicios técnicos o profesionales no contemplados en las asignaciones anteriores.,22.11.999,ASIGNACION
+22,12,,Otros Gastos en Bienes y Servicios de Consumo,,22.12,ITEM
+22,12,001,Gastos Reservados,"Son los gastos por su naturaleza se estiman secretos o reservados, y que están sujetos a las normas establecidas en la Ley N° 19.863.",22.12.001,ASIGNACION
+22,12,002,Gastos Menores,"Son los gastos de cualquier naturaleza y de menor cuantía con excepción de remuneraciones, que se giran globalmente y se mantienen en efectivo hasta el monto autorizado de acuerdo con las disposiciones legales vigentes.",22.12.002,ASIGNACION
+22,12,003,"Gastos de Representación, Protocolo y Ceremonial","Son los gastos por concepto de inauguraciones, aniversarios, presentes, atención a autoridades, delegaciones, huéspedes ilustres y otros análogos, en representación del organismo. Con respecto a manifestaciones, inauguraciones, ágapes y fiestas de aniversario, incluidos los presentes recordatorios que se otorguen en la oportunidad, los gastos pertinentes sólo podrán realizarse con motivo de celebraciones que guarden relación con las funciones del organismo respectivo y a los cuales asistan autoridades superiores del Gobierno o del Ministerio correspondiente.",22.12.003,ASIGNACION
+22,12,004,"Intereses, Multas y Recargos","Son los gastos derivados de retrasos o incumplimiento de obligaciones, no incluidos en otros conceptos de gasto.",22.12.004,ASIGNACION
+22,12,005,Derechos y Tasas,"Son los gastos por concepto de pagos realizados en contrapartida a prestaciones obtenidas de un servicio, tales como gastos por derechos notariales, de registro, legalización de documentos y similares. Incluye las tasas municipales y otras que los organismos deban abonar en cumplimiento de sus funciones.",22.12.005,ASIGNACION
+22,12,006,Contribuciones,"Comprende el pago por el tributo que se aplica sobre el avalúo fiscal de las propiedades, determinado por el SII de acuerdo con las normas de la Ley Sobre Impuesto Territorial.",22.12.006,ASIGNACION
+22,12,999,Otros,Son los gastos no considerados en otros ítem que puedan producirse exclusivamente dentro del año y que constituyan una necesidad indiscutible e ineludible.,22.12.999,ASIGNACION
+23,,,PRESTACIONES DE SEGURIDAD SOCIAL,,23,SUBTITULO
+23,01,,Prestaciones Previsionales,"Son los gastos por concepto de jubilaciones, pensiones, montepíos, desahucios y en general cualquier beneficio de similar naturaleza, que se encuentren condicionados al pago previo de un aporte, por parte del beneficiario. También, se imputarán a este ítem los desahucios e indemnizaciones establecidos en estatutos especiales del personal de algunos organismos del sector público; indemnizaciones y rentas vitalicias por fallecimientos en actos de servicio.",23.01,ITEM
+23,01,001,"Jubilaciones, Pensiones y Montepíos",,23.01.001,ASIGNACION
+23,01,002,Bonificaciones,,23.01.002,ASIGNACION
+23,01,003,Bono de Reconocimiento,,23.01.003,ASIGNACION
+23,01,004,Desahucios e Indemnizaciones,,23.01.004,ASIGNACION
+23,01,005,Fondo de Seguro Social de los Empleados Públicos,,23.01.005,ASIGNACION
+23,01,006,Asignación por Muerte,,23.01.006,ASIGNACION
+23,01,007,Seguro de Vida,,23.01.007,ASIGNACION
+23,01,008,Devolución de Imposiciones,,23.01.008,ASIGNACION
+23,01,009,Bonificaciones de Salud,,23.01.009,ASIGNACION
+23,01,010,Subsidios de Reposo Preventivo,,23.01.010,ASIGNACION
+23,01,011,Subsidio de Enfermedad y Medicina Curativa,,23.01.011,ASIGNACION
+23,01,012,Subsidios por Accidentes del Trabajo,,23.01.012,ASIGNACION
+23,01,013,"Subsidios de Reposo Maternal, Artículo 196 Código del Trabajo",,23.01.013,ASIGNACION
+23,01,014,Subsidio Cajas de Compensación de Asignación Familiar,,23.01.014,ASIGNACION
+23,01,015,Aporte Fondo de Cesantía Solidario Ley N° 19.728,,23.01.015,ASIGNACION
+23,02,,Prestaciones de Asistencia Social,"Los entes previsionales imputarán a este ítem los pagos que efectúen por concepto de seguridad social no condicionadas al pago previo de un aporte, como las asignaciones familiares y materiales a beneficiarios del Título I del DFL. Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.",23.02,ITEM
+23,02,001,Asignación Familiar,,23.02.001,ASIGNACION
+23,02,002,Pensiones Asistenciales,,23.02.002,ASIGNACION
+23,02,003,Garantía Estatal Pensiones Mínimas,,23.02.003,ASIGNACION
+23,02,004,Ayudas Económicas y Otros Pagos Preventivos,,23.02.004,ASIGNACION
+23,02,005,Subsidio de Reposo Maternal y Cuidado del Niño,,23.02.005,ASIGNACION
+23,02,006,Subsidio de Cesantía,,23.02.006,ASIGNACION
+23,02,012,Aporte Familiar Permanente de marzo,,23.02.012,ASIGNACION
+23,02,013,Garantía Estatal Artículo 82 DL Nº 3.500,,23.02.013,ASIGNACION
+23,03,,Prestaciones Sociales del Empleador,"Corresponde a cualquier beneficio de seguridad social pagado por el empleador a sus empleados o ex-empleados. Incluye el aporte patronal a que se refiere el artículo 5° de la ley Nº 18.675, para enterar un capital representativo de una renta vitalicia a los beneficiarios de esta ley.",23.03,ITEM
+23,03,001,Indemnización de Cargo Fiscal,,23.03.001,ASIGNACION
+23,03,002,Beneficios Médicos,,23.03.002,ASIGNACION
+23,03,003,Fondo Retiro Funcionarios Públicos Ley Nº 19.882,,23.03.003,ASIGNACION
+23,03,004,Otras indemnizaciones,,23.03.004,ASIGNACION
+24,,,TRANSFERENCIAS CORRIENTES,Comprende los gastos correspondientes a donaciones u otras transferencias corrientes que no representan la contraprestación de bienes o servicios. Incluye aportes de carácter institucional y otros para financiar gastos corrientes de instituciones públicas y del sector externo.,24,SUBTITULO
+24,01,,Al Sector Privado,"Son los gastos por concepto de transferencias directas a personas, tales como becas de estudio en el país y en el exterior, ayudas para funerales, premios, donaciones, etc. y las transferencias a instituciones del sector privado, con el fin específico de financiar programas de funcionamiento de dichas instituciones, tales como instituciones de enseñanza, instituciones de salud y asistencia social, instituciones científicas y tecnológicas, instituciones de asistencia judicial, médica, de alimentación, de vivienda, etc. Incluye, además, las transferencias a clubes sociales y deportivos, mutualidades y cooperativas, entre otras.",24.01,ITEM
+24,02,,Al Gobierno Central,"Son los gastos por concepto de transferencias que se efectúen a los organismos incluidos en la Ley de Presupuestos del Sector Público, clasificadas como ingresos en el subtítulo 05 ítem 02, para efectos de consolidación.",24.02,ITEM
+24,03,,A Otras Entidades Públicas,"Corresponde al gasto por transferencias remitidas a otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a los organismos, tales como municipalidades y fondos establecidos por ley.",24.03,ITEM
+24,04,,A Empresas Públicas no Financieras,"Comprende las transferencias a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",24.04,ITEM
+24,05,,A Empresas Públicas Financieras,"Comprende las transferencias a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",24.05,ITEM
+24,06,,A Gobiernos Extranjeros,"Comprende los gastos por transferencias para cubrir compromisos adquiridos o para contribuir a situaciones de emergencia, a favor de gobiernos extranjeros.",24.06,ITEM
+24,07,,A Organismos Internacionales,Comprende los gastos por concepto de contribución o cuotas que se deben efectuar a organismos e instituciones internacionales en los que se participe en condiciones de afiliado.,24.07,ITEM
+24,08,,A Instituciones Privadas Ejecutoras de Políticas Públicas,"Son los gastos por concepto de transferencias realizadas a instituciones del sector privado, a las que se les haya asignado recursos para el cumplimiento de una función propia de la entidad respectiva, de acuerdo a las condiciones fijadas en los convenios que se suscriban al efecto.",24.08,ITEM
+24,09,,A Unidades o Programas del Servicio,"Son los gastos por concepto de transferencias consistentes en asignaciones globales a unidades del propio Servicio, o a programas ejecutados total o parcialmente por éste. Deben ser desglosadas en los distintos conceptos de gasto, en forma previa a su ejecución presupuestaria, de acuerdo con lo que disponga anualmente la ley de presupuestos del Sector Público.",24.09,ITEM
+25,,,INTEGROS AL FISCO,"Corresponde a los pagos a la Tesorería Fiscal. Incluye las entregas, que de acuerdo con los artículos 29 y 29 bis del DL. Nº 1.263 de 1975, deban ingresarse a rentas generales de la Nación.",25,SUBTITULO
+25,01,,Impuestos,,25.01,ITEM
+25,02,,Anticipos y/o Utilidades,,25.02,ITEM
+25,03,,Excedentes de Caja,,25.03,ITEM
+25,99,,Otros Integros al Fisco,,25.99,ITEM
+25,99,001,Integros por Recuperación de Licencias Médicas,,25.99.001,ASIGNACION
+25,99,002,Integros por Saldos No Utilizados de Transferencias,,25.99.002,ASIGNACION
+25,99,100,Integros por Recuperación de Licencias Médicas - GORES,,25.99.100,ASIGNACION
+25,99,101,Integros por Cobro de Pagos en Exceso - GORES,,25.99.101,ASIGNACION
+25,99,102,Integros por Cobro de Pagos Duplicados - GORES,,25.99.102,ASIGNACION
+25,99,103,Integros por Saldos No Utilizados de Transferencias - GORES,,25.99.103,ASIGNACION
+25,99,104,Otros - GORES,,25.99.104,ASIGNACION
+25,99,201,Integros por Cobro de Pagos en Exceso,,25.99.201,ASIGNACION
+25,99,202,Integros por Cobro de Pagos Duplicados,,25.99.202,ASIGNACION
+25,99,999,Otros,,25.99.999,ASIGNACION
+26,,,OTROS GASTOS CORRIENTES,,26,SUBTITULO
+26,01,,Devoluciones,"Comprende las devoluciones de gravámenes, contribuciones pagadas en exceso, retenciones, garantías, descuentos indebidos, reembolsos y otros.",26.01,ITEM
+26,02,,Compensaciones por Daños a Terceros y/o a la Propiedad,"Son los gastos por concepto de pagos como compensación por daños a las personas o a las propiedades causados por organismos del sector público. Pueden ser tanto pagos para cumplimiento de las sentencias que se encuentren ejecutoriadas, incluidas las de origen previsional, dictadas por autoridades competentes de acuerdo con el artículo 752 del Código de Procedimiento Civil u otras disposiciones legales, como pagos de gracia acordados extrajudicialmente.",26.02,ITEM
+26,03,,2% Constitucional,"Son los gastos por concepto de la creación o incremento de asignaciones en otros subtítulos, cuando existan las condiciones de emergencia nacional, en los términos establecidos en el número 22 del artículo 32 de la Constitución Política de la República de Chile.",26.03,ITEM
+26,04,,Aplicación Fondos de Terceros,Para entrega de fondos recaudados a entidades beneficiadas de acuerdo con las disposiciones legales vigentes.,26.04,ITEM
+27,,,APORTE FISCAL LIBRE,"Para imputación de la entrega de fondos, incluidos en el 'Programa de Caja', a los organismos del sector público, a través del Servicio de Tesorerías.",27,SUBTITULO
+28,,,APORTE FISCAL PARA SERVICIO DE LA DEUDA,,28,SUBTITULO
+29,,,ADQUISICION DE ACTIVOS NO FINANCIEROS,Comprende los gastos para formación de capital y compra de activos físicos existentes.,29,SUBTITULO
+29,01,,Terrenos,Son los gastos por concepto de adquisición o expropiación de terrenos. Dichas adquisiciones o expropiaciones no deben corresponder ni ser parte integrante de un proyecto de inversión.,29.01,ITEM
+29,02,,Edificios,"Son los gastos por concepto de compra o expropiación de viviendas, edificios, locales y otros similares.",29.02,ITEM
+29,03,,Vehículos,"Son los gastos por concepto de adquisición de equipos empleados para transportar personas y objetos, e incluye la compra de automóviles, station wagons, furgones, buses, buques, aeronaves, remolques y semiremolques y/o cualquier otro tipo de vehículos motorizados no ligados a proyectos de inversión. Incluye vehículos de tracción animal.",29.03,ITEM
+29,04,,Mobiliario y Otros,"Son los gastos por concepto de adquisición de mobiliario de oficinas y de viviendas, muebles de instalaciones educacionales, hospitalarias, policiales, etc. Asimismo, incluye los gastos en otros enseres destinados al funcionamiento de oficinas, casinos, edificaciones y otras instalaciones públicas.",29.04,ITEM
+29,05,,Máquinas y Equipos,"Son los gastos por concepto de adquisición de máquinas, equipos y accesorios para el funcionamiento, producción o mantenimiento, que no formen parte de un proyecto de inversión.",29.05,ITEM
+29,05,001,Máquinas y Equipos de Oficina,,29.05.001,ASIGNACION
+29,05,002,Maquinarias y Equipos para la Producción,,29.05.002,ASIGNACION
+29,05,999,Otras,,29.05.999,ASIGNACION
+29,06,,Equipos Informáticos,,29.06,ITEM
+29,06,001,Equipos Computacionales y Periféricos,"Son los gastos por concepto de adquisición de equipos computacionales y unidades complementarias, tales como UPS, lectores de cinta, impresoras, lectoras-grabadoras de CD-ROM, etc.",29.06.001,ASIGNACION
+29,06,002,Equipos de Comunicaciones para Redes Informáticas,"Son los gastos por concepto de adquisición de equipos de comunicaciones, tales como Router, Hub, Firewall, Balanceador de Carga (CSS), Scanner de Red, Patch Panel, etc.",29.06.002,ASIGNACION
+29,07,,Programas Informáticos,,29.07,ITEM
+29,07,001,Programas Computacionales,"Son los gastos por concepto de adquisición de uso de software, tales como procesadores de texto, planillas electrónicas, bases de datos, etc.",29.07.001,ASIGNACION
+29,07,002,Sistemas de Información,"Son los gastos por concepto de software diseñados específicamente o adecuados a las necesidades de la institución, a partir de un producto genérico, o la contratación de un servicio de desarrollo de software del que resulte un producto final, cuya propiedad intelectual pertenecerá a la institución.",29.07.002,ASIGNACION
+29,99,,Otros Activos no Financieros,"Son los gastos por concepto de adquisición de otros activos no financieros no especificados en las categorías anteriores. Las adquisiciones que se efectúen con cargo a los ítem anteriores comprenden, cuando sea procedente, los gastos asociados directamente a éstas, tales como derechos de aduana, impuestos y otros.",29.99,ITEM
+30,,,ADQUISICION DE ACTIVOS FINANCIEROS,"Comprende los gastos asociados a la compra de valores mobiliarios e instrumentos financieros que no se liquiden, vendan o rescaten al 31 de diciembre del año en curso.",30,SUBTITULO
+30,01,,Compra de Títulos y Valores,"Comprende la estimación referencial por la compra de bonos y otros valores, previa autorización, según lo dispone el inciso segundo del artículo 3° del D.L. Nº 1.056, de 1975.",30.01,ITEM
+30,01,001,Depósitos a Plazo,,30.01.001,ASIGNACION
+30,01,002,Pactos de Retrocompra,,30.01.002,ASIGNACION
+30,01,003,Cuotas de Fondos Mutuos,,30.01.003,ASIGNACION
+30,01,004,Bonos o Pagarés,,30.01.004,ASIGNACION
+30,01,005,Letras Hipotecarias,,30.01.005,ASIGNACION
+30,01,999,Otros,,30.01.999,ASIGNACION
+30,02,,Compra de Acciones y Participaciones de Capital,"Son los gastos por concepto de aportes de capital de carácter no reintegrables, directos o mediante la adquisición de acciones u otros valores representativos de capital a empresas públicas o privadas nacionales u organismos e instituciones internacionales, previa autorización según lo dispone el inciso segundo del artículo 3° del D.L. N° 1.056 de 1975.",30.02,ITEM
+30,03,,Operaciones de Cambio,Gastos producidos por la conversión de monedas por traspasos entre los presupuestos en moneda nacional y extranjera.,30.03,ITEM
+30,99,,Otros Activos Financieros,Son los gastos por concepto de compra de otros activos financieros no especificados en las categorías anteriores.,30.99,ITEM
+31,,,INICIATIVAS DE INVERSION,"Comprende los gastos en que deba incurrirse para la ejecución de estudios básicos, proyectos y programas de inversión, incluidos los destinados a Inversión Sectorial de Asignación Regional. Los gastos administrativos que se incluyen en cada uno de estos ítem consideran, asimismo, los indicados en el artículo 16 de la Ley N° 18.091, cuando esta norma se aplique.",31,SUBTITULO
+31,01,,Estudios Básicos,"Son los gastos por concepto de iniciativas de inversión destinadas a generar información sobre recursos humanos, físicos o biológicos, que permiten generar nuevas iniciativas de inversión.",31.01,ITEM
+31,01,001,Gastos Administrativos,"Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado.",31.01.001,ASIGNACION
+31,01,002,Consultorías,Corresponde a los gastos para pagar a la empresa que se adjudique el desarrollo del estudio básico.,31.01.002,ASIGNACION
+31,02,,Proyectos,"Corresponde a los gastos por concepto de estudios preinversionales de prefactibilidad, factibilidad y diseño, destinados a generar información que sirva para decidir y llevar a cabo la ejecución futura de proyectos. Asimismo, considera los gastos de inversión que realizan los organismos del sector público, para inicio de ejecución de obras y/o la continuación de las obras iniciadas en años anteriores, con el fin de incrementar, mantener o mejorar la producción de bienes o prestación de servicios.",31.02,ITEM
+31,02,001,Gastos Administrativos,"Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado. Comprende asimismo, los gastos asociados directamente con la ejecución física de los proyectos, en que incurra la institución mandatada, destinados al control y seguimiento de las actividades que desarrolla la empresa contratada para la ejecución del proyecto, tales como viáticos, pasajes, peajes y combustibles para desarrollar las funciones de inspección fiscal, recepción provisoria y recepción definitiva de las obras, cuando el mandatario no cuente con dichos recursos.",31.02.001,ASIGNACION
+31,02,002,Consultorías,"Corresponde a los gastos por contratación de personas naturales o jurídicas, que puedan actuar de contraparte técnica para validar los resultados del estudio preinversional contratado, en que incurra la institución mandatada, así como asesorías a la inspección técnica, contratación de estudios y asesorías de especialidades técnicas, cuando se trate de aquellos directamente relacionados con el proyecto durante su ejecución física, siempre y cuando la institución que ha efectuado el proceso de licitación no cuente con el personal idóneo para ejecutar esta tarea.",31.02.002,ASIGNACION
+31,02,003,Terrenos,Corresponde al gasto por concepto de compra o expropiaciones de terrenos que son parte integrante de un proyecto de inversión.,31.02.003,ASIGNACION
+31,02,004,Obras Civiles,"Comprende los gastos directamente relacionados con la ejecución física de los proyectos, así como también servidumbres de paso, ornamentos artísticos, redes para conexiones informáticas y las inversiones complementarias necesarias para que el proyecto pueda ser ejecutado.",31.02.004,ASIGNACION
+31,02,005,Equipamiento,Corresponde al gasto por concepto de adquisición de mobiliario cuando formen parte integral de un proyecto.,31.02.005,ASIGNACION
+31,02,006,Equipos,"Corresponde al gasto por concepto de adquisición de máquinas, equipos, hardware y software, cuando formen parte integral de un proyecto.",31.02.006,ASIGNACION
+31,02,007,Vehículos,"Corresponde al gasto por concepto de adquisición de vehículos, cuando éstos sean parte integrante de un proyecto de inversión.",31.02.007,ASIGNACION
+31,02,999,Otros Gastos,Corresponde a otros gastos asociados directamente a un proyecto de inversión o contemplados en los ítem anteriores.,31.02.999,ASIGNACION
+31,03,,Programas de Inversión,"Son los gastos por concepto de iniciativas de inversión destinadas a incrementar, mantener o recuperar la capacidad de generación de beneficios de un recurso humano o físico, y que no correspondan a aquellos inherentes a la Institución que formula el programa.",31.03,ITEM
+31,03,001,Gastos Administrativos,"Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado. Comprende asimismo, los gastos asociados directamente al programa, en que incurra la institución mandatada, destinados al control y seguimiento de las actividades que desarrolla la empresa contratada para la ejecución del programa, tales como viáticos, pasajes, peajes y combustibles para desarrollar las funciones de control de los avances y recepción final de los productos contratados, cuando el mandatario no cuente con dichos recursos.",31.03.001,ASIGNACION
+31,03,002,Consultorías,"Corresponde a la contratación de personas naturales o jurídicas para actuar como contraparte técnica de los programas que se contrate, cuando la institución que efectuó el proceso de licitación no cuenta con el personal idóneo para ejecutar esta tarea.",31.03.002,ASIGNACION
+31,03,003,Contratación del Programa,Corresponde a los gastos para pagar a la empresa que se adjudique el desarrollo del programa.,31.03.003,ASIGNACION
+32,,,PRESTAMOS,Comprende los gastos realizados por otorgamiento de los siguientes préstamos:,32,SUBTITULO
+32,01,,De Asistencia Social,Corresponde a los recursos para préstamos de carácter asistencial otorgados para cubrir total o parcialmente gastos de esta naturaleza.,32.01,ITEM
+32,02,,Hipotecarios,Corresponde a préstamos otorgados para el financiamiento de viviendas.,32.02,ITEM
+32,03,,Pignoraticios,Corresponde a préstamos con prenda otorgados por la Dirección General de Crédito Prendario.,32.03,ITEM
+32,04,,De Fomento,"Comprende los préstamos otorgados con el fin de facilitar el desarrollo de determinadas actividades, como también aquellos préstamos otorgados para financiar estudios de pre y postgrado.",32.04,ITEM
+32,05,,Médicos,Corresponde a los recursos por concepto de otorgamiento de préstamos para cubrir total o parcialmente gastos de salud.,32.05,ITEM
+32,06,,Por Anticipos a Contratistas,"Comprende los anticipos de recursos entregados a contratistas que, de conformidad a los reglamentos de contratación vigentes, se otorgan para la ejecución de estudios de preinversión y proyectos de inversión identificados en los presupuestos de los respectivos organismos.",32.06,ITEM
+32,07,,Por Anticipos por Cambio de Residencia,"Comprende los préstamos a que tiene derecho legal el personal, que por razones de trabajo deba cambiar su lugar de residencia.",32.07,ITEM
+32,09,,Por Ventas a Plazo,"Comprende los préstamos otorgados por ventas a plazo de bienes, servicios y activos no financieros.",32.09,ITEM
+33,,,TRANSFERENCIAS DE CAPITAL,"Comprende todo desembolso financiero, que no supone la contraprestación de bienes o servicios, destinado a gastos de inversión o a la formación de capital.",33,SUBTITULO
+33,01,,Al Sector Privado,"Comprende las transferencias para gastos de capital a personas y entidades privadas tales como colegios, institutos de investigación privados, instituciones que prestan servicios y asistencia judicial, etc.",33.01,ITEM
+33,02,,Al Gobierno Central,"Corresponde a las transferencias para gastos de capital que se efectúen a los organismos incluidos en la Ley de Presupuestos del Sector Público, clasificadas como ingresos en el subtítulo 13 ítem 02, para efectos de consolidación.",33.02,ITEM
+33,03,,A Otras Entidades Públicas,"Corresponde al gasto por transferencias de capital remitidas a otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a los organismos, tales como municipalidades y fondos establecidos por ley.",33.03,ITEM
+33,04,,A Empresas Públicas no Financieras,"Comprende las transferencias de capital a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",33.04,ITEM
+33,05,,A Empresas Públicas Financieras,"Comprende las transferencias de capital a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",33.05,ITEM
+33,06,,A Gobiernos Extranjeros,Corresponde a las transferencias de capital a gobiernos extranjeros.,33.06,ITEM
+33,07,,A Organismos Internacionales,Corresponde a las transferencias de capital a entidades internacionales.,33.07,ITEM
+34,,,SERVICIO DE LA DEUDA,"Desembolsos financieros, consistentes en amortizaciones, intereses y otros gastos originados por endeudamiento interno o externo.",34,SUBTITULO
+34,01,,Amortización Deuda Interna,"Comprende las remesas o cuotas que se efectúen para extinguir o reducir la deuda pública interna, de acuerdo a las condiciones pactadas.",34.01,ITEM
+34,01,001,Rescate de Valores,,34.01.001,ASIGNACION
+34,01,002,Empréstitos,,34.01.002,ASIGNACION
+34,01,003,Créditos de Proveedores,,34.01.003,ASIGNACION
+34,02,,Amortización Deuda Externa,Comprende las remesas o cuotas que se efectúen para extinguir o reducir la deuda pública externa conforme a las condiciones pactadas.,34.02,ITEM
+34,02,001,Rescate de Valores,,34.02.001,ASIGNACION
+34,02,002,Empréstitos,,34.02.002,ASIGNACION
+34,02,003,Créditos de Proveedores,,34.02.003,ASIGNACION
+34,03,,Intereses Deuda Interna,"Comprende los gastos financieros directos, comisiones, gastos bancarios y otros, generados por el endeudamiento interno.",34.03,ITEM
+34,03,001,Por Emisión de Valores,,34.03.001,ASIGNACION
+34,03,002,Empréstitos,,34.03.002,ASIGNACION
+34,03,003,Créditos de Proveedores,,34.03.003,ASIGNACION
+34,04,,Intereses Deuda Externa,"Comprende los gastos financieros directos, comisiones, gastos bancarios y otros, generados por el endeudamiento externo.",34.04,ITEM
+34,04,001,Por Emisión de Valores,,34.04.001,ASIGNACION
+34,04,002,Empréstitos,,34.04.002,ASIGNACION
+34,04,003,Créditos de Proveedores,,34.04.003,ASIGNACION
+34,05,,Otros Gastos Financieros Deuda Interna,Comprende los gastos por concepto de cumplimiento de compromisos por operaciones complementarias del servicio del crédito.,34.05,ITEM
+34,05,001,Por Emisión de Valores,,34.05.001,ASIGNACION
+34,05,002,Empréstitos,,34.05.002,ASIGNACION
+34,05,003,Créditos de Proveedores,,34.05.003,ASIGNACION
+34,06,,Otros Gastos Financieros Deuda Externa,Comprende los gastos por concepto de cumplimiento de compromisos por operaciones complementarias del servicio del crédito.,34.06,ITEM
+34,06,001,Por Emisión de Valores,,34.06.001,ASIGNACION
+34,06,002,Empréstitos,,34.06.002,ASIGNACION
+34,06,003,Créditos de Proveedores,,34.06.003,ASIGNACION
+34,07,,Deuda Flotante,"Corresponde a los compromisos devengados y no pagados al 31 de diciembre del ejercicio presupuestario, en conformidad a lo dispuesto en los artículos N° 12 y N° 19 del D.L. N° 1.263 de 1975.",34.07,ITEM
+35,,,SALDO FINAL DE CAJA,Estimación al 31 de diciembre del ejercicio presupuestario.,35,SUBTITULO

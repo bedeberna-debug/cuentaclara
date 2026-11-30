@@ -1,0 +1,192 @@
+{
+  "resultado_general": "superado",
+  "navegador": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "metodo": "Edge headless; index.html por file://; seis módulos con descargas más Inicio",
+  "servidor_requerido": false,
+  "modulos": [
+    {
+      "ruta": "normativa",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa",
+      "menu_details_summary": true,
+      "enlaces": 2,
+      "esperados": 2,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "data_sources/NICSP 2026.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/data_sources/NICSP%202026.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/normativa/base_normativa_canonica.json",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/normativa/base_normativa_canonica.json",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "clasificador",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/clasificador",
+      "menu_details_summary": true,
+      "enlaces": 3,
+      "esperados": 3,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/clasificador/clasificador_presupuestario.xlsx",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/clasificador/clasificador_presupuestario.csv",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "plan-publico",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/plan-publico",
+      "menu_details_summary": true,
+      "enlaces": 4,
+      "esperados": 4,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "data_sources/Oficio N° 17.461.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/data_sources/Oficio%20N%C2%B0%2017.461.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/data_sources/Oficio%20CGR%20N%C2%B0%20OF213259.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/planes/plan_publico_activo_2027.xlsx",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/planes/plan_publico_activo_2027.csv",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "plan-municipal",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/plan-municipal",
+      "menu_details_summary": true,
+      "enlaces": 4,
+      "esperados": 4,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "data_sources/Oficio N° 17.461.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/data_sources/Oficio%20N%C2%B0%2017.461.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/data_sources/Oficio%20CGR%20N%C2%B0%20OF213259.pdf",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/planes/plan_municipal_activo_2027.xlsx",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        },
+        {
+          "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/planes/plan_municipal_activo_2027.csv",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "procedimientos-municipal",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/procedimientos-municipal",
+      "menu_details_summary": true,
+      "enlaces": 1,
+      "esperados": 1,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "descargas/procedimientos/procedimientos_municipal.json",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/procedimientos/procedimientos_municipal.json",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "procedimientos-publico",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/procedimientos-publico",
+      "menu_details_summary": true,
+      "enlaces": 1,
+      "esperados": 1,
+      "etiquetas": true,
+      "nota_procedimientos": true,
+      "archivos": [
+        {
+          "ruta": "descargas/procedimientos/procedimientos_publico.json",
+          "resuelve_a": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/descargas/procedimientos/procedimientos_publico.json",
+          "archivo_local_legible": true,
+          "atributo_download": true,
+          "resultado": "superado"
+        }
+      ],
+      "resultado": "superado"
+    },
+    {
+      "ruta": "home",
+      "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/home",
+      "archivos": [],
+      "resultado": "superado"
+    }
+  ],
+  "perfiles_temporales_eliminados": true
+}

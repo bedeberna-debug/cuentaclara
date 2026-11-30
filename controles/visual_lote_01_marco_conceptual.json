@@ -1,0 +1,41 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "metodo": "Revisión visual directa de capturas reales de Microsoft Edge, complementada por mediciones DOM en navegador_lote_01_marco_conceptual.json",
+  "viewports_revisados": [375, 768, 1024, 1440],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+      "resultado": "superado",
+      "observacion": "Panel lateral único, texto oficial sin superposición, controles y foco distinguibles."
+    },
+    {
+      "archivo": "controles/visuales_7/02_ficha_1024.png",
+      "resultado": "superado",
+      "observacion": "Ficha insertada junto a la unidad; la lectura conserva una columna amplia y no presenta desplazamiento horizontal."
+    },
+    {
+      "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+      "resultado": "superado",
+      "observacion": "Selector lateral contraído, destino resaltado, ficha en línea y botón de cierre visible; sin contenido fuera de pantalla."
+    },
+    {
+      "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+      "resultado": "superado",
+      "observacion": "Ficha en línea, metadatos legibles y acceso PDF visible; sin panel superpuesto ni scroll horizontal."
+    },
+    {
+      "archivo": "controles/visuales_7/05_lectura_1440.png",
+      "resultado": "superado",
+      "observacion": "Numerales y letras en lectura continua, segundo nivel claramente diferenciado y foco visible en Ficha y fuente."
+    }
+  ],
+  "comprobaciones": [
+    {"id": "sin_desplazamiento_horizontal", "resultado": "superado"},
+    {"id": "sin_paneles_que_tapen_texto", "resultado": "superado"},
+    {"id": "sin_scroll_vertical_anidado", "resultado": "superado"},
+    {"id": "foco_y_resaltado_visibles", "resultado": "superado"},
+    {"id": "texto_y_controles_legibles", "resultado": "superado"}
+  ],
+  "alcance": "Revisión técnica y visual del lote; no constituye validación jurídica independiente."
+}

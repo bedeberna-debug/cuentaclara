@@ -1,0 +1,61 @@
+{
+  "alInicio": {
+    "scrollTop": 49,
+    "scrollY": 0
+  },
+  "referenciaMedia": {
+    "scrollTop": 197,
+    "scrollY": 0,
+    "panelPresent": false,
+    "panelTop": null,
+    "panelBottom": null,
+    "panelVisible": null,
+    "hostTop": 0,
+    "unitAtCenter": null,
+    "activeElement": "ng-reader-unit ng-reader-context ng-deep-target"
+  },
+  "trasAbrirFicha": {
+    "scrollTop": 197,
+    "scrollY": 0,
+    "panelPresent": true,
+    "panelTop": 140,
+    "panelBottom": 674,
+    "panelVisible": true,
+    "hostTop": 140,
+    "unitAtCenter": null,
+    "activeElement": "ng-panel-close"
+  },
+  "trasScroll500": {
+    "scrollTop": 697,
+    "scrollY": 0,
+    "panelPresent": true,
+    "panelTop": 123,
+    "panelBottom": 658,
+    "panelVisible": true,
+    "hostTop": -360,
+    "unitAtCenter": null,
+    "activeElement": "ng-panel-close"
+  },
+  "trasCambiarFicha": {
+    "scrollTop": 697,
+    "scrollY": 0,
+    "panelPresent": true,
+    "panelTop": 123,
+    "panelBottom": 725,
+    "panelVisible": true,
+    "hostTop": -360,
+    "unitAtCenter": null,
+    "activeElement": "ng-panel-close"
+  },
+  "trasCerrarFicha": {
+    "scrollTop": 650,
+    "scrollY": 0,
+    "panelPresent": false,
+    "panelTop": null,
+    "panelBottom": null,
+    "panelVisible": null,
+    "hostTop": 0,
+    "unitAtCenter": null,
+    "activeElement": "ng-reader-action ng-action-ficha"
+  }
+}

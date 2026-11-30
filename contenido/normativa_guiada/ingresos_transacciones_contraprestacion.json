@@ -1,0 +1,296 @@
+{
+  "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+  "estado_revision_editorial": "lote_08_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el reconocimiento y medición de ingresos con contraprestación desde la entrega de un valor aproximadamente igual a la otra parte. Desarrolla el reconocimiento general, la prestación de servicios por grado de realización, la venta de bienes, el uso de activos por terceros, las multas por incumplimiento de contrato, la valorización al valor razonable y las revelaciones. Incluye un caso hipotético y remite a Bienes de Uso, Multas e Instrumentos Financieros sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "it-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, cómo se define el ingreso con contraprestación y qué transacciones, exclusiones y reglas de canje establece la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:1",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:2",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:3",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:3:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:3:b",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:3:c",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:4",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:5",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:6",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:7",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Los ingresos con contraprestación son las entradas brutas de beneficios económicos recibidos y por recibir por la entidad durante el periodo contable, como consecuencia de sus actividades propias, entregando a cambio un valor aproximadamente igual a la otra parte del intercambio."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Transacciones comprendidas",
+          "items": [
+            "La prestación de servicios.",
+            "La venta de bienes tangibles e intangibles producidos por la entidad para ser vendidos o comprados para la reventa.",
+            "El uso por parte de terceros de activos de la entidad a cambio de un pago."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estos ingresos constituyen un ingreso patrimonial, excepto la parte que, en rol de retenedor o intermediario, se deba enterar a un tercero, la cual se reconoce como pasivo. Las entradas recaudadas actuando como intermediario o por cuenta de terceros no son beneficios económicos o potencial de servicio propios y se excluyen de los ingresos patrimoniales."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de canje",
+          "items": [
+            "Intercambio de bienes o servicios por otros de naturaleza similar: no se considera una transacción que produce ingresos.",
+            "Venta de bienes o prestación de servicios recibiendo en contrapartida bienes o servicios de naturaleza diferente: el intercambio sí se considera una transacción que produce ingresos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La venta de bienes de uso no está dentro del alcance de esta norma; en tal caso corresponde aplicar la norma de Bienes de Uso."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "La fuente excluye la venta de bienes de uso de esta materia y remite a la norma de Bienes de Uso. La selección del tratamiento parte de esa exclusión expresa."
+        }
+      ]
+    },
+    {
+      "seccion_id": "it-reconocimiento",
+      "titulo": "Reconocimiento",
+      "objetivo": "¿En qué condiciones se reconocen los ingresos con contraprestación y cómo se tratan los anticipos de clientes?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:9",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:9:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:9:b",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:10",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:11",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los ingresos con contraprestación se reconocen solo cuando se cumplen dos condiciones acumulativas: que su monto pueda determinarse con fiabilidad y que sea probable que la entidad reciba los beneficios económicos o potencial de servicio asociados a la transacción."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de reconocimiento complementarias",
+          "items": [
+            "Ingresos y gastos relacionados con una misma transacción o evento ligados de manera que el efecto no puede entenderse sin referencia al conjunto: se reconocen simultáneamente.",
+            "Anticipo de clientes: se reconoce un pasivo que se disminuye en la medida que se devenga el hecho económico, reconociéndose simultáneamente un ingreso.",
+            "Los criterios de reconocimiento se aplican en forma específica según la transacción que origine el ingreso."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "it-prestacion-de-servicios",
+      "titulo": "Prestación de servicios",
+      "objetivo": "¿Cómo se reconoce el ingreso por servicios según el grado de realización y qué métodos y límites establece la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:13",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:13:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:13:b",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:14",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:14:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:14:b",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:14:c",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:15",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:16",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el resultado de la prestación puede estimarse con fiabilidad, los ingresos se reconocen considerando el grado de realización de la prestación. Ello exige, además de las condiciones generales de reconocimiento, que el grado de realización pueda medirse con fiabilidad y que los costos ya incurridos y los que quedan por incurrir hasta completarla puedan determinarse con fiabilidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Métodos para medir los servicios prestados",
+          "items": [
+            "Inspecciones de los trabajos ejecutados.",
+            "Proporción de servicios realizados en relación con el total de los servicios.",
+            "Proporción de costos incurridos sobre el total de los costos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El método elegido debe medir con más fiabilidad los servicios prestados. Los pagos a cuenta o anticipos recibidos de clientes no reflejan necesariamente el servicio prestado hasta la fecha."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Supuestos especiales",
+          "items": [
+            "Resultado no fiablemente estimable: los ingresos se reconocen solo en la cuantía de los costos reconocidos que se consideren recuperables.",
+            "Servicios prestados a través de un número indeterminado de actos en un plazo especificado: los ingresos se reconocen de forma lineal en ese plazo, salvo evidencia de que otro método representa mejor el porcentaje de terminación."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "it-venta-de-bienes",
+      "titulo": "Venta de bienes",
+      "objetivo": "¿Qué condiciones exige la fuente para reconocer los ingresos por venta de bienes y qué ocurre si se conservan los riesgos de propiedad?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:18",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:18:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:18:b",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:18:c",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los ingresos por venta de bienes se reconocen cuando se cumplen todas y cada una de las condiciones específicas, además de las condiciones generales de reconocimiento."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Condiciones específicas de la venta de bienes",
+          "items": [
+            "La entidad ha transferido al comprador los riesgos y ventajas significativos derivados de la propiedad de los bienes.",
+            "La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos y no retiene el control efectivo de los mismos.",
+            "Los costos incurridos o por incurrir relacionados con la transacción pueden determinarse con fiabilidad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si la entidad conserva los riesgos derivados de la propiedad del activo en forma significativa, reconoce inicialmente un pasivo, el cual se regulariza en la medida en que se transfieran los riesgos."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "it-uso-de-activos-y-multas",
+      "titulo": "Uso de activos por terceros y multas por incumplimiento de contrato",
+      "objetivo": "¿Cómo se reconocen los ingresos por uso de activos de la entidad y las multas por incumplimiento de contrato?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:20",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:21",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:22"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los ingresos que provienen del uso por parte de terceros de activos de la entidad se reconocen usando los tratamientos contables establecidos, siempre que se cumplan las condiciones generales de reconocimiento."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ingresos por multas por incumplimiento de contrato se reconocen de acuerdo con las normas presupuestarias que correspondan y cuando se cumplan las mismas condiciones generales. Las multas recaudadas actuando como intermediario o por cuenta de terceros no son beneficios económicos o potencial de servicio propios de la entidad."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "multas",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:multas",
+          "texto": "La materia de Multas excluye expresamente las multas por incumplimiento de contratos y las reserva para esta norma. La distinción entre sanción administrativa y cláusula contractual define la materia aplicable."
+        }
+      ]
+    },
+    {
+      "seccion_id": "it-valorizacion",
+      "titulo": "Valorización",
+      "objetivo": "¿Cómo se miden los ingresos con contraprestación y qué ocurre ante incertidumbre de cobrabilidad?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:23",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:24",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:25"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La medición de los ingresos se realiza utilizando el valor razonable de la contrapartida recibida o por recibir. Esa contrapartida debe estar reducida por el monto de cualquier descuento, bonificación o rebaja comercial que la entidad se encuentre facultada para otorgar."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Ante incertidumbre sobre la cobrabilidad no se ajusta el monto originalmente reconocido como ingreso; corresponde aplicar lo indicado en los numerales sobre deterioro y castigo de bienes financieros incobrables de la norma de Instrumentos Financieros."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La cobrabilidad dudosa no reduce el ingreso reconocido: su tratamiento se resuelve con la norma de Instrumentos Financieros. Esta materia remite ese criterio sin desarrollarlo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "it-informacion-y-referencia",
+      "titulo": "Información a revelar y referencia",
+      "objetivo": "¿Qué políticas, montos e ingresos por permuta exige revelar la norma y cuál es la procedencia internacional declarada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:26",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:26:a",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:26:b",
+        "cgr-resolucion-1-2026:letra:ingresos-de-transacciones-con-contraprestacion:26:c",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:27"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "Políticas contables adoptadas para reconocer ingresos, incluidos los métodos usados para determinar el porcentaje de avance de las transacciones de prestación de servicios.",
+            "Monto de cada categoría significativa de ingresos reconocida durante el periodo, con indicación expresa de los ingresos por prestación de servicios, venta de bienes y uso por terceros de activos de la entidad.",
+            "Monto de los ingresos producidos por permuta."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma se ha desarrollado fundamentalmente a partir de la NICSP 9 Ingresos de Transacciones con Contraprestación, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "it-caso-servicios-por-etapas",
+      "titulo": "Caso hipotético: servicios prestados por etapas con anticipo",
+      "objetivo": "¿Cómo se reconoce y mide el ingreso de un servicio en curso de ejecución cuando el cliente entregó un anticipo?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:9",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:11",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:14",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:15",
+        "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:23"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Servicio en curso con proporción de costos",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad contrata un servicio por 100 de valor razonable total. Al cierre ha incurrido en 24 de un costo total estimado de 60, y el cliente pagó por anticipado 30. Las cifras son ilustrativas.",
+            "El grado de realización se mide por la proporción de costos incurridos sobre el total de costos. El resultado puede estimarse con fiabilidad. Pregunta: ¿qué se reconoce al cierre?"
+          ],
+          "desarrollo": [
+            "Se cumplen las condiciones de reconocimiento: el monto puede determinarse con fiabilidad y es probable recibir los beneficios económicos.",
+            "El grado de realización es 24 de 60, es decir, 40 por ciento; el ingreso reconocido en el periodo es 40, medido al valor razonable de la contrapartida.",
+            "El anticipo de 30 permanece como pasivo hasta el devengo del hecho económico; los pagos a cuenta no reflejan necesariamente el servicio prestado a la fecha.",
+            "La parte aún no devengada del anticipo seguirá como pasivo y se irá reconociendo como ingreso en la medida que avance la prestación."
+          ],
+          "resultado": "El ejemplo hipotético reconoce 40 de ingreso por grado de realización, mantiene el anticipo como pasivo y mide al valor razonable. Las cifras son ilustrativas y no establecen porcentajes de avance ni criterios de facturación.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:9",
+            "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:11",
+            "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:14",
+            "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:15",
+            "cgr-resolucion-1-2026:numeral:ingresos-de-transacciones-con-contraprestacion:23"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

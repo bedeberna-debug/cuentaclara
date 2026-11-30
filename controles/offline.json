@@ -1,0 +1,15 @@
+{
+  "resultado_general": "fallido",
+  "navegador": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html",
+  "servidor_requerido": false,
+  "controles": {
+    "proceso_exitoso": true,
+    "inicio_visible": true,
+    "aplicacion_desplegada": true,
+    "sin_error_carga": true,
+    "aviso_temporal": true,
+    "datos_embebidos_referenciados": false
+  },
+  "stderr": ""
+}

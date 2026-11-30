@@ -1,0 +1,218 @@
+{
+  "estado": "lote_09_concesiones_agricultura_activos_venta_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "concesiones": {
+      "archivo": "concesiones.json",
+      "unidades": 86,
+      "sustantivas": 69,
+      "secciones": 8,
+      "ejemplos": 1
+    },
+    "agricultura": {
+      "archivo": "agricultura.json",
+      "unidades": 69,
+      "sustantivas": 63,
+      "secciones": 8,
+      "ejemplos": 1
+    },
+    "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas": {
+      "archivo": "activos_no_corrientes_venta_operaciones_discontinuadas.json",
+      "unidades": 73,
+      "sustantivas": 59,
+      "secciones": 8,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 26,
+    "acapites_explicacion_pendiente": 18
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_09_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_lote_09",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_09_concesiones_agricultura_activos_venta_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 251
+      }
+    },
+    {
+      "id": "veintitres_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 23,
+        "iguales": 23
+      }
+    },
+    {
+      "id": "concesiones_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 86,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 16,
+          "numeral": 40,
+          "letra": 16,
+          "numeral_romano": 13
+        }
+      }
+    },
+    {
+      "id": "concesiones_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 69
+      }
+    },
+    {
+      "id": "agricultura_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 69,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 5,
+          "numeral": 33,
+          "letra": 28,
+          "numeral_romano": 2
+        }
+      }
+    },
+    {
+      "id": "agricultura_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 63
+      }
+    },
+    {
+      "id": "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 73,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 13,
+          "numeral": 40,
+          "letra": 16,
+          "numeral_romano": 2,
+          "parrafo": 1
+        }
+      }
+    },
+    {
+      "id": "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 59
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "concesiones": 8,
+          "agricultura": 8,
+          "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas": 8
+        },
+        "ejemplos": {
+          "concesiones": 1,
+          "agricultura": 1,
+          "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_09",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 26,
+        "pendientes": 18
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "concesiones": "explicacion_detallada",
+        "agricultura": "explicacion_detallada",
+        "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_09",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 230,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_09",
+      "resultado": "superado",
+      "detalle": {
+        "concesiones": "explicacion_detallada",
+        "agricultura": "explicacion_detallada",
+        "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 20047730,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_09",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 557,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 09; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

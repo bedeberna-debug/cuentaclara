@@ -1,0 +1,403 @@
+{
+  "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-28_pre_6_interaccion",
+  "algoritmo": "sha256",
+  "archivos": 99,
+  "hashes": {
+    ".gitignore": {
+      "sha256": "2f9aebd7a15d0a9e62d69bff1c888bb93ec5eab506a9db272de622defda4735c",
+      "bytes": 30
+    },
+    "app.html": {
+      "sha256": "150c7df1605e66352925a6addaf140ced13d3e6ec087b33f8956da9335e4889a",
+      "bytes": 5147210
+    },
+    "contenido/normativa_guiada/errores.json": {
+      "sha256": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "bytes": 16319
+    },
+    "contenido/normativa_guiada/esquema_contenido.json": {
+      "sha256": "b4af813d40033f847d7277d91409dbdca174d97e6b02f825ff548580d7c79ea1",
+      "bytes": 2553
+    },
+    "contenido/normativa_guiada/estimaciones_contables.json": {
+      "sha256": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "bytes": 15903
+    },
+    "contenido/normativa_guiada/mapa_temas.json": {
+      "sha256": "083344e642c9f98f0b5457cdfaa12f6ce0d15c56ad61e1bd0f535dfe9e2a048b",
+      "bytes": 588871
+    },
+    "contenido/normativa_guiada/politicas_contables.json": {
+      "sha256": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "bytes": 17845
+    },
+    "controles/descargas_4A.json": {
+      "sha256": "ad1b90544aa1b4a9e88e188aa8b76c5fad309ab05e6a488338013639f7fc7df4",
+      "bytes": 14190
+    },
+    "controles/http.json": {
+      "sha256": "e674f6432b17e688db6ae0eca7ee0e2dc5ab2ac03dfff7c48000447dc770bff6",
+      "bytes": 2796
+    },
+    "controles/http_4A.json": {
+      "sha256": "1b1d22a4db3f7db197620f9eb2628207bd070a34d1416595772cb7e3559c9ad6",
+      "bytes": 10546
+    },
+    "controles/integracion_local.json": {
+      "sha256": "bd8d0e9e9ae83f4aa6dadee3a85d72b25ab8cbe5339b5400dd1b4821134250cc",
+      "bytes": 19062
+    },
+    "controles/matriz_contenido_normativa_guiada.json": {
+      "sha256": "9511b27b20fa420e24813f9294033b59f6cd99ab2411f5897e86924ec5cf9677",
+      "bytes": 268997
+    },
+    "controles/navegador_4A.json": {
+      "sha256": "876ebf5d909317e0bc729fdc9cd2b24359b03679159edaae2d123f321057a4e9",
+      "bytes": 9215
+    },
+    "controles/navegador_normativa_guiada_5.json": {
+      "sha256": "6b1eaef6dbb599e2ebac067536d5b95d2d4bd6c8f37a223de523dd882692a975",
+      "bytes": 25067
+    },
+    "controles/normativa_guiada_5.json": {
+      "sha256": "d6a2ce211e041e789778f91b5df12b23f60b3ec4c8d97f31b7dd9d4dfa330792",
+      "bytes": 36632
+    },
+    "controles/offline.json": {
+      "sha256": "b2be05592f1edf35b7536eaf818ef1f55f69fec88548c8eedc785cc4de1526ab",
+      "bytes": 525
+    },
+    "controles/offline_4A.json": {
+      "sha256": "4950318171aa3e654913a62810a8c15a25481de17cecb7fa404ceb72c288c62b",
+      "bytes": 8809
+    },
+    "controles/pdf_4A.json": {
+      "sha256": "522159a13efebf0e742799d62c434738955fdd7f45a3450640c7e45762aef15c",
+      "bytes": 670
+    },
+    "controles/pre_4A_hashes.json": {
+      "sha256": "700d60b8241a180829a2dbebc76b92db63a2d3ee604107fa6babc4f6eaec761e",
+      "bytes": 3068
+    },
+    "controles/pruebas_humo.json": {
+      "sha256": "54cd267e3e6ae9889b7f6c80b53c02497140e30e5810487fa53f1014230651f9",
+      "bytes": 2668
+    },
+    "controles/pruebas_humo.md": {
+      "sha256": "7fbb3c71f6f17ca1e747c53203ed9a5c8e77a94d1ee68b371200ef95faf03c1b",
+      "bytes": 2114
+    },
+    "controles/visual_normativa_guiada_5.json": {
+      "sha256": "ef8a53820eff5e666b384bf71e74fc58ff75f47adde196b83ab110d72a658860",
+      "bytes": 2622
+    },
+    "controles/visuales_5/portada_1024.png": {
+      "sha256": "093be50fc070999246e356e1c7a70e400bad091b83e1f752c1cf6b59fbf9f11d",
+      "bytes": 73135
+    },
+    "controles/visuales_5/portada_emulada_375.png": {
+      "sha256": "d5d482bf2016e929a110c005af5bf03281946226207e140bb20768855f21c493",
+      "bytes": 57608
+    },
+    "controles/visuales_5/portada_real_1440.png": {
+      "sha256": "312a0646a64b1f1f7fce1ebaf51ba7a677e4e0b3f17fc64b7ee3fbeae4cab027",
+      "bytes": 103386
+    },
+    "controles/visuales_5/seccion_1440.png": {
+      "sha256": "6e97fd80f608f693210c52e3ef8710c78ebd77d2d838d03659a9346afbc3e9fe",
+      "bytes": 102989
+    },
+    "controles/visuales_5/seccion_768.png": {
+      "sha256": "2117cfec1cf6e103bc0f33038d287bec371c7fa41a5d1082b3a1619b71185173",
+      "bytes": 47979
+    },
+    "controles/visuales_5/unidad_1440.png": {
+      "sha256": "0751e171ad8b2360c3cfe88c96c844df529d01ce48454b346a6dcb1ea44d1717",
+      "bytes": 83065
+    },
+    "controles/visuales_5/unidad_oscura_824.png": {
+      "sha256": "ba18b2ea55a9798b09c5dbc1036c45015331a4760c7c952e7ff3c61e45b51999",
+      "bytes": 83322
+    },
+    "controles/xlsx_4A.json": {
+      "sha256": "b77a8d2f0d6295321a6e3dc57cb3c1aba257a93c9c2f5104a584a079c1ebc25e",
+      "bytes": 4018
+    },
+    "css/style.css": {
+      "sha256": "77f7bf886c0272b37dc1d14f9723edc4d5234c9afc602378bbe9c00f26890d20",
+      "bytes": 42404
+    },
+    "data/canonico_respaldo/manifiesto.json": {
+      "sha256": "8c2c125203ea461701d37efcf4fe133498b4b166b477b446d0e8e8adbff26860",
+      "bytes": 508
+    },
+    "data/canonico_respaldo/plan_municipal_resultante_total.jsonl": {
+      "sha256": "1eda606fb6ebdaa47f90d405a88b1374d5cb968ef70814269308acc0c88f9612",
+      "bytes": 1323290
+    },
+    "data/canonico_respaldo/plan_publico_resultante_total.jsonl": {
+      "sha256": "7a3f5aeeb8373e84d58f27a22702644db6116ee63649561c84dc73dea2ebbda9",
+      "bytes": 1388473
+    },
+    "data/clasificador.json": {
+      "sha256": "0eecd092ff94415a975948e28008e9f680eecea010a7a49bf73d51d0584a2f8d",
+      "bytes": 149873
+    },
+    "data/definiciones_municipal.json": {
+      "sha256": "e2ceb93dbf8e8c0b7ca75e521a4a0efd40e65492586fc97830724963aa5cef14",
+      "bytes": 16986
+    },
+    "data/definiciones_publico.json": {
+      "sha256": "252a310b409bfd04a78a9290f0f77b5b2609daea5ebd5168756f58594ce5dc55",
+      "bytes": 20526
+    },
+    "data/descargas.json": {
+      "sha256": "ced24d3900ad65a5099e1298644f614ca33286d8bad2d39e65efdba11e3923fe",
+      "bytes": 9641
+    },
+    "data/lookup_municipal.json": {
+      "sha256": "3341af4726779db3b0fb05a95cb305871d6d9c23744b56abf2e93c5e42daf89f",
+      "bytes": 658283
+    },
+    "data/lookup_publico.json": {
+      "sha256": "17bc8f384e29c62fd8887dcb24d7d2e178eb2ed80b863534e444679a6d12f3ba",
+      "bytes": 672338
+    },
+    "data/normativa.json": {
+      "sha256": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "bytes": 6684732
+    },
+    "data/normativa_guiada.json": {
+      "sha256": "6bdcb59d91cfd03b91b00f0ea73f870b92082cf1ada915b4b7e743646fa0c496",
+      "bytes": 718556
+    },
+    "data/normativa_search_index.json": {
+      "sha256": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "bytes": 2352213
+    },
+    "data/plan_municipal.json": {
+      "sha256": "0a9c5df39ef243ffb4e52b85ef4365aa9ad44e8dda8a03a450a9fc6365b67b1b",
+      "bytes": 2719003
+    },
+    "data/plan_municipal_tree.json": {
+      "sha256": "5aae93e7aeed7dbae6732bfc0440dfcf7be4b2c8c75c4b8bacb3c57d31e26453",
+      "bytes": 4928119
+    },
+    "data/plan_publico.json": {
+      "sha256": "55cf6194fcb183976dc1399e8efbc1309bd0c377b4b3532f1390d5f9d71ba546",
+      "bytes": 2682735
+    },
+    "data/plan_publico_tree.json": {
+      "sha256": "739801d238442a7ee4f22b66462b5a5b403592045daf7f02ee25e714b0c82ba5",
+      "bytes": 4557042
+    },
+    "data/proc_municipal_asientos_modelo.json": {
+      "sha256": "8c22ee0c3a364f45c198d2af66e4824e930bf5658fcfa5cab5ae15d9afc6ace8",
+      "bytes": 225953
+    },
+    "data/proc_municipal_documentos_respaldo.json": {
+      "sha256": "a7a388d156256cd9a7c3da233d2801e24a02a86f9e59cb6856003a94f4378997",
+      "bytes": 91080
+    },
+    "data/proc_municipal_notas_explicativas.json": {
+      "sha256": "4e48a8fa0c481171c595bd4b5d38ef68fc3a3309b00eaa15ada405e6ad7289ed",
+      "bytes": 120765
+    },
+    "data/proc_municipal_procedimientos.json": {
+      "sha256": "cd0cdaa943d6279cab9ec35e2401929611732d5c648eb059ce57d04436253284",
+      "bytes": 73826
+    },
+    "data/proc_municipal_variantes_condicionales.json": {
+      "sha256": "3a0e7bc9bed935c38f35d38d35fb30d863b8c44ddc9315796d968df3522e8479",
+      "bytes": 62107
+    },
+    "data/proc_publico_asientos_modelo.json": {
+      "sha256": "9766fc9df04957f48815e4ea1db4a59be267eae23e1e98c5d159c384740fb1fe",
+      "bytes": 195549
+    },
+    "data/proc_publico_documentos_respaldo.json": {
+      "sha256": "c554069f5e54b9d67ea0249140a46e13c80ef813e01d8edc3a96e8669add560f",
+      "bytes": 654
+    },
+    "data/proc_publico_notas_explicativas.json": {
+      "sha256": "6866bf3a8cf1f43741f50b6fbe827ae2cc6175c76f3220040cf91053b1e424f4",
+      "bytes": 154437
+    },
+    "data/proc_publico_procedimientos.json": {
+      "sha256": "a7aed24fe2859e32eb25d2e1eb970885346e043220d741758302b7c1837d9239",
+      "bytes": 58451
+    },
+    "data/proc_publico_variantes_condicionales.json": {
+      "sha256": "71bc53a939c3bbe718009f8a9b9ea932c2d6dafa3596075e48dbc3db1fc4f268",
+      "bytes": 8327
+    },
+    "data/procedimientos_municipal.json": {
+      "sha256": "7ff7146bd2f1127e39478f862abac37540799b54c4aea58f2fb619b9da7afdb2",
+      "bytes": 534222
+    },
+    "data/procedimientos_publico.json": {
+      "sha256": "2fe499211c54f236919e714d8f16ea784de52fe92da2a4e41dec63ab7e62eb3d",
+      "bytes": 465587
+    },
+    "data/referencias_internas.json": {
+      "sha256": "49295b63b20d4b0474b7519a4df666d200808288fa171e3bfac02368dc610214",
+      "bytes": 109684
+    },
+    "data_sources/NICSP 2026.pdf": {
+      "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "bytes": 7881136
+    },
+    "data_sources/Oficio CGR N° OF213259.pdf": {
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "bytes": 376870
+    },
+    "data_sources/Oficio N° 17.461.pdf": {
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "bytes": 1363556
+    },
+    "data_sources/Plan_de_Cuentas_Sector_Municipal_CORREGIDO.xlsx": {
+      "sha256": "4ef19812dc3dcfed098a445bb3c2201bf456e138d01bf4c9367d0e99c478f581",
+      "bytes": 88588
+    },
+    "descargas/clasificador/clasificador_presupuestario.csv": {
+      "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+      "bytes": 81454
+    },
+    "descargas/clasificador/clasificador_presupuestario.xlsx": {
+      "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+      "bytes": 43206
+    },
+    "descargas/clasificador/clasificador_presupuestario_consulta.pdf": {
+      "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+      "bytes": 88672
+    },
+    "descargas/normativa/base_normativa_canonica.json": {
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "bytes": 4756983
+    },
+    "descargas/planes/plan_municipal_activo_2027.csv": {
+      "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+      "bytes": 1052847
+    },
+    "descargas/planes/plan_municipal_activo_2027.xlsx": {
+      "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+      "bytes": 337376
+    },
+    "descargas/planes/plan_publico_activo_2027.csv": {
+      "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+      "bytes": 1065688
+    },
+    "descargas/planes/plan_publico_activo_2027.xlsx": {
+      "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+      "bytes": 330642
+    },
+    "descargas/procedimientos/procedimientos_municipal.json": {
+      "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+      "bytes": 1376473
+    },
+    "descargas/procedimientos/procedimientos_publico.json": {
+      "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+      "bytes": 898970
+    },
+    "index.html": {
+      "sha256": "85b5ebbf126f08776bca5774138acf9e199ccb1de14bc3b9524278398da5fbb0",
+      "bytes": 4315
+    },
+    "js/app.js": {
+      "sha256": "acfad6b96040d30dabf0b6729a2c1af559516cc1635390372899fcc6adc0a784",
+      "bytes": 22659
+    },
+    "js/data.js": {
+      "sha256": "bcad6a5aefaed0418e34852cc7f42beb08fc82f24a5aeaec161d1b6b742e97d8",
+      "bytes": 18604969
+    },
+    "js/modules/clasificador.js": {
+      "sha256": "ec75adad16baf4a8b27d2534d61004dd6a929b8082a2cbb9fec7440a40e21429",
+      "bytes": 8555
+    },
+    "js/modules/home.js": {
+      "sha256": "3589d10749e69537ee5833f54dc266f90c24c218f1bd58c3fdd11baa69f1c5ad",
+      "bytes": 2462
+    },
+    "js/modules/normativa.js": {
+      "sha256": "95ddbcb8d2bf02ea3cffdb54c8d368f3227588c2744f10bce256beffdf087821",
+      "bytes": 36220
+    },
+    "js/modules/plan_municipal.js": {
+      "sha256": "7be842e07f767f58d71dcd6ece3e26673545efef073a7df55e11623b5eaf2af0",
+      "bytes": 12454
+    },
+    "js/modules/plan_publico.js": {
+      "sha256": "265fcca5c9fe53570e3a13c4a1e65a138a89add5e8b28fb1a51a33133542c483",
+      "bytes": 12349
+    },
+    "js/modules/procedimientos_municipal.js": {
+      "sha256": "8e538ee4207359e6eb44a3e98e5be6f7198d1747a65080c3da4f5ef02230afd9",
+      "bytes": 16858
+    },
+    "js/modules/procedimientos_publico.js": {
+      "sha256": "2a5d4533a23c5326be3633579bf695d109e7ae9c3ba95058abf6b410fe1707fb",
+      "bytes": 16767
+    },
+    "LEEME.md": {
+      "sha256": "9a1e9ff3965d215a5a0a901181f04822f08df59bca3cec2bce0b7fc7ad969c5b",
+      "bytes": 12238
+    },
+    "package.json": {
+      "sha256": "c5571c5cd7d5fbc333da8c98a3f11a8e7ad6d813ead512de72537646eb86810d",
+      "bytes": 593
+    },
+    "scripts/controlar_descargas_4A.py": {
+      "sha256": "83f43191d75b37d3cbd1e2b7f2deb080254dbac09da981d796603a78d3094863",
+      "bytes": 18727
+    },
+    "scripts/controlar_integracion.py": {
+      "sha256": "2b517bc215227577a492fe0fce413b1b920f0558e2b4374c20f61edddc105a85",
+      "bytes": 17356
+    },
+    "scripts/controlar_normativa_guiada.py": {
+      "sha256": "4a080319c42c56c842f4084cccd2b0dca761d49208e36141572449ae13a6a0cf",
+      "bytes": 13910
+    },
+    "scripts/generar_datos.py": {
+      "sha256": "410013dc7af616f1308e4b58b4fe19aabd9741416523249a7e0f7b50d8b3607b",
+      "bytes": 21343
+    },
+    "scripts/generar_descargas_4A.py": {
+      "sha256": "01fde256d7aa513aba24fd0c0c083b74f6d781958ce1534acda3ce02db2bb0f2",
+      "bytes": 18011
+    },
+    "scripts/generar_normativa_guiada.py": {
+      "sha256": "9acb377e420af64e424480cfcddfe5c095e4f9f8ac8b2659ff6ec6ea7c8c49fc",
+      "bytes": 17852
+    },
+    "scripts/probar_http.py": {
+      "sha256": "882719a4075300e317e0d3fdaf5ef72ced0263111f7bfa391498c554ddd1bf4e",
+      "bytes": 2783
+    },
+    "scripts/probar_http_4A.py": {
+      "sha256": "c5b40b1b2f52027e01d475f5f319c1d84dc2f4e20dba49e27a12025f1beb1ed4",
+      "bytes": 4381
+    },
+    "scripts/probar_normativa_guiada_5.py": {
+      "sha256": "8f9b1c2d6491c83e80105ba3c868bfb49ef74b72d2954abac1ed64534f59f283",
+      "bytes": 16344
+    },
+    "scripts/probar_offline.py": {
+      "sha256": "d1d0d1e1fc674ba66748734ca75aacd0ac9ed5c8b71d3032964c82c434624e53",
+      "bytes": 2475
+    },
+    "scripts/probar_offline_4A.py": {
+      "sha256": "48b64a7c23f5c51c995b4f38cc00bafd969d596e89f4c59d34e4991d291cb0f8",
+      "bytes": 6862
+    },
+    "scripts/puerta_xlsx_4A.py": {
+      "sha256": "99a9a9c8620770cd469b1aa5bb6988fc0d250bd5bb30a9f1a23a2622e02527d8",
+      "bytes": 3148
+    },
+    "servidor.mjs": {
+      "sha256": "ca8d876cca0b7efa1af76ec79ed0136ba2b24074a9bfa768c5b401c9203f65ee",
+      "bytes": 3834
+    }
+  }
+}

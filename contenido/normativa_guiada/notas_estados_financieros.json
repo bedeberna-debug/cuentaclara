@@ -1,0 +1,90 @@
+{
+  "tema_id": "notas-a-los-estados-financieros",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre las Notas a los Estados Financieros: su carácter de parte integrante de los estados, su función de complementar y situar en contexto la información financiera y no financiera, las reglas de presentación sistemática, el principio de revelar solo lo aplicable con justificación de lo omitido, y el contenido mínimo sobre bases de preparación y políticas contables significativas.",
+  "secciones": [
+    {
+      "seccion_id": "ne-funcion-y-presentacion",
+      "titulo": "Función y presentación de las notas",
+      "objetivo": "Explicar qué son las notas, qué función cumplen dentro de los estados financieros y bajo qué reglas de presentación sistemática se ordenan.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:1",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:2",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:3",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:4",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:5",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:6",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las notas o revelaciones son parte integrante de los estados financieros y proporcionan información adicional que permite a los usuarios evaluar los objetivos, las políticas y los procesos que la entidad aplica para gestionar su patrimonio. Se trata de descripciones narrativas o desagregaciones de partidas reveladas en los estados financieros, y también contienen información sobre partidas que no cumplen las condiciones para ser reconocidas en ellos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las notas se presentarán de una forma sistemática de acuerdo con lo indicado en las instrucciones sobre la preparación y presentación de los estados financieros que la Contraloría General emite para cada período. El Estado de Situación Financiera, el Estado de Resultados, el Estado de Situación Presupuestaria, el Estado de Flujos de Efectivo y el Estado de Cambios en el Patrimonio Neto se relacionarán con la información correspondiente en las notas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La información contenida en las notas ayuda a los usuarios a comprender mejor y situar en contexto la información financiera y no financiera incluida en los estados financieros, y mejora el papel de éstos en el suministro de información útil a efectos de rendición de cuentas y toma de decisiones."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La entidad solo deberá revelar la información de aquellas notas que le sean aplicables. Si algunas notas no le son aplicables, deberá indicar las razones de ello."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Es responsabilidad de la entidad la incorporación de información adicional a la requerida por la Contraloría General que se considere relevante para la comprensión de los estados financieros. A la vez, la entidad considerará el nivel de detalle necesario para satisfacer el objetivo de información a revelar y cuánto énfasis poner en cada uno de los requerimientos de revelación."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros",
+          "texto": "Las notas son parte integrante de los estados financieros y se vinculan con cada uno de sus componentes."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ne-bases-de-preparacion-y-referencia",
+      "titulo": "Bases de preparación, políticas contables y referencia",
+      "objetivo": "Precisar el contenido mínimo que las notas deben presentar en primer término sobre bases de preparación y políticas contables significativas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:8",
+        "cgr-resolucion-1-2026:letra:notas-a-los-estados-financieros:8:a",
+        "cgr-resolucion-1-2026:letra:notas-a-los-estados-financieros:8:b",
+        "cgr-resolucion-1-2026:letra:notas-a-los-estados-financieros:8:c",
+        "cgr-resolucion-1-2026:numeral:notas-a-los-estados-financieros:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las notas deben presentar en primer término información acerca de las bases para la preparación de los estados financieros y sobre las políticas contables específicas y significativas utilizadas por la entidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Contenido que antecede a las demás revelaciones",
+          "items": [
+            "La base o bases de medición utilizadas al preparar los estados financieros.",
+            "El grado en que la entidad ha aplicado alguna disposición transitoria emitida por la Contraloría General.",
+            "Las demás políticas contables utilizadas que sean relevantes para la comprensión de los estados financieros."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Estados Financieros, en cuyo marco se ordenan estas revelaciones, se ha desarrollado fundamentalmente a partir de la resolución Nº 16, de 2015, y sus modificaciones, y de la NICSP 1 Presentación de Estados Financieros, la NICSP 2 Estado de Flujos de Efectivo y la NICSP 24 Presentación de Información del Presupuesto en los Estados Financieros, contenidas en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Las políticas contables específicas y significativas son parte del contenido mínimo que las notas deben revelar en primer término."
+        }
+      ]
+    }
+  ]
+}

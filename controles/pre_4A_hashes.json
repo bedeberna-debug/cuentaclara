@@ -1,0 +1,34 @@
+{
+  "archivos_antes_de_editar": {
+    "js/app.js": "8c7c9948d0d805025530d8b5cb73b8eee1698da8d82f9ca950dccd096b0f1594",
+    "js/data.js": "817b205a6d8c08414d95a4918df9ef922fc111450b67f5c6b6ed0cd7fdcda1d5",
+    "css/style.css": "8677276f4119812765a8b94c51d30cad9daa7ddc6020d0d5377fbf28e98fb861",
+    "js/modules/normativa.js": "6b58e85577a8b093308b7363acde8544988ae4e861b9f2cf02a621f37b438836",
+    "js/modules/clasificador.js": "3a16b3406baeb01785f43d2ae809100d5b158d2fe618eebccd2f98cc54f86348",
+    "js/modules/plan_publico.js": "7845dc6b99054afa40192bd8acda96b06c23f21d78022f7800751c7b0bd79d6e",
+    "js/modules/plan_municipal.js": "ba84bd6e3458c68103c87e04ca92f1c8e8503175769f8b27905ccb993ac69927",
+    "js/modules/procedimientos_municipal.js": "431f024fefe6e6e340ffa10db7353d5a7e168713592daf564080d93b204136ec",
+    "js/modules/procedimientos_publico.js": "09f5971aede5a010fffb4bdca3b5ee7bd7527dfc1367d3bc3cb49458cb7fe903",
+    "scripts/generar_datos.py": "97b431b7d475fe8fb240cb623dae83a3cc3b38258c0e5a5ac126084b812e5a72",
+    "LEEME.md": "d25536722f8f640bf9f21f08df579284949307688506a7e06781986c1b4a9d7d"
+  },
+  "fuentes_utilizadas": {
+    "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+    "data/clasificador.json": "0eecd092ff94415a975948e28008e9f680eecea010a7a49bf73d51d0584a2f8d",
+    "data/plan_publico.json": "55cf6194fcb183976dc1399e8efbc1309bd0c377b4b3532f1390d5f9d71ba546",
+    "data/plan_municipal.json": "0a9c5df39ef243ffb4e52b85ef4365aa9ad44e8dda8a03a450a9fc6365b67b1b",
+    "data/procedimientos_municipal.json": "7ff7146bd2f1127e39478f862abac37540799b54c4aea58f2fb619b9da7afdb2",
+    "data/procedimientos_publico.json": "2fe499211c54f236919e714d8f16ea784de52fe92da2a4e41dec63ab7e62eb3d",
+    "data/proc_municipal_asientos_modelo.json": "8c22ee0c3a364f45c198d2af66e4824e930bf5658fcfa5cab5ae15d9afc6ace8",
+    "data/proc_municipal_notas_explicativas.json": "4e48a8fa0c481171c595bd4b5d38ef68fc3a3309b00eaa15ada405e6ad7289ed",
+    "data/proc_municipal_documentos_respaldo.json": "a7a388d156256cd9a7c3da233d2801e24a02a86f9e59cb6856003a94f4378997",
+    "data/proc_municipal_variantes_condicionales.json": "3a0e7bc9bed935c38f35d38d35fb30d863b8c44ddc9315796d968df3522e8479",
+    "data/proc_publico_asientos_modelo.json": "9766fc9df04957f48815e4ea1db4a59be267eae23e1e98c5d159c384740fb1fe",
+    "data/proc_publico_notas_explicativas.json": "6866bf3a8cf1f43741f50b6fbe827ae2cc6175c76f3220040cf91053b1e424f4",
+    "data/proc_publico_documentos_respaldo.json": "c554069f5e54b9d67ea0249140a46e13c80ef813e01d8edc3a96e8669add560f",
+    "data/proc_publico_variantes_condicionales.json": "71bc53a939c3bbe718009f8a9b9ea932c2d6dafa3596075e48dbc3db1fc4f268",
+    "data_sources/NICSP 2026.pdf": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+    "data_sources/Oficio N° 17.461.pdf": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+    "data_sources/Oficio CGR N° OF213259.pdf": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270"
+  }
+}

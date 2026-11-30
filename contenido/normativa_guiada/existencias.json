@@ -1,0 +1,437 @@
+{
+ "tema_id": "existencias",
+ "estado_revision_editorial": "lote_04_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Explica Existencias para Gobierno Central y Municipalidades: concepto y supuestos incluidos por la fuente; valorización inicial al costo con inclusiones, exclusiones y reglas especiales; valorización posterior según el propósito de la tenencia; asignación del costo mediante FIFO o CPP; reconocimiento del gasto; información a revelar y referencia oficial. Distingue esas decisiones entre sí y de otras clases de activos, con relaciones explícitas y un caso hipotético trazado a las unidades de esta materia.",
+ "secciones": [
+ {
+ "seccion_id": "ex-alcance",
+ "titulo": "Alcance",
+ "objetivo": "¿A qué entidades se aplica la norma de Existencias?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:1"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma se aplica al Gobierno Central y a las Municipalidades. Ese alcance general no agrega categorías de existencias ni anticipa excepciones: las reglas concretas de reconocimiento, medición y revelación se desarrollan en las secciones siguientes."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "El alcance institucional no resuelve por sí solo la clasificación de un bien. Para ello deben examinarse su forma, destino y uso conforme al concepto de los numerales 2 a 4, sin presumir que todo material adquirido por una entidad es necesariamente una existencia."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ex-concepto",
+ "titulo": "Concepto y distinción por destino y uso",
+ "objetivo": "¿Qué activos son existencias, cuándo se reconocen materiales en espera de uso y qué ejemplos enumera la propia Resolución?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:2",
+ "cgr-resolucion-1-2026:letra:existencias:2:a",
+ "cgr-resolucion-1-2026:letra:existencias:2:b",
+ "cgr-resolucion-1-2026:letra:existencias:2:c",
+ "cgr-resolucion-1-2026:letra:existencias:2:d",
+ "cgr-resolucion-1-2026:numeral:existencias:3",
+ "cgr-resolucion-1-2026:numeral:existencias:4",
+ "cgr-resolucion-1-2026:letra:existencias:4:a",
+ "cgr-resolucion-1-2026:letra:existencias:4:b",
+ "cgr-resolucion-1-2026:letra:existencias:4:c",
+ "cgr-resolucion-1-2026:letra:existencias:4:d",
+ "cgr-resolucion-1-2026:letra:existencias:4:e"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El concepto se organiza alrededor de la forma y del destino de los activos. Son existencias los materiales o suministros para consumir en la producción (letra a del numeral 2), los materiales o suministros para consumir o distribuir en la prestación de servicios (letra b), los activos conservados para vender o distribuir a terceros sin contraprestación o por una contraprestación insignificante en el curso ordinario de las operaciones (letra c), y los activos en proceso de producción para su venta o distribución (letra d)."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Los materiales y suministros en espera de ser utilizados deben considerarse existencias cuando sean significativos y estén directamente relacionados con la producción, la prestación del servicio o la distribución a terceros. Para evaluarlo, el numeral 3 remite, entre otros criterios, a los cualitativos del Marco Conceptual, como costo versus beneficio. Por tanto, la sola existencia física de una reserva no basta: la fuente exige significancia y relación directa con esos procesos."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Ejemplos incluidos por el texto oficial ",
+ "items": [
+ "Medicamentos destinados a la prestación de un servicio, venta o distribución (letra a).",
+ "Combustibles cuando constituyen reservas estratégicas (letra b).",
+ "Textos destinados a la venta o distribución gratuita (letra c).",
+ "Municiones (letra d).",
+ "Materiales de mantenimiento y piezas de repuesto de bienes de uso, siempre que no sean componentes, entre otros (letra e)."
+ ]
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Ayuda de delimitación entre materias, sin clasificación automática",
+ "columnas": [
+ "Pregunta orientadora",
+ "Regla de Existencias",
+ "Relación con otra materia"
+ ],
+ "filas": [
+ [
+ "¿Se consumirá, venderá o distribuirá en las condiciones descritas por la norma?",
+ "Las letras a a d del numeral 2 identifican las formas y destinos propios de las existencias.",
+ "Bienes de Uso exige activos tangibles controlados para fines propios o arriendo de muebles y uso esperado por más de un periodo (su numeral 2)."
+ ],
+ [
+ "¿Se trata de repuestos o materiales de mantenimiento?",
+ "Son ejemplos de existencias si no son componentes (letra e del numeral 4).",
+ "Las piezas de repuesto, equipos de reserva y equipos auxiliares mantenidos como stock se reconocen como bienes de uso cuando cumplen esa definición; deben verificarse los hechos, sin decidir solo por el nombre del ítem."
+ ],
+ [
+ "¿El inmueble se mantiene para renta, plusvalía o venta ordinaria?",
+ "La venta o distribución en el curso ordinario puede corresponder al destino de una existencia (letra c del numeral 2).",
+ "Propiedades de Inversión distingue los inmuebles para rentas o plusvalía de aquellos usados como bienes de uso o destinados a la venta ordinaria (su numeral 2)."
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+ "texto": "El numeral 3 remite a criterios cualitativos del Marco Conceptual, como costo versus beneficio, para evaluar materiales y suministros significativos en espera de uso; la relación no incorpora reglas ajenas a la fuente."
+ },
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:bienes-de-uso:14",
+ "texto": "La letra e del numeral 4 de Existencias y el numeral 14 de Bienes de Uso exigen distinguir repuestos que no son componentes de aquellos que cumplen la definición de bien de uso; la clasificación depende de los hechos."
+ },
+ {
+ "tema_id": "propiedades-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:2",
+ "texto": "El numeral 2 de Propiedades de Inversión separa los inmuebles mantenidos para rentas o plusvalía de los destinados a venta en el curso normal de las operaciones; esa distinción ayuda a delimitar la clase sin fusionar las normas."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ex-valorizacion-inicial",
+ "titulo": "Valorización Inicial",
+ "objetivo": "¿Cuál es la base de medición al reconocer las existencias, qué costos la integran o quedan excluidos y qué reglas especiales contempla la fuente?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:5",
+ "cgr-resolucion-1-2026:numeral:existencias:6",
+ "cgr-resolucion-1-2026:numeral:existencias:7",
+ "cgr-resolucion-1-2026:numeral:existencias:8",
+ "cgr-resolucion-1-2026:numeral:existencias:9",
+ "cgr-resolucion-1-2026:numeral:existencias:10",
+ "cgr-resolucion-1-2026:letra:existencias:10:a",
+ "cgr-resolucion-1-2026:letra:existencias:10:b",
+ "cgr-resolucion-1-2026:letra:existencias:10:c",
+ "cgr-resolucion-1-2026:letra:existencias:10:d",
+ "cgr-resolucion-1-2026:numeral:existencias:11",
+ "cgr-resolucion-1-2026:numeral:existencias:12"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "En el reconocimiento, las existencias se valorizan al costo de adquisición o al costo de producción. El costo comprende los desembolsos de adquisición, conversión y otros costos incurridos para darles su condición y ubicación actual. La pregunta de esta sección es cuánto vale la existencia al incorporarse, no qué fórmula se usará después para asignar ese costo ni cuándo se reconocerá el gasto."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Componentes de la valorización inicial",
+ "columnas": [
+ "Componente",
+ "Contenido desarrollado por la fuente",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Costo de adquisición",
+ "Precio de compra, impuestos de importación y otros aranceles no recuperables, transportes, almacenamiento y otros costos directamente atribuibles; se deducen descuentos comerciales, rebajas y partidas similares.",
+ "Numeral 7"
+ ],
+ [
+ "Costo de producción",
+ "Costos directamente relacionados con las unidades producidas o la prestación de servicios, como mano de obra directa y costos indirectos variables o fijos incurridos para transformar materiales en productos terminados.",
+ "Numeral 8"
+ ],
+ [
+ "Otros costos",
+ "Se incluyen únicamente si se incurrieron para dar a las existencias su condición y ubicación actual.",
+ "Numeral 9"
+ ]
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Costos excluidos que se reconocen como gastos ",
+ "items": [
+ "Cantidades anormales de desperdicio (letra a).",
+ "Costos de almacenamiento, salvo que sean necesarios en el proceso productivo (letra b).",
+ "Costos indirectos de administración que no hayan contribuido a dar a los inventarios su condición y ubicación actual (letra c).",
+ "Costos de comercialización (letra d)."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "El almacenamiento aparece en dos contextos que deben leerse conjuntamente: puede integrar el costo de adquisición cuando es directamente atribuible, pero se excluye como gasto salvo que sea necesario en el proceso productivo (letra b del numeral 10). La clasificación exige examinar su función concreta, sin capitalizarlo automáticamente."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Hay dos reglas especiales que sustituyen el recorrido general según el hecho económico. Si la existencia se adquiere mediante una transacción sin contraprestación, se aplica la norma de Transferencias. Si se trata de productos agrícolas cosechados o recolectados de activos biológicos registrados conforme a la norma de Agricultura, se miden al valor razonable menos los costos necesarios para llevar a cabo su venta en el momento de la cosecha o recolección. Estas remisiones no autorizan a extender esas bases a otras existencias."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 11 remite a Transferencias la adquisición de existencias mediante transacciones sin contraprestación; esta guía no desarrolla esa norma ni le asigna una medición por analogía."
+ },
+ {
+ "tema_id": "agricultura",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:agricultura",
+ "texto": "El numeral 12 exige que los activos biológicos de origen estén registrados conforme a Agricultura y fija la medición de los productos agrícolas en la cosecha o recolección; la regla pertenece a ese supuesto específico."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ex-valorizacion-posterior",
+ "titulo": "Valorización Posterior",
+ "objetivo": "¿Cómo se miden posteriormente las existencias según su propósito, cómo se reconocen rebajas y reversiones y qué ocurre al cambiar ese propósito?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:13",
+ "cgr-resolucion-1-2026:numeral:existencias:14",
+ "cgr-resolucion-1-2026:numeral:existencias:15",
+ "cgr-resolucion-1-2026:numeral:existencias:16",
+ "cgr-resolucion-1-2026:numeral:existencias:17",
+ "cgr-resolucion-1-2026:numeral:existencias:18",
+ "cgr-resolucion-1-2026:numeral:existencias:19",
+ "cgr-resolucion-1-2026:numeral:existencias:20",
+ "cgr-resolucion-1-2026:numeral:existencias:21"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La valorización posterior depende del propósito de la tenencia. Al menos al término del ejercicio, las existencias mantenidas para comercializar o para consumir en la producción de bienes o servicios que serán vendidos se miden al menor valor entre costo y valor realizable neto. El valor realizable neto es el precio estimado de venta en el curso ordinario, menos los costos estimados para terminar la producción y los necesarios para vender, intercambiar o distribuir."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Si el valor realizable neto es menor que el costo, la diferencia disminuye el valor de las existencias y se reconoce en una cuenta de gasto patrimonial. Si las circunstancias que causaron la rebaja dejan de existir, o hay evidencia clara de un aumento del valor realizable neto por un cambio en las circunstancias económicas, se revierte la rebaja: el nuevo valor libro será el menor entre el costo y el valor realizable neto revisado, y la reversión se reconoce en una cuenta de ingreso patrimonial. La reversión no habilita un valor superior al costo."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La fuente reconoce que algunas existencias pueden aportar beneficios económicos futuros o potencial de servicios sin relación directa con entradas netas de efectivo. Cuando se mantienen para distribuir sin contraprestación o por una contraprestación insignificante, o para consumir en la producción de bienes o servicios que se distribuirán de esa manera, se miden al menor monto entre su valor libro y el costo corriente de reposición. Este último es el desembolso en que se incurriría para adquirir el activo en la fecha sobre la que se informa."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Dos recorridos de medición posterior que no deben intercambiarse",
+ "columnas": [
+ "Propósito",
+ "Comparación exigida",
+ "Base definida"
+ ],
+ "filas": [
+ [
+ "Comercialización o consumo para bienes o servicios que serán vendidos",
+ "Menor entre costo y valor realizable neto, al menos al término del ejercicio.",
+ "Precio estimado de venta menos costos de terminación y de venta, intercambio o distribución."
+ ],
+ [
+ "Distribución sin contraprestación o por contraprestación insignificante, o consumo para bienes o servicios distribuidos así",
+ "Menor entre valor libro y costo corriente de reposición.",
+ "Desembolso para adquirir el activo en la fecha de información."
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Si cambia el propósito de las existencias descritas para distribución no onerosa o por contraprestación insignificante, deben medirse al costo o al «valor razonable neto», el que sea menor; se conserva aquí la expresión literal de esa unidad. Además, las existencias dañadas, obsoletas o cuyo precio de mercado haya caído deben rebajarse hasta el valor realizable neto o el costo corriente de reposición, según corresponda. La elección depende del recorrido aplicable, no de una preferencia libre."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ex-metodo-calculo-costo",
+ "titulo": "Método de Cálculo del Costo de Existencias",
+ "objetivo": "¿Qué fórmulas de asignación del costo admite la Resolución, cómo las describe y qué exige para su uso uniforme?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:22",
+ "cgr-resolucion-1-2026:numeral:existencias:23",
+ "cgr-resolucion-1-2026:numeral:existencias:24",
+ "cgr-resolucion-1-2026:numeral:existencias:25"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Después de determinar el costo inicial, corresponde asignarlo mediante primera entrada primera salida (FIFO) o costo promedio ponderado (CPP). Esta sección no crea una nueva base de valorización inicial ni sustituye la comparación posterior con valor realizable neto o costo corriente de reposición: responde cómo se asigna el costo de las existencias."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Alcance oficial de FIFO y CPP",
+ "columnas": [
+ "Método",
+ "Descripción contenida en la Resolución",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "FIFO",
+ "Supone que las existencias compradas o producidas antes serán vendidas primero; por ello, las que quedan en stock al final del periodo serán las producidas o compradas más recientemente.",
+ "Numeral 23"
+ ],
+ [
+ "CPP",
+ "Determina el costo de cada unidad a partir del promedio ponderado del costo de artículos similares al inicio del periodo y de los comprados o producidos durante el periodo. El promedio puede calcularse periódicamente o después de cada adquisición.",
+ "Numeral 24"
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Debe utilizarse la misma fórmula de costo para todas las existencias de igual naturaleza y uso. Solo una naturaleza o uso diferentes puede justificar fórmulas distintas; una diferencia de localización geográfica no es suficiente por sí misma para ello. La fuente no incorpora aquí otros métodos ni asigna FIFO o CPP a clases concretas de existencias."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ex-reconocimiento-gasto",
+ "titulo": "Reconocimiento como un gasto",
+ "objetivo": "¿Cuándo el valor libro de las existencias se reconoce como gasto y qué sucede si pasan a otra clase de activo?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:26",
+ "cgr-resolucion-1-2026:numeral:existencias:27",
+ "cgr-resolucion-1-2026:numeral:existencias:28"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "lista",
+ "titulo": "Momentos de reconocimiento establecidos por la fuente",
+ "items": [
+ "Venta, intercambio o distribución: el valor libro se reconoce como gasto en el periodo en que se registran los correspondientes ingresos.",
+ "Distribución sin contraprestación: el gasto se reconoce cuando se distribuyen los bienes o se presta el servicio.",
+ "Paso a otras clases de activos: las existencias se reconocen de acuerdo con la norma de Bienes de Uso; no se trata como una venta o distribución si el hecho es un cambio de clase."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La secuencia completa separa tres preguntas: primero, cuánto costó la existencia al reconocerse (numerales 5 a 12); segundo, cómo se asigna ese costo y cómo se mide posteriormente (numerales 13 a 25); y tercero, cuándo su valor libro llega a gasto (numerales 26 y 27). Reconocer una rebaja por medición posterior no es lo mismo que reconocer el gasto por la salida o distribución de la existencia."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "De la valorización inicial y posterior al gasto por venta",
+ "supuestos": [
+ "Hechos hipotéticos: una entidad compra para la venta artículos con precio de 100, descuento comercial de 5 y transporte directamente atribuible de 10; además incurre en 4 de administración indirecta que no contribuye a su condición o ubicación actual y 3 de comercialización. Todas las cifras son ilustrativas y no parámetros oficiales.",
+ "Al término del ejercicio, antes de venderlos, se supone un costo de 105 y un valor realizable neto de 98. En el periodo siguiente se venden y se registran los ingresos correspondientes.",
+ "Pregunta: ¿qué costo se reconoce inicialmente, qué medición posterior procede y cuándo se reconoce el gasto?"
+ ],
+ "desarrollo": [
+ "El costo inicial es 105: precio 100 menos descuento 5, más transporte 10, conforme a los numerales 5 a 7. La administración indirecta de 4 y la comercialización de 3 son gastos excluidos por las letras c y d del numeral 10.",
+ "Como los artículos se mantienen para comercializar, al menos al término del ejercicio se comparan costo y valor realizable neto y se utiliza el menor. Al ser 98 menor que 105, la diferencia de 7 disminuye las existencias y se reconoce en gasto patrimonial.",
+ "Al venderse en el periodo siguiente, el valor libro de 98 se reconoce como gasto en el periodo en que se registran los ingresos correspondientes. Este supuesto no incluye una reversión previa a la venta."
+ ],
+ "resultado": "Bajo los hechos hipotéticos, el reconocimiento inicial es 105; al cierre se rebaja a 98 con un gasto patrimonial de 7; y en la venta posterior se reconoce como gasto el valor libro de 98 junto con los ingresos correspondientes. La conclusión se limita a estos importes y propósito de venta: no determina el tratamiento de existencias destinadas a distribución sin contraprestación ni sustituye la evaluación de nuevas circunstancias. Las cifras son exclusivamente ilustrativas.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:5",
+ "cgr-resolucion-1-2026:numeral:existencias:6",
+ "cgr-resolucion-1-2026:numeral:existencias:7",
+ "cgr-resolucion-1-2026:letra:existencias:10:c",
+ "cgr-resolucion-1-2026:letra:existencias:10:d",
+ "cgr-resolucion-1-2026:numeral:existencias:13",
+ "cgr-resolucion-1-2026:numeral:existencias:15",
+ "cgr-resolucion-1-2026:numeral:existencias:26"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 28 remite a Bienes de Uso las existencias que pasan a formar parte de otras clases de activos; la relación señala el cambio de norma sin presumir que todo consumo o salida sea una reclasificación."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ex-informacion-revelar",
+ "titulo": "Información a Revelar",
+ "objetivo": "¿Qué políticas, saldos, gastos, rebajas, reversiones y circunstancias debe revelar la entidad?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:29",
+ "cgr-resolucion-1-2026:letra:existencias:29:a",
+ "cgr-resolucion-1-2026:letra:existencias:29:b",
+ "cgr-resolucion-1-2026:letra:existencias:29:c",
+ "cgr-resolucion-1-2026:letra:existencias:29:d",
+ "cgr-resolucion-1-2026:letra:existencias:29:e",
+ "cgr-resolucion-1-2026:letra:existencias:29:f",
+ "cgr-resolucion-1-2026:letra:existencias:29:g"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El numeral 29 ordena revelar información sobre las existencias. Sus siete letras cubren asuntos distintos: no basta con informar el saldo total ni con describir la fórmula de costo; deben mantenerse visibles las políticas, los importes, los efectos en resultados y las circunstancias de las reversiones."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Contenido de revelación organizado por asuntos",
+ "columnas": [
+ "Asunto",
+ "Información requerida",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Políticas y fórmula",
+ "Políticas contables adoptadas para medir las existencias, incluida la fórmula de medición de costos utilizada.",
+ "Letra a"
+ ],
+ [
+ "Saldos",
+ "Monto total en libros y montos según su clase.",
+ "Letra b"
+ ],
+ [
+ "Medición especial",
+ "Monto en libros de existencias llevadas al valor razonable menos costos de venta.",
+ "Letra c"
+ ],
+ [
+ "Gasto del periodo",
+ "Monto de existencias reconocido como gasto durante el periodo.",
+ "Letra d"
+ ],
+ [
+ "Rebajas",
+ "Monto de rebajas reconocidas como gasto cuando la evaluación del valor realizable neto identifica una pérdida.",
+ "Letra e"
+ ],
+ [
+ "Reversiones",
+ "Montos de reversiones de rebajas anteriores reconocidos en el estado de resultados cuando desaparecen sus causas o existe evidencia de incremento del valor realizable neto.",
+ "Letra f"
+ ],
+ [
+ "Causas de reversión",
+ "Circunstancias o hechos imprevistos que produjeron la reversión de las rebajas.",
+ "Letra g"
+ ]
+ ]
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ex-referencia",
+ "titulo": "Referencia",
+ "objetivo": "¿Qué antecedente de desarrollo declara la propia norma de Existencias?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:existencias:30"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma declara que se desarrolló fundamentalmente a partir de la NICSP 12 Inventarios, contenida en la edición 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público. Esta sección solo conserva esa referencia declarada: las explicaciones anteriores se construyen desde los numerales de la Resolución integrada y no importan contenido adicional de la fuente mencionada."
+ }
+ ],
+ "relaciones": []
+ }
+ ]
+}

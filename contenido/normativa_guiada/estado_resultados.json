@@ -1,0 +1,33 @@
+{
+  "tema_id": "estado-de-resultados",
+  "estado_revision_editorial": "lote_13_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el Estado de Resultados: su objetivo de mostrar el desempeño de la gestión económico-financiera de una entidad pública a través de las variaciones indirectas del patrimonio.",
+  "secciones": [
+    {
+      "seccion_id": "er-concepto",
+      "titulo": "Concepto del Estado de Resultados",
+      "objetivo": "Explicar el objeto del estado y el modo en que refleja el desempeño de la gestión.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-resultados:1"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado de Resultados tiene como objetivo mostrar el desempeño de la gestión económico-financiera de una entidad pública en un período contable determinado. Ello se logra a través de las variaciones indirectas del patrimonio, es decir, evaluando los elementos reconocidos como ingresos y gastos patrimoniales habituales."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "En este estado no se reconocen las variaciones directas del patrimonio —por aportes o distribuciones de los propietarios—, sino exclusivamente los ingresos y gastos patrimoniales habituales, que son los que reflejan el resultado de la gestión del período."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-cambios-en-el-patrimonio-neto",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-cambios-en-el-patrimonio-neto",
+          "texto": "Las variaciones directas del patrimonio se presentan en el Estado de Cambios en el Patrimonio Neto, de modo complementario a este estado."
+        }
+      ]
+    }
+  ]
+}

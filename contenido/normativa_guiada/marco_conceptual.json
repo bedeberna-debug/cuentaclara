@@ -1,0 +1,722 @@
+{
+  "tema_id": "marco-conceptual",
+  "estado_revision_editorial": "lote_01_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica cómo el Marco Conceptual orienta la preparación de información financiera con propósito general: objetivos y usuarios, principios contables, cualidades de la información, entidad, elementos, reconocimiento y bases de medición, siempre con trazabilidad a sus unidades oficiales.",
+  "secciones": [
+    {
+      "seccion_id": "marco-funcion-y-alcance",
+      "titulo": "Función orientadora y alcance del Marco Conceptual",
+      "objetivo": "¿Qué aporta el Marco Conceptual, a quién se aplica y por qué no debe utilizarse como si fuera una norma particular de registro?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:1",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:2",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:3",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El acápite se aplica al Gobierno Central y a las Municipalidades. Reúne los conceptos que sustentan la información financiera con propósito general para la aplicación de las NICSP-CGR y para preparar y presentar Informes Financieros con Propósito General."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Esos informes se dirigen a usuarios que no pueden exigir reportes financieros diseñados para sus necesidades específicas. Comprenden los estados financieros y sus notas explicativas; por eso el Marco conecta las decisiones de registro, medición y presentación con necesidades de información comunes, no con un encargo particular de un solo usuario."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Orientar no equivale a crear un requerimiento particular",
+          "texto": "El numeral 3 señala expresamente que el Marco Conceptual no establece requerimientos normativos particulares para la información financiera de las entidades del Sector Público. Puede orientar aspectos no contemplados en otras normas, pero no debe invocarse para inventar un tratamiento, un umbral o una obligación que la fuente no contiene."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Cómo usarlo al estudiar una situación",
+          "items": [
+            "Identifique primero la norma específica aplicable al hecho económico.",
+            "Use el Marco para comprender el objetivo de la información, los elementos y los criterios generales que intervienen.",
+            "Si la norma específica establece un criterio particular, aplíquelo; el propio numeral 91 confirma después esa prevalencia en materia de valorización.",
+            "Si existe un vacío, delimite qué orientación sí entrega el Marco y qué cuestión queda sin resolver, sin completarla con reglas externas."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Políticas Contables desarrolla la determinación y aplicación de políticas; esta relación no convierte sus reglas en contenido del Marco Conceptual."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-objetivo-y-usuarios",
+      "titulo": "Objetivo de la información y diversidad de usuarios",
+      "objetivo": "¿Para qué resulta útil la información financiera y qué necesidades deben atender los estados financieros de propósito general?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:5",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:6",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:7",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:c",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:d",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:e",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:f",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:g",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:h",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:i",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:j",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:7:k",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:8",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:9",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:10",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:11",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:c",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:d",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:e",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:f",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:g",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:h",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:i",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:11:j"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La información financiera tiene dos finalidades vinculadas: apoyar la rendición de cuentas y la toma de decisiones. La primera exige informar sobre la gestión de la entidad; la segunda requiere datos útiles para evaluar servicios, objetivos, operaciones, logros y recursos aplicados."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Dimensiones de evaluación reunidas por los numerales 6 y 7",
+          "columnas": ["Dimensión", "Qué permite examinar"],
+          "filas": [
+            ["Situación y variación económico-financiera", "La posición de la entidad y si esta mejoró o empeoró por sus operaciones."],
+            ["Servicios y logros", "La capacidad de proporcionar bienes y servicios, los objetivos y metas alcanzados, los gastos y la eficiencia."],
+            ["Recursos y financiamiento", "El origen y uso de recursos, la suficiencia de ingresos, la solvencia, la liquidez y la capacidad de financiar actividades y obligaciones."],
+            ["Restricciones y cumplimiento", "La ejecución respecto del presupuesto aprobado, las limitaciones legales relevantes y los límites de endeudamiento."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los destinatarios principales son quienes reciben servicios, quienes suministran recursos y sus representantes. La enumeración oficial es amplia: incluye beneficiarios, acreedores e inversores en deuda pública, Congreso Nacional, Contraloría, organismos públicos e internacionales, ciudadanía, servicios y municipalidades, funcionarios, Banco Central, Dirección de Presupuestos, organizaciones sociales y medios."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Un mismo informe responde a preguntas distintas",
+          "texto": "La diversidad de usuarios no autoriza a preparar estados financieros distintos para cada interés. El Marco ordena la información alrededor de necesidades comunes de rendición de cuentas y decisiones; las preguntas concretas de cada usuario ayudan a leer esa información, no a sustituir sus requerimientos."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-informacion-estados",
+      "titulo": "Qué información aporta cada perspectiva de los estados financieros",
+      "objetivo": "¿Cómo se complementan la situación financiera, el rendimiento, los flujos de efectivo, la ejecución presupuestaria y los cambios patrimoniales?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:12",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:13",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:14",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:15",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:16",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:17",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:18",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:19",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:20",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:21"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Marco identifica el Estado de Situación Financiera, el Estado de Resultados, el Estado de Flujos de Efectivo, el Estado de Situación Presupuestaria, el Estado de Cambios en el Patrimonio Neto y las Notas Explicativas. Cada perspectiva responde preguntas diferentes; leerlas en conjunto evita atribuir a una sola cifra todo el desempeño de la entidad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Perspectiva", "Lectura que facilita"],
+          "filas": [
+            ["Situación financiera", "Recursos controlados, fuentes de financiamiento, salvaguarda, disponibilidad para servicios futuros y pagos asociados a pasivos."],
+            ["Rendimiento financiero", "Adquisición económica y uso eficiente y efectivo de recursos, costos de servicios y forma de recuperarlos o financiarlos."],
+            ["Flujos de efectivo", "Captación y uso de efectivo, liquidez, solvencia y necesidades probables de efectivo para mantener los objetivos de servicio."],
+            ["Situación presupuestaria", "Comparación entre asignaciones y ejecución de gastos, y entre previsiones e ingresos efectivamente generados."],
+            ["Cambio en el Patrimonio Neto", "Variaciones directas del patrimonio durante el periodo contable."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las desviaciones presupuestarias requieren análisis, no conclusiones automáticas. Un gasto inferior al previsto puede reflejar problemas de gestión, sobreestimación, mejoras con el mismo nivel de servicio o contención del gasto. En ingresos, una ejecución inferior puede relacionarse con recaudación o previsiones optimistas; una superior, con estimaciones conservadoras, mejoras o factores imprevistos favorables."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros",
+          "texto": "El acápite Estados Financieros desarrolla la materia general de su preparación y presentación."
+        },
+        {
+          "tema_id": "estado-de-situacion-presupuestaria",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-situacion-presupuestaria",
+          "texto": "Consulte la materia específica para la presentación presupuestaria; aquí solo se explica su función dentro del objetivo informativo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-principios-devengo-presupuesto",
+      "titulo": "Gestión continuada, devengo e imputación presupuestaria",
+      "objetivo": "¿Qué presupone cada principio y por qué el momento del cobro o pago no define por sí solo el reconocimiento del hecho económico?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:22",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:23",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:24",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:25"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Gestión continuada presume, salvo prueba en contrario, que la entidad mantiene su actividad indefinidamente conforme a su norma de creación. En consecuencia, las reglas contables no se orientan a determinar un valor de liquidación del patrimonio."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El devengo exige reconocer transacciones y otros hechos económicos cuando ocurren, no cuando se produce el flujo monetario o financiero derivado. Alcanza activos, pasivos, patrimonio, ingresos y gastos patrimoniales e ingresos y gastos presupuestarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La imputación presupuestaria se efectúa según el origen del ingreso y el objeto del gasto, en la misma oportunidad de los hechos económicos. Se realiza mediante la integración contable presupuestaria, que incorpora el clasificador presupuestario de ingresos y gastos en el plan de cuentas."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Servicio recibido en diciembre y pagado en enero",
+          "supuestos": [
+            "Caso hipotético: una entidad recibe en diciembre un servicio cuyo importe ilustrativo es $500.000 y lo paga en enero del ejercicio siguiente.",
+            "El hecho económico de recepción del servicio ocurre en diciembre; el desembolso ocurre en enero.",
+            "El ejemplo no define cuentas, etapas presupuestarias ni documentos adicionales."
+          ],
+          "desarrollo": [
+            "Para el devengo, el momento relevante es la ocurrencia del hecho económico, no el pago posterior.",
+            "La imputación presupuestaria se vincula con el objeto del gasto y con la misma oportunidad del hecho económico, mediante la integración contable presupuestaria.",
+            "El flujo de enero debe distinguirse del consumo del servicio de diciembre; fechas distintas no convierten el pago en el origen del hecho económico."
+          ],
+          "resultado": "El ejemplo ilustra la diferencia temporal entre devengo, imputación y desembolso. No sustituye el análisis de la normativa contable y presupuestaria aplicable ni prescribe un asiento.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:24",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:25",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:76"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-relevancia-representacion",
+      "titulo": "Relevancia y representación fiel",
+      "objetivo": "¿Qué hace que la información pueda influir en las decisiones y representar adecuadamente los hechos que describe?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:26",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:27",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:28",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:29",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:30",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:31",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:32",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:33"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La información financiera y no financiera es relevante cuando puede influir en los objetivos de la información por su valor confirmatorio, predictivo o ambos. Conserva esa condición aunque algunos usuarios decidan no aprovecharla o ya la conozcan."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Atributo", "Explicación trazada al texto"],
+          "filas": [
+            ["Valor confirmatorio", "Ratifica o cambia expectativas sobre objetivos, eficiencia y eficacia de la gestión o cumplimiento presupuestario."],
+            ["Valor predictivo", "Los hechos existentes u ocurridos ayudan a formar expectativas sobre el futuro de la entidad."],
+            ["Representación completa", "Refleja las operaciones y hechos del periodo; una omisión puede volver la representación falsa o engañosa."],
+            ["Neutralidad", "La selección y presentación no buscan un resultado predeterminado: implica ausencia de sesgo."],
+            ["Libertad de error significativo", "No exige exactitud total, sino ausencia de errores u omisiones materiales y aplicación del proceso tal como se describe."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La representación fiel describe la esencia de la transacción, suceso, actividad o circunstancia. Por ello no basta con que una cifra sea aritméticamente exacta: también deben examinarse integridad, neutralidad y significado de lo presentado."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-cualidades-apoyo",
+      "titulo": "Comprensibilidad, oportunidad, comparabilidad y verificabilidad",
+      "objetivo": "¿Cómo mejoran estas cuatro características la utilidad de la información sin confundir claridad con simplificación excesiva?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:34",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:35",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:36",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:37",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:38",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:39",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:40",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:41",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:41:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:41:b",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:42",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:43"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Cuatro apoyos para el uso de la información",
+          "items": [
+            "Comprensibilidad: clasificar, describir y presentar con claridad y concisión para que los usuarios entiendan el significado.",
+            "Oportunidad: disponer de la información antes de que pierda utilidad para rendir cuentas y decidir; una demora puede reducir su relevancia.",
+            "Comparabilidad: permitir identificar similitudes y diferencias entre periodos de una entidad o entre entidades para un mismo periodo.",
+            "Verificabilidad: hacer transparentes supuestos, metodologías y factores que respaldan la información, con verificación directa o indirecta."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La claridad no justifica excluir información únicamente porque resulte compleja para algunos usuarios. El texto presupone conocimiento razonable de la entidad y revisión diligente, pero exige esfuerzos para lograr comprensión en un rango amplio de usuarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comparabilidad no es sinónimo de congruencia ni de uniformidad. La congruencia en principios, políticas y bases ayuda a comparar; la uniformidad excesiva puede perjudicar esa meta al hacer parecer similares cosas diferentes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La verificación directa comprueba el monto o representación en sí mismo, como contar efectivo. La indirecta revisa datos de entrada y recalcula resultados con la misma convención o metodología; el texto ilustra esta última con cantidades, costos y recálculo de inventario final."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Oportunidad y fiabilidad pueden entrar en tensión",
+          "texto": "El numeral 37 admite que informar oportunamente puede requerir emitir antes de conocer todos los aspectos de una transacción, aun con riesgo para la fiabilidad completa. Esta tensión se analiza junto con el equilibrio entre características, no como permiso para omitir controles."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-consideraciones-informacion",
+      "titulo": "Materialidad, costo-beneficio y equilibrio entre características",
+      "objetivo": "¿Qué consideraciones delimitan qué información presentar y cómo resolver compensaciones entre cualidades?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:44",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:45",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:46",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:47",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:48",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:49",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:50"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La información es material si su omisión o inexactitud pudiera influir en la rendición de cuentas o en decisiones basadas en los estados financieros del periodo. La evaluación considera naturaleza o magnitud y las circunstancias concretas de la entidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La materialidad es una restricción o límite, no una característica cualitativa básica. Su evaluación exige juicio profesional en el entorno legislativo, institucional y operativo; el Marco no fija un porcentaje general ni permite decidir solo por el importe."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La restricción costo-beneficio pregunta si los beneficios de suministrar y utilizar información probablemente justifican los costos de reunirla, procesarla y difundirla. Como no siempre pueden identificarse o cuantificarse todos los costos y beneficios, también requiere juicio profesional."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Las características trabajan juntas",
+          "texto": "Puede ser necesario equilibrar o compensar características para alcanzar los objetivos de la información. La evaluación costo-beneficio incluye considerar si alguna característica puede sacrificarse en cierto grado para reducir costos; el Marco no ofrece una fórmula automática ni una jerarquía universal para ese equilibrio."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "La materialidad evaluada en el Marco se relaciona con el análisis de errores, sin sustituir los criterios específicos de corrección."
+        },
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "El juicio profesional en contextos de incertidumbre se desarrolla específicamente en Estimaciones Contables."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-entidad-contable",
+      "titulo": "Entidad contable y características de su actividad",
+      "objetivo": "¿Qué entidades comprende la definición y qué rasgos de financiamiento, presupuesto y régimen jurídico condicionan su información?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:51",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:52",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:53",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:54",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:55",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:56",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:56:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:56:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:56:c",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:56:d",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:56:e",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:57",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:58"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La definición remite a las entidades del artículo 2º del decreto ley Nº 1.263, de 1975, y a otras que determine la Contraloría. El texto enumera instituciones asociadas a los poderes del Estado, Contraloría, Ministerio Público, servicios públicos, municipalidades, corporaciones y fundaciones municipales, además de determinadas corporaciones de educación, salud, menores, cultura, deporte y desarrollo comunal."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas entidades persiguen objetivos de prestación de servicios o implementación de políticas públicas. Su actividad no es lucrativa: prestan servicios gratuitos o semigratuitos y pueden redistribuir renta y riqueza."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Rasgo", "Contenido descrito por el Marco"],
+          "filas": [
+            ["Financiamiento", "Aportes fiscales, ingresos propios, transferencias, Fondo Común Municipal cuando corresponda y otras fuentes."],
+            ["Recursos y obligaciones", "Pueden percibir y usar recursos, adquirir o gestionar activos e incurrir en pasivos."],
+            ["Presupuesto", "Sus gastos, en general, se sujetan a un presupuesto anual, limitativo y vinculante, junto con sus normas de ejecución."],
+            ["Legalidad", "Su régimen jurídico asigna facultades y límites sobre funcionamiento, servicios, personal, contratación, actividad económica y control financiero."]
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "fondo-comun-municipal",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:fondo-comun-municipal",
+          "texto": "El Fondo Común Municipal aparece como fuente de financiamiento para el sector municipal; su tratamiento específico pertenece a esa materia."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-elementos-patrimoniales-presupuestarios",
+      "titulo": "Elementos patrimoniales y presupuestarios",
+      "objetivo": "¿Cómo se distinguen los recursos, obligaciones, variaciones patrimoniales y flujos presupuestarios sin reducirlos al cobro o pago?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:59",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:60",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:61",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:62",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:63",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:64",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:64:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:64:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:64:c",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:64:d",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:65",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:66",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:67",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:68",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:69",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:70",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:71",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:72",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:73",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:74",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:75",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:76",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:77",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:78",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:79",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:80",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:81",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:82",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:83",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:84"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los elementos agrupan efectos financieros con características económicas comunes y sirven como punto inicial para registrar, clasificar y agregar información. Su clasificación debe contribuir a los objetivos y características cualitativas, considerando también las restricciones de la información."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Elemento", "Definición o criterio central"],
+          "filas": [
+            ["Activo", "Recurso controlado por un suceso pasado, con potencial de servicio o capacidad de generar beneficios económicos."],
+            ["Pasivo", "Obligación presente surgida de sucesos pasados cuya liquidación implica una salida de recursos."],
+            ["Patrimonio", "Parte residual de activos una vez deducidos todos los pasivos; cambia por el resultado y movimientos directos previstos en las normas."],
+            ["Ingreso patrimonial", "Aumento indirecto del patrimonio por gestión de recursos u otros hechos económicos; se devenga al realizarse sustancialmente lo necesario para adquirir el derecho."],
+            ["Gasto patrimonial", "Disminución indirecta del patrimonio; se devenga cuando ocurre un proceso de consumo de productos o servicios."],
+            ["Ingreso presupuestario", "Flujo de recursos financieros destinado a financiar gastos presupuestarios; percibido supone cobro, otros recursos disponibles o disminución de un acreedor presupuestario."],
+            ["Gasto presupuestario", "Aplicación de recursos autorizada como gasto en el presupuesto; pagado supone desembolso, otros recursos disponibles o disminución de un deudor presupuestario."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El control de un activo permite usar el recurso o derivarlo a terceros para obtener su potencial de servicio o beneficios. Propiedad legal, acceso o restricción de acceso, medios para orientar su uso y derechos exigibles son indicadores, no factores concluyentes por sí solos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En pasivos, una obligación vinculante o de otro tipo deja poca o ninguna alternativa realista de evitarla. Si puede liquidarse sin salida de recursos, no es pasivo. Los derechos por cobrar y las obligaciones por pagar de la ejecución presupuestaria se reconocen como activos o pasivos solo al cumplir los requisitos aplicables."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Equipo recibido y obligación asociada aún no pagada",
+          "supuestos": [
+            "Caso hipotético: una entidad recibe un equipo con un valor ilustrativo de $2.000.000 y mantiene una obligación presente de pagarlo.",
+            "La recepción y el control del equipo surgen de un suceso pasado; la obligación exigirá una salida de recursos.",
+            "No se presupone que el pago haya ocurrido ni se definen cuentas o importes oficiales."
+          ],
+          "desarrollo": [
+            "El equipo puede analizarse como recurso con potencial de servicio controlado por la entidad, es decir, bajo la definición de activo.",
+            "La obligación presente originada en ese suceso y liquidable mediante salida de recursos se analiza bajo la definición de pasivo.",
+            "El reconocimiento presupuestario y el pago son cuestiones relacionadas pero diferenciadas; no cambian las definiciones patrimoniales por el solo hecho de que aún no exista desembolso."
+          ],
+          "resultado": "El ejemplo solo distingue activo, pasivo y desembolso en una situación simple. El reconocimiento efectivo requiere además cumplir los criterios del numeral 86 y la normativa aplicable.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:61",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:62",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:63",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:67",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:69",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:83",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:86"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Bienes de Uso desarrolla una clase específica de activos; las definiciones generales no reemplazan sus requerimientos."
+        },
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "La materia específica desarrolla ingresos con contraprestación; aquí solo se ubica su relación con los elementos generales."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-reconocimiento-elementos",
+      "titulo": "Del registro cronológico al reconocimiento en estados financieros",
+      "objetivo": "¿Qué condiciones deben cumplirse para incorporar los saldos de cuentas a los rubros de los estados financieros?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:85",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:86",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:86:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:86:b",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:87"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Reconocer es incorporar los saldos de las cuentas contables en los rubros correspondientes de los estados financieros. Todos los hechos económicos deben registrarse cronológica y oportunamente, pero el registro por sí solo no demuestra que cualquier partida cumpla las condiciones de reconocimiento."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Doble comprobación del numeral 86",
+          "items": [
+            "Compruebe que la partida satisface la definición de un elemento: no basta el nombre de la cuenta o la existencia de un documento.",
+            "Evalúe si puede medirse de modo que satisfaga las características cualitativas y considere materialidad, costo-beneficio y equilibrio entre ellas.",
+            "Vincule el registro cronológico y oportuno con el rubro que corresponda, conservando la base oficial del análisis."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Definición y medición son acumulativas",
+          "texto": "Las letras 86 a) y b) establecen dos condiciones conjuntas. Cumplir la definición sin una medición adecuada, o disponer de una cifra sin que la partida sea un elemento según su definición, no satisface el criterio completo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-valorizacion-y-valor-razonable",
+      "titulo": "Objetivo de la valorización y valor razonable",
+      "objetivo": "¿Qué busca la selección de una base de medición y qué límites establece el Marco para aplicar valor razonable?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:88",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:89",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:89:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:89:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:89:c",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:90",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:91",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:92",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:93"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La valorización busca bases que representen fielmente el costo de los servicios, la capacidad de funcionamiento y la capacidad financiera, para servir a la rendición de cuentas y a las decisiones. La selección aporta información histórica y actual sobre costos, capacidad operativa para mantener servicios y capacidad financiera para financiar actividades."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ningún criterio único satisface íntegramente todos los objetivos posibles ni maximiza siempre la utilidad. Por ello coexisten bases de valorización y, cuando una norma atribuye un criterio diferente o particular, ese criterio prevalece sobre las bases generales."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El valor razonable se aplica conforme a las indicaciones específicas de cada norma. Si se necesita un criterio no establecido en una norma, el numeral 93 remite a la jerarquía de Nivel 1, Nivel 2 y Nivel 3 de NIIF 13, Medición del Valor Razonable, año 2018."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Límite de esta explicación",
+          "texto": "La fuente integrada no reproduce en este acápite el contenido de esa jerarquía NIIF. Esta sección identifica la remisión oficial, pero no desarrolla ni completa esos niveles con material externo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-bases-medicion",
+      "titulo": "Bases de medición para activos y pasivos",
+      "objetivo": "¿Qué representa cada base y qué condiciones de uso o utilidad señala el texto para elegir entre ellas?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:94",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:95",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:96",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:97",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:98",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:99",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:99:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:99:b",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:99:c",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:100",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:101",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:102",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:103",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:104",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:104:a",
+        "cgr-resolucion-1-2026:letra:marco-conceptual:104:b",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:105",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:106",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:107",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:108",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:109",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:110",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:111"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "titulo": "Activos: costo histórico y valores actuales",
+          "columnas": ["Base", "Lectura conceptual"],
+          "filas": [
+            ["Costo histórico", "Monto pagado o contraprestación entregada al adquirir o desarrollar; luego no cambia por precios o aumentos de valor, aunque admite depreciación, amortización, deterioro, adiciones y mejoras."],
+            ["Valor de mercado", "Importe de intercambio entre partes informadas e independientes; especialmente útil con mercado abierto, activo y organizado."],
+            ["Costo de reposición", "Costo más económico para sustituir el potencial de servicio a la fecha de presentación, incluido el importe de disposición final; puede orientar el valor razonable de activos especializados sin mercado activo."],
+            ["Precio de venta neto", "Venta menos costos de venta; es útil cuando vender es la decisión más eficiente."],
+            ["Valor en uso", "Valor presente del potencial de servicio restante o beneficios del uso continuado y de la disposición final; no es apropiado sin bases razonables de estimación o cuando el precio de venta neto es mayor."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un mercado abierto no presenta barreras para transar; uno activo ofrece frecuencia y volumen suficientes de transacciones; y uno organizado reúne numerosos compradores y vendedores informados, sin coacción ni precios de ventas forzadas. Estas condiciones sustentan la utilidad del valor de mercado."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Pasivos: cinco bases descritas",
+          "columnas": ["Base", "Lectura conceptual"],
+          "filas": [
+            ["Costo histórico", "Contraprestación recibida al asumir la obligación; la valoración inicial puede ajustarse por intereses, descuento o amortización."],
+            ["Costo de cumplimiento", "Costos para cumplir la obligación suponiendo la forma menos costosa."],
+            ["Valor de mercado", "Importe por el que puede pagarse el pasivo entre partes informadas e independientes."],
+            ["Costo de liquidación", "Importe aceptado por el acreedor o cobrado por un tercero para asumir la transferencia; relevante cuando lo más eficiente es la salida inmediata."],
+            ["Precio supuesto", "Monto que la entidad estaría razonablemente dispuesta a aceptar por asumir un pasivo existente."]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Comprender costo histórico y costo de reposición",
+          "supuestos": [
+            "Caso hipotético: un equipo fue adquirido por $2.000.000 y, a la fecha de presentación, sustituir su potencial de servicio costaría $2.300.000.",
+            "Ambas cifras son exclusivamente ilustrativas y no incluyen deterioro, adiciones, mejoras, depreciación ni amortización.",
+            "No se presupone qué base exige la norma específica aplicable al equipo."
+          ],
+          "desarrollo": [
+            "Los $2.000.000 representan el monto pagado en la adquisición y corresponden a la noción inicial de costo histórico.",
+            "Los $2.300.000 describen el costo más económico de sustituir el potencial de servicio a la fecha de presentación, bajo los supuestos simplificados.",
+            "La diferencia no autoriza a elegir libremente una cifra: la selección debe considerar la norma específica, los objetivos de información y las condiciones de cada base."
+          ],
+          "resultado": "El ejemplo diferencia dos bases; no instruye revalorizar el equipo ni reemplaza la norma particular que pueda prevalecer conforme al numeral 91.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:88",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:90",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:91",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:94",
+            "cgr-resolucion-1-2026:numeral:marco-conceptual:100"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "propiedades-de-inversion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+          "texto": "La materia específica puede contener criterios particulares de medición que prevalecen sobre las bases generales."
+        },
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "El análisis de deterioro se consulta en su materia específica; el Marco solo señala su efecto posible sobre el costo histórico."
+        }
+      ]
+    },
+    {
+      "seccion_id": "marco-integracion-transversal",
+      "titulo": "Cómo integrar el Marco con las materias posteriores",
+      "objetivo": "¿Cómo recorrer una cuestión contable desde el objetivo informativo hasta la regla específica sin confundir los niveles de autoridad y aplicación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:2",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:3",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:22",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:26",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:60",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:85",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:88",
+        "cgr-resolucion-1-2026:numeral:marco-conceptual:91"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "pasos",
+          "titulo": "Recorrido transversal de consulta",
+          "items": [
+            "Defina la pregunta de información: rendición de cuentas, decisión, usuarios y perspectiva de los estados financieros involucrada.",
+            "Ubique el hecho en los principios y elementos del Marco, distinguiendo dimensión patrimonial, presupuestaria y flujo de efectivo.",
+            "Examine las características cualitativas y las consideraciones de materialidad, costo-beneficio y equilibrio.",
+            "Revise definición, reconocimiento y medición como preguntas relacionadas pero no idénticas.",
+            "Abra la materia específica y aplique sus requerimientos; si establece un criterio particular de valorización, este prevalece.",
+            "Conserve la trazabilidad entre la explicación, las unidades oficiales y la página PDF, sin presentar la orientación pedagógica como texto normativo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Pregunta", "Dónde continuar"],
+          "filas": [
+            ["¿Cómo se determina o cambia una política contable?", "Políticas Contables; el Marco aporta conceptos, no el procedimiento específico de cambio."],
+            ["¿Cómo se distingue un error o una nueva estimación?", "Errores y Estimaciones Contables; materialidad y juicio profesional no reemplazan sus reglas."],
+            ["¿Cómo se presenta un estado financiero?", "Estados Financieros y cada estado específico; el Marco explica la función informativa de sus perspectivas."],
+            ["¿Qué tratamiento corresponde a una clase de activo o pasivo?", "La materia respectiva del Capítulo II; sus criterios particulares no se sustituyen por una base general."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Integración sin anticipar explicaciones pendientes",
+          "texto": "Estas relaciones orientan la navegación y muestran la función transversal del Marco. No desarrollan las materias enlazadas ni modifican su estado de explicación pendiente."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Continuar con Políticas Contables para determinación, aplicación uniforme y cambios."
+        },
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "Continuar con Errores para corrección, reexpresión y revelación."
+        },
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "Continuar con Estimaciones Contables para juicio ante incertidumbre y reconocimiento prospectivo."
+        },
+        {
+          "tema_id": "notas-a-los-estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:notas-a-los-estados-financieros",
+          "texto": "Consultar Notas a los Estados Financieros para la materia específica de revelación."
+        }
+      ]
+    }
+  ]
+}

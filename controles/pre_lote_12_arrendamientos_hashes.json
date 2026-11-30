@@ -1,0 +1,143 @@
+{
+  "estado": "pre_lote_12_arrendamientos_registrado",
+  "fecha": "2026-11-30",
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-30_pre_12_arrendamientos",
+    "archivos": 281,
+    "bytes": 89879799,
+    "disponible": true
+  },
+  "fuentes_canonicas": {
+    "trabajo_reconstruccion/01_normativa/datos/base_estructurada.json": {
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "bytes": 4756983
+    },
+    "trabajo_reconstruccion/01_normativa/datos/marcadores_pdf.json": {
+      "sha256": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "bytes": 4032
+    },
+    "trabajo_reconstruccion/01_normativa/datos/referencias_internas.jsonl": {
+      "sha256": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50",
+      "bytes": 96228
+    }
+  },
+  "editoriales_previos": {
+    "aplicacion_local/contenido/normativa_guiada/activos_intangibles.json": {
+      "sha256": "5fd4e4a8877ba614d86089c12580e4f322c580d9e0140c81b9d08d17f2b515c1",
+      "bytes": 65693
+    },
+    "aplicacion_local/contenido/normativa_guiada/activos_no_corrientes_venta_operaciones_discontinuadas.json": {
+      "sha256": "fe50f1896e6fb1854acc0c33588990c511b1a65b70c14b4917a2003101282f49",
+      "bytes": 30366
+    },
+    "aplicacion_local/contenido/normativa_guiada/acuerdos_conjuntos.json": {
+      "sha256": "73274d1b77792d049fd2dc14c7d24600070059b2a27a1218b52a4605fc90f1b5",
+      "bytes": 14771
+    },
+    "aplicacion_local/contenido/normativa_guiada/agricultura.json": {
+      "sha256": "c16c167fdc73d3753e2b32c2b725803aecf8fc6d1e1956ef262e35329f3f1ed9",
+      "bytes": 21595
+    },
+    "aplicacion_local/contenido/normativa_guiada/ajustes_a_disponibilidades.json": {
+      "sha256": "8ba3bbb825be222b5801fd1bacb2596c603702920888aceb3292d3b8e37f58e0",
+      "bytes": 10021
+    },
+    "aplicacion_local/contenido/normativa_guiada/anticipos_de_fondos.json": {
+      "sha256": "e33fb9c5e1451bf6eabc2bae6309dcb270d00be69357dd843f66450d6dcc938e",
+      "bytes": 10561
+    },
+    "aplicacion_local/contenido/normativa_guiada/beneficios_a_los_empleados.json": {
+      "sha256": "0cc3a4ae867a81854d758814499920bd8cf24b1649eb065054605f8b6fdf18db",
+      "bytes": 49733
+    },
+    "aplicacion_local/contenido/normativa_guiada/beneficios_sociales.json": {
+      "sha256": "4de3a7993502f3865ad28e2b99b45e70c605a0ec883bd3ef1cad1c3bcef6a257",
+      "bytes": 15635
+    },
+    "aplicacion_local/contenido/normativa_guiada/bienes_de_uso.json": {
+      "sha256": "a541dc0a176924d8322bb03eff0e4a86aa5c0f6d37095bbe6115821c1aed8266",
+      "bytes": 74235
+    },
+    "aplicacion_local/contenido/normativa_guiada/concesiones.json": {
+      "sha256": "fa04d581fd5943f84f0bf715dcce9084cfa9be846385f6de8d6643e814200fc5",
+      "bytes": 26080
+    },
+    "aplicacion_local/contenido/normativa_guiada/costo_estudios_proyectos_programas_inversion.json": {
+      "sha256": "852f93f0221e1455b4914aa6ffcd048b0744a962393dc54efaf866c6ac3205d3",
+      "bytes": 20291
+    },
+    "aplicacion_local/contenido/normativa_guiada/detrimento.json": {
+      "sha256": "d5617cc4f23b4539add3ab061f4c2ded136efdb4bf02aeea4cc07824a85dd636",
+      "bytes": 11701
+    },
+    "aplicacion_local/contenido/normativa_guiada/efectos_variaciones_tipos_cambio.json": {
+      "sha256": "93d740affc705a8c85265715ac543c3087acd2952153805e1e501545f0753814",
+      "bytes": 19258
+    },
+    "aplicacion_local/contenido/normativa_guiada/errores.json": {
+      "sha256": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "bytes": 16319
+    },
+    "aplicacion_local/contenido/normativa_guiada/estimaciones_contables.json": {
+      "sha256": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "bytes": 15903
+    },
+    "aplicacion_local/contenido/normativa_guiada/existencias.json": {
+      "sha256": "1fa00a4caca60d54802a465847159fc8e7ba0aa99e04d42cf05ff379f63ee166",
+      "bytes": 24187
+    },
+    "aplicacion_local/contenido/normativa_guiada/fondo_comun_municipal.json": {
+      "sha256": "ca0dbeb42bc6e083bcc7e0399506bab77bf947005b6fbf65b3d39a605831b479",
+      "bytes": 15853
+    },
+    "aplicacion_local/contenido/normativa_guiada/fondos_en_administracion.json": {
+      "sha256": "0bb446d1f213013b7bdbce5d30a940e2d918845b5b6e2d2c310d99cc3b3e08ed",
+      "bytes": 11665
+    },
+    "aplicacion_local/contenido/normativa_guiada/impuestos.json": {
+      "sha256": "b55b5b2d3d09493c037aaf9d1917a768326cf941b579639cb10fe235e6754c33",
+      "bytes": 12844
+    },
+    "aplicacion_local/contenido/normativa_guiada/ingresos_transacciones_contraprestacion.json": {
+      "sha256": "1d27f5756e5ca53160876387523b79c654cc21e7114abd4d32b64565b78f1ebe",
+      "bytes": 19356
+    },
+    "aplicacion_local/contenido/normativa_guiada/instrumentos_financieros.json": {
+      "sha256": "6f82ae40c4615cfeec85a8114b787f62136efae78cacaabc9225f252bcd88338",
+      "bytes": 71851
+    },
+    "aplicacion_local/contenido/normativa_guiada/inversiones_en_asociadas_y_negocios_conjuntos.json": {
+      "sha256": "4aa014c758f40197bd453ec82de9813e5f361f6506d0b87671d25aa75f1089af",
+      "bytes": 24700
+    },
+    "aplicacion_local/contenido/normativa_guiada/marco_conceptual.json": {
+      "sha256": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+      "bytes": 48390
+    },
+    "aplicacion_local/contenido/normativa_guiada/multas.json": {
+      "sha256": "20db2cc467cf6b1c9edc61f753056e51d34dd8b85411d6c6174aa6b79c31e177",
+      "bytes": 12800
+    },
+    "aplicacion_local/contenido/normativa_guiada/politicas_contables.json": {
+      "sha256": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "bytes": 17845
+    },
+    "aplicacion_local/contenido/normativa_guiada/propiedades_de_inversion.json": {
+      "sha256": "fce99627557b9b666cd81706eed27db0144d85283cae29988efbfc824f829986",
+      "bytes": 31647
+    },
+    "aplicacion_local/contenido/normativa_guiada/provisiones_activos_contingentes_pasivos_contingentes.json": {
+      "sha256": "e4ecdda14620a0a3191f2479f1a75cd4fc0b288c2a9de3d4bf0de489d32b21e0",
+      "bytes": 47706
+    },
+    "aplicacion_local/contenido/normativa_guiada/transferencias.json": {
+      "sha256": "645e672428d63f24f9be7ed616c595a7ef135ce72dfe661296e95707c1bef2dc",
+      "bytes": 17850
+    }
+  },
+  "linea_base": {
+    "lote_11": "controles/lote_11_provisiones.json",
+    "materias_detalladas": 28,
+    "acapites_explicacion_pendiente": 16
+  }
+}

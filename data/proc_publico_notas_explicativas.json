@@ -1,0 +1,2949 @@
+[
+  {
+    "Codigo_Proc": "A-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las compras de monedas extranjeras se ejecutan en moneda nacional como un gasto presupuestario, cuenta nivel 1 de acreedores presupuestarios 21530 Cuentas por Pagar – Adquisición de Activos Financieros y, a su vez en moneda extranjera convertida a dólares como un ingreso presupuestario, cuenta nivel 1 de deudores presupuestarios 11511 Cuentas por Cobrar – Venta de Activos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las ventas de monedas extranjeras se ejecutan en moneda nacional como un ingreso presupuestario, cuenta nivel 1 de deudores presupuestarios 11511 Cuentas por Cobrar – Venta de Activos Financieros y, a su vez en moneda extranjera convertida en dólares como un gasto presupuestario, cuenta nivel 1 de acreedores presupuestarios 21530 Cuentas por Pagar – Adquisición de Activos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las adquisiciones y ventas de monedas extranjeras en entidades que aprueban solo presupuesto en moneda nacional deben convertirlas a moneda nacional para su registro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las disponibilidades en monedas extranjeras y los anticipos de fondos otorgados a terceros en monedas extranjeras registradas en moneda nacional, deben reajustarse mensualmente, de acuerdo con el tipo de cambio observado que determina el Banco Central de Chile para las respectivas monedas, vigente al último día hábil bancario del mes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los depósitos de terceros en monedas extranjeras registrados en moneda nacional, deben reajustarse mensualmente de acuerdo con el tipo de cambio observado que determina el Banco Central de Chile para las respectivas monedas, vigente al último día hábil bancario del mes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los cheques girados y no cobrados dentro de los plazos legales establecidos para dicho efecto deben contabilizarse en la cuenta cheques caducados sin afectar los acreedores presupuestarios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el evento que no se hagan efectivas dichas obligaciones dentro del plazo de prescripción, los valores deben reconocerse como ingresos propios en las cuentas de deudores presupuestarios correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El derecho se reconoce en atención al cumplimiento de los plazos de prescripción, sin embargo, la entidad está obligada a oponer la correspondiente excepción de prescripción, ante el requerimiento judicial del acreedor.",
+    "Aplica_A": "ASIENTO_B-01-03"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (46104 Otros Ingresos) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "ASIENTO_B-01-03"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento tiene por objetivo ajustar las disponibilidades como consecuencia de cheques recibidos en parte de pago y que no se han hecho efectivo por falta de fondos u otra causal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El menoscabo de fondos presuntamente motivado por causa fortuita o de fuerza mayor, se debe cargar a valor libro en una cuenta especialmente habilitada con abono a los conceptos contables que registran la parte del activo que sufrió la pérdida o el daño.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Comprobado en forma fehaciente por los órganos competentes y por los medios que establece la ley, que no existe mérito para perseguir la responsabilidad pecuniaria de los presuntos inculpados por la ocurrencia de un caso fortuito o de causa mayor, debe concluirse que no existe deuda y, por ende, deudor; correspondiendo en este caso castigar la parte del activo que experimentó la pérdida o el daño.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El detrimento patrimonial de fondos presuntamente causado por funcionarios dependientes o terceros ajenos a la entidad se deben cargar al valor libro en la cuenta habilitada especialmente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Acreditada la responsabilidad que les afecta a los causantes del detrimento a través de sentencia derivada de un proceso ante el Tribunal de Cuentas o ante los Tribunales Ordinarios de Justicia, se debe cargar la cuenta destinada al registro de los deudores por el monto de la sanción pecuniaria.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Cuando los deudores hagan efectivo en forma parcial o total el reintegro, reposición o indemnización de los perjuicios deben cargar las cuentas correspondientes a los rubros de disponibilidades con abono a la cuenta de Deudores Detrimento Patrimonial de Fondos.",
+    "Aplica_A": "ASIENTO_B-04-05"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses y/o reajustes establecidos en la sentencia, como asimismo los nuevos incrementos por estos conceptos a la deuda original, deben contabilizarse en los subgrupos Deudores Presupuestarios y Otros Ingresos Patrimoniales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (46104 Otros Ingresos) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "ASIENTO_B-04-03"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los gastos pagados en exceso dan origen a un derecho por cobrar a un tercero, situación que debe contabilizarse en la cuenta de activo Deudores por Gastos Pagados en Exceso, cuando la recuperación es durante el ejercicio contable o Deudores si es en ejercicios siguientes al de su ocurrencia.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la recuperación de los recursos monetarios se obtiene en el mismo ejercicio contable en el cual se pagó en exceso, se deben ajustar con negativo las cuentas acreedores presupuestarios correspondientes, con cargo a la cuenta de activo Deudores por Gastos Pagados en Exceso.",
+    "Aplica_A": "ASIENTO_B-05-02"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la recuperación de los recursos monetarios pagados en exceso se obtiene en ejercicios contables siguientes al de su ocurrencia, los derechos que se originen por tal motivo deben contabilizarse en la cuenta Otros Ingresos Corrientes de deudores presupuestarios, con abono a la cuenta por cobrar Deudores.",
+    "Aplica_A": "ASIENTO_B-05-05"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 (5 Gastos Patrimoniales, 215 Acreedores Presupuestarios) deben ser registradas a nivel cuenta 1, 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "ASIENTO_B-05-01,ASIENTO_B-05-02"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos percibidos en exceso dan origen a una obligación por pagar a un tercero, situación que debe contabilizarse en la cuenta de pasivo Acreedores por Ingresos Percibidos en Exceso, cuando la restitución de los recursos se efectúen durante el ejercicio o en la cuenta Acreedores, en el caso que se realice en ejercicios siguientes al de su ocurrencia.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la restitución de los recursos monetarios percibidos en exceso se efectúa durante el mismo ejercicio contable de su ocurrencia, se deben ajustar con negativo las cuentas deudores presupuestarios correspondientes, con abono a la cuenta de pasivo Acreedores por Ingresos Percibidos en Exceso.",
+    "Aplica_A": "ASIENTO_B-06-02"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la restitución de los recursos monetarios percibidos en exceso se efectúa en ejercicios contables siguientes al de su ocurrencia, las obligaciones que se originen por tal motivo deben contabilizarse en la cuenta Otros Gastos Corrientes de acreedores presupuestarios, con cargo a la cuenta de pasivo Acreedores.",
+    "Aplica_A": "ASIENTO_B-06-05"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 (115 Deudores Presupuestarios, 4 Ingresos Patrimoniales) deben ser registradas a nivel cuenta 1 ó 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "ASIENTO_B-06-01,ASIENTO_B-06-02"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a entidades que entregan recursos a servicios y entidades públicas para cumplir determinadas finalidades y que por disposición legal o instrucciones de la Contraloría General no se incorporan al presupuesto de la entidad receptora.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se debe considerar el procedimiento C-03 Fondos en Administración Recibidos por Entidades Públicas que no los Incorporan al Presupuesto, para el registro desde la óptica del receptor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Se deben reconocer a su valor libro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad pública contratada para la administración del estudio, proyecto u obra, según corresponda, debe registrar los recursos para gastos administrativos como intermediación financiera aplicando el procedimiento C-04 Fondos en Administración Recibidos de Entidades que no los Incorporan a su Presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En tanto las leyes de presupuesto del Sector Público contemplen la disposición contenida en el presupuesto año 2010, glosa 02 numeral 6 sobre normas comunes a todos los programas 02 de los Gobiernos Regionales y para el programa 03 del Gobierno Regional de Magallanes y Antártica Chilena, en cuanto a que lo dispuesto en el artículo 16 de la ley N° 18.091 será aplicable a las adquisiciones de activos no financieros –Subtítulo 29– sean estas partes o no de un proyecto de inversión, este procedimiento también será aplicable a las citadas adquisiciones que efectúen los programas ya indicados de la partida 05 Ministerio del Interior.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se debe considerar el procedimiento J-05 Inversiones Asociadas a la Adquisición o Construcción de Bienes de Uso con Recursos del Fondo Nacional de Desarrollo Regional y su Transferencia de Capital.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a entidades que reciben recursos de organismos públicos para cumplir determinadas finalidades y que por disposición legal o autorización de la Contraloría General no se incorporan a su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son bienes financieros constituidos por instrumentos que se negocian en un mercado activo, cuyos cobros son de cuantía fija o determinable y sus vencimientos son fijos, y además la entidad tiene la intención efectiva de conservarlos hasta su vencimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconoce cuando se convierte en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (11301 Inversiones Temporales) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las inversiones financieras temporales que al término del ejercicio no se rescaten, se deben reconocer como deudores presupuestarios en el subtítulo 30 Adquisición de Activos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 (11301 Inversiones Temporales, 12201 Inversiones a Corto Plazo) deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son bienes financieros constituidos por instrumentos que se negocian en un mercado activo, cuyos cobros son de cuantía fija o determinable y sus vencimientos son fijos, y además la entidad tiene la intención efectiva de conservarlos hasta su vencimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconoce cuando se convierte en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses devengados se contabilizan en el resultado del ejercicio utilizando la base de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (12201 Inversiones a Corto Plazo) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento corresponde a inversiones financieras distintas de los depósitos a plazo y acciones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son bienes financieros constituidos por instrumentos que se negocian en un mercado activo, cuyos cobros son de cuantía fija o determinable y sus vencimientos son fijos, y además la entidad tiene la intención efectiva de conservarlos hasta su vencimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconocen cuando se convierten en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses devengados se contabilizan en el resultado del ejercicio utilizando la base de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 (12203 Inversiones a Largo Plazo, 12201 Inversiones a Corto Plazo) deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son aquellos instrumentos que se adquieren en un mercado activo, con el objetivo de venderlos, volver a comprarlos en un futuro inmediato y/o forman parte de una cartera de instrumentos financieros identificados, que se gestionan conjuntamente con el objetivo de obtener beneficios a corto plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos son bienes financieros cuyos cobros son fijos o determinables, que no se negocian en el mercado activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos se reconocen sólo cuando se conviertan en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos se miden inicialmente por su valor razonable más los costos de transacción que le sean directamente atribuibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Estos préstamos se originan a raíz de una transacción a condiciones de mercado, su valor razonable es el monto del otorgamiento o de la contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos a corto plazo sin interés contractual se valorizarán por el monto entregado o el valor contractual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos a corto plazo son las cuotas que vencen en el ejercicio contable o ejercicio siguiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos a largo plazo son las cuotas que vencen más allá del ejercicio siguiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos son bienes financieros cuyos cobros son fijos o determinables, que no se negocian en el mercado activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos se reconocen sólo cuando se conviertan en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos se miden inicialmente por su valor razonable más los costos de transacción que le sean directamente atribuibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los préstamos a largo plazo se originan sin un interés contractual o con un interés con tasa subvencionada, su valor razonable será el valor actual de los flujos de efectivo a cobrar utilizando como tasa de descuento la tasa de endeudamiento del Fisco para un vencimiento análogo. La diferencia entre dicho valor y el monto entregado en préstamo se registrará en el resultado del ejercicio como un subsidio de acuerdo con la Norma de Transferencias, siempre que ésta sea significativa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses devengados se contabilizarán en los resultados del ejercicio utilizando la base de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La tasa de interés efectiva es la tasa de endeudamiento del Fisco para un vencimiento análogo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al término del ejercicio y al finalizar el préstamo se debe realizar un ajuste a la cuenta de préstamo correspondiente para reflejar el monto real del capital recepcionado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable corresponde a anticipos de fondos que por disposición legal o contractual son incorporados al presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Estos recursos se entregan en calidad de anticipos a empresas contratistas para cumplir determinadas finalidades como por ejemplo la construcción de un inmueble.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se deben reconocer a su valor nominal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (46104 Otros Ingresos) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente se debe considerar el procedimiento J-02 Construcción o Mejoramiento de Infraestructura Pública.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento está dirigido para aquellas instituciones autorizadas a realizar ventas de bienes de uso a plazo, es decir, la entrada de efectivo u otros medios equivalentes se difiere en el tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "De acuerdo al decreto N° 854 de 2004 del Ministerio de Hacienda sobre clasificaciones presupuestarias, el monto de la venta que se perciba en ejercicios siguientes se debe reconocer en el ítem 32.09 Préstamos por Ventas a Plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los activos derechos por cobrar que no se hagan efectivo a la fecha de vencimiento, deberán traspasarse a la cuenta Deudores de Dudosa Recuperación y/o a Deudores en Cobranza Judicial cuando se proceda a las acciones judiciales de cobro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Una vez ejecutada la sentencia judicial se debe contabilizar el derecho por cobrar.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Es una pérdida en el potencial de servicio futuro de un bien financiero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad debe evaluar al final de cada periodo si existe evidencia objetiva de que un activo financiero o un grupo de ellos estén deteriorado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para identificar la posible existencia de deterioro se deberá evaluar a lo menos los siguientes indicadores: a) Dificultades financieras significativas del emisor u obligado; b) Infracciones de cláusulas contractuales tales como incumplimientos o moras; c) Es probable que el receptor entre en insolvencia económica; d) Desaparición de un mercado activo para el bien financiero en cuestión debido a dificultades financieras.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la pérdida se medirá como la diferencia entre el monto en libro del activo y el valor presente de los flujos de efectivo futuros estimados descontados con la tasa de interés efectiva original del activo financiero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si existe algún indicio la entidad debe evaluar al final de cada ejercicio si la pérdida reconocida en periodos anteriores ya no existe o ha disminuido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-14",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El castigo procederá cuando se hayan agotado todas las instancias administrativas y legales de cobro y se haya dado cumplimiento a los procedimientos de autorización establecidos en la normativa legal vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-15",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El castigo procederá cuando se hayan agotado todas las instancias administrativas y legales de cobro y se haya dado cumplimiento a los procedimientos de autorización establecidos en la normativa legal vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento debe ser utilizado por las instituciones públicas que sean contribuyentes de la Ley de Impuesto a las Ventas y Servicios, y que tengan derecho a utilizar el crédito fiscal contra el débito fiscal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Mensualmente la entidad afectada debe proceder a la compensación del impuesto al valor agregado, mediante la comparación de las cuentas representativas del débito y crédito fiscal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si el débito fiscal es mayor al crédito fiscal, la diferencia constituye el impuesto a pagar a favor del Fisco.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si el débito fiscal es menor que el crédito fiscal, la diferencia constituye un remanente a favor de la institución, que debe convertirse a unidades tributarias mensuales, de acuerdo con la legislación vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (46104 Otros Ingresos) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El Servicio de Tesorerías pondrá a disposición de los organismos del Sector Público los fondos que se consulten en el respectivo ítem del subtítulo 27 Aporte Fiscal Libre, del programa 05, Capítulo 01, de la Partida 50 Tesoro Público, mediante depósitos directos en las cuentas bancarias correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El aporte fiscal se mide por su valor nominal en la fecha de entrega.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El aporte fiscal se mide por su valor nominal en la fecha de recepción.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El Servicio de Tesorerías pondrá a disposición de los organismos del Sector Público cuotas periódicas conforme al programa de caja los fondos que se consulten en el respectivo ítem del subtítulo 28 Aporte Fiscal para el Servicio de la Deuda, del programa 04, Capítulo 01, de la Partida 50 Tesoro Público, mediante depósitos directos en las cuentas bancarias correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El Servicio de Tesorerías podrá efectuar pagos directos del servicio de la deuda al acreedor, informando a la entidad para que efectúe las contabilizaciones que correspondan de acuerdo a los procedimientos K-01 Obtención y Servicio de Créditos Internos, K-02 Obtención y Servicio de Créditos Externos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El aporte fiscal se mide por su valor nominal en la fecha de entrega.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable está dirigido a entidades que entregan recursos con restricciones específicas en la utilización de dichos recursos, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no representan la contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La transferencia se medirá por su valor nominal en el momento del reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable está dirigido a entidades que reciben recursos con restricciones específicas en la utilización de dichos recursos, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son ingresos que no representan para el organismo otorgante una contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La transferencia se medirá a su valor nominal en la fecha del reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable está dirigido a entidades que entregan recursos que están sujetos a restricciones específicas en la utilización de dichos recursos, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no representan la contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La transferencia se medirá por su valor nominal en el momento del reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son transferencias sujetas a condiciones establecidas en leyes, regulaciones o convenios. Las condiciones son estipulaciones que especifican que los recursos incorporados en el activo deben ser consumidos por el destinatario para lo cual se especificó. Su incumplimiento significará que dichos recursos deben restituirse al otorgante.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no representan la contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El traspaso a las cuentas de gastos patrimoniales del grupo 54 Transferencias Otorgadas de los montos consignados en Deudores por Transferencias Reintegrables deberán tener como respaldo los informes financieros, de inversión y utilización de los fondos transferidos según corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (12106 Deudores por Transferencias Reintegrables) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, en el evento que los recursos no utilizados se reintegren en el mismo ejercicio se deberá ajustar con negativo en las cuentas correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable está dirigido a entidades que entregan recursos que están sujetos a condiciones específicas en la utilización de dichos recursos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son transferencias sujetas a condiciones establecidas en leyes, regulaciones o convenios. Las condiciones son estipulaciones que especifican que los recursos incorporados en el activo deben ser consumidos por el destinatario para lo cual se especificó. Su incumplimiento significará que dichos recursos deben restituirse al otorgante.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no representan la contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El traspaso a las cuentas de gastos patrimoniales del grupo 54 Transferencias Otorgadas de los montos consignados en Deudores por Transferencias Reintegrables debe efectuarse con el respaldo de los informes financieros, de inversión y utilización de los fondos transferidos emitidos por la entidad beneficiaria.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 (12106 Deudores por Transferencias Reintegrables) deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, en el evento que los recursos no utilizados se reintegren en el mismo ejercicio se deberá ajustar con negativo en las cuentas correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable está dirigido a entidades que reciben recursos que están sujetos a condiciones específicas en la utilización de dichos recursos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son transferencias sujetas a condiciones establecidas en leyes, regulaciones o convenios. Las condiciones son estipulaciones que especifican que los recursos incorporados en el pasivo deben ser consumidos para lo cual se especificó. Su incumplimiento significará que dichos recursos deben restituirse al otorgante.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son ingresos que no representan para el organismo otorgante una contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El traspaso a las cuentas de ingresos patrimoniales del grupo 44 Transferencias Recibidas de los montos consignados en Acreedores por Transferencias Reintegrables debe efectuarse con la remisión mensual al otorgante de los informes financieros de inversión y utilización de los fondos transferidos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (22106 Acreedores por Transferencias Reintegrables) debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, en el evento que los recursos no utilizados se reintegren en el mismo ejercicio se deberá ajustar con negativo en las cuentas correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso son activos tangibles, muebles e inmuebles que posee una entidad para su uso en la producción o suministro de bienes y servicios o para propósitos administrativos; y se espera que sean utilizados más de un período contable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso serán reconocidos cuando su costo unitario, o por grupo homogéneo, sea mayor o igual a 3 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los terrenos y los edificios se contabilizan por separado, aun cuando se adquieran conjuntamente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de los bienes de uso comprende el precio de adquisición; todos los costos directamente relacionados con la ubicación del activo y las condiciones necesarias para que pueda operar, aunque algunos de ellos sean contratados separadamente; y el costo de desmantelamiento y rehabilitación cuando corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en la nota anterior ya que, al no existir asociación presupuestaria con el subtítulo 22, no es factible incorporar dichos gastos en forma directa al costo del activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el costo de los activos no se incluirán los intereses y otros costos que se incurran para financiar la adquisición del activo debido a que estos se consideran gasto del período.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso que son adquiridos por expropiación deben contabilizarse por el valor de la indemnización que se pague al expropiado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Cuando la entidad decida reconocer componentes, podrá llevar esta información en registros auxiliares o en cuentas de un menor nivel, para ello debe considerar que se cumplan las siguientes condiciones: a) Su costo sea significativo; b) Se sustituyan a intervalos regulares; y c) Tengan vida útil claramente diferente al activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 9,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso son activos tangibles, muebles e inmuebles que posee una entidad para su uso en la producción o suministro de bienes y servicios o para propósitos administrativos; y se espera que sean utilizados más de un período contable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso serán reconocidos cuando su costo unitario, o por grupo homogéneo, sea mayor o igual a 3 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de los bienes de uso comprende el precio de adquisición más todos los costos directamente relacionados con la ubicación del activo y las condiciones necesarias para que pueda operar, aunque algunos de ellos sean contratados separadamente; y el costo de desmantelamiento y rehabilitación cuando corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en la nota anterior ya que, al no existir asociación presupuestaria con el subtítulo 22, no es factible incorporar dichos gastos en forma directa al costo del activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la adquisición es al crédito con obligación de pago en ejercicios futuros, debe reconocerse el endeudamiento por el financiamiento obtenido. El endeudamiento debe considerarse percibido y aplicado a la obligación financiera.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 11514 Cuentas por Cobrar – Endeudamiento sólo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los terrenos y los edificios se contabilizan por separado, aun cuando se adquieran conjuntamente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso que son adquiridos por expropiación deben contabilizarse por el valor de la indemnización que se pague al expropiado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 9,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 10,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se debe considerar además los procedimientos K-01 Obtención y Servicio de Créditos Internos, y K-02 Obtención y Servicio de Créditos Externos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso son activos tangibles, muebles e inmuebles que posee una entidad para su uso en la producción o suministro de bienes y servicios o para propósitos administrativos; y se espera que sean utilizados más de un período contable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso serán reconocidos cuando su costo unitario, o por grupo homogéneo, sea mayor o igual a 3 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los terrenos y los edificios se contabilizan por separado, aun cuando se adquieran conjuntamente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la destinación o reasignación se requiere de una resolución de la Subsecretaría de Bienes Nacionales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El comodato es un contrato en que una de las partes entrega a la otra gratuitamente una especie, mueble o inmueble, para que haga uso de ella y con la obligación de restituir la misma especie en el tiempo convenido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso recibidos en comodato no se incorporan a las cuentas de bienes de uso, debiendo registrarse en cuentas de responsabilidad o derechos eventuales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de uso recibidos en comodato se valorizarán al valor libro en que estén registrados en la entidad que entrega los bienes de uso en comodato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo que se adquiere sin contraprestación, su costo se medirá por su valor razonable a la fecha de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El valor razonable será el valor del bien, el avalúo fiscal vigente o el valor de tasación que determine el organismo o profesional competente designado para tal efecto por la autoridad administrativa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los activos que se entreguen como consecuencia de una donación se registrarán a su valor libro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Son los desembolsos posteriores al reconocimiento inicial por concepto de reparaciones, mejoras y adiciones que incrementen en forma sustancial su vida útil o su capacidad productiva o eficiencia original, siempre y cuando su monto sea superior a 3 UTM, debiendo contabilizarse en la cuenta de bienes de uso correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en la nota anterior ya que al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-08",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los desembolsos por conceptos de reparaciones menores de 3 UTM deben contabilizarse como gastos patrimoniales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-08",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los reemplazos de elementos de un activo, el costo que ello involucre se tratará como adquisición de un activo incorporado y una baja del valor contable del activo sustituido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si no es posible determinar el valor contable de la parte reemplazada, podrá utilizarse su precio actual de mercado depreciado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en la nota anterior ya que al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La depreciación es la disminución regular del potencial de servicio de un activo Bien de Uso originada por su utilización, obsolescencia o antigüedad del mismo, efectuándose anualmente en función a la vida útil para cada activo determinada por el servicio. Sin perjuicio Contraloría General ha dispuesto una tabla referencial de vida útil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La depreciación de un activo comienza cuando está disponible para su uso y finaliza cuando el activo sea dado de baja. Por tanto, la depreciación no cesa cuando el activo esté sin utilizar, sea dado en comodato o se haya retirado de su uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La depreciación del primer año se calculará a contar de la fecha en que el bien está disponible para su uso o, si esto no fuera posible, a contar del mes siguiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se aplica el método de cálculo constante o lineal, siempre y cuando la entidad no haya solicitado a Contraloría General aplicar un método distinto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El cálculo y registro de la depreciación se efectúa en cada periodo contable, hasta que la vida útil estimada del bien se extinga, considerando como valor residual $1, al término del periodo proyectado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las reparaciones mayores e inspecciones que son periódicas, se deprecian por el tiempo que medie entre dos reparaciones o inspecciones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La base de la depreciación se debe recalcular producto de las erogaciones capitalizables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los cargos por depreciación se ajustarán en los ejercicios futuros en el evento que se halla determinado algún deterioro, es decir se deberá ajustar en función del nuevo valor contable revisado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 9,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las cuentas de bienes de uso depreciables y sus respectivas cuentas de valuación (incluida la cuenta de Deterioro), deben ajustarse en el ejercicio siguiente a aquel en que se extinga la vida útil estimada del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 10,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La vida útil de un bien debe revisarse al término de cada ejercicio. Si como consecuencia, significativamente de las estimaciones previas, el servicio debe modificar la vida útil del activo para ajustar la depreciación por los años restantes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 11,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad en casos debidamente fundados puede solicitar a Contraloría General efectuar un cambio en el método de depreciación o en el valor residual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Numero_Nota": 12,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El deterioro de valor es una pérdida en el potencial de servicio futuro de un bien de uso, adicional y aparte del reconocimiento anual de la depreciación y se efectúa de forma periódica.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El deterioro se debe reconocer cuando el valor libro del activo exceda a su monto recuperable, siempre que dicha diferencia sea significativa. Si este es mayor a 15 UTM se deberá solicitar autorización a Contraloría General para efectuar un ajuste por deterioro o una reversión de deterioro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si existe algún indicio que la pérdida en periodos anteriores ya no existe o ha disminuido, la entidad evaluará al final de cada período informado, procediendo a la reversión de lo contabilizado con anterioridad si el valor recuperable es superior a su valor contable. La reversión por deterioro no podrá hacer que el valor del bien supere su valor de recuperación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las cuentas de bienes de uso depreciables y sus respectivas cuentas de valuación (incluida la cuenta de Depreciación), deben ajustarse en el ejercicio siguiente a aquel en que se extinga la vida útil estimada del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un bien de uso se dará de baja en cuentas por inutilidad del bien de uso y no se espere obtener beneficios económicos futuros o potencial de servicios por su uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-12",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-13",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El menoscabo patrimonial de bienes presuntamente motivado por causa fortuita o de fuerza mayor, se debe cargar a valor libro en una cuenta especialmente habilitada con abono a los conceptos contables que registran la parte del activo que sufrió la pérdida o el daño.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-13",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Comprobado en forma fehaciente por los órganos competentes y por los medios que establece la ley, que no existe mérito para perseguir la responsabilidad pecuniaria de los presuntos inculpados por la ocurrencia de un caso fortuito o de causa mayor, debe concluirse que no existe deuda y, por ende, deudor; correspondiendo en este caso castigar la parte del activo que experimentó la pérdida o el daño.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-13",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-14",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el momento en que los deudores hagan efectivo en forma parcial o total el reintegro, reposición o indemnización de los perjuicios, sea en dinero o en especies, se deben cargar las cuentas de activo correspondientes con abono a la cuenta de Deudores.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-14",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses y/o reajustes establecidos en la sentencia, como asimismo los nuevos incrementos por estos conceptos a la deuda original, deben contabilizarse como ingresos patrimoniales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-14",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1, 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-15",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de los bienes de uso depreciables deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-15",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento está dirigido para aquellas instituciones autorizadas a realizar ventas de bienes de uso a plazo, es decir, la entrada de efectivo u otros medios equivalentes se difiere en el tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de bienes de uso depreciables deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al realizar la venta con cobro en ejercicios futuros, la institución debe reconocer la cuenta 21532 Cuentas por Pagar – Préstamos, por el financiamiento otorgado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 21532 Cuentas por Pagar – Préstamos sólo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se debe considerar además el procedimiento D-10 Préstamos por Ventas a Plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-17",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de bienes de uso no depreciables deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento está dirigido para aquellas instituciones autorizadas a realizar ventas de bienes de uso a plazo, es decir, la entrada de efectivo u otros medios equivalentes se difiere en el tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de bienes de uso no depreciables deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al realizar la venta con cobro en ejercicios futuros, la institución debe reconocer la cuenta 21532 Cuentas por Pagar – Préstamos, por el financiamiento otorgado. La venta debe considerarse cobrada y aplicada al préstamo otorgado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 21532 Cuentas por Pagar – Préstamos sólo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se debe considerar además el procedimiento D-10 Préstamos por Ventas a Plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las propiedades de inversión son bienes inmuebles que se tienen en su totalidad o en parte para obtener rentas, plusvalía o ambos, en lugar de utilizarlos como Bienes de Uso o destinarlos para su venta.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes que se utilizan para generar renta y para la prestación de servicios, el activo será reconocido como propiedad de inversión solamente cuando una parte insignificante del mismo se destine para fines administrativos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de las propiedades de inversión comprende el precio de adquisición más todos los costos directamente atribuibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el costo de los activos no se incluirán los intereses y otros costos que se incurran para financiar la adquisición del activo debido a que estos se consideran gasto patrimonial.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las propiedades de inversión son bienes inmuebles que se tienen en su totalidad o en parte para obtener rentas, plusvalía o ambos, en lugar de utilizarlos como Bienes de Uso o destinarlos para su venta.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes que se utilizan para generar renta y para la prestación de servicios, serán reconocidos como propiedad de inversión solamente cuando una parte insignificante del mismo se destine para fines administrativos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de las propiedades de inversión comprende el precio de adquisición más todos los costos directamente atribuibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que, al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si la adquisición es al crédito con obligación de pago en ejercicios futuros, debe registrarse un endeudamiento por el financiamiento obtenido. El endeudamiento debe considerarse percibido y aplicado a la obligación financiera contraída.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 11514 Cuentas por Cobrar – Endeudamiento, solo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el costo de los activos no se incluirán los intereses y otros costos que se incurran para financiar la adquisición del activo debido a que estos se consideran gasto patrimonial.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos derivados de la mantención diaria de la propiedad de inversión se consideran como gastos patrimoniales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 9,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 10,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente se debe considerar además los procedimientos K-01 Obtención y Servicio de Créditos Internos, y K-02 Obtención y Servicio de Créditos Externos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La depreciación es la disminución regular del potencial de servicio de un activo originada por su utilización, obsolescencia o antigüedad del mismo, efectuándose anualmente en función a la vida útil para cada activo determinada por el servicio. Sin perjuicio de lo anterior, Contraloría General ha dispuesto una tabla referencial de vida útil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La depreciación de un activo comenzará cuando esté disponible para su uso y finalizará cuando el activo sea dado de baja. Por tanto, la depreciación no cesará cuando el activo esté sin utilizar, sea dado en comodato o se haya retirado de su uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se aplicará el método de cálculo constante o lineal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El cálculo y registro de la depreciación debe efectuarse en cada periodo contable, hasta que la vida útil estimada del bien se extinga, considerando como valor residual $1, al término del periodo proyectado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los cargos por depreciación se ajustarán en los ejercicios futuros en el evento que se haya determinado algún deterioro, es decir se deberá ajustar en función del nuevo valor contable revisado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La vida útil de un bien debe revisarse al término de cada ejercicio. Si como consecuencia de ello, las expectativas de vida útil difieren significativamente de las estimaciones previas, el servicio debe modificar la vida útil del activo para ajustar la depreciación por los años restantes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad en casos debidamente fundados podrá solicitar a Contraloría General efectuar un cambio en el método de depreciación o en el valor residual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Es una pérdida en el potencial de servicio futuro, adicional y aparte del reconocimiento anual de la depreciación y se efectúa de forma excepcional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El deterioro se debe reconocer cuando el valor libro del activo exceda a su monto recuperable, siempre que dicha diferencia sea significativa. Si este es mayor a 15 UTM se deberá solicitar autorización a Contraloría General para efectuar un ajuste por deterioro o una reversión de éste.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si existe algún indicio que la pérdida en periodos anteriores, ya no existe o ha disminuido, la entidad evaluará al final de cada período informado, procediendo a la reversión de lo contabilizado con anterioridad si el valor recuperable es superior a su valor contable. La reversión por deterioro no podrá hacer que el valor del bien supere su valor original.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el instante que una propiedad de inversión cambie su función principal de generar renta, debe traspasarse al bien de uso correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El bien de uso se reconocerá al valor libro existente al momento del cambio de función.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de propiedades de inversión deben ser reconocidas y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento está dirigido para aquellas instituciones autorizadas a realizar ventas a plazo, es decir, la entrada de efectivo u otros medios equivalentes se difiere en el tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de propiedades de inversión deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser medidos confiablemente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La venta a plazo realizada por la institución, se debe reconocer en la cuenta 21532 Cuentas por Pagar – Préstamos, por el financiamiento efectuado. La venta de bienes no financieros debe considerarse cobrada y aplicada al préstamo otorgado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 21532 Cuentas por Pagar – Préstamos, sólo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente se debe considerar además el procedimiento D-10 Préstamos por Ventas a Plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo intangible exige que el mismo sea perfectamente identificable, con el fin de poderlo distinguir claramente, lo cual se cumple cuando: a) Es separable, es decir, es susceptible de ser vendido, transferido, arrendado o intercambiado, ya sea individualmente o como parte de un contrato asociado a un activo o pasivo con el que guarde relación. b) Surge de acuerdos vinculantes (incluyendo derechos procedentes de contratos u otros derechos legales), o es generado internamente, con independencia de que esos derechos sean transferidos a futuro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un acuerdo vinculante describe un acuerdo que confiere a las partes derechos y obligaciones similares a los que tendrían si la forma fuera la de un contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo intangible se reconoce siempre y cuando: a) Cumple con la definición de activo intangible; b) Es probable que los beneficios económicos futuros o potencial de servicio que se han atribuido al mismo fluyan a la entidad; y c) El valor razonable o el costo de activo pueden ser medidos de forma fiable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconocen cuando su costo de adquisición sea mayor o igual a 30 UTM. Aquellos activos que son inferiores a este monto deben considerarse gastos del ejercicio excepto para aquellas entidades que adopten una política contable de grupos homogéneos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de los intangibles comprende el precio de adquisición incluido los aranceles de importación y los impuestos no recuperables que recaigan sobre la adquisición y cualquier costo directamente atribuible a la preparación del activo para su uso previsto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que, al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo intangible exige que el mismo sea perfectamente identificable, con el fin de poderlo distinguir claramente, lo cual se cumple cuando: a) Es separable, es decir, es susceptible de ser vendido, transferido, arrendado o intercambiado, ya sea individualmente o como parte de un contrato asociado a un activo o pasivo con el que guarde relación, independiente que la entidad tenga intención de separarlos; o b) Surge de acuerdos vinculantes (incluyendo derechos procedentes de contratos u otros derechos legales), o es generado internamente, con independencia de que esos derechos sean transferidos a futuro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un acuerdo vinculante describe un acuerdo que confiere a las partes derechos y obligaciones similares a los que tendrían si la forma fuera la de un contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo intangible se reconoce siempre y cuando: a) Cumple con la definición de activo intangible; b) Es probable que los beneficios económicos futuros o potencial de servicio que se han atribuido al mismo fluyan a la entidad; y c) El valor razonable o el costo de activo pueden ser medidos de forma fiable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los activos intangibles serán reconocidos cuando su costo de adquisición sea mayor o igual a 30 UTM. Aquellos activos que sean inferiores a este monto deberán considerarse gastos del ejercicio excepto para aquellas entidades que adopten una política contable de grupos homogéneos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de los intangibles comprende el precio de adquisición incluido los aranceles de importación y los impuestos no recuperables que recaigan sobre la adquisición y cualquier costo directamente atribuible a la preparación del activo para su uso previsto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que, al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 ó 2, según corresponda de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente, se deben considerar además los procedimientos K-01 Obtención y Servicio de Créditos Internos y K-02 Obtención y Servicio de Créditos Externos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para determinar si un activo generado internamente cumple los criterios de reconocimiento la entidad debe clasificarlo en: a) Fase de investigación; y b) Fase de desarrollo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo intangible en su fase de desarrollo, se reconocerá si, y sólo si, la entidad puede demostrar todas las condiciones siguientes: a) Es viable completar el activo intangible de forma que pueda estar disponible para su utilización o su venta; b) Existe la intención de completar el activo intangible para usarlo o venderlo; c) Existe la capacidad para utilizar o vender el activo intangible; d) La entidad debe demostrar la existencia de un mercado para el producto que genere el activo intangible o para el activo intangible en sí, o si va a ser utilizado internamente, la utilidad del mismo para la entidad; e) La disponibilidad de los recursos técnicos, financieros o de otro tipo adecuados, para completar el desarrollo; y f) Se puede medir de forma fiable, el desembolso atribuible al activo intangible durante su desarrollo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de un activo intangible generado internamente comprenderá todos los desembolsos incurridos desde que cumple con las condiciones antes mencionadas en la fase de desarrollo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que, al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "No se reconoce como activo intangible las marcas, los nombres de revistas registradas, los sellos o denominaciones editoriales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1, 2 ó 3, según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La amortización es la disminución regular del potencial de servicio de un activo intangible originada por su utilización, obsolescencia o antigüedad del mismo, efectuándose anualmente en función a la vida útil para cada activo determinada por el servicio. Sin perjuicio Contraloría General ha dispuesto una tabla referencial de vida útil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El valor contable de un activo intangible con una vida útil finita, se distribuirá sobre una base sistemática a lo largo de su vida útil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La amortización comenzará cuando el activo esté disponible para su utilización, es decir, cuando se encuentre en las condiciones necesarias para que pueda operar de la forma prevista por la entidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La amortización finalizará en la fecha más temprana de las siguientes: a) La fecha en que el activo se clasifique como mantenido para la venta; o b) La fecha en que sea dado de baja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El cálculo y registro de la amortización debe efectuarse en cada período contable, hasta que la vida útil estimada del bien se extinga, considerando como valor residual $0, al término del período proyectado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La vida útil de los activos intangibles que se originen de acuerdos vinculantes no excederán del período del contrato, si este puede ser renovado debe incluir los periodos de renovación para el cálculo de la vida útil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El deterioro de bienes intangibles es una pérdida en el potencial de servicio futuro adicional y aparte del reconocimiento anual de la amortización y se efectúa de forma excepcional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para los activos intangibles cuya vida útil es finita se debe evaluar deterioro solamente si existen indicios y los que tienen vida útil infinita al término de cada ejercicio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El deterioro se debe reconocer cuando el valor libro del activo exceda a su monto recuperable, siempre que dicha diferencia sea significativa. Si este es mayor a 15 UTM se deberá solicitar autorización a Contraloría General para efectuar un ajuste por deterioro o una reversión de éste.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si existe algún indicio que la pérdida en periodos anteriores, ya no existe o ha disminuido, la entidad debe evaluar al final de cada período informado, procediendo a la reversión de lo contabilizado con anterioridad si el valor recuperable es superior a su valor contable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La reversión por deterioro no podrá hacer que el valor del bien supere su valor original.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de bienes intangibles deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Es probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas de la propiedad; d) La entidad deja de ser responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismos; y e) Los costos relacionados a la transacción pueden ser determinados con fiabilidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento está dirigido para aquellas instituciones autorizadas a realizar ventas de bienes intangibles a plazo, es decir, la entrada de efectivo u otros medios equivalentes se difiere en el tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de la venta de bienes intangibles deben ser reconocidos y registrados cuando se cumplen todas y cada una de las siguientes condiciones: a) Los ingresos pueden ser medidos con fiabilidad; b) Cuando sea probable que la entidad reciba los rendimientos económicos o potencial de servicio asociados a la transacción; c) La entidad ha transferido al comprador los riesgos y ventajas, de tipo significativo, derivado de la propiedad de los bienes; d) La entidad deja de ser la responsable de la gestión corriente de los bienes vendidos, no retiene el control efectivo de los mismo; y e) Los costos incurridos o por incurrir, relacionados a la transacción pueden ser determinados con fiabilidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al realizar la venta con cobro en ejercicios futuros, la institución debe reconocer la cuenta 21532 Cuentas por Pagar – Préstamos, por el financiamiento efectuado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La venta debe considerarse cobrada y aplicada al préstamo dado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 21532 Cuentas por Pagar – Préstamos, sólo se puede utilizar teniendo la autorización en su presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Finalmente se debe considerar además el procedimiento D-10 Préstamos por Ventas a plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo que se adquiere sin contraprestación, su costo se medirá por su valor razonable a la fecha de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El valor razonable, si no existiera un mercado de referencia fiable, se podrá establecer en base al valor de tasación que determine el organismo o profesional competente designado para tal efecto por la entidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los activos que se entreguen como consecuencia de una donación se registrarán a su valor libro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable de los costos incurridos en la ejecución de estudios básicos y proyectos de inversión, destinados a la actividad institucional, los cuales son identificados de acuerdo a lo establecido en el artículo 19 bis del decreto ley N° 1.263, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los hechos económicos relacionados con los costos en estudios básicos y proyectos deben contabilizarse en cuentas especiales de activo, en forma transitoria, hasta la incorporación del activo como bienes de uso, de acuerdo a su naturaleza.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al 31 de diciembre de cada año deben traspasarse a las cuentas de costos acumulados, el monto de la ejecución de los proyectos efectuados durante el año en curso. En el último año de ejecución del proyecto, este traspaso se debe efectuar previo al reconocimiento del bien de uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Una vez finalizado el proyecto deben saldarse las cuentas de costos acumulados reconociéndose los bienes de uso correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 (141 Bienes de Uso Depreciables) debe ser registrada a nivel cuenta 1 o 2 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "ASIENTO_J-01-04"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable de los costos incurridos en la ejecución de estudios básicos y proyectos de inversión, destinados a bienes nacionales de uso público que constituyen infraestructura pública, los cuales son identificados de acuerdo a lo establecido en el artículo 19 bis del decreto ley N° 1.263, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el caso de existir anticipos a contratistas asociados al proyecto, estos se deben contabilizar de acuerdo al procedimiento D – 09 Anticipos a Contratistas Incorporados al Presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los hechos económicos relacionados con los costos en proyectos deben contabilizarse en cuentas especiales de activo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al 31 de diciembre de cada año deben traspasarse a las cuentas de costos acumulados, el monto de la ejecución de los proyectos efectuados durante el año en curso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Una vez finalizado el proyecto deben saldarse las cuentas de costo acumulados reconociéndose la infraestructura pública correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable de los costos incurridos en la ejecución de estudios básicos y programas de inversión, destinados a bienestar social, los cuales son identificados de acuerdo a lo establecido en el artículo 19 bis del decreto ley N° 1.263, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los hechos económicos relacionados con los costos en estudios básicos y programas de inversión deben contabilizarse en cuentas especiales de activo, en forma transitoria, hasta su liquidación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el mismo instante del devengamiento de la obligación la entidad debe reconocer el gasto patrimonial.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al 31 de diciembre de cada año deben traspasarse a las cuentas de costos acumulados, el monto de la ejecución de los proyectos efectuados durante el año en curso. En el último año de ejecución, el traspaso se debe efectuar previo a la liquidación del estudio o programa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable de los bienes muebles e inmuebles que se adquieren con recursos del Fondo Nacional de Desarrollo Regional de acuerdo a la ley 19.175, Ley Orgánica del Gobierno Interior, para ser transferidos a entidades públicas o privadas sin fines de lucro, que realicen servicios de utilidad pública.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de los bienes de uso comprende el precio de adquisición; todos los costos directamente relacionados con la ubicación del activo y las condiciones necesarias para que pueda operar; y el costo de desmantelamiento y rehabilitación cuando corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Deberá crearse una sub cuenta por cada concepto a fin de diferenciar estos bienes de aquellos adquiridos para uso institucional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconocerá la transferencia de los bienes muebles e inmuebles a las entidades encargadas de su administración o de la prestación de servicio correspondiente, desde el momento en que estos bienes sean asignados mediante resolución del intendente, expedida en un plazo no superior a noventa días, contado desde la recepción de los bienes adquiridos o del acta definitiva de la unidad técnica correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1, 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable de los bienes muebles e inmuebles que se adquieren o construyen con recursos del Fondo Nacional de Desarrollo Regional de acuerdo a la ley 19.175, Ley Orgánica del Gobierno Interior, mediante proyectos de inversión, para ser transferidos a entidades públicas o privadas sin fines de lucro, que realicen servicios de utilidad pública.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El otorgamiento de los anticipos a contratistas está señalado en el procedimiento D - 09 Anticipos a Contratistas Incorporados al Presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al 31 de diciembre de cada año deben traspasarse a las cuentas de costos acumulados, el monto de la ejecución de los proyectos efectuados durante el año en curso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Una vez finalizado el proyecto deben saldarse las cuentas de costo acumulados reconociéndose los bienes de uso correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Deberá crearse una sub cuenta por cada concepto a fin de diferenciar estos bienes de aquellos adquiridos para uso institucional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconoce la transferencia de los bienes muebles e inmuebles a las entidades encargadas de su administración o de la prestación de servicio correspondiente, desde el momento en que estos bienes sean asignados mediante resolución del intendente, expedida en un plazo no superior a noventa días, contado desde la recepción de los bienes adquiridos o del acta definitiva de la unidad técnica correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 1, 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Estos pasivos financieros corresponden a instrumentos de deuda cuyos pagos son fijos o determinables, que no se negocian en un mercado activo y para los que no se tienen la intención de transferirlos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Solo se reconocerán cuando la entidad se convierte en parte obligada, según la regulación del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El devengamiento y percepción del endeudamiento se debe registrar por el monto líquido, en la cuenta 11514 Cuentas por Cobrar – Endeudamiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directamente atribuibles corresponden a costos de emisión y de contratación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Después del reconocimiento inicial el pasivo financiero se medirá al costo amortizado utilizando el método de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses devengados se contabilizaran en los resultados del ejercicio utilizando la base de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas al nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Estos pasivos financieros corresponden a instrumentos de deuda cuyos pagos son fijos o determinables, que no se negocian en un mercado activo y para los que no se tienen la intención de transferirlos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Solo se reconocerán cuando la entidad se convierte en parte obligada, según la regulación del instrumento en cuestión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El devengamiento y percepción del endeudamiento se debe registrar por el monto líquido, en la cuenta 11514 Cuentas por Cobrar – Endeudamiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directamente atribuibles corresponden a costos de emisión y de contratación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Después del reconocimiento inicial el pasivo financiero se medirá al costo amortizado utilizando el método de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los intereses devengados se contabilizaran en los resultados del ejercicio utilizando la base de la tasa de interés efectiva.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas al nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para registrar la deuda pública indirecta del Fisco u otro Organismo del sector Público, deberán utilizarse las cuentas específicas del subgrupo Deuda Pública Indirecta, establecidas en la resolución CGR. N° 16, de 2015, sobre Normativa del Sistema General de la Nación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los reajustes de las garantías a la fecha de vencimiento de las cuotas y/o al término del ejercicio, por variación de la moneda de origen respecto de la moneda de registro, debe contabilizarse en los mismos términos que el otorgamiento de la garantía, cuando sea mayor la responsabilidad, y como cese de responsabilidades cuando sea menor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los gastos en personal son pasivos financieros en los que existe una obligación de entregar efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad reconocerá solo cuando se convierta en parte obligada, según el contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los gastos en personal se valorizarán por el valor contractual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 o 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los honorarios son pasivos financieros en los que existe una obligación de entregar efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad reconocerá solo cuando se convierta en parte obligada, según el contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los gastos en personal se valorizarán por el valor contractual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad pagadora debe retener un 10% de impuesto sobre el monto íntegro de las rentas ganadas por el prestador de servicios, en conformidad con el DL. N° 824, de 1974, y sus modificaciones posteriores, cifra que debe ser enterada en arcas fiscales dentro de los doce primeros días del mes siguiente. (Circular del SII. N° 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los profesionales liberales, los técnicos profesionales no universitarios y los que desempeñen cualquier profesión u ocupación lucrativa comprendida en el N° 2 del artículo 42 de la Ley sobre Impuesto a la Renta, están obligados a emitir boleta por los ingresos u honorarios que perciban (Circular del SII. N° 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad podrá emitir boleta de servicios por cuenta de terceras personas, cuando estas últimas tengan el carácter de prestadores de servicios ocasionales; sean contribuyentes de difícil fiscalización, o presten servicios en forma personal en los que prima su habilidad esencialmente manual (Circular del SII. N° 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las personas contratadas a honorarios en la administración pública están afectas al impuesto único a los trabajadores establecido en el N° 1 del artículo 43 de la Ley sobre Impuesto a la Renta, respecto de las citadas remuneraciones, siempre que reúnan los siguientes requisitos copulativos, de acuerdo a lo preceptuado en el artículo 16 del DL. N° 824, de 1974, y Circulares del SII. N°s 35 y 49, ambas de 1985: a) Que sus emolumentos se fijen de acuerdo a lo dispuesto en el artículo 33 del DL. N° 249, de 1973, sobre Escala Única de Sueldos; b) Que presten sus servicios sujetos a jornada diaria de trabajo; y c) Que las remuneraciones sean percibidas en cuotas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento contable corresponde a anticipos de fondos que se entregan a funcionarios para cometidos de comisiones de servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se deben reconocer a su valor nominal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 3, es decir, 531010406 Comisiones de Servicios en el País, 531010407 Comisiones de Servicios en el Exterior, 531020406 Comisiones de Servicios en el País y 531020407 Comisiones de Servicios en el Exterior, de acuerdo al plan de cuenta, según corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las recuperaciones a que se refiere el artículo 12 de la Ley N° 18.196, que perciban los órganos y servicios públicos a contar del año 2001, según Ley N° 19.702 Ley de Presupuestos, constituirán ingresos propios y se incorporarán a sus presupuestos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad debe tener presente que el plazo para requerir a los servicios de salud las devoluciones que tienen lugar en caso de licencia médica de sus funcionarios, es de seis meses desde que finalizó el período por el cual se otorgó la licencia médica, de acuerdo a lo señalado en el artículo 155 del decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Así también la entidad debe considerar que el plazo de prescripción a aplicar a las Instituciones de salud previsional o cajas de compensación, es de cinco años, de acuerdo a lo establecido en el artículo 2515 del Código Civil.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada al nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las asignaciones familiares pagadas con recursos de la entidad, dan origen a constituir al FUPF como deudor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La recuperación de las asignaciones familiares pagadas a trabajadores que se rigen por el Código del Trabajo, se efectúa mediante su compensación con los valores a enterar en el Instituto de Previsión Social, por concepto de imposiciones y aporte patronal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el momento que se determine la existencia de un pago de gastos en personal en exceso, debe constituirse en deudor al funcionario afectado y a los organismos correspondientes como la entidad de previsión, FONASA y otros, situación que debe contabilizarse en la cuentas de activo Deudores por Gastos Pagados en Exceso, cuando la recuperación es durante el ejercicio contable o Deudores si es en ejercicios siguientes al de su ocurrencia.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si el reintegro de los recursos monetarios se produce en el mismo ejercicio contable en el cual se efectuó el pago en exceso, se deben ajustar con negativo las cuentas acreedores presupuestarios correspondientes, con abono a la cuenta de activo Deudores por Gastos Pagados en Exceso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Si el reintegro de los recursos monetarios se produce en ejercicios contables siguientes en el cual se efectuó el pago en exceso, los derechos que se originen por tal motivo deben contabilizarse en cuenta Otros Ingresos Corrientes de deudores presupuestarios, con cargo a la cuenta por cobrar Deudores.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 3, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las rentas por el arrendamiento de las viviendas o casas habitacionales proporcionadas por el Estado a sus funcionarios constituyen ingresos propios de las entidades públicas a los cuales estén destinados los inmuebles respectivos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Participa en el procedimiento L – 01, Remuneraciones del personal de la entidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la provisión reconocida es por la mejor estimación del desembolso necesario para pagar la obligación presente, la cual es el monto que la entidad racionalmente pagaría para extinguir la obligación o transferirla a un tercero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El ajuste de la provisión por la parte devengada tiene por objeto simplificar el efecto en el devengamiento de las obligaciones financieras.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-10",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con nota 1 debe registrarse a nivel cuenta 2 o 3 según corresponda de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión es un pasivo cuyo monto y vencimiento es incierto y para reconocerlo la entidad debe cumplir las siguientes condiciones: a) Tiene una obligación presente (legal, contractual o implícita), como resultado de un hecho pasado; b) La probabilidad de ocurrencia es igual o mayor al 50%; y c) Puede efectuar una estimación fiable del monto de la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Es reconocida cuando su monto es mayor o igual a 1.000 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la provisión reconocida es por la mejor estimación del desembolso necesario para pagar la obligación presente, el cual es el monto que la entidad racionalmente pagaría para extinguir la obligación o transferirla a un tercero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para provisiones de más de tres años, el monto es el valor actual de los desembolsos que se esperan sean necesarios para pagar la obligación, para cuyo efecto se aplica como tasa de descuento la tasa de endeudamiento del Fisco para un plazo de vencimiento análogo. No se aplica ningún tipo de descuento para las provisiones con vencimiento igual o inferior a dicho periodo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las provisiones medidas a su valor actual, este aumenta en cada periodo para reflejar el paso del tiempo, para lo cual se utiliza la tasa de endeudamiento del Fisco. Al final de cada ejercicio se debe revisar y ajustar, si corresponde, para reflejar la mejor estimación existente en ese momento y reasignar las cuentas considerando el plazo de vencimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Esta provisión corresponde a una bonificación para los funcionarios de carrera y contrata, que tengan 65 o más años de edad si son hombres y 60 o más años si son mujeres, que presentarán la renuncia voluntaria de sus cargos. Son beneficios que se pagan por los servicios prestados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-12",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión por Incentivo al Retiro es un pasivo cuyo monto y vencimiento es incierto y para reconocerlo la entidad debe cumplir las siguientes condiciones: a) Tiene una obligación presente (legal, contractual o implícita), como resultado de un hecho pasado; b) La probabilidad de ocurrencia es igual o mayor al 50%; y c) Puede efectuar una estimación fiable del monto de la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-12",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión será reconocida cuando su monto es mayor o igual a 1.000 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-12",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la provisión reconocida es por la mejor estimación del desembolso necesario para pagar la obligación presente, el cual es el monto que la entidad racionalmente pagaría para extinguir la obligación o transferirla a un tercero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento se utiliza si la autoridad de la entidad ha decidido llevar un control contable de ellos, en atención de la materialidad asegurando al final del ejercicio reconocer como gastos las existencias consumidas. De lo contrario, se tratarán como gasto cuando se adquieren, aplicando el procedimiento M-02 Adquisición de Bienes de Consumo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo comprende el precio de compra incluyendo los impuestos de importación y otros aranceles, los transportes, el almacenamiento y otros costos directamente atribuibles. Los descuentos comerciales, las rebajas y otras partidas similares se deducirán para determinar el costo de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de consumo se valorizarán a su costo en el momento de su reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo comprende el precio de compra incluyendo los impuestos de importación y otros aranceles, los transportes, el almacenamiento y otros costos directamente atribuibles. Los descuentos comerciales, las rebajas y otras partidas similares se deducirán para determinar el costo de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad debe mantener un control administrativo, que incluya el control físico de las especies.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se consideran existencias los materiales y suministros cuando estos son significativos y directamente relacionados con la prestación del servicio o distribución a terceros. Para esto, se debe evaluar, entre otros, los criterios cualitativos contenidos en el marco conceptual, como por ejemplo, el costo versus beneficio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La cuenta 12103 IVA – Crédito Fiscal debe utilizarse, exclusivamente, por las entidades que tengan derecho al crédito fiscal, en conformidad con el DL. N° 825, de 1974, Ley sobre Impuesto a las Ventas y Servicios, y sus modificaciones. En caso contrario, el impuesto pagado en la compra debe formar parte del costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de las existencias comprende todos los desembolsos derivados de su adquisición, conversión, y otros costos en los que se incurra para darles su condición y ubicación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de adquisición es el precio de compra incluyendo los impuestos de importación y otros aranceles (que no son recuperables), los transportes, el almacenamiento y otros costos directamente atribuibles a las mercaderías, materiales y suministros. Los descuentos comerciales, las rebajas y otras partidas similares se deducirán para determinar el costo de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las existencias que se adquieren a través de una transacción sin contraprestación, su costo es su valor razonable en la fecha de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al menos al término del ejercicio, las existencias deberán medirse al menor valor entre el costo y el valor realizable neto, el cual corresponde al precio estimado de venta en el curso ordinario de las operaciones, menos los costos estimados para terminar su producción y los necesarios para llevar a cabo la venta, intercambio o distribución.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las existencias que se mantienen para distribuir sin contraprestación a cambio, o por una contraprestación insignificante; o para consumirlos en el proceso de producción de bienes o servicios deberán medirse al menor valor entre el costo y el costo corriente de reposición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Numero_Nota": 8,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se consideran existencias los materiales y suministros cuando están directamente relacionados con la prestación del servicio o distribución a terceros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La cuenta 12103 IVA – Crédito Fiscal debe utilizarse, exclusivamente, por las entidades que tengan derecho al crédito fiscal, en conformidad con el DL. N° 825, de 1974, Ley sobre Impuesto a las Ventas y Servicios, y sus modificaciones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El costo de conversión comprende aquellos directamente relacionados con las unidades producidas, tales como mano de obra directa y costos indirectos, variables o fijos, que se haya incurrido para transformar las materias primas en productos terminados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior ya que, al no existir asociación presupuestaria con el subtítulo 21 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al menos al término del ejercicio, las existencias deberán medirse al menor valor entre el costo y el valor realizable neto, el cual corresponde al precio estimado de venta en el curso ordinario de las operaciones, menos los costos estimados para terminar su producción y los necesarios para llevar a cabo la venta, intercambio o distribución.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las existencias que se mantienen para distribuir sin contraprestación a cambio, o por una contraprestación insignificante; o para consumirlos en el proceso de producción de bienes o servicios deberán medirse al menor valor entre el costo y el costo corriente de reposición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 ó 3, según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Un activo que se adquiere sin contraprestación, su costo se medirá por su valor razonable a la fecha de adquisición.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El valor razonable en general será el valor mercado, sin embargo si este no existiera, se podrá establecer en base al valor de tasación que determine el organismo o profesional competente designado para tal efecto por la entidad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las existencias que se entregan como consecuencia de una donación se deben medir al valor libro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento se utiliza cuando el arrendador no transfiere al arrendatario sustancialmente todos los riesgos y ventajas inherentes a la propiedad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las cuotas se reconocen como gastos de forma lineal, durante el transcurso del plazo del arrendamiento, salvo que exista otra modalidad sistemática de reparto para reflejar que sea representativa del patrón de tiempo del beneficio del usuario.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El arrendamiento financiero de bienes de uso con opción de compra – Leasing Financiero – se reconoce cuando el arrendador transfiera al arrendatario todos los riesgos y ventajas inherentes a la propiedad del activo. La propiedad del mismo, en su caso, puede o no ser transferida.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los activos y pasivos deberían ser reconocidos por montos iguales dados por el menor valor entre el valor razonable de la propiedad arrendada y el valor presente del precio mínimo de los pagos por arrendamiento, determinados cada uno al inicio del arrendamiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para el cálculo del valor presente de los pagos mínimos por el arrendamiento, el factor de descuento es la tasa de interés nominal del contrato, en caso de no existir otros pagos asociados, o en su defecto, la tasa de interés implícita de la operación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La tasa de interés implícita es la tasa de descuento que, al inicio del arrendamiento, produce que el valor presente de los pagos mínimos por el arrendamiento sea igual a la suma del valor razonable del activo arrendado y cualquier costo directo inicial del arrendador.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Cada una de las cuotas del arrendamiento se dividirá en dos partes que representan, respectivamente, los intereses y la amortización del pasivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El arrendamiento operativo es un contrato en virtud del cual la entidad cede al arrendatario, el derecho de usar un determinado activo, a cambio de una suma única de dinero o pago en cuotas durante un periodo de tiempo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad arrendadora no transfiere sustancialmente los riesgos y ventajas inherentes de la propiedad.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directos iniciales, incurridos por el arrendador en la negociación y contratación de un arrendamiento operativo, se agregan al valor libro del activo arrendado, siempre que sean significativos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El movimiento económico indicado con índice 2 se efectúa para activar los costos mencionados en el párrafo anterior, ya que al no existir asociación presupuestaria con el subtítulo 22 no es factible incorporar dichos gastos en forma directa al costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directos iniciales que fueron incorporados al valor libro del activo arrendado se reconocen como gastos a lo largo del plazo de arrendamiento, sobre la misma base que los ingresos del arrendamiento, es decir, de acuerdo al plazo fijado en el contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los ingresos procedentes de los arrendamientos operativos son reconocidos como ingresos de forma lineal a lo largo del plazo de arrendamiento, salvo que exista otra modalidad sistemática de reparto para reflejar que sea representativa del patrón de tiempo del beneficio del usuario.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 7,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta con índice 1 debe ser registrada a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento debe ser aplicado por aquellas entidades que generan ingresos que están afectos a la Ley de Impuestos a la Renta.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los impuestos son pasivos financieros en los que existe una obligación de entregar efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "En el caso de haberse estimado una provisión anteriormente esta se rebajará en el momento de registrar la obligación de pagar los impuestos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión es un pasivo cuyo monto y vencimiento es incierto y para reconocerlo la entidad debe cumplir las siguientes condiciones: a) Tiene una obligación presente (legal, contractual o implícita), como resultado de un hecho pasado; b) La probabilidad de ocurrencia es igual o mayor al 50%; y c) Puede efectuar una estimación fiable del monto de la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión de impuesto a la renta se deberá reconocer cualquiera sea su monto, sin considerar el umbral de 1.000 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la provisión reconocida es por la mejor estimación del desembolso necesario para pagar la obligación presente, el cual es el monto que la entidad racionalmente pagaría para extinguir la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El monto de la provisión reconocida es por la mejor estimación del desembolso necesario para pagar la obligación presente, el cual es el monto que la entidad racionalmente pagaría para extinguir la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para provisiones de más de tres años, el monto es el valor actual de los desembolsos que se esperan sean necesarios para pagar la obligación, para cuyo efecto se aplica como tasa de descuento la tasa de endeudamiento del Fisco para un plazo de vencimiento análogo. No se aplica ningún tipo de descuento para las provisiones con vencimiento igual o inferior a dicho periodo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las provisiones medidas a su valor actual, este aumentará en cada periodo para reflejar el paso del tiempo, para lo cual se utilizará la tasa de endeudamiento del Fisco.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las sentencias ejecutoriadas son pasivos financieros en los que existe una obligación de entregar efectivo, determinado por el tribunal correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los gastos por sentencias ejecutoriadas se valorizarán de acuerdo a lo determinado en el tribunal correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión es un pasivo cuyo monto y vencimiento es incierto y para reconocerlo la entidad debe cumplir las siguientes condiciones: a) Tiene una obligación presente (legal, contractual o implícita), como resultado de un hecho pasado; b) La probabilidad de ocurrencia es igual o mayor al 50%; y c) Puede efectuar una estimación fiable del monto de la obligación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La provisión por desmantelamiento y/o rehabilitación se deberá reconocer cualquiera sea su monto, sin considerar el umbral de 1.000 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se reconoce por el valor actual de los costos por desmantelamiento y/o rehabilitación del bien de uso, siempre que exista la obligación, establecida mediante una norma legal o contractual que estipule que el bien se debe devolver en las mismas condiciones en que fue recibido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se revisa al final de cada ejercicio y se ajusta, si corresponde, para reflejar la mejor estimación existente en ese momento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Se modifica como consecuencia de cambios en las estimaciones o de un cambio en la tasa de descuento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El incremento de la provisión por desmantelamiento y/o rehabilitación para reflejar el paso del tiempo, se reconocerá como gasto patrimonial, por lo menos, al término de cada ejercicio, utilizando la tasa de endeudamiento del Fisco.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los saldos de las cuentas de Deudores Presupuestarios deben traspasarse al término del ejercicio contable a la cuenta 12192 Cuentas por Cobrar de Ingresos Presupuestarios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los saldos de las cuentas de Acreedores Presupuestarios deben traspasarse al término del ejercicio contable a la cuenta 22192 Cuentas por Pagar de Gastos Presupuestarios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al término de cada ejercicio contable los saldos de las cuentas Ingresos Patrimoniales y Gastos Patrimoniales, deben traspasarse a la cuenta Resultado del ejercicio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice 1 deben ser registradas a nivel cuenta 2 ó 3 según corresponda, de acuerdo al plan de cuentas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al 31 de diciembre la diferencia de cambio resultante, se debe contabilizar con afectación al presupuesto de ingresos o de gastos, según corresponda, en moneda nacional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Al inicio de cada ejercicio contable los saldos del año anterior de Deudores y Acreedores Presupuestarios, deben traspasarse a las cuentas de Ingresos por Percibir y Deuda Flotante respectivamente, conforme lo determinado por el Clasificador Presupuestario vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  }
+]

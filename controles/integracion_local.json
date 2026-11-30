@@ -1,0 +1,666 @@
+{
+  "estado": "desplegado_local_prototipo_actualizado",
+  "alcance_estado": "Integración y comprobación básica local; no implica validación jurídica, revalidación independiente, certificación productiva ni publicación externa.",
+  "fuentes": [
+    {
+      "archivo": "fuentes_oficiales_2026/NICSP 2026.pdf",
+      "sha256_esperado": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "sha256_observado": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "coincide": true,
+      "copia_local": "data_sources/NICSP 2026.pdf",
+      "sha256_copia": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e"
+    },
+    {
+      "archivo": "fuentes_oficiales_2026/Oficio N° 17.461.pdf",
+      "sha256_esperado": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "sha256_observado": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "coincide": true,
+      "copia_local": "data_sources/Oficio N° 17.461.pdf",
+      "sha256_copia": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6"
+    },
+    {
+      "archivo": "fuentes_oficiales_2026/Oficio CGR N° OF213259.pdf",
+      "sha256_esperado": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "sha256_observado": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "coincide": true,
+      "copia_local": "data_sources/Oficio CGR N° OF213259.pdf",
+      "sha256_copia": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270"
+    }
+  ],
+  "archivos_entrada": [
+    {
+      "archivo": "trabajo_reconstruccion/01_normativa/datos/base_estructurada.json",
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77"
+    },
+    {
+      "archivo": "trabajo_reconstruccion/01_normativa/datos/referencias_internas.jsonl",
+      "sha256": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    {
+      "archivo": "trabajo_reconstruccion/02_planes/plan_publico_resultante_activo.jsonl",
+      "sha256": "f73790f682edb8ac6e5f6dce07731b18c75d52c97fde46779fd6a348b0c4d7c5"
+    },
+    {
+      "archivo": "trabajo_reconstruccion/02_planes/plan_municipal_resultante_activo.jsonl",
+      "sha256": "2a9d3a194932eda749a527ebb0f2e732ee2ce38f2a533302f19fea3ef8c42c55"
+    },
+    {
+      "archivo": "trabajo_reconstruccion/02_planes/plan_publico_resultante.jsonl",
+      "sha256": "7a3f5aeeb8373e84d58f27a22702644db6116ee63649561c84dc73dea2ebbda9"
+    },
+    {
+      "archivo": "trabajo_reconstruccion/02_planes/plan_municipal_resultante.jsonl",
+      "sha256": "1eda606fb6ebdaa47f90d405a88b1374d5cb968ef70814269308acc0c88f9612"
+    }
+  ],
+  "archivos_salida": [
+    {
+      "archivo": "data/normativa.json",
+      "sha256": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d"
+    },
+    {
+      "archivo": "data/normativa_search_index.json",
+      "sha256": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc"
+    },
+    {
+      "archivo": "data/referencias_internas.json",
+      "sha256": "49295b63b20d4b0474b7519a4df666d200808288fa171e3bfac02368dc610214"
+    },
+    {
+      "archivo": "data/plan_publico.json",
+      "sha256": "55cf6194fcb183976dc1399e8efbc1309bd0c377b4b3532f1390d5f9d71ba546"
+    },
+    {
+      "archivo": "data/plan_municipal.json",
+      "sha256": "0a9c5df39ef243ffb4e52b85ef4365aa9ad44e8dda8a03a450a9fc6365b67b1b"
+    },
+    {
+      "archivo": "data/lookup_publico.json",
+      "sha256": "17bc8f384e29c62fd8887dcb24d7d2e178eb2ed80b863534e444679a6d12f3ba"
+    },
+    {
+      "archivo": "data/lookup_municipal.json",
+      "sha256": "3341af4726779db3b0fb05a95cb305871d6d9c23744b56abf2e93c5e42daf89f"
+    },
+    {
+      "archivo": "data/plan_publico_tree.json",
+      "sha256": "739801d238442a7ee4f22b66462b5a5b403592045daf7f02ee25e714b0c82ba5"
+    },
+    {
+      "archivo": "data/plan_municipal_tree.json",
+      "sha256": "5aae93e7aeed7dbae6732bfc0440dfcf7be4b2c8c75c4b8bacb3c57d31e26453"
+    },
+    {
+      "archivo": "data/canonico_respaldo/plan_publico_resultante_total.jsonl",
+      "sha256": "7a3f5aeeb8373e84d58f27a22702644db6116ee63649561c84dc73dea2ebbda9"
+    },
+    {
+      "archivo": "data/canonico_respaldo/plan_municipal_resultante_total.jsonl",
+      "sha256": "1eda606fb6ebdaa47f90d405a88b1374d5cb968ef70814269308acc0c88f9612"
+    },
+    {
+      "archivo": "data/canonico_respaldo/manifiesto.json",
+      "sha256": "8c2c125203ea461701d37efcf4fe133498b4b166b477b446d0e8e8adbff26860"
+    },
+    {
+      "archivo": "data_sources/NICSP 2026.pdf",
+      "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e"
+    },
+    {
+      "archivo": "data_sources/Oficio N° 17.461.pdf",
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6"
+    },
+    {
+      "archivo": "data_sources/Oficio CGR N° OF213259.pdf",
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270"
+    },
+    {
+      "archivo": "js/data.js",
+      "sha256": "b3072a58a87631967aab192efda1731d7d1107c15a4becba527019840d92b5e5"
+    }
+  ],
+  "conteos": {
+    "normativa": {
+      "paginas": 234,
+      "unidades": 3005,
+      "definiciones_glosario": 120,
+      "referencias": 186,
+      "internas_resueltas": 169,
+      "externas_identificadas": 17,
+      "indice_busqueda": 3005
+    },
+    "planes": {
+      "publico": {
+        "activas": 1354,
+        "lookup": 1354,
+        "nodos_arbol": 1354,
+        "respaldo_total": 1374,
+        "ruta_930": "9.930"
+      },
+      "municipal": {
+        "activas": 1294,
+        "lookup": 1294,
+        "nodos_arbol": 1294,
+        "respaldo_total": 1316,
+        "ruta_930": "9.930"
+      }
+    }
+  },
+  "reglas_transformacion": [
+    "base_estructurada.json es la única entrada de contenido para Normativa; el PDF no se reconstruye ni se usa como texto de entrada.",
+    "texto_extraido se conserva literalmente para presentación; texto_normalizado_busqueda se usa solo para búsqueda.",
+    "Las 186 referencias conservan origen, destino, ámbito y estado; las externas no reciben enlaces internos.",
+    "Solo los archivos resultante_activo alimentan planes, lookups, árboles y data.js.",
+    "Los resultados totales se copian como respaldo canónico separado y rotulado; no se mezclan con la interfaz.",
+    "La jerarquía de presentación usa codigo_padre; para 930 usa excepcionalmente contenedor_documental_codigo=9 y conserva codigo_padre/codigo_padre_calculado=93.",
+    "Clasificador, Procedimientos y definiciones auxiliares se mantienen sin cambios sustantivos y se comparan byte por byte.",
+    "js/data.js se genera por script sin marcas de tiempo; una segunda ejecución debe producir archivos idénticos."
+  ],
+  "controles": [
+    {
+      "id": "fuentes_hashes",
+      "resultado": "superado",
+      "detalle": "Tres fuentes oficiales y sus copias coinciden con los hashes declarados"
+    },
+    {
+      "id": "normativa_cobertura",
+      "resultado": "superado",
+      "detalle": "234 páginas; 3.005 unidades; 120 definiciones; 186 referencias; 169 internas resueltas; 17 externas; índice de 3.005 unidades"
+    },
+    {
+      "id": "normativa_identidad_canonica",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas son idénticas a la base canónica"
+    },
+    {
+      "id": "normativa_texto_y_busqueda",
+      "resultado": "superado",
+      "detalle": "El índice cubre cada unidad; texto literal y texto derivado permanecen separados y sin truncar"
+    },
+    {
+      "id": "referencias_casos_obligatorios",
+      "resultado": "superado",
+      "detalle": "REF-00189 y REF-00190 exactas; sin enlaces espurios; externas sin destino interno ficticio"
+    },
+    {
+      "id": "empaquetado_normativa",
+      "resultado": "superado",
+      "detalle": "DATA_normativa y DATA_normativa_search reproducen exactamente los JSON"
+    },
+    {
+      "id": "plan_publico_conteo_unicidad",
+      "resultado": "superado",
+      "detalle": "1354 cuentas activas y códigos únicos"
+    },
+    {
+      "id": "plan_publico_fidelidad",
+      "resultado": "superado",
+      "detalle": "Denominación fiel para presentación, denominación derivada para búsqueda y códigos/segmentos como cadenas"
+    },
+    {
+      "id": "plan_publico_coherencia",
+      "resultado": "superado",
+      "detalle": "JSON, lookup, árbol y variables embebidas son coherentes"
+    },
+    {
+      "id": "plan_publico_cuenta_930",
+      "resultado": "superado",
+      "detalle": "930 está bajo el contenedor documental 9; no existe nodo 93 ni reasignación a 92; excepción conservada"
+    },
+    {
+      "id": "plan_publico_respaldo_total",
+      "resultado": "superado",
+      "detalle": "Respaldo canónico separado: 1374 cuentas totales; no alimenta la interfaz activa"
+    },
+    {
+      "id": "plan_municipal_conteo_unicidad",
+      "resultado": "superado",
+      "detalle": "1294 cuentas activas y códigos únicos"
+    },
+    {
+      "id": "plan_municipal_fidelidad",
+      "resultado": "superado",
+      "detalle": "Denominación fiel para presentación, denominación derivada para búsqueda y códigos/segmentos como cadenas"
+    },
+    {
+      "id": "plan_municipal_coherencia",
+      "resultado": "superado",
+      "detalle": "JSON, lookup, árbol y variables embebidas son coherentes"
+    },
+    {
+      "id": "plan_municipal_cuenta_930",
+      "resultado": "superado",
+      "detalle": "930 está bajo el contenedor documental 9; no existe nodo 93 ni reasignación a 92; excepción conservada"
+    },
+    {
+      "id": "plan_municipal_respaldo_total",
+      "resultado": "superado",
+      "detalle": "Respaldo canónico separado: 1316 cuentas totales; no alimenta la interfaz activa"
+    },
+    {
+      "id": "datos_fuera_alcance_preservados",
+      "resultado": "superado",
+      "detalle": "Clasificador, Procedimientos y definiciones auxiliares conservados byte por byte respecto de la copia original"
+    },
+    {
+      "id": "empaquetado_datos_no_actualizados",
+      "resultado": "superado",
+      "detalle": "Los datos no actualizados embebidos coinciden con sus JSON preservados"
+    },
+    {
+      "id": "generacion_repetible",
+      "resultado": "superado",
+      "detalle": "Segunda generación completada; hashes funcionales idénticos en todos los productos generados"
+    }
+  ],
+  "resultado_controles_datos": "superado",
+  "pruebas_humo": {
+    "resultado_general": "superado",
+    "servidor_detenido": true,
+    "servidor": {
+      "comando": "npm run dev -- --host 127.0.0.1 --port 7100",
+      "inicio": "superado",
+      "controles_http": 15,
+      "resultado_http": "superado",
+      "detalle_http": "controles/http.json",
+      "cierre_comprobado": "La URL local dejó de responder antes de registrar este resultado"
+    },
+    "navegador": {
+      "rutas": {
+        "Inicio": "superado",
+        "Normativa": "superado",
+        "Clasificador": "superado",
+        "Plan Municipal": "superado",
+        "Plan Público": "superado",
+        "Procedimientos Municipal": "superado",
+        "Procedimientos Público": "superado"
+      },
+      "normativa": {
+        "busqueda": "de acuerdo con la norma de Cambios en las Estimaciones",
+        "resultados_observados": 1,
+        "apertura_unidad": "cgr-resolucion-1-2026:numeral:impuestos:10",
+        "unidad_correcta_y_texto_literal_visible": true,
+        "enlace_pdf_accionado": true,
+        "pdf_http_200": true,
+        "pdf_content_type": "application/pdf",
+        "pdf_bytes": 7881136,
+        "pdf_sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e"
+      },
+      "planes": {
+        "municipal": {
+          "arbol": "superado",
+          "indice": "superado",
+          "busqueda_codigo_930": "superado",
+          "busqueda_denominacion": "superado",
+          "detalle_930": "930 — Otras Cuentas de Responsabilidades o Derechos Eventuales",
+          "lookup_930": "9.930",
+          "sin_nodo_93": true
+        },
+        "publico": {
+          "arbol": "superado",
+          "indice": "superado",
+          "busqueda_codigo_930": "superado",
+          "busqueda_denominacion": "superado",
+          "detalle_930": "930 — OTRAS CUENTAS DE RESPONSABILIDADES O DERECHOS EVENTUALES",
+          "lookup_930": "9.930",
+          "sin_nodo_93": true
+        }
+      },
+      "tema_claro_oscuro_claro": "superado",
+      "errores_consola_durante_recorrido": [],
+      "solicitudes_dominios_externos": [],
+      "solicitudes_carga_inicial": 11,
+      "respuestas_http_carga_inicial_200": 11,
+      "bytes_transferidos_carga_inicial": 18113658,
+      "dom_content_loaded_ms_observado": 844,
+      "desbordamiento_horizontal_observado": false,
+      "revision_visual": "Inicio y Plan Público revisados mediante capturas; aviso temporal, datos y jerarquía 9 > 930 visibles"
+    },
+    "offline": {
+      "resultado": "superado",
+      "metodo": "Edge headless, apertura file:// sin servidor",
+      "inicio_y_datos_embebidos": "superado",
+      "detalle": "controles/offline.json"
+    },
+    "alcance": "Pruebas básicas de integración y humo; no constituyen revisión exhaustiva de contenido, validación jurídica ni certificación productiva."
+  },
+  "archivos_respecto_copia_original": {
+    "agregados": [
+      ".gitignore",
+      "LEEME.md",
+      "contenido/normativa_guiada/activos_intangibles.json",
+      "contenido/normativa_guiada/activos_no_corrientes_venta_operaciones_discontinuadas.json",
+      "contenido/normativa_guiada/acuerdos_conjuntos.json",
+      "contenido/normativa_guiada/agricultura.json",
+      "contenido/normativa_guiada/ajustes_a_disponibilidades.json",
+      "contenido/normativa_guiada/anticipos_de_fondos.json",
+      "contenido/normativa_guiada/arrendamientos.json",
+      "contenido/normativa_guiada/beneficios_a_los_empleados.json",
+      "contenido/normativa_guiada/beneficios_sociales.json",
+      "contenido/normativa_guiada/bienes_de_uso.json",
+      "contenido/normativa_guiada/combinacion_de_entidades.json",
+      "contenido/normativa_guiada/concesiones.json",
+      "contenido/normativa_guiada/costo_estudios_proyectos_programas_inversion.json",
+      "contenido/normativa_guiada/deterioro_activos_generadores_no_generadores.json",
+      "contenido/normativa_guiada/detrimento.json",
+      "contenido/normativa_guiada/efectos_variaciones_tipos_cambio.json",
+      "contenido/normativa_guiada/errores.json",
+      "contenido/normativa_guiada/esquema_contenido.json",
+      "contenido/normativa_guiada/estado_cambios_patrimonio_neto.json",
+      "contenido/normativa_guiada/estado_flujos_efectivo.json",
+      "contenido/normativa_guiada/estado_resultados.json",
+      "contenido/normativa_guiada/estado_situacion_financiera.json",
+      "contenido/normativa_guiada/estado_situacion_presupuestaria.json",
+      "contenido/normativa_guiada/estados_financieros.json",
+      "contenido/normativa_guiada/estados_financieros_consolidados.json",
+      "contenido/normativa_guiada/estados_financieros_separados.json",
+      "contenido/normativa_guiada/estimaciones_contables.json",
+      "contenido/normativa_guiada/existencias.json",
+      "contenido/normativa_guiada/fondo_comun_municipal.json",
+      "contenido/normativa_guiada/fondos_en_administracion.json",
+      "contenido/normativa_guiada/hechos_posteriores_presentacion.json",
+      "contenido/normativa_guiada/impuestos.json",
+      "contenido/normativa_guiada/informacion_financiera_segmentos.json",
+      "contenido/normativa_guiada/ingresos_transacciones_contraprestacion.json",
+      "contenido/normativa_guiada/instrumentos_financieros.json",
+      "contenido/normativa_guiada/inversiones_en_asociadas_y_negocios_conjuntos.json",
+      "contenido/normativa_guiada/mapa_temas.json",
+      "contenido/normativa_guiada/marco_conceptual.json",
+      "contenido/normativa_guiada/multas.json",
+      "contenido/normativa_guiada/notas_estados_financieros.json",
+      "contenido/normativa_guiada/politicas_contables.json",
+      "contenido/normativa_guiada/propiedades_de_inversion.json",
+      "contenido/normativa_guiada/provisiones_activos_contingentes_pasivos_contingentes.json",
+      "contenido/normativa_guiada/reglas_operatoria_contable.json",
+      "contenido/normativa_guiada/transferencias.json",
+      "controles/ajustes_interaccion_6.json",
+      "controles/anexo_7a_mapa_y_lectura_oficial.json",
+      "controles/anexo_7b_lector_y_secciones.json",
+      "controles/cierre_capitulo_ii_deterioro.json",
+      "controles/descargas_4A.json",
+      "controles/http.json",
+      "controles/http_4A.json",
+      "controles/integracion_local.json",
+      "controles/linea_base_7a.json",
+      "controles/linea_base_7a_pre.json",
+      "controles/linea_base_7b_pre.json",
+      "controles/linea_base_vinculos_6.json",
+      "controles/lote_01_marco_conceptual.json",
+      "controles/lote_02_instrumentos_financieros.json",
+      "controles/lote_03_bienes_de_uso.json",
+      "controles/lote_04_activos_mediciones_especificas.json",
+      "controles/lote_05_activos_intangibles.json",
+      "controles/lote_06_operaciones_fondos_inversiones.json",
+      "controles/lote_07_impuestos_transferencias_multas_disponibilidades_detrimento.json",
+      "controles/lote_08_ingresos_tipos_cambio_acuerdos_beneficios.json",
+      "controles/lote_09_concesiones_agricultura_activos_venta.json",
+      "controles/lote_10_beneficios_a_empleados.json",
+      "controles/lote_11_provisiones.json",
+      "controles/lote_12_arrendamientos.json",
+      "controles/lote_12_combinacion.json",
+      "controles/lote_13_capitulo_iii_estados_financieros.json",
+      "controles/lote_14_capitulo_iii_estados_2.json",
+      "controles/lote_16_capitulo_iv_operatoria.json",
+      "controles/matriz_contenido_normativa_guiada.json",
+      "controles/navegador_4A.json",
+      "controles/navegador_lote_01_marco_conceptual.json",
+      "controles/navegador_lote_02_instrumentos_financieros.json",
+      "controles/navegador_lote_03_bienes_de_uso.json",
+      "controles/navegador_lote_04_activos_mediciones.json",
+      "controles/navegador_lote_05_activos_intangibles.json",
+      "controles/navegador_lote_10_beneficios_a_empleados.json",
+      "controles/navegador_lote_11_provisiones.json",
+      "controles/navegador_lote_12_combinacion.json",
+      "controles/navegador_normativa_guiada_5.json",
+      "controles/normativa_guiada_5.json",
+      "controles/offline.json",
+      "controles/offline_4A.json",
+      "controles/pdf_4A.json",
+      "controles/pre_10_activos_mediciones_hashes.json",
+      "controles/pre_11_activos_intangibles_hashes.json",
+      "controles/pre_4A_hashes.json",
+      "controles/pre_6_hashes.json",
+      "controles/pre_7_marco_conceptual_hashes.json",
+      "controles/pre_7a_hashes.json",
+      "controles/pre_7b_hashes.json",
+      "controles/pre_8_hashes.json",
+      "controles/pre_8_instrumentos_financieros_hashes.json",
+      "controles/pre_9_bienes_de_uso_hashes.json",
+      "controles/pre_9_hashes.json",
+      "controles/pre_deterioro_hashes.json",
+      "controles/pre_lote_06_operaciones_fondos_inversiones_hashes.json",
+      "controles/pre_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento_hashes.json",
+      "controles/pre_lote_08_ingresos_tipos_cambio_acuerdos_beneficios_hashes.json",
+      "controles/pre_lote_09_concesiones_agricultura_activos_venta_hashes.json",
+      "controles/pre_lote_10_beneficios_a_empleados_hashes.json",
+      "controles/pre_lote_11_provisiones_hashes.json",
+      "controles/pre_lote_12_arrendamientos_hashes.json",
+      "controles/pre_lote_12_combinacion_hashes.json",
+      "controles/pre_lote_13_capitulo_iii_estados_hashes.json",
+      "controles/pre_lote_14_capitulo_iii_estados_2_hashes.json",
+      "controles/pre_lote_16_capitulo_iv_operatoria_hashes.json",
+      "controles/pruebas_humo.json",
+      "controles/pruebas_humo.md",
+      "controles/regresiones_lote_01_marco_conceptual.json",
+      "controles/regresiones_lote_02_instrumentos_financieros.json",
+      "controles/regresiones_lote_03_bienes_de_uso.json",
+      "controles/regresiones_lote_04_activos_mediciones.json",
+      "controles/regresiones_lote_05_activos_intangibles.json",
+      "controles/vinculos_cuentas_6.json",
+      "controles/visual_lote_01_marco_conceptual.json",
+      "controles/visual_normativa_guiada_5.json",
+      "controles/visuales_10/00_portada_9_35_1440.png",
+      "controles/visuales_10/04_casos_hipoteticos_1440.png",
+      "controles/visuales_10/05_ejemplos_oficiales_1440.png",
+      "controles/visuales_10/06_nota_3_propiedades_1440.png",
+      "controles/visuales_10/07_ficha_referencia_escritorio.png",
+      "controles/visuales_10/08_movil_375_ficha_inline.png",
+      "controles/visuales_10/09_offline_file_propiedades.png",
+      "controles/visuales_10/editorial_costo-de-estudios-proyectos-y-programas-de-inversion_1440.png",
+      "controles/visuales_10/editorial_existencias_1440.png",
+      "controles/visuales_10/editorial_propiedades-de-inversion_1440.png",
+      "controles/visuales_11/00_portada_10_34_1440.png",
+      "controles/visuales_11/01_materia_editorial_1440.png",
+      "controles/visuales_11/02_caso_sitios_web_1440.png",
+      "controles/visuales_11/03_tabla_vida_util_1440.png",
+      "controles/visuales_11/04_parrafo_valorizacion_1440.png",
+      "controles/visuales_11/05_romano_ficha_1440.png",
+      "controles/visuales_11/06_revelar_expandida_1440.png",
+      "controles/visuales_11/07_seccion_sin_descendientes_1440.png",
+      "controles/visuales_11/08_ficha_referencia_escritorio.png",
+      "controles/visuales_11/09_movil_375_ficha_inline.png",
+      "controles/visuales_11/10_offline_file_ejemplo.png",
+      "controles/visuales_12/00_portada_27_17_1440.png",
+      "controles/visuales_12/01_ejemplo_termino_anticipado_1440.png",
+      "controles/visuales_12/02_beneficios_definidos_1440.png",
+      "controles/visuales_12/03_ficha_romano_1440.png",
+      "controles/visuales_12/04_revelar_expandida_1440.png",
+      "controles/visuales_13/00_portada_28_16_1440.png",
+      "controles/visuales_13/01_ejemplo_reconocimiento_1440.png",
+      "controles/visuales_13/02_valorizacion_posterior_1440.png",
+      "controles/visuales_13/03_ficha_romano_1440.png",
+      "controles/visuales_13/04_revelar_provisiones_1440.png",
+      "controles/visuales_14/00_portada_42_2_1440.png",
+      "controles/visuales_14/01_ejemplo_alcance_concepto_1440.png",
+      "controles/visuales_14/02_contabilizacion_adquisiciones_1440.png",
+      "controles/visuales_14/03_ficha_romano_1440.png",
+      "controles/visuales_14/04_revelar_adquisiciones_1440.png",
+      "controles/visuales_5/portada_1024.png",
+      "controles/visuales_5/portada_emulada_375.png",
+      "controles/visuales_5/portada_real_1440.png",
+      "controles/visuales_5/seccion_1440.png",
+      "controles/visuales_5/seccion_768.png",
+      "controles/visuales_5/unidad_1440.png",
+      "controles/visuales_5/unidad_oscura_824.png",
+      "controles/visuales_6/01_inicio_escritorio.png",
+      "controles/visuales_6/02_selector_minimizado.png",
+      "controles/visuales_6/03_clasificador_ing_expandido.png",
+      "controles/visuales_6/04_plan_municipal_dirigido.png",
+      "controles/visuales_6/05_procedimientos_pills.png",
+      "controles/visuales_6/06_popover_cuenta.png",
+      "controles/visuales_6/07_inicio_escritorio_oscuro.png",
+      "controles/visuales_6/08_selector_minimizado_oscuro.png",
+      "controles/visuales_6/09_movil_riel.png",
+      "controles/visuales_6/10_movil_panel_abierto.png",
+      "controles/visuales_6/11_estrecho_768.png",
+      "controles/visuales_6/12_clasificador_colores_nivel.png",
+      "controles/visuales_6/13_clasificador_sin_color.png",
+      "controles/visuales_6/14_plan_niveles_profundos.png",
+      "controles/visuales_6/15_clasificador_colores_oscuro.png",
+      "controles/visuales_6/16_clasificador_independencia_ing.png",
+      "controles/visuales_6/17_procedimientos_todas_las_fichas.png",
+      "controles/visuales_6/18_tarjeta_superior_modulo.png",
+      "controles/visuales_7/00_mapa_1440.png",
+      "controles/visuales_7/01_profundo_ficha_1440.png",
+      "controles/visuales_7/02_ficha_1024.png",
+      "controles/visuales_7/03_movil_375_ficha.png",
+      "controles/visuales_7/04_estrecho_768_ficha.png",
+      "controles/visuales_7/05_lectura_1440.png",
+      "controles/visuales_7/06_ficha_secuencia_1440.png",
+      "controles/visuales_7/07_secciones_desplegable_1440.png",
+      "controles/visuales_8/00_materia_editorial_1440.png",
+      "controles/visuales_8/01_revelar_editorial_1440.png",
+      "controles/visuales_8/02_romano_ficha_1440.png",
+      "controles/visuales_8/03_seccion_sin_descendientes_1440.png",
+      "controles/visuales_8/04_titulos_repetidos_1440.png",
+      "controles/visuales_8/05_revelar_expandida_1440.png",
+      "controles/visuales_8/06_movil_375_ficha.png",
+      "controles/visuales_9/00_materia_editorial_1440.png",
+      "controles/visuales_9/01_modelos_tabla_1440.png",
+      "controles/visuales_9/02_bienes_especiales_1440.png",
+      "controles/visuales_9/03_revelar_editorial_1440.png",
+      "controles/visuales_9/04_romano_ficha_1440.png",
+      "controles/visuales_9/05_nota_al_pie_1440.png",
+      "controles/visuales_9/06_seccion_sin_descendientes_1440.png",
+      "controles/visuales_9/07_revelar_expandida_1440.png",
+      "controles/visuales_9/08_movil_375_ficha.png",
+      "controles/xlsx_4A.json",
+      "data/canonico_respaldo/manifiesto.json",
+      "data/canonico_respaldo/plan_municipal_resultante_total.jsonl",
+      "data/canonico_respaldo/plan_publico_resultante_total.jsonl",
+      "data/descargas.json",
+      "data/normativa_guiada.json",
+      "data/plan_municipal_tree.json",
+      "data/plan_publico_tree.json",
+      "data/referencias_internas.json",
+      "data_sources/NICSP 2026.pdf",
+      "data_sources/Oficio CGR N° OF213259.pdf",
+      "data_sources/Oficio N° 17.461.pdf",
+      "descargas/clasificador/clasificador_presupuestario.csv",
+      "descargas/clasificador/clasificador_presupuestario.xlsx",
+      "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "descargas/normativa/base_normativa_canonica.json",
+      "descargas/planes/plan_municipal_activo_2027.csv",
+      "descargas/planes/plan_municipal_activo_2027.xlsx",
+      "descargas/planes/plan_publico_activo_2027.csv",
+      "descargas/planes/plan_publico_activo_2027.xlsx",
+      "descargas/procedimientos/procedimientos_municipal.json",
+      "descargas/procedimientos/procedimientos_publico.json",
+      "js/cuentas.js",
+      "package.json",
+      "scripts/_respaldo_7b.py",
+      "scripts/_respaldo_8.py",
+      "scripts/_respaldo_lote_12_arrendamientos.py",
+      "scripts/calcular_linea_base_6.py",
+      "scripts/capturas_alcances_28.js",
+      "scripts/controlar_anexo_7a_mapa_lectura.py",
+      "scripts/controlar_anexo_7b_lector_secciones.py",
+      "scripts/controlar_cierre_capitulo_ii_deterioro.py",
+      "scripts/controlar_descargas_4A.py",
+      "scripts/controlar_integracion.py",
+      "scripts/controlar_lote_01_marco_conceptual.py",
+      "scripts/controlar_lote_02_instrumentos_financieros.py",
+      "scripts/controlar_lote_03_bienes_de_uso.py",
+      "scripts/controlar_lote_04_activos_mediciones.py",
+      "scripts/controlar_lote_05_activos_intangibles.py",
+      "scripts/controlar_lote_06_operaciones_fondos_inversiones.py",
+      "scripts/controlar_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento.py",
+      "scripts/controlar_lote_08_ingresos_tipos_cambio_acuerdos_beneficios.py",
+      "scripts/controlar_lote_09_concesiones_agricultura_activos_venta.py",
+      "scripts/controlar_lote_10_beneficios_a_empleados.py",
+      "scripts/controlar_lote_11_provisiones.py",
+      "scripts/controlar_lote_12_arrendamientos.py",
+      "scripts/controlar_lote_12_combinacion.py",
+      "scripts/controlar_lote_13_capitulo_iii_estados.py",
+      "scripts/controlar_lote_14_capitulo_iii_estados_2.py",
+      "scripts/controlar_lote_16_capitulo_iv_operatoria.py",
+      "scripts/controlar_normativa_guiada.py",
+      "scripts/generar_datos.py",
+      "scripts/generar_descargas_4A.py",
+      "scripts/generar_normativa_guiada.py",
+      "scripts/medir_linea_base_7a.js",
+      "scripts/medir_linea_base_7b.js",
+      "scripts/probar_ajustes_6.py",
+      "scripts/probar_http.py",
+      "scripts/probar_http_4A.py",
+      "scripts/probar_interaccion_6.js",
+      "scripts/probar_lote_01_marco_conceptual.js",
+      "scripts/probar_lote_02_instrumentos_financieros.js",
+      "scripts/probar_lote_03_bienes_de_uso.js",
+      "scripts/probar_lote_04_activos_mediciones.js",
+      "scripts/probar_lote_05_activos_intangibles.js",
+      "scripts/probar_lote_10_beneficios_a_empleados.js",
+      "scripts/probar_lote_11_provisiones.js",
+      "scripts/probar_lote_12_combinacion.js",
+      "scripts/probar_normativa_guiada_5.py",
+      "scripts/probar_offline.py",
+      "scripts/probar_offline_4A.py",
+      "scripts/probar_vinculos_6.js",
+      "scripts/puerta_xlsx_4A.py",
+      "scripts/redactar_lote_10_beneficios_a_empleados.py",
+      "scripts/redactar_lote_11_provisiones.py",
+      "scripts/redactar_lote_12_combinacion.py",
+      "scripts/repro_indep.js",
+      "scripts/verificar_alcances_28.js",
+      "scripts/visuales_6_harness.html",
+      "servidor.mjs"
+    ],
+    "retirados": [
+      "data_sources/Resolucion_N1_2026_SCGN_Sector_Publico_y_Municipalv2.pdf"
+    ],
+    "modificados": [
+      "css/style.css",
+      "data/lookup_municipal.json",
+      "data/lookup_publico.json",
+      "data/normativa.json",
+      "data/normativa_search_index.json",
+      "data/plan_municipal.json",
+      "data/plan_publico.json",
+      "index.html",
+      "js/app.js",
+      "js/data.js",
+      "js/modules/clasificador.js",
+      "js/modules/home.js",
+      "js/modules/normativa.js",
+      "js/modules/plan_municipal.js",
+      "js/modules/plan_publico.js",
+      "js/modules/procedimientos_municipal.js",
+      "js/modules/procedimientos_publico.js"
+    ],
+    "datos_fuera_alcance_byte_por_byte": {
+      "data/clasificador.json": true,
+      "data/procedimientos_municipal.json": true,
+      "data/procedimientos_publico.json": true,
+      "data/proc_municipal_asientos_modelo.json": true,
+      "data/proc_municipal_documentos_respaldo.json": true,
+      "data/proc_municipal_notas_explicativas.json": true,
+      "data/proc_municipal_procedimientos.json": true,
+      "data/proc_municipal_variantes_condicionales.json": true,
+      "data/proc_publico_asientos_modelo.json": true,
+      "data/proc_publico_documentos_respaldo.json": true,
+      "data/proc_publico_notas_explicativas.json": true,
+      "data/proc_publico_procedimientos.json": true,
+      "data/proc_publico_variantes_condicionales.json": true,
+      "data/definiciones_municipal.json": true,
+      "data/definiciones_publico.json": true
+    }
+  },
+  "limitaciones_pendientes": [
+    "Normativa conserva el estado corregido_acotado_sin_revalidacion_adicional.",
+    "El módulo recuperado presenta resúmenes, títulos y detalle puntual de resultados; no es un visor definitivo de texto completo ni una navegación completa y cómoda de todo el documento.",
+    "Tener todo el texto en los datos integrados no equivale a ofrecer navegación completa en pantalla.",
+    "Procedimientos no fue actualizado con el Manual de Procedimientos Contables 2026; dicho Manual no fue abierto ni utilizado.",
+    "Las definiciones auxiliares antiguas no fueron reconciliadas con los planes actualizados; se conserva su procedencia separada.",
+    "No se realizó publicación, despliegue productivo, validación jurídica ni revalidación independiente adicional."
+  ]
+}

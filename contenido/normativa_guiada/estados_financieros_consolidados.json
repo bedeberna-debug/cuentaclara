@@ -1,0 +1,239 @@
+{
+  "tema_id": "estados-financieros-consolidados",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre los Estados Financieros Consolidados: su objeto y alcance en el Gobierno Central y las Municipalidades, el modelo de control basado en poder, beneficios variables y su vinculación, los requerimientos de contabilización con políticas uniformes, los procedimientos de consolidación con eliminación de partidas internas, el tratamiento de participaciones no controladoras y las consecuencias contables de la pérdida de control.",
+  "secciones": [
+    {
+      "seccion_id": "efc-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "Explicar a qué entidades aplica la norma, cuál es su objeto y quiénes deben preparar Estados Financieros Consolidados.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:1",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:2",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:3",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Esta norma aplica al Gobierno Central y a las Municipalidades. Establece los principios para la presentación y preparación de los Estados Financieros Consolidados cuando una entidad controla una o más entidades distintas, con el objetivo de cumplir con la representación fiel de la información, que requiere que la información sea completa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los Estados Financieros Consolidados deberán ser preparados por todas las entidades respecto de las entidades que controla, y por aquellas que designe la Contraloría General como responsables de la consolidación de una agrupación de organismos que actúen como una entidad económica. Se denomina entidad controladora a aquella que tiene una o más entidades controladas."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efc-evaluacion-del-control",
+      "titulo": "Evaluación del control",
+      "objetivo": "Definir el control y sus tres elementos, precisando los conceptos de entidad controlada, beneficios variables, beneficios no financieros, poder y el tratamiento de actividades diferentes.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:5",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:5:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:5:b",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:5:c",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:6",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:7",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:8",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:9",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:10",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una entidad controla a otra si y solo si cumple con todos los siguientes elementos: poder sobre la otra entidad; exposición, o derecho, a beneficios variables procedentes de su implicación en la otra entidad; y la capacidad de utilizar su poder sobre la otra parte para afectar la naturaleza o monto de los beneficios de su implicación en la otra entidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad controlada es aquella que está bajo control de otra, a la que se le denomina controladora, y puede ser de naturaleza pública o privada. Los beneficios al involucrarse con otras entidades son variables, pudiendo ser financieros o no financieros, y su impacto puede ser positivo, solo negativo o una mezcla de ambos. Para evaluar si se obtiene un beneficio no financiero de otra entidad, se debe evaluar si los objetivos de dicha entidad están alineados y contribuyen al cumplimiento de la función pública de la controladora."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El poder está formado por derechos existentes que otorgan la capacidad presente de dirigir las actividades relevantes de otra entidad. No se excluirá de la consolidación a una entidad controlada porque sus actividades sean diferentes a las del resto de entidades que forman la entidad económica, y una entidad considerará todos los hechos y circunstancias al evaluar si controla a otra entidad."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efc-poder",
+      "titulo": "Poder",
+      "objetivo": "Explicar de dónde surge el poder y cuándo no se tiene poder sobre otra entidad.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:12",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:13",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:14",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:14:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:14:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El poder surge de derechos a voto, acuerdos vinculantes u otro mecanismo. Estos derechos pueden otorgar a una entidad el poder para requerir que la otra entidad utilice activos o incurra en pasivos de forma que afecte la naturaleza o los montos de los beneficios recibidos y el cumplimiento de la función pública de la controladora. Una entidad puede tener poder sobre otra entidad, incluso si no tiene responsabilidad sobre las operaciones diarias."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Una entidad no tiene poder sobre otra entidad cuando solamente existe regulación sobre las actividades de la entidad y/o dependencia de recursos o financiamiento. En la evaluación de poder sí deberá considerarse, como un factor, quiénes contribuyen con la participación mayoritaria de su financiamiento."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efc-beneficios-y-vinculacion",
+      "titulo": "Beneficios y su vinculación con el poder",
+      "objetivo": "Distinguir los beneficios financieros de los no financieros y explicar por qué la congruencia de objetivos por sí sola no configura control.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:15",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:16",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:17",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:18"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los beneficios financieros incluyen retornos sobre inversión tales como dividendos o distribuciones similares. Los beneficios no financieros pueden tener lugar cuando las actividades de la entidad son congruentes con los objetivos de la entidad controladora y la apoyan en el logro de aquellos, situación que puede ocurrir cuando dos entidades tienen objetivos complementarios."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La existencia de objetivos congruentes por sí solos es insuficiente para concluir que una entidad controla a otra. Para tener control, la entidad necesita la capacidad de usar su poder sobre la otra para dirigirla, con el fin de que trabaje con ella para favorecer sus objetivos. El control exige poder y vinculación entre poder y beneficio, no solo alineamiento de fines."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efc-contabilizacion-y-procedimientos",
+      "titulo": "Contabilización y procedimientos de consolidación",
+      "objetivo": "Explicar los requerimientos de contabilización con políticas uniformes, el inicio y fin de la consolidación, los procedimientos de combinación y eliminación y la uniformidad de fechas de presentación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:19",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:20",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:21",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:22",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:b",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:c",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:23",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:24"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad controladora elaborará Estados Financieros Consolidados usando políticas contables uniformes para las transacciones y otros sucesos que, siendo similares, se hayan producido en circunstancias parecidas. Si un miembro de la entidad económica hace uso de políticas contables diferentes a las adoptadas en la consolidación para transacciones y otros sucesos similares en circunstancias parecidas, se deben realizar los ajustes necesarios para efectos de presentación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La consolidación de una entidad controlada comenzará desde la fecha en que la entidad obtenga el control de la otra entidad y cesará cuando pierda el control sobre ésta. Los estados financieros de la controladora y sus entidades controladas usados para la elaboración de los Estados Financieros Consolidados deben estar referidos a la misma fecha de presentación."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Procedimientos de consolidación",
+          "items": [
+            "Combinar las partidas similares de activos, pasivos, patrimonio, ingresos, gastos y flujos de efectivo de la entidad controladora con las de las entidades controladas.",
+            "Compensar o eliminar el valor en libros de la inversión de la entidad controladora en cada entidad controlada, así como la parte del patrimonio de cada una de dichas entidades controladas que pertenece a la controladora.",
+            "Eliminar totalmente los activos, pasivos, patrimonio, ingresos, gastos y flujos de efectivo internos relacionados con transacciones entre las entidades de la entidad económica. Las pérdidas internas de la entidad económica podrían indicar un deterioro que se debe reconocer en los Estados Financieros Consolidados."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ingresos y gastos de la entidad controlada deberán basarse en los valores de los activos y pasivos reconocidos en los Estados Financieros Consolidados en la fecha en que se adquiere el control."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Eliminación de transacciones internas en la consolidación",
+          "supuestos": [
+            "Hechos hipotéticos: una entidad controladora vende a su entidad controlada inventarios por 80, que la controlada aún mantiene al cierre. La ganancia interna de la operación es 20 sobre un costo de 60 para la controladora. Las cifras son ilustrativas.",
+            "Además, la controladora mantiene una cuenta por cobrar de 80 frente a la controlada, que registra la cuenta por pagar correspondiente. Pregunta: ¿cómo se presenta esto en los Estados Financieros Consolidados?"
+          ],
+          "desarrollo": [
+            "En los estados separados cada entidad registra su operación: la controladora, ingreso por 80 y costo por 60; la controlada, inventario por 80.",
+            "En la consolidación se combinan las partidas similares y se eliminan totalmente los efectos internos: se elimina el ingreso de 80 y el costo de 60 de la operación interna, y el inventario se valora en el costo de la entidad económica, 60, reconociendo la ganancia no realizada solo cuando se venda a terceros.",
+            "La cuenta por cobrar de la controladora y la cuenta por pagar de la controlada se compensan y eliminan, pues representan una obligación interna de la entidad económica consigo misma."
+          ],
+          "resultado": "Los Estados Financieros Consolidados presentan la entidad económica como una sola entidad: se combinan partidas similares y se eliminan inversiones y transacciones internas. Las cifras son ilustrativas y no establecen porcentajes de participación ni reglas de valoración.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:22",
+            "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:a",
+            "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:b",
+            "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:22:c"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efc-participaciones-y-perdida-de-control",
+      "titulo": "Participaciones no controladoras y pérdida de control",
+      "objetivo": "Explicar la presentación de participaciones minoritarias y las consecuencias contables de perder el control de una entidad controlada.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:25",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:26",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:27",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:28",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:29",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:29:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:29:b",
+        "cgr-resolucion-1-2026:letra:estados-financieros-consolidados:29:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad controladora presentará las participaciones minoritarias en el Balance General Consolidado de forma separada de la entidad que controla. Los intereses minoritarios se identificarán separadamente en el Estado de Resultados de las entidades controladas consolidadas y en el patrimonio de las entidades controladas consolidadas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad controladora atribuirá las ganancias o pérdidas reconocidas directamente en patrimonio a la entidad controladora y a las participaciones minoritarias en el Estado de Cambios en el Patrimonio Neto. Cuando cambie la proporción del patrimonio mantenido por participaciones no controladas, la entidad ajustará los valores en libros de las participaciones en controladoras y no controladoras para reflejar los cambios en sus participaciones relativas en la entidad controlada."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Consecuencias de la pérdida de control",
+          "items": [
+            "Dar de baja las cuentas de activo y pasivo de la controlada en el Balance General Consolidado.",
+            "Contabilizar la inversión, desde ese momento, de acuerdo con la norma de Instrumentos Financieros o la norma de Inversiones en Asociadas y Negocios Conjuntos, según corresponda.",
+            "Reconocer la ganancia o pérdida asociada con la pérdida de control atribuible a la anterior participación controladora."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-cambios-en-el-patrimonio-neto",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-cambios-en-el-patrimonio-neto",
+          "texto": "Las ganancias y pérdidas reconocidas directamente en patrimonio se atribuyen a controladora y participaciones minoritarias en el Estado de Cambios en el Patrimonio Neto."
+        },
+        {
+          "tema_id": "inversiones-en-asociadas-y-negocios-conjuntos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:inversiones-en-asociadas-y-negocios-conjuntos",
+          "texto": "Tras perder el control, la inversión remanente se contabiliza según la norma de Inversiones en Asociadas y Negocios Conjuntos, si corresponde."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "Tras perder el control, la inversión remanente puede quedar bajo el ámbito de la norma de Instrumentos Financieros, según corresponda."
+        }
+      ]
+    },
+    {
+      "seccion_id": "efc-referencia",
+      "titulo": "Referencia",
+      "objetivo": "Identificar el fundamento normativo internacional en que se apoya la materia.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-consolidados:30"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Estados Financieros Consolidados se ha desarrollado fundamentalmente a partir de la NICSP 35 Estados Financieros Consolidados, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

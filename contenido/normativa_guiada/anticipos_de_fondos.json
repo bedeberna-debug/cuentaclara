@@ -1,0 +1,162 @@
+{
+  "tema_id": "anticipos-de-fondos",
+  "estado_revision_editorial": "lote_06_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica los Anticipos de Fondos como fondos entregados antes del devengo para adquisiciones, servicios, cometidos funcionarios y adelantos análogos. Distingue su reconocimiento inicial al valor nominal, la rendición aprobada, el reintegro de fondos no aplicados, los anticipos incorporados al presupuesto por norma legal, la reclasificación por falta oportuna de rendición y la evaluación posterior de deterioro o castigo. Incluye un caso hipotético de rendición parcial y reintegro, sin mezclar esta materia con Costos de Estudios, Proyectos y Programas de Inversión.",
+  "secciones": [
+    {
+      "seccion_id": "af-alcance",
+      "titulo": "Alcance",
+      "objetivo": "¿A qué entidades aplica la norma y qué operaciones quedan dentro de su tratamiento específico?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:1"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Dentro de ese ámbito, regula los fondos entregados antes de que exista un gasto devengado, siempre que su finalidad sea adquisitar bienes, contratar prestaciones de servicios, atender cometidos funcionarios u otorgar otros adelantos análogos."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El anticipo no equivale al gasto ni a la inversión. Su reconocimiento responde a que los fondos ya salieron de la entidad, pero el hecho económico que los justificará todavía no se ha devengado."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "af-naturaleza-y-ciclo",
+      "titulo": "Naturaleza y ciclo del anticipo",
+      "objetivo": "¿Por qué se reconoce un anticipo, en qué momento deja de serlo y qué responsabilidades permanecen hasta la rendición?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:2"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los fondos entregados en calidad de anticipo deben contabilizarse como Anticipos de Fondos porque el gasto asociado no está devengado al momento de la entrega. La finalidad puede ser la adquisición de bienes, la prestación de servicios, cometidos funcionarios u otro adelanto análogo, pero el denominador común es la ausencia de devengo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Puntos que definen la naturaleza del saldo",
+          "items": [
+            "Existe una entrega efectiva de fondos a cargo de una persona o unidad que debe rendirla.",
+            "La operación subyacente todavía no genera ejecución presupuestaria del gasto porque no está devengada.",
+            "El saldo permanece como anticipo hasta que la rendición de cuentas sea aprobada.",
+            "Los fondos no aplicados deben reintegrarse y pasan a incrementar las disponibilidades.",
+            "Si no existe rendición oportuna, el saldo puede transformarse en una cuenta por cobrar de ejercicios futuros."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:costo-de-estudios-proyectos-y-programas-de-inversion",
+          "texto": "La materia de Costos distingue sus anticipos a contratistas de los Anticipos de Fondos regulados aquí. Esta guía conserva esa separación y no traslada reglas de costos de estudios o proyectos a los adelantos personales o funcionarios."
+        }
+      ]
+    },
+    {
+      "seccion_id": "af-reconocimiento-radicacion-y-salidas",
+      "titulo": "Reconocimiento, radicación y salidas del anticipo",
+      "objetivo": "¿Cómo se reconoce inicialmente el anticipo y qué ocurre cuando se aprueba la rendición, quedan fondos sin aplicar, existe incorporación presupuestaria legal o no se rinde oportunamente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:3",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:4",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:5",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:6",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El reconocimiento inicial se efectúa al valor nominal. Ese punto de partida no anticipa resultados ni incorpora un ajuste de valor; solo registra los fondos entregados mientras no se aprueba la rendición correspondiente."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Recorrido normal del anticipo",
+          "items": [
+            "Se entregan los fondos para la finalidad autorizada y se reconocen como Anticipos de Fondos al valor nominal.",
+            "El responsable rinde la cuenta y la entidad otorgante aprueba esa rendición.",
+            "Con la aprobación se reconoce la ejecución presupuestaria del gasto en las cuentas de Acreedores Presupuestarios correspondientes.",
+            "El mismo hecho disminuye el Anticipo de Fondos, porque los fondos entregados ya quedaron aplicados al gasto aprobado."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Salidas especiales previstas por la fuente",
+          "items": [
+            "Fondos no aplicados: deben reintegrarse y pasan a constituir incremento de disponibilidades.",
+            "Anticipos incorporados al presupuesto en virtud de norma legal: se contabilizan como Acreedores Presupuestarios; sus recuperaciones se reconocen como Deudores Presupuestarios.",
+            "Anticipo no rendido oportunamente: se reclasifica como cuenta por cobrar de ejercicios futuros y posteriormente se evalúa un posible deterioro o castigo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La reclasificación a cuenta por cobrar no significa que la rendición haya desaparecido. Significa que el saldo dejó de comportarse como un anticipo y requiere seguimiento como crédito pendiente, con evaluación posterior de recuperabilidad."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "Cuando el anticipo no rendido se reclasifica como cuenta por cobrar, la fuente ordena evaluar un posible deterioro o castigo. La presente materia no desarrolla ese procedimiento y remite su tratamiento a la norma específica."
+        }
+      ]
+    },
+    {
+      "seccion_id": "af-caso-radicacion-parcial",
+      "titulo": "Caso hipotético: anticipo con rendición parcial y reintegro",
+      "objetivo": "¿Cómo se aplica la secuencia de aprobación, gasto, disminución del anticipo y reintegro cuando solo una parte de los fondos fue utilizada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:2",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:3",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:4",
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:5"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Rendición parcial de un fondo entregado",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad entrega 100 a un funcionario para atender una prestación de servicios asociada a un cometido autorizado. Las cifras son ilustrativas y no corresponden a topes oficiales.",
+            "El funcionario utiliza 80 y presenta rendición respaldada por ese monto. Los 20 restantes no fueron aplicados.",
+            "La rendición es aprobada por la entidad otorgante. Pregunta: ¿qué ocurre con el gasto, el anticipo y los fondos no aplicados?"
+          ],
+          "desarrollo": [
+            "Al entregar los 100 se reconoce Anticipos de Fondos al valor nominal, porque el gasto aún no está devengado.",
+            "Aprobada la rendición por 80, la municipalidad reconoce la ejecución presupuestaria del gasto en las cuentas de Acreedores Presupuestarios que correspondan.",
+            "En el mismo proceso se disminuye el anticipo en 80, quedando 20 como saldo entregado y no aplicado.",
+            "Los 20 no utilizados deben reintegrarse y, al recibirse, pasan a constituir incremento de disponibilidades. El anticipo queda cerrado cuando se completa la rendición y el reintegro."
+          ],
+          "resultado": "Con los hechos planteados, 80 migran del anticipo al gasto presupuestario aprobado y 20 regresan a disponibilidades. La conclusión se limita a esa secuencia: no incorpora reglas de proveedores, no anticipa el pago y no extiende el tratamiento a proyectos o anticipos a contratistas. Las cifras son exclusivamente ilustrativas.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:2",
+            "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:3",
+            "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:4",
+            "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:5"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "af-desarrollo-normativo",
+      "titulo": "Desarrollo normativo",
+      "objetivo": "¿Cuál es la procedencia declinada por la propia norma y cómo debe entenderse su papel orientador?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:anticipos-de-fondos:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma declara que se ha desarrollado fundamentalmente a partir de las Resoluciones N° 16 y N° 3, de 2015 y 2020, respectivamente, y sus modificaciones, ambas del Organismo Contralor. Esta mención identifica antecedentes internos del tratamiento, sin transformar las resoluciones citadas en una fuente adicional del paquete canónico integrado."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

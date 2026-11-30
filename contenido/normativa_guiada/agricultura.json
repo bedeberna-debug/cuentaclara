@@ -1,0 +1,295 @@
+{
+  "tema_id": "agricultura",
+  "estado_revision_editorial": "lote_09_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el reconocimiento y valorización de los activos biológicos y los productos agrícolas: alcance de la actividad agrícola, plantaciones productoras, medición al valor razonable menos costos de venta, alternativas cuando el valor razonable no es fiable e información a revelar.",
+  "secciones": [
+    {
+      "seccion_id": "ag-alcance-y-conceptos",
+      "titulo": "Alcance y conceptos de la actividad agrícola",
+      "objetivo": "Definir qué elementos y qué gestiones califican como actividad agrícola y precisar los conceptos de activo biológico, producto agrícola y cosecha.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:1",
+        "cgr-resolucion-1-2026:numeral:agricultura:2",
+        "cgr-resolucion-1-2026:letra:agricultura:2:a",
+        "cgr-resolucion-1-2026:letra:agricultura:2:b",
+        "cgr-resolucion-1-2026:numeral:agricultura:3",
+        "cgr-resolucion-1-2026:letra:agricultura:3:a",
+        "cgr-resolucion-1-2026:letra:agricultura:3:b",
+        "cgr-resolucion-1-2026:letra:agricultura:3:c",
+        "cgr-resolucion-1-2026:numeral:agricultura:4",
+        "cgr-resolucion-1-2026:numeral:agricultura:5",
+        "cgr-resolucion-1-2026:numeral:agricultura:6",
+        "cgr-resolucion-1-2026:numeral:agricultura:7",
+        "cgr-resolucion-1-2026:numeral:agricultura:8",
+        "cgr-resolucion-1-2026:numeral:agricultura:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades y debe aplicarse a dos elementos cuando estén relacionados con la actividad agrícola: el activo biológico, excepto las plantaciones productoras, y el producto agrícola en el momento de su cosecha o recolección. La actividad agrícola es la gestión que realiza una entidad para la transformación biológica y cosecha o recolección de activos biológicos, destinada a la venta en la medida que se cuente con las atribuciones pertinentes, a la distribución sin contraprestación o por una contraprestación simbólica, o a la conversión en producto agrícola o en otros activos biológicos adicionales para venderlos o distribuirlos de esas formas."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Conceptos centrales",
+          "items": [
+            "La actividad agrícola puede incluir el engorde de ganado, la silvicultura, los cultivos de plantas anuales o perennes, el cultivo en huertos y plantaciones, la floricultura y la acuicultura.",
+            "No constituye actividad agrícola la cosecha o recolección de recursos no gestionados previamente, tales como la pesca marina y la deforestación de bosque nativo.",
+            "Un activo biológico es una planta o animal vivo.",
+            "El producto agrícola es el obtenido de los activos biológicos de la entidad en el momento de la cosecha o recolección.",
+            "La cosecha o recolección es la separación del producto del activo biológico, o el cese de los procesos vitales de un activo biológico.",
+            "Los productos que se desarrollan en plantaciones productoras son activos biológicos hasta el punto de la cosecha o recolección."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ag-plantas-productoras",
+      "titulo": "Plantas productoras",
+      "objetivo": "Definir cuándo una planta viva es una planta productora, qué elementos se excluyen de esa categoría y cómo se tratan las ventas incidentales de raleos y podas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:10",
+        "cgr-resolucion-1-2026:letra:agricultura:10:a",
+        "cgr-resolucion-1-2026:letra:agricultura:10:b",
+        "cgr-resolucion-1-2026:letra:agricultura:10:c",
+        "cgr-resolucion-1-2026:numeral:agricultura:11",
+        "cgr-resolucion-1-2026:letra:agricultura:11:a",
+        "cgr-resolucion-1-2026:letra:agricultura:11:b",
+        "cgr-resolucion-1-2026:letra:agricultura:11:c",
+        "cgr-resolucion-1-2026:numeral:agricultura:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una planta productora es una planta viva que se utiliza en la elaboración o suministro de productos agrícolas, de la que se espera que produzca durante más de un período y que tiene una probabilidad remota de ser vendida como producto agrícola, excepto por ventas incidentales de raleos y podas."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Elementos que no son plantas productoras",
+          "items": [
+            "Las plantas cultivadas para ser cosechadas como productos agrícolas, por ejemplo árboles cultivados para su uso como madera.",
+            "Las plantas cultivadas para generar productos agrícolas cuando existe más que una probabilidad remota de que la entidad coseche también y venda la planta como producto agrícola, de forma distinta a la venta incidental del producido de raleos y podas, por ejemplo árboles que se cultivan por sus frutos o su madera.",
+            "La cosecha anual, por ejemplo maíz y trigo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Cuando las plantas productoras dejan de utilizarse para generar productos pueden cortarse y venderse como raleos y podas, por ejemplo para utilizarse como leña. Estas ventas de poca importancia no impiden que la planta satisfaga la definición de planta productora."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ag-exclusiones-y-reconocimiento",
+      "titulo": "Exclusiones de la norma y reconocimiento",
+      "objetivo": "Identificar los activos biológicos que se contabilizan fuera de esta norma y la condición general de reconocimiento de activos biológicos y productos agrícolas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:13",
+        "cgr-resolucion-1-2026:numeral:agricultura:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "alerta",
+          "texto": "Cuando los activos biológicos se utilizan para el mantenimiento del orden público, investigación, transporte, entretenimiento, esparcimiento, educación, control de aduanas o cualquier otra actividad que no sea agrícola, no se contabilizan de acuerdo con esta norma, sino que se aplica la norma de Bienes de Uso u otra, según corresponda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad reconocerá un activo biológico o un producto agrícola si cumple con la definición de activo y los requerimientos de esta norma."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Los activos biológicos empleados en actividades no agrícolas se contabilizan según la norma de Bienes de Uso u otra que corresponda."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ag-valorizacion",
+      "titulo": "Valorización de activos biológicos y productos agrícolas",
+      "objetivo": "Explicar la medición al valor razonable menos costos de venta, el tratamiento de los costos de producción, la alternativa por costo cuando el valor razonable no es fiable y el paso del producto agrícola a existencias.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:15",
+        "cgr-resolucion-1-2026:numeral:agricultura:16",
+        "cgr-resolucion-1-2026:numeral:agricultura:17",
+        "cgr-resolucion-1-2026:numeral:agricultura:18",
+        "cgr-resolucion-1-2026:numeral:agricultura:19",
+        "cgr-resolucion-1-2026:numeral:agricultura:20"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un activo biológico, ya sea adquirido con o sin contraprestación, se valoriza en el momento de su reconocimiento inicial y en cada fecha de presentación a su valor razonable menos la estimación de los costos necesarios para llevar a cabo su venta. Los costos de los activos biológicos están conformados por costos directos e indirectos de producción, que forman parte de la determinación del valor razonable: entre los directos se encuentran la materia prima o insumos como semillas, mano de obra, fertilizantes e insecticidas, y entre los indirectos la mano de obra indirecta, la limpieza del terreno, los derechos de uso del agua para regadío, los servicios básicos y el alquiler de maquinaria y equipo. Los costos de producción incurridos en el desarrollo de los activos biológicos deben activarse en la cuenta contable que los representa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al momento de la presentación se ajusta el valor del activo biológico incorporando la diferencia entre el valor razonable, menos los costos de disponer el activo a la venta, y el costo, reconociendo el mayor o menor valor en la cuenta de ingreso o gasto patrimonial que corresponda. Si en el reconocimiento inicial se estima que el valor razonable no puede determinarse con fiabilidad, el activo se valoriza a su costo menos la depreciación acumulada y cualquier pérdida acumulada por deterioro del valor; al menos en cada fecha de presentación se evalúa si aún no es posible medir con fiabilidad el valor razonable, y en el momento en que se pueda medir con fiabilidad la entidad registra el activo al valor razonable menos los costos necesarios para su venta."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El producto agrícola se registra a su valor razonable menos la estimación de los costos necesarios para llevar a cabo su venta en el momento de la cosecha o recolección; a partir de entonces, el activo constituye una existencia y se valoriza de acuerdo con la norma de Existencias. Por ejemplo, la esquila de ovejas produce una existencia de producto agropecuario. Para facilitar la determinación del valor razonable, la entidad puede establecer agrupaciones de activos biológicos o productos agrícolas, que deben responder a sus características más significativas, como la edad o la calidad."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: medición de un activo biológico",
+          "supuestos": [
+            "Con cifras ilustrativas, un servicio ganadero registra al inicio del período un lote de animales vivos cuyos costos directos e indirectos de producción acumulados ascienden a 80.",
+            "A la fecha de presentación, el valor razonable del lote menos los costos necesarios para su venta se estima en 95, con un mercado activo disponible para la referencia de precios."
+          ],
+          "desarrollo": [
+            "Los costos incurridos en el desarrollo del activo biológico se activan en la cuenta contable que lo representa, por 80.",
+            "Al momento de la presentación se compara el valor razonable menos costos de venta con el costo: la diferencia de 15 se reconoce en la cuenta de ingreso patrimonial que corresponda.",
+            "El ajuste deja el activo biológico medido a su valor razonable menos los costos de venta, es decir 95."
+          ],
+          "resultado": "Hechos hipotéticos: el lote queda registrado por 95 a la fecha de presentación, con un mayor valor de 15 reconocido en resultados patrimoniales del período.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:agricultura:15",
+            "cgr-resolucion-1-2026:numeral:agricultura:16",
+            "cgr-resolucion-1-2026:numeral:agricultura:17",
+            "cgr-resolucion-1-2026:numeral:agricultura:21"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "existencias",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:existencias",
+          "texto": "El producto agrícola, una vez cosechado o recolectado y registrado inicialmente al valor razonable menos costos de venta, constituye una existencia y se valoriza según la norma de Existencias."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ag-determinacion-del-valor-razonable",
+      "titulo": "Determinación del valor razonable",
+      "objetivo": "Ordenar las fuentes de evidencia para determinar el valor razonable: mercado activo, elementos alternativos y aproximación por costo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:21",
+        "cgr-resolucion-1-2026:numeral:agricultura:22",
+        "cgr-resolucion-1-2026:letra:agricultura:22:a",
+        "cgr-resolucion-1-2026:letra:agricultura:22:b",
+        "cgr-resolucion-1-2026:letra:agricultura:22:c",
+        "cgr-resolucion-1-2026:numeral:agricultura:23",
+        "cgr-resolucion-1-2026:letra:agricultura:23:a",
+        "cgr-resolucion-1-2026:letra:agricultura:23:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si existiera un mercado activo para un activo biológico o producto agrícola en su ubicación y condición actuales, el precio de cotización en ese mercado será la base adecuada para la determinación del valor razonable. Si una entidad tuviera acceso a diferentes mercados activos, usará el precio de cotización del mercado en el que se espera operar."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Elementos cuando no existe un mercado activo",
+          "items": [
+            "El precio de la transacción más reciente en el mercado, siempre que no haya habido un cambio significativo en las circunstancias económicas entre la fecha de esa transacción y la fecha de presentación.",
+            "Los precios de mercado para activos similares, con ajustes para reflejar las diferencias existentes.",
+            "Las referencias más destacadas del sector, tales como el valor del ganado expresado por kilogramo de carne."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Sin perjuicio de lo anterior, puede ocuparse el costo como una aproximación del valor razonable cuando se haya producido una pequeña transformación biológica desde que se incurrió en los costos iniciales, por ejemplo semillas de árboles frutales plantadas inmediatamente antes de la fecha de presentación, o cuando no se espera que sea importante el impacto de la transformación biológica en el precio, por ejemplo en las fases iniciales de crecimiento de los pinos en una plantación."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ag-ganancias-y-perdidas",
+      "titulo": "Ganancias y pérdidas por cambios en el valor razonable",
+      "objetivo": "Establecer dónde se reconocen las variaciones de valor de los activos biológicos y productos agrícolas y qué normas complementan la determinación del costo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:24",
+        "cgr-resolucion-1-2026:numeral:agricultura:25"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las ganancias o pérdidas, como consecuencia de un cambio en el valor razonable menos la estimación de los costos necesarios para llevar a cabo su venta, que surjan entre el reconocimiento inicial de un activo biológico o de un producto agrícola, o su última fecha de presentación, y el fin del período contable, se incluyen en los resultados del período."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "De ser necesario para determinar el costo, la depreciación acumulada y las pérdidas por deterioro de valor acumuladas, se debe considerar lo establecido en las normas correspondientes."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ag-informacion-a-revelar",
+      "titulo": "Información a revelar",
+      "objetivo": "Recoger las descripciones, mediciones no financieras y revelaciones cuantitativas exigidas para los activos biológicos y productos agrícolas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:26",
+        "cgr-resolucion-1-2026:letra:agricultura:26:a",
+        "cgr-resolucion-1-2026:letra:agricultura:26:b",
+        "cgr-resolucion-1-2026:romano:agricultura:26:b:i",
+        "cgr-resolucion-1-2026:romano:agricultura:26:b:ii",
+        "cgr-resolucion-1-2026:numeral:agricultura:27",
+        "cgr-resolucion-1-2026:letra:agricultura:27:a",
+        "cgr-resolucion-1-2026:letra:agricultura:27:b",
+        "cgr-resolucion-1-2026:numeral:agricultura:28",
+        "cgr-resolucion-1-2026:numeral:agricultura:29",
+        "cgr-resolucion-1-2026:numeral:agricultura:30"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad describirá la naturaleza de sus actividades relativas a cada grupo de activos biológicos y las mediciones no financieras o estimaciones de las cantidades físicas de cada grupo de activos biológicos al final del período, así como del resultado de productos agrícolas del período."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones cuantitativas y descriptivas",
+          "items": [
+            "La ganancia o pérdida acumulada surgida durante el período contable entre el reconocimiento inicial de los activos biológicos y productos agrícolas, así como por los cambios en el valor razonable menos los costos de venta de los activos biológicos.",
+            "La descripción de los activos biológicos que distinga entre activos biológicos consumibles y los que se tienen para producir frutos, y entre activos biológicos mantenidos para la venta y los mantenidos para su distribución sin contraprestación o por una contraprestación simbólica.",
+            "Al hacer la revelación anterior se recomienda distinguir entre activos biológicos maduros o por madurar.",
+            "Los métodos y las hipótesis significativas aplicadas en la determinación del valor razonable de cada grupo de productos agrícolas en el momento de la cosecha y de cada grupo de activos biológicos.",
+            "El valor razonable menos los costos de venta del producto agrícola cosechado durante el período, determinado en el momento de la cosecha o recolección."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ag-valor-razonable-no-fiable-y-referencia",
+      "titulo": "Valor razonable no fiable, recuperación de fiabilidad y referencia",
+      "objetivo": "Precisar las revelaciones cuando el valor razonable no puede medirse con fiabilidad, lo que se informa si recupera fiabilidad y la fuente internacional de la norma.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:agricultura:31",
+        "cgr-resolucion-1-2026:letra:agricultura:31:a",
+        "cgr-resolucion-1-2026:letra:agricultura:31:b",
+        "cgr-resolucion-1-2026:letra:agricultura:31:c",
+        "cgr-resolucion-1-2026:letra:agricultura:31:d",
+        "cgr-resolucion-1-2026:letra:agricultura:31:e",
+        "cgr-resolucion-1-2026:numeral:agricultura:32",
+        "cgr-resolucion-1-2026:letra:agricultura:32:a",
+        "cgr-resolucion-1-2026:letra:agricultura:32:b",
+        "cgr-resolucion-1-2026:letra:agricultura:32:c",
+        "cgr-resolucion-1-2026:numeral:agricultura:33"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si la entidad no puede medir con fiabilidad el valor razonable de un activo biológico y, por lo tanto, lo mide por su costo menos la depreciación acumulada y las pérdidas por deterioro acumuladas al final del período, deberá revelar para esos activos biológicos: una descripción de los activos, una explicación de la razón por la cual no puede medirse con fiabilidad el valor razonable y, si fuera posible, el rango de estimaciones dentro del cual es posible que se encuentre el valor razonable."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La revelación se completa con el método de depreciación, las vidas útiles o las tasas de depreciación utilizadas, y el monto bruto en libros, la depreciación y el deterioro acumulados al inicio y al final del período."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si el valor razonable de un activo biológico, medido previamente por su costo menos la depreciación acumulada y las pérdidas por deterioro acumuladas, puede llegar a ser medido en forma fiable durante el período corriente, la entidad revelará una descripción de los activos biológicos, una explicación de las razones por las que el valor razonable ha pasado a ser medido con fiabilidad y el efecto del cambio. La norma de Agricultura se ha desarrollado fundamentalmente a partir de la NICSP 27 Agricultura, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

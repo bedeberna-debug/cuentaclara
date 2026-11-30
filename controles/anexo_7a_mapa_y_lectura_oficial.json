@@ -1,0 +1,417 @@
+{
+  "estado": "anexo_7a_mapa_y_lectura_oficial_operativo",
+  "resultado_general": "superado",
+  "anexo": "7A — Ajustes del mapa de materias y de la lectura oficial",
+  "fecha": "2026-11-29",
+  "alcance": "Orientación y capítulos como contenedores de navegación; simplificación visual del lector oficial; ficha lateral sticky estable en escritorio e inline en móvil; sin cambios editoriales ni nuevas materias.",
+  "archivos_modificados": [
+    "LEEME.md",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/navegador_lote_01_marco_conceptual.json",
+    "controles/visuales_7/01_profundo_ficha_1440.png",
+    "controles/visuales_7/02_ficha_1024.png",
+    "controles/visuales_7/03_movil_375_ficha.png",
+    "controles/visuales_7/04_estrecho_768_ficha.png",
+    "controles/visuales_7/05_lectura_1440.png",
+    "css/style.css",
+    "js/modules/normativa.js",
+    "package.json",
+    "scripts/probar_lote_01_marco_conceptual.js"
+  ],
+  "archivos_nuevos": [
+    "controles/anexo_7a_mapa_y_lectura_oficial.json",
+    "controles/anexo_7b_lector_y_secciones.json",
+    "controles/linea_base_7a.json",
+    "controles/linea_base_7a_pre.json",
+    "controles/linea_base_7b_pre.json",
+    "controles/pre_7b_hashes.json",
+    "controles/visuales_7/00_mapa_1440.png",
+    "controles/visuales_7/06_ficha_secuencia_1440.png",
+    "controles/visuales_7/07_secciones_desplegable_1440.png",
+    "scripts/_respaldo_7b.py",
+    "scripts/controlar_anexo_7a_mapa_lectura.py",
+    "scripts/controlar_anexo_7b_lector_secciones.py",
+    "scripts/medir_linea_base_7a.js",
+    "scripts/medir_linea_base_7b.js"
+  ],
+  "causa_identificada_del_salto": {
+    "descripcion": "El foco automático sobre el botón «Cerrar ficha» (close.focus() sin preventScroll) hacía que el navegador desplazara el contenedor de scroll #main-content hasta la posición del panel, siempre junto al inicio de la materia. El panel sticky además no acompañaba el scroll porque su host (columna lateral) solo ocupaba la altura del propio panel y no todo el lector, sin espacio para stickiness ni altura máxima con scroll interno.",
+    "linea_base_pre_7a": {
+      "viewport": "1440x1000",
+      "contenedor_scroll": "#main-content",
+      "referenciaMedia": {
+        "scrollTop": 255,
+        "panelPresent": false
+      },
+      "trasAbrirFicha": {
+        "scrollTop": 246,
+        "panelTop": 91,
+        "panelVisible": true
+      },
+      "trasScroll500": {
+        "scrollTop": 746,
+        "panelTop": -409,
+        "panelVisible": true
+      },
+      "trasCambiarFicha": {
+        "scrollTop": 0,
+        "panelTop": 337
+      },
+      "trasCerrarFicha": {
+        "scrollTop": 612
+      },
+      "hallazgos": [
+        "Cambiar de ficha salta al inicio: scrollTop 746 -> 0 al enfocar el botón Cerrar sin preventScroll.",
+        "El panel sticky no acompaña el scroll: tras scrollBy(500) su borde superior queda en -409 (fuera de la vista).",
+        "El cierre devuelve el foco sin preventScroll y desplaza la lectura (612 frente a 746 previos al cambio de ficha)."
+      ]
+    },
+    "correcciones": [
+      "focus({ preventScroll: true }) al abrir y al cerrar la ficha; el foco vuelve al botón que abrió la ficha.",
+      "Host lateral con align-self: stretch y espacio reservado en escritorio: abrir o cerrar la ficha ya no reordena el texto (sin reflow).",
+      "Panel con max-height calc(100vh - 32px) y overflow-y auto: sticky real durante el desplazamiento y scroll interno solo cuando el contenido es largo.",
+      "Listener de cambio de modo (max-width 1100px) que reubica la ficha única entre panel lateral e inline sin duplicarla ni acumular handlers; se limpia al cambiar de vista.",
+      "Sin scrollIntoView programado al abrir o cambiar de ficha."
+    ]
+  },
+  "mapa_y_rutas": {
+    "orientacion": "Excluida del mapa de materias (grupo documento preliminar); sus rutas de materia redirigen al mapa sin materia ficticia.",
+    "capitulos": "Rutas de capítulos (materia, sección o primera unidad oficial) muestran un índice de materias hijas con nota de encabezado estructural.",
+    "preliminares": "Las rutas oficiales de unidades preliminares conservan la lectura oficial jerárquica con encabezado neutro (sin estado de materia).",
+    "acapites_reales": "Los 44 acápites siguen accesibles; marco-conceptual verificado en navegador.",
+    "buscador": "El filtro de materias conserva los temas estructurales por clasificación canónica; no se rediseñó el buscador (fuera del anexo)."
+  },
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "editoriales": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+    }
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "controles": [
+    {
+      "id": "respaldo_pre_7a_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_7a_mapa_lectura",
+        "archivos": 144,
+        "bytes": 78968027
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "archivos_editoriales_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+      }
+    },
+    {
+      "id": "archivos_editoriales_respaldo_identico",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_inalteradas",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 4,
+        "acapites_explicacion_pendiente": 40
+      }
+    },
+    {
+      "id": "datos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "Paquetes de datos sin cambios respecto al respaldo"
+    },
+    {
+      "id": "contenido_editorial_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "Carpeta contenido/normativa_guiada sin cambios"
+    },
+    {
+      "id": "preservacion_frente_respaldo_7a",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_anexo": [
+          "LEEME.md",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/navegador_lote_01_marco_conceptual.json",
+          "controles/visuales_7/01_profundo_ficha_1440.png",
+          "controles/visuales_7/02_ficha_1024.png",
+          "controles/visuales_7/03_movil_375_ficha.png",
+          "controles/visuales_7/04_estrecho_768_ficha.png",
+          "controles/visuales_7/05_lectura_1440.png",
+          "css/style.css",
+          "js/modules/normativa.js",
+          "package.json",
+          "scripts/probar_lote_01_marco_conceptual.js"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_ajenos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "app.html, cuentas, app.js, data.js, home y módulos ajenos sin cambios"
+    },
+    {
+      "id": "descargas_y_data_sources_intactos",
+      "resultado": "superado",
+      "detalle": "Descargas y PDF oficial preservados"
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 10,
+        "errores": []
+      }
+    },
+    {
+      "id": "correccion_foco_sin_scroll_aplicada",
+      "resultado": "superado",
+      "detalle": "focus con preventScroll al abrir y cerrar; panel reubicado al cambiar de modo; listener de resize con limpieza"
+    },
+    {
+      "id": "panel_sticky_y_scroll_interno",
+      "resultado": "superado",
+      "detalle": "Panel sticky con altura máxima de ventana y desplazamiento interno; host con espacio reservado"
+    },
+    {
+      "id": "sin_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": {
+        "hallazgos": [],
+        "nota": "El único http:// presente es el namespace SVG local (no se descarga ningún recurso)"
+      }
+    },
+    {
+      "id": "pruebas_navegador_7a_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "total": 86,
+        "superados": 86,
+        "fallidos": 0,
+        "viewports": [
+          375,
+          768,
+          1024,
+          1440
+        ],
+        "errores_consola": [],
+        "errores_http": []
+      }
+    },
+    {
+      "id": "secuencia_posicion_ficha_7a",
+      "resultado": "superado",
+      "detalle": {
+        "faltantes": []
+      }
+    },
+    {
+      "id": "cobertura_controles_7a",
+      "resultado": "superado",
+      "detalle": {
+        "pruebas_7a": 34
+      }
+    },
+    {
+      "id": "regresion_integracion_superada",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "desplegado_local_prototipo_actualizado",
+        "controles": 19
+      }
+    },
+    {
+      "id": "regresion_descargas_superada",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "regresion_interaccion_6_superada",
+      "resultado": "superado",
+      "detalle": {
+        "total": 47,
+        "superados": 47
+      }
+    },
+    {
+      "id": "regresion_vinculos_6_superada",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "ajustes_interaccion_y_vinculos_operativos"
+      }
+    }
+  ],
+  "pruebas_navegador": {
+    "informe": "controles/navegador_lote_01_marco_conceptual.json",
+    "total": 86,
+    "superados": 86,
+    "fallidos": 0,
+    "viewports": [
+      375,
+      768,
+      1024,
+      1440
+    ],
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "capturas": [
+      {
+        "archivo": "controles/visuales_7/00_mapa_1440.png",
+        "bytes": 107021
+      },
+      {
+        "archivo": "controles/visuales_7/07_secciones_desplegable_1440.png",
+        "bytes": 111817
+      },
+      {
+        "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+        "bytes": 115150
+      },
+      {
+        "archivo": "controles/visuales_7/02_ficha_1024.png",
+        "bytes": 76650
+      },
+      {
+        "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+        "bytes": 33409
+      },
+      {
+        "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+        "bytes": 47734
+      },
+      {
+        "archivo": "controles/visuales_7/05_lectura_1440.png",
+        "bytes": 65388
+      },
+      {
+        "archivo": "controles/visuales_7/06_ficha_secuencia_1440.png",
+        "bytes": 97677
+      }
+    ]
+  },
+  "secuencia_posicion_ficha": {
+    "pre_7a": {
+      "viewport": "1440x1000",
+      "contenedor_scroll": "#main-content",
+      "referenciaMedia": {
+        "scrollTop": 255,
+        "panelPresent": false
+      },
+      "trasAbrirFicha": {
+        "scrollTop": 246,
+        "panelTop": 91,
+        "panelVisible": true
+      },
+      "trasScroll500": {
+        "scrollTop": 746,
+        "panelTop": -409,
+        "panelVisible": true
+      },
+      "trasCambiarFicha": {
+        "scrollTop": 0,
+        "panelTop": 337
+      },
+      "trasCerrarFicha": {
+        "scrollTop": 612
+      },
+      "hallazgos": [
+        "Cambiar de ficha salta al inicio: scrollTop 746 -> 0 al enfocar el botón Cerrar sin preventScroll.",
+        "El panel sticky no acompaña el scroll: tras scrollBy(500) su borde superior queda en -409 (fuera de la vista).",
+        "El cierre devuelve el foco sin preventScroll y desplaza la lectura (612 frente a 746 previos al cambio de ficha)."
+      ]
+    },
+    "post_7a": "Ver detalle de las pruebas ficha_* y resize_* en controles/navegador_lote_01_marco_conceptual.json (todas superadas).",
+    "tolerancia": "±4 px en apertura y cambio; ±80 px en cierre por retorno de foco sin desplazamiento; panel siempre visible en el costado."
+  },
+  "regresiones": {
+    "integracion": "superado",
+    "descargas_4A": "superado",
+    "interaccion_6": "superado",
+    "vinculos_6": "superado"
+  },
+  "comandos": [
+    "node servidor.mjs --host 127.0.0.1 --port 7317",
+    "node scripts/probar_lote_01_marco_conceptual.js",
+    "node scripts/probar_interaccion_6.js",
+    "node scripts/probar_vinculos_6.js",
+    "python scripts/controlar_integracion.py",
+    "python scripts/controlar_descargas_4A.py",
+    "python scripts/controlar_anexo_7a_mapa_lectura.py"
+  ],
+  "pendientes_y_limites": [
+    "La corrección no altera datos ni contenido editorial: 4 materias detalladas y 40 acápites pendientes se mantienen.",
+    "El selector de materias del buscador aún lista los temas estructurales; filtrar por ellos muestra el índice correspondiente, no una materia vacía.",
+    "En escritorio la columna lateral del lector queda reservada aunque la ficha esté cerrada, para garantizar que abrir o cerrar la ficha no reordene el texto.",
+    "El control de offline heredado (scripts/probar_offline.py) conserva una expectativa obsoleta (js/data.js?v=3) documentada en el lote anterior; el offline se verifica con las pruebas vigentes y la ruta file:// del lector.",
+    "Los controles son técnicos y de trazabilidad; no constituyen validación jurídica ni revisión editorial nueva."
+  ]
+}

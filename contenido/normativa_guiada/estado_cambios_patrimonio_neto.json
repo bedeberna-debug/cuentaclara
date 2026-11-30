@@ -1,0 +1,86 @@
+{
+  "tema_id": "estado-de-cambios-en-el-patrimonio-neto",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el Estado de Cambios en el Patrimonio Neto: su objeto de reflejar las variaciones directas al patrimonio durante un período, la distinción entre variaciones que pasan por el Estado de Resultados y las que se reconocen directamente en patrimonio, y la información mínima a revelar sobre esas variaciones y sus efectos.",
+  "secciones": [
+    {
+      "seccion_id": "cp-concepto-y-variaciones-directas",
+      "titulo": "Concepto y variaciones directas al patrimonio",
+      "objetivo": "Explicar el objeto del estado y distinguir las variaciones directas al patrimonio que no forman parte del Estado de Resultados.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-cambios-en-el-patrimonio-neto:1",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:1:a",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:1:b",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:1:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado de Cambios en el Patrimonio Neto tiene por objeto reflejar las variaciones directas al patrimonio en el transcurso de un período contable determinado. El estado incluye tanto el resultado del ejercicio como aquellas variaciones que, por su naturaleza, no deben formar parte del Estado de Resultados, de modo que el usuario puede reconstruir el movimiento completo del patrimonio de la entidad durante el período."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Variaciones que no forman parte del Estado de Resultados",
+          "items": [
+            "Ajustes por cambios en las políticas contables, cuando la entidad modifica el criterio aplicado a transacciones o sucesos de períodos anteriores.",
+            "Ajustes por corrección de errores, cuando se descubren errores de períodos anteriores que deben rectificarse contra saldos iniciales del patrimonio.",
+            "Otras variaciones de naturaleza similar que la normativa contable destine al reconocimiento directo en patrimonio."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La distinción central es de naturaleza: el resultado del ejercicio proviene de ingresos y gastos del período, mientras que los ajustes por políticas contables y por corrección de errores rectifican información de períodos anteriores y por ello se presentan por separado, sin pasar por el Estado de Resultados."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-resultados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-resultados",
+          "texto": "El resultado del período es uno de los componentes del Estado de Cambios en el Patrimonio Neto y proviene de la información del Estado de Resultados."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Los cambios en las políticas contables y la corrección de errores se reflejan como ajustes directos al patrimonio, conforme a sus normas específicas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "cp-informacion-a-revelar",
+      "titulo": "Información a revelar",
+      "objetivo": "Precisar el conjunto de informaciones que el estado debe revelar sobre las variaciones que modifican el patrimonio y que no están incluidas en el Estado de Resultados.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-cambios-en-el-patrimonio-neto:2",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:2:a",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:2:b",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:2:c",
+        "cgr-resolucion-1-2026:letra:estado-de-cambios-en-el-patrimonio-neto:2:d"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El objeto de este estado es revelar la información que modifica el patrimonio de la entidad en un período determinado y que no está incluida en el Estado de Resultados. En consecuencia, su contenido se orienta a las partidas reconocidas directamente en patrimonio y a los movimientos de resultados acumulados."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Contenido mínimo del estado",
+          "elementos": [
+            "Cada una de las cuentas o partidas de ingresos y gastos del período reconocidos directamente en el patrimonio.",
+            "El resultado del período, vinculado con el Estado de Resultados.",
+            "Los efectos de los cambios en la normativa contable y de la corrección de errores.",
+            "El saldo de los resultados acumulados al principio del período y en la fecha de presentación, así como los movimientos del mismo durante el período."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "La corrección de errores de períodos anteriores afecta los resultados acumulados revelados en este estado."
+        }
+      ]
+    }
+  ]
+}

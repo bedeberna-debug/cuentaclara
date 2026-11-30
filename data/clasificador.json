@@ -1,0 +1,4061 @@
+[
+  {
+    "SUB.": "01",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "IMPUESTOS",
+    "DETALLE": "Comprende los ingresos recaudados exclusivamente por el Estado, por vía tributaria, por concepto de impuestos directos e indirectos provenientes de transferencias obligatorias de agentes económicos, exigidas por la autoridad competente, sin ofrecer a cambio una contraprestación directa.",
+    "RUTA_JERARQUICA": "01",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos a la Renta",
+    "DETALLE": "Corresponde al gravamen sobre el ingreso, las utilidades y las ganancias de capital, aplicado a las personas naturales y jurídicas, de acuerdo a lo dispuesto en el artículo 1° del decreto ley N° 824, de 1974.",
+    "RUTA_JERARQUICA": "01.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Primera Categoría",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Segunda Categoría, Sueldos, Salarios y Pensiones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Global Complementario",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Adicional",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Tasa 40% DL N° 2.398 de 1978",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Artículo 21 Ley Impuesto a la Renta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "01",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Término de Giro",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.01.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuesto al Valor Agregado",
+    "DETALLE": "Impuesto sobre los bienes y servicios recaudado en etapas por las empresas, pero cobrado en última instancia y en su totalidad a los compradores finales, de acuerdo a lo establecido en el decreto ley N° 825, de 1974.",
+    "RUTA_JERARQUICA": "01.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Tasa General Débitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Tasa General Créditos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": "101",
+    "DENOMINACIÓN": "Tasas Especiales Débitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.02.101",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": "102",
+    "DENOMINACIÓN": "Tasas Especiales Créditos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.02.102",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "02",
+    "ASIG.": "201",
+    "DENOMINACIÓN": "Tasa General de Importaciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.02.201",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos a Productos Específicos",
+    "DETALLE": "Impuestos selectivos que gravan a una gama limitada de productos.",
+    "RUTA_JERARQUICA": "01.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Tabacos, Cigarros y Cigarrillos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Derechos de Explotación ENAP",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Gasolinas, Petróleo Diesel y Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "03",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Derechos de Extracción Ley de Pesca",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.03.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos a los Actos Jurídicos",
+    "DETALLE": "Comprende los impuestos sobre la emisión, compra y venta de valores, los impuestos sobre los cheques y otras formas de pago y los impuestos sobre transacciones legales específicas, como la validación de contratos.",
+    "RUTA_JERARQUICA": "01.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos al Comercio Exterior",
+    "DETALLE": "Corresponde a los ingresos provenientes de los impuestos que gravan el comercio exterior.",
+    "RUTA_JERARQUICA": "01.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "05",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Derechos Específicos de Internación",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.05.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "05",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Derechos Ad-Valorem",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.05.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "05",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.05.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "05",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Sistemas de Pago",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.05.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos Varios",
+    "DETALLE": "Incluye el ingreso procedente de los impuestos aplicados predominantemente sobre una base o bases diferentes de las descritas en las categorías de impuestos anteriores.",
+    "RUTA_JERARQUICA": "01.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "06",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Herencias y Donaciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.06.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "06",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Patentes Mineras",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.06.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "06",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Juegos de Azar",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.06.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "06",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.06.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Ingresos Tributarios",
+    "DETALLE": "Incluye los ingresos provenientes de la aplicación de factores de reajuste o actualización sobre los impuestos de declaración anual, y de la aplicación de intereses y multas sobre los impuestos no pagados en su oportunidad.",
+    "RUTA_JERARQUICA": "01.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "07",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Reajuste de Impuestos de Declaración Anual",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.07.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "07",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Multas e Intereses por Impuestos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.07.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Sistema de Pago de Impuestos",
+    "DETALLE": "Corresponde a los diferentes procedimientos contables implementados para el registro y administración del movimiento tributario del período.",
+    "RUTA_JERARQUICA": "01.09",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Pagos Provisionales del Año",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Créditos para Declaración Anual de Renta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Devoluciones Determinadas Declaración Anual de Renta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Devoluciones de Renta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Reintegro de Devoluciones de Renta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "101",
+    "DENOMINACIÓN": "IVA Remanente Crédito del Período",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.101",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "102",
+    "DENOMINACIÓN": "IVA Remanente Crédito Períodos Anteriores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.102",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "103",
+    "DENOMINACIÓN": "Devoluciones de IVA",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.103",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "104",
+    "DENOMINACIÓN": "Reintegro de Devoluciones de IVA",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.104",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "201",
+    "DENOMINACIÓN": "Devoluciones de Aduanas",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.201",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "202",
+    "DENOMINACIÓN": "Devoluciones de Otros Impuestos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.202",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "301",
+    "DENOMINACIÓN": "Fluctuación Deudores del Período",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.301",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "302",
+    "DENOMINACIÓN": "Fluctuación Deudores de Períodos Anteriores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.302",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "303",
+    "DENOMINACIÓN": "Reajuste por Pago Fuera de Plazo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.303",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "401",
+    "DENOMINACIÓN": "Diferencias de Pago",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.401",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "501",
+    "DENOMINACIÓN": "Impuestos de Declaración y Pago Simultáneo Mensual de Empresas Constructoras",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.501",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "502",
+    "DENOMINACIÓN": "Recuperación Peajes Ley N° 19.764",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.502",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "601",
+    "DENOMINACIÓN": "Aplicación Artículo 8° Ley N° 18.566",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.601",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "01",
+    "ITEM": "09",
+    "ASIG.": "701",
+    "DENOMINACIÓN": "Conversión de Pagos en Moneda Extranjera",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "01.09.701",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "TRIBUTOS SOBRE EL USO DE BIENES Y LA REALIZACION DE ACTIVIDADES",
+    "DETALLE": "Comprende los ingresos de naturaleza coercitiva, asociados a la propiedad que ejerce el Estado sobre determinados bienes y a las autorizaciones que otorga para la realización de ciertas actividades, que por su naturaleza requieren ser reguladas.",
+    "RUTA_JERARQUICA": "03",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Patentes y Tasas por Derechos",
+    "DETALLE": "Son entradas, provenientes de la propiedad que el Estado ejerce sobre determinados bienes, por la autorización para el ejercicio de ciertas actividades, por la obtención de ciertos servicios estatales, etc.",
+    "RUTA_JERARQUICA": "03.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Patentes Municipales",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Derechos de Aseo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Otros derechos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Derechos de Explotación",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "01",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otras",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.01.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Permisos y Licencias",
+    "DETALLE": "Corresponde a los ingresos provenientes del cobro por autorizaciones de carácter obligatorio para realizar ciertas actividades.",
+    "RUTA_JERARQUICA": "03.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Permisos de Circulación",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Licencias de Conducir y similares",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "02",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.02.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Participación en Impuesto Territorial - Art. 37 D.L. N° 3.063, de 1979",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "SUPRIMIDO",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "03.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "03",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Tributos",
+    "DETALLE": "Otros Tributos no especificados en las categorías anteriores.",
+    "RUTA_JERARQUICA": "03.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "IMPOSICIONES PREVISIONALES",
+    "DETALLE": "Comprende los ingresos que perciben los organismos públicos y los fondos de seguridad social, constituidos por los aportes que de acuerdo a la legislación previsional vigente corresponde enterar tanto a los empleadores como a los trabajadores, según corresponda, ya sean del sector público o privado.",
+    "RUTA_JERARQUICA": "04",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Aportes del Empleador",
+    "DETALLE": "Son aquellos, que por ley le corresponde pagar directamente a los empleadores en nombre de sus empleados.",
+    "RUTA_JERARQUICA": "04.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Cotizaciones para la Ley de Accidentes del Trabajo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "04.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "01",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "04.01.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Aportes del Trabajador",
+    "DETALLE": "Son aportes deducidos de los sueldos y salarios de los empleados y enterados por el empleador en nombre de ellos.",
+    "RUTA_JERARQUICA": "04.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Cotizaciones para el Fondo de Pensiones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "04.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Cotizaciones para Salud",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "04.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "04",
+    "ITEM": "02",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "04.02.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "TRANSFERENCIAS CORRIENTES",
+    "DETALLE": "Corresponde a los ingresos que se perciben del sector privado, público y externo, sin efectuar contraprestación de bienes y/o servicios por parte de las entidades receptoras. Se destinan a financiar gastos corrientes, es decir, que no están vinculadas o condicionadas a la adquisición de un activo por parte del beneficiario.",
+    "RUTA_JERARQUICA": "05",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Del Sector Privado",
+    "DETALLE": "Corresponde a las donaciones voluntarias de particulares, instituciones privadas sin fines de lucro, fundaciones no gubernamentales, empresas y otras fuentes.",
+    "RUTA_JERARQUICA": "05.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Del Gobierno Central",
+    "DETALLE": "Corresponde a los recursos provenientes de organismos incluidos en la Ley de Presupuestos del Sector Público, clasificados como gastos en el subtítulo 24 ítem 02, para efectos de consolidación.",
+    "RUTA_JERARQUICA": "05.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Otras Entidades Públicas",
+    "DETALLE": "Comprende las transferencias de otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a sus organismos y/o que constituyen fondos anexos con asignaciones globales de recursos.",
+    "RUTA_JERARQUICA": "05.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Empresas Públicas no Financieras",
+    "DETALLE": "Comprende las transferencias de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",
+    "RUTA_JERARQUICA": "05.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Empresas Públicas Financieras",
+    "DETALLE": "Comprende las transferencias de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",
+    "RUTA_JERARQUICA": "05.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Gobiernos Extranjeros",
+    "DETALLE": "Corresponde a las donaciones provenientes de gobiernos extranjeros.",
+    "RUTA_JERARQUICA": "05.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "05",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Organismos Internacionales",
+    "DETALLE": "Se refiere a las donaciones provenientes de organismos internacionales.",
+    "RUTA_JERARQUICA": "05.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "RENTAS DE LA PROPIEDAD",
+    "DETALLE": "Comprende los ingresos obtenidos por los organismos públicos cuando ponen activos que poseen, a disposición de otras entidades o personas naturales.",
+    "RUTA_JERARQUICA": "06",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Arriendo de Activos No Financieros",
+    "DETALLE": "Considera el producto del arriendo de activos producidos por el hombre, como edificios, maquinarias, equipos, software, existencias, objetos de valor, etc; y el producto del arriendo de activos no producidos, es decir, no obtenidos por medio de un proceso productivo, como la renta de la propiedad proveniente de los arrendamientos de terrenos, activos del subsuelo y otros activos de origen natural.",
+    "RUTA_JERARQUICA": "06.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Dividendos",
+    "DETALLE": "Corresponde a todas las distribuciones de utilidades por parte de sociedades o empresas a los accionistas o propietarios.",
+    "RUTA_JERARQUICA": "06.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Intereses",
+    "DETALLE": "Ingresos obtenidos por los organismos del sector público como acreedor, por permitir que un deudor utilice sus fondos, mediante activos financieros, a saber: depósitos, valores distintos de acciones, préstamos o cuentas por cobrar.",
+    "RUTA_JERARQUICA": "06.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Participación de Utilidades",
+    "DETALLE": "Se refiere a las utilidades de empresas que no pueden distribuir ingresos en forma de dividendos.",
+    "RUTA_JERARQUICA": "06.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "06",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otras Rentas de la Propiedad",
+    "DETALLE": "Otras entradas de similar naturaleza que se perciban por efecto de capitales invertidos.",
+    "RUTA_JERARQUICA": "06.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "07",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "INGRESOS DE OPERACION",
+    "DETALLE": "Comprende los ingresos provenientes de la venta de bienes y/o servicios que son consecuencia de la actividad propia de cada organismo del sector público, o ventas incidentales relacionadas con las actividades sociales o comunitarias habituales de los ministerios y otras reparticiones de gobierno. Dichos ingresos incluirán todos los impuestos que graven las ventas del organismo, como asimismo cualquier otro recargo a que estén sujetas.",
+    "RUTA_JERARQUICA": "07",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "07",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Venta de Bienes",
+    "DETALLE": "Incluye elementos tangibles sujetos a transacción, producidos y/o comercializados por el respectivo organismo.",
+    "RUTA_JERARQUICA": "07.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "07",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Venta de Servicios",
+    "DETALLE": "Comprende los servicios sujetos a tarifas tales como los pasaportes, entradas a parques o instalaciones culturales y recreativas del gobierno, inclusive aquellos servicios que no dan origen a un ticket o documento, como es el caso de la revisión de antecedentes o la validación de expedientes.",
+    "RUTA_JERARQUICA": "07.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "OTROS INGRESOS CORRIENTES",
+    "DETALLE": "Corresponde a todos los otros ingresos corrientes que se perciban y que no puedan registrarse en las clasificaciones anteriores.",
+    "RUTA_JERARQUICA": "08",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Recuperaciones y Reembolsos por Licencias Médicas",
+    "DETALLE": "Corresponde a los ingresos provenientes de la recuperación de licencias médicas.",
+    "RUTA_JERARQUICA": "08.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Reembolsos Art. 4° Ley N° 19.345 y Ley Nº 19.117 Art. Único",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Recuperaciones Art. 12 Ley N° 18.196 y y Ley Nº 19.117 Art. Único",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Multas y Sanciones Pecuniarias",
+    "DETALLE": "Corresponden a ingresos provenientes de pagos obligatorios por parte de terceros, por el incumplimiento de las leyes, normas administrativas u obligaciones.",
+    "RUTA_JERARQUICA": "08.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Participación del Fondo Común Municipal - Art. 38 D.L. N° 3.063, de 1979",
+    "DETALLE": "Comprende el ingreso por concepto de la participación que se determine del 'Fondo Común Municipal', en conformidad a lo dispuesto en el artículo 38 del DL. N° 3.063, de 1979.",
+    "RUTA_JERARQUICA": "08.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Participación Anual",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Compensaciones Fondo Común Municipal",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Aportes Extraordinarios",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Compensación Ley N° 19.850",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.03.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "SUPRIMIDA",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.03.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "03",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Aportes Fiscales Adicionales por Aplicación de la ley N° 21.591 sobre Royalty a la Minería",
+    "DETALLE": "Comprende los ingresos correspondientes a los aportes fiscales adicionales al Fondo Común Municipal que se disponen en los N°s 7 y 8 del artículo 14 del DFL Nº 1, de 2006, del Ministerio del Interior, incorporados por la ley Nº 21.591 sobre Royalty a la Minería.",
+    "RUTA_JERARQUICA": "08.03.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Fondos de Terceros",
+    "DETALLE": "Comprende los recursos que recaudan los organismos del sector público y que en virtud de disposiciones legales vigentes deben ser integrados a terceros.",
+    "RUTA_JERARQUICA": "08.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Otros Ingresos Corrientes no especificados en las categorías anteriores.",
+    "RUTA_JERARQUICA": "08.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Devoluciones y Reintegros no Provenientes de Impuestos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "SUPRIMIDA",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Fondos en Administración en Banco Central",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Integros Ley N° 19.030",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "100",
+    "DENOMINACIÓN": "Administradora del Fondo para Bonificación por Retiro",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.100",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "101",
+    "DENOMINACIÓN": "Ingresos por Cobro de Pagos en Exceso - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.101",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "102",
+    "DENOMINACIÓN": "Ingresos por Cobro de Pagos Duplicados - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.102",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "103",
+    "DENOMINACIÓN": "Ingresos por Saldos No Utilizados de Transferencias - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.103",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "104",
+    "DENOMINACIÓN": "Otros - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.104",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "105",
+    "DENOMINACIÓN": "Ingresos por Recuperación de Licencias Médicas - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.105",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "201",
+    "DENOMINACIÓN": "Ingresos por Cobro de Pagos en Exceso",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.201",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "202",
+    "DENOMINACIÓN": "Ingresos por Cobro de Pagos Duplicados",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "08.99.202",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "301",
+    "DENOMINACIÓN": "Recuperación Ley N°20.027 sobre Créditos de Educ. Sup. con Garantía Estatal (CAE)",
+    "DETALLE": "Corresponde a los ingresos netos asociados a la recuperación proveniente de los deudores del Crédito para la Educación Superior con Garantía Estatal de la ley N°20.027, recuperados y percibidos durante el periodo.",
+    "RUTA_JERARQUICA": "08.99.301",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "401",
+    "DENOMINACIÓN": "Fluctuación Deudores del Periodo de Otros Ingresos No Tributarios",
+    "DETALLE": "Comprende los registros correspondientes a la variación neta en los montos que los contribuyentes deben al Fisco, generados durante el periodo en el sistema de pago correspondiente a Otros Ingresos No Tributarios, en relación con deudas pendientes e Ingresos esperados.",
+    "RUTA_JERARQUICA": "08.99.401",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "08",
+    "ITEM": "99",
+    "ASIG.": "402",
+    "DENOMINACIÓN": "Fluctuación Deudores de Años Anteriores de Otros Ingresos No Tributarios",
+    "DETALLE": "Comprende los registros correspondientes a la variación neta en los montos que los contribuyentes deben al Fisco, generados durante años anteriores al periodo vigente en el sistema de pago correspondiente a Otros Ingresos No Tributarios, referidos a deudas pendientes e Ingresos esperados.",
+    "RUTA_JERARQUICA": "08.99.402",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "APORTE FISCAL",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "09",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Libre",
+    "DETALLE": "Aporte complementario que otorga el Estado a través de la Ley de Presupuestos y sus modificaciones, destinado al financiamiento de gastos de los organismos públicos.",
+    "RUTA_JERARQUICA": "09.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Remuneraciones",
+    "DETALLE": "Comprende los fondos de aporte fiscal libre destinados a financiar los gastos en personal de las instituciones y organismos públicos.",
+    "RUTA_JERARQUICA": "09.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Resto",
+    "DETALLE": "Comprende los fondos de aporte fiscal libre destinados a financiar el resto de gastos de las instituciones y organismos públicos, con excepción de los que se paguen a través de la Plataforma de Pago Automatizado.",
+    "RUTA_JERARQUICA": "09.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Resto Plataforma Pago Automatizado",
+    "DETALLE": "Comprende los fondos de aporte fiscal libre que otorga el Fisco, por concepto de los pagos que realiza el Servicio de Tesorerías a través de la plataforma de pago automatizado (PPA) de documentos tributarios electrónicos (DTE) de proveedores asociados a obligaciones contraídas por las instituciones y organismos públicos.",
+    "RUTA_JERARQUICA": "09.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicio de la Deuda Interna",
+    "DETALLE": "Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda interna de los organismos públicos.",
+    "RUTA_JERARQUICA": "09.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "09",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicio de la Deuda Externa",
+    "DETALLE": "Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda externa de los organismos públicos.",
+    "RUTA_JERARQUICA": "09.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "VENTA DE ACTIVOS NO FINANCIEROS",
+    "DETALLE": "Corresponde a ingresos provenientes de la venta de activos físicos de propiedad de los organismos del sector público, así como de la venta de activos intangibles, tales como patentes, marcas, programas informáticos, la información nueva o los conocimientos especializados, cuyo uso esté restringido al organismo que ha obtenido derechos de propiedad sobre la información.",
+    "RUTA_JERARQUICA": "10",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Terrenos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Edificios",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Vehículos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Mobiliario y Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Máquinas y Equipos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Equipos Informáticos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Programas Informáticos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "10",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Activos no Financieros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "10.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "VENTA DE ACTIVOS FINANCIEROS",
+    "DETALLE": "Corresponde a los recursos originados por la venta de instrumentos financieros negociables como valores mobiliarios e instrumentos del mercado de capitales, que no se hubieren liquidado al 31 de diciembre del año anterior.",
+    "RUTA_JERARQUICA": "11",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Venta o Rescate de Títulos y Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Depósitos a Plazo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Pactos de Retrocompra",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Cuotas de Fondos Mutuos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Bonos o Pagarés",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Letras Hipotecarias",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "01",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.01.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Venta de Acciones y Participaciones de Capital",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Operaciones de Cambio",
+    "DETALLE": "Ingresos producidos por la conversión de monedas por traspasos entre los presupuestos en moneda nacional y extranjera.",
+    "RUTA_JERARQUICA": "11.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "11",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Activos Financieros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "11.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "RECUPERACION DE PRESTAMOS",
+    "DETALLE": "Corresponde a los ingresos originados por la recuperación de préstamos concedidos en años anteriores, tanto a corto como a largo plazo.",
+    "RUTA_JERARQUICA": "12",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Asistencia Social",
+    "DETALLE": "Corresponde a los recursos originados por recuperación de préstamos de carácter asistencial otorgados para cubrir total o parcialmente gastos de esa naturaleza.",
+    "RUTA_JERARQUICA": "12.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Hipotecarios",
+    "DETALLE": "Corresponde a los recursos originados por recuperación de préstamos destinados al financiamiento de viviendas.",
+    "RUTA_JERARQUICA": "12.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Pignoraticios",
+    "DETALLE": "Corresponde a las recuperaciones de préstamos con prenda otorgados por la Dirección General de Crédito Prendario.",
+    "RUTA_JERARQUICA": "12.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Fomento",
+    "DETALLE": "Comprende las recuperaciones de préstamos otorgados con el fin de facilitar el desarrollo de determinadas actividades, como también aquellos préstamos otorgados para financiar estudios de pre y postgrado.",
+    "RUTA_JERARQUICA": "12.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Médicos",
+    "DETALLE": "Corresponde a los recursos originados por recuperación de préstamos otorgados para cubrir total o parcialmente gastos de salud.",
+    "RUTA_JERARQUICA": "12.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Anticipos a Contratistas",
+    "DETALLE": "Comprende las recuperaciones por anticipos de recursos entregados a contratistas que, de conformidad a los reglamentos de contratación vigentes, se otorgan para la ejecución de estudios de preinversión y proyectos de inversión identificados en los presupuestos de los respectivos organismos.",
+    "RUTA_JERARQUICA": "12.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Anticipos por Cambio de Residencia",
+    "DETALLE": "Comprende los ingresos por concepto de amortizaciones de préstamos, otorgados al personal, que por razones de trabajo deba cambiar su lugar de residencia.",
+    "RUTA_JERARQUICA": "12.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "09",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Ventas a Plazo",
+    "DETALLE": "Comprende los ingresos por concepto de amortización de préstamos y cuotas de igual índole, por ventas a plazo de bienes, servicios y activos no financieros.",
+    "RUTA_JERARQUICA": "12.09",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "12",
+    "ITEM": "10",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Ingresos por Percibir",
+    "DETALLE": "Comprende los ingresos devengados y no percibidos al 31 de Diciembre del año anterior, en conformidad a lo dispuesto en el artículo N° 12 del D.L. N° 1.263 de 1975.",
+    "RUTA_JERARQUICA": "12.10",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "TRANSFERENCIAS PARA GASTOS DE CAPITAL",
+    "DETALLE": "Corresponden a donaciones u otras transferencias, no sujetas a la contraprestación de bienes y/o servicios, y que involucran la adquisición de activos por parte del beneficiario.",
+    "RUTA_JERARQUICA": "13",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Del Sector Privado",
+    "DETALLE": "Comprende los recursos provenientes de transferencias por parte del sector privado, destinados a gastos de capital, tales como donaciones voluntarias de particulares, instituciones privadas sin fines de lucro, empresas, organismos no gubernamentales, etc.",
+    "RUTA_JERARQUICA": "13.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Del Gobierno Central",
+    "DETALLE": "Corresponde a los recursos provenientes de organismos incluidos en la Ley de Presupuestos del Sector Público, clasificados como gastos en el subtítulo 33 ítem 02, para efectos de consolidación.",
+    "RUTA_JERARQUICA": "13.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Otras Entidades Públicas",
+    "DETALLE": "Comprende las transferencias de otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a sus organismos y/o que constituyen fondos anexos con asignaciones globales de recursos.",
+    "RUTA_JERARQUICA": "13.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Empresas Públicas no Financieras",
+    "DETALLE": "Comprende las transferencias de capital provenientes de empresas del Estado creadas por ley, y de aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",
+    "RUTA_JERARQUICA": "13.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Empresas Públicas Financieras",
+    "DETALLE": "Comprende las transferencias de capital provenientes de empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",
+    "RUTA_JERARQUICA": "13.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Gobiernos Extranjeros",
+    "DETALLE": "Corresponde a las transferencias de capital provenientes de gobiernos extranjeros.",
+    "RUTA_JERARQUICA": "13.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "13",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Organismos Internacionales",
+    "DETALLE": "Corresponde a las transferencias de capital provenientes de organismos internacionales.",
+    "RUTA_JERARQUICA": "13.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "ENDEUDAMIENTO",
+    "DETALLE": "Comprende los recursos provenientes de la colocación de valores, la obtención de préstamos y los créditos de proveedores, aprobados por las instancias públicas que correspondan.",
+    "RUTA_JERARQUICA": "14",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Endeudamiento Interno",
+    "DETALLE": "Corresponde a la colocación de bonos o títulos públicos en el país, obtención de préstamos del sector privado y público, y créditos de proveedores, a corto y largo plazo.",
+    "RUTA_JERARQUICA": "14.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Colocación de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "14.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "14.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": "En esta asignación además se imputará el financiamiento de bienes adquiridos mediante operaciones de leasing.",
+    "RUTA_JERARQUICA": "14.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Endeudamiento Externo",
+    "DETALLE": "Corresponde a los recursos originados en la colocación de bonos y otros títulos públicos en el exterior y de la obtención de préstamos de gobiernos extranjeros y de organismos e instituciones internacionales, a corto y largo plazo.",
+    "RUTA_JERARQUICA": "14.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Colocación de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "14.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "14.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "14",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "14.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "15",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "SALDO INICIAL DE CAJA",
+    "DETALLE": "Corresponde a las disponibilidades netas en cuenta corriente bancaria y en efectivo de los organismos públicos, además de los fondos anticipados y no rendidos, excluyendo los depósitos de terceros, tanto en moneda nacional como extranjera, al 1° de enero.",
+    "RUTA_JERARQUICA": "15",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "GASTOS EN PERSONAL",
+    "DETALLE": "Comprende todos los gastos que, por concepto de remuneraciones, aportes del empleador y otros gastos relativos al personal, consultan los organismos del sector público para el pago del personal en actividad.",
+    "RUTA_JERARQUICA": "21",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Personal de Planta",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "21.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Sueldos y Sobresueldos",
+    "DETALLE": "Sueldo base y asignaciones adicionales, no asociados a desempeño individual o colectivo, asignados a los grados de las dotaciones permanentes fijadas por disposiciones legales generales o especiales vigentes.",
+    "RUTA_JERARQUICA": "21.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Aportes del Empleador",
+    "DETALLE": "Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.",
+    "RUTA_JERARQUICA": "21.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Asignaciones por Desempeño",
+    "DETALLE": "Considera las asignaciones adicionales al sueldo base, asociadas a desempeño institucional, individual y colectivo, asignadas a las dotaciones permanentes fijadas por disposiciones legales generales o especiales vigentes.",
+    "RUTA_JERARQUICA": "21.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Remuneraciones Variables",
+    "DETALLE": "Por concepto de trabajos extraordinarios, comisiones de servicio en el país y en el exterior y otras remuneraciones.",
+    "RUTA_JERARQUICA": "21.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "01",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Aguinaldos y Bonos",
+    "DETALLE": "Para el cumplimiento de la normativa legal, cuando sea procedente.",
+    "RUTA_JERARQUICA": "21.01.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Personal a Contrata",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "21.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Sueldos y Sobresueldos",
+    "DETALLE": "Sueldos base y asignaciones adicionales, no asociados a desempeño individual o colectivo, asignados a los grados del personal a contrata que se consulten en calidad de transitorio, por mandato expreso de la ley o de la autoridad expresamente facultada para ello.",
+    "RUTA_JERARQUICA": "21.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Aportes del Empleador",
+    "DETALLE": "Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.",
+    "RUTA_JERARQUICA": "21.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Asignaciones por Desempeño",
+    "DETALLE": "Considera las asignaciones adicionales al sueldo base, asociadas a desempeño institucional, individual o colectivo, asignados al personal a contrata fijadas por disposiciones legales generales o especiales vigentes.",
+    "RUTA_JERARQUICA": "21.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Remuneraciones Variables",
+    "DETALLE": "Por concepto de trabajos extraordinarios, comisiones de servicio en el país y en el exterior y otras remuneraciones.",
+    "RUTA_JERARQUICA": "21.02.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "02",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Aguinaldos y Bonos",
+    "DETALLE": "Para el cumplimiento de la normativa legal, cuando sea procedente.",
+    "RUTA_JERARQUICA": "21.02.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otras Remuneraciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "21.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Honorarios a Suma Alzada - Personas Naturales",
+    "DETALLE": "Honorarios a profesionales, técnicos o expertos en determinadas materias y/o labores de asesoría altamente calificada, de acuerdo con las disposiciones vigentes.",
+    "RUTA_JERARQUICA": "21.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Honorarios Asimilados a Grados",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "21.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Jornales",
+    "DETALLE": "Remuneraciones a trabajadores afectos al sistema de jornal. Incluye los salarios bases, las asignaciones adicionales que corresponda y las cotizaciones que procedan de cargo del empleador.",
+    "RUTA_JERARQUICA": "21.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Remuneraciones Reguladas por el Código del Trabajo",
+    "DETALLE": "Corresponde incluir en este ítem las remuneraciones brutas de los vigilantes privados a que se refiere el artículo 48 de la ley Nº 18.382, del personal señalado en los artículos 15 de la ley Nº 18.460 y 6° de la ley Nº 18.593 y de los señalados en otras disposiciones legales que permitan la contratación de personal adicional de acuerdo a las normas del Código del Trabajo.",
+    "RUTA_JERARQUICA": "21.03.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Suplencias y Reemplazos",
+    "DETALLE": "Gastos por estos conceptos de acuerdo con las disposiciones legales vigentes. Incluye los sobresueldos correspondientes.",
+    "RUTA_JERARQUICA": "21.03.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Personal a Trato y/o Temporal",
+    "DETALLE": "Personal que preste servicios transitorios y/o temporales no comprendidos en asignaciones anteriores, tales como subvenciones a alumnos y aspirantes en Escuelas de Capacitación y otros análogos.",
+    "RUTA_JERARQUICA": "21.03.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Alumnos en Práctica",
+    "DETALLE": "Gastos por concepto de personal que preste servicios en forma transitoria, como parte de su formación técnica o profesional, no comprendidos en asignaciones anteriores.",
+    "RUTA_JERARQUICA": "21.03.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "009",
+    "DENOMINACIÓN": "Remuneraciones conforme al Art. 38 bis de la CPR",
+    "DETALLE": "Comprende los gastos de remuneraciones, honorarios y dietas fijadas sobre el grupo de autoridades, funcionarios y personal regidos por el artículo 38 bis de la Constitución Política de la República, conforme lo establecido por la Comisión para la Fijación de Remuneraciones.",
+    "RUTA_JERARQUICA": "21.03.009",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "03",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otras",
+    "DETALLE": "Otras Remuneraciones no especificadas en las categorías anteriores.",
+    "RUTA_JERARQUICA": "21.03.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Gastos en Personal",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "21.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "04",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Asignación de Traslado",
+    "DETALLE": "Asignación por cambio de residencia y otros similares pagados a las dotaciones permanentes y al personal a contrata, de acuerdo con la legislación vigente.",
+    "RUTA_JERARQUICA": "21.04.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "04",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Dieta Parlamentaria",
+    "DETALLE": "Comprende la aplicación del artículo 59 de la Constitución Política de la República de Chile.",
+    "RUTA_JERARQUICA": "21.04.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "04",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Dietas a Juntas, Consejos y Comisiones",
+    "DETALLE": "Son las retribuciones por concepto de asistencia a Juntas, Consejos, Comisiones y Concejos Municipales. Comprende, además, los pagos por concurrencia a fallos, audiencias, reuniones y sesiones, y la entrega de fondos para fines específicos, de acuerdo con las disposiciones legales vigentes.",
+    "RUTA_JERARQUICA": "21.04.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "21",
+    "ITEM": "04",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Prestaciones de Servicios en Programas Comunitarios",
+    "DETALLE": "Comprende la contratación de personas naturales sobre la base de honorarios, para la prestación de servicios ocasionales y/o transitorios, ajenos a la gestión administrativa interna de las respectivas municipalidades, que estén directamente asociados al desarrollo de programas en beneficio de la comunidad, en materias de carácter social, cultural, deportivo, de rehabilitación o para enfrentar situaciones de emergencia.",
+    "RUTA_JERARQUICA": "21.04.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "BIENES Y SERVICIOS DE CONSUMO",
+    "DETALLE": "Comprende los gastos por adquisiciones de bienes de consumo y servicios no personales, necesarios para el cumplimiento de las funciones y actividades de los organismos del sector público. Asimismo, incluye los gastos derivados del pago de determinados impuestos, tasas, derechos y otros gravámenes de naturaleza similar, que en cada caso se indican en los ítem respectivos.",
+    "RUTA_JERARQUICA": "22",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Alimentos y Bebidas",
+    "DETALLE": "Son los gastos que por estos conceptos se realizan para la alimentación de funcionarios, alumnos, reclusos y demás personas, con derecho a estos beneficios de acuerdo con las leyes y los reglamentos vigentes, a excepción de las raciones otorgadas en dinero, las que se imputarán al respectivo ítem de Gastos en Personal. Incluye, además, los gastos que por concepto de alimentación de animales, corresponda realizar.",
+    "RUTA_JERARQUICA": "22.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Para Personas",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de alimentos destinados al consumo de seres humanos.",
+    "RUTA_JERARQUICA": "22.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Para Animales",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de alimentos para animales.",
+    "RUTA_JERARQUICA": "22.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Textiles, Vestuario y Calzado",
+    "DETALLE": "Son los gastos por concepto de adquisiciones y/o confecciones de textiles, acabados textiles, vestuarios y sus accesorios, prendas diversas de vestir y calzado.",
+    "RUTA_JERARQUICA": "22.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Textiles y Acabados Textiles",
+    "DETALLE": "Son los gastos por concepto de adquisiciones y/o confecciones de hilados y telas de cualquier naturaleza. Incluye, además, los gastos por concepto de teñidos de telas y similares.",
+    "RUTA_JERARQUICA": "22.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Vestuario, Accesorios y Prendas Diversas",
+    "DETALLE": "Son los gastos por concepto de adquisiciones y/o confecciones de uniformes, elementos de protección para el vestuario, prendas de vestir para usos agrícolas e industriales, ropa para escolares y demás artículos de naturaleza similar. Incluye gastos que origina la readaptación o transformación del vestuario.",
+    "RUTA_JERARQUICA": "22.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Calzado",
+    "DETALLE": "Son los gastos por concepto de adquisiciones y/o confecciones de calzado de cualquier naturaleza, incluidos los de tela, caucho y plástico. Incluye, además, las adquisiciones de los materiales necesarios para la reparación de calzado.",
+    "RUTA_JERARQUICA": "22.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Combustibles y Lubricantes",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de combustibles y lubricantes para el consumo de vehículos, maquinarias, equipos de producción, tracción y elevación, calefacción y otros usos.",
+    "RUTA_JERARQUICA": "22.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Para Vehículos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Para Maquinarias, Equipos de Producción, Tracción y Elevación",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Para Calefacción",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "03",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Para Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.03.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Materiales de Uso o Consumo",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de materiales de uso o consumo corriente, tales como materiales de oficina, materiales de enseñanza, productos químicos y farmacéuticos, materiales y útiles quirúrgicos y útiles de aseo, menaje para casinos y oficinas, insumos computacionales, materiales y repuestos y accesorios para mantenimientos y reparaciones, para la dotación de los organismos del sector público.",
+    "RUTA_JERARQUICA": "22.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Materiales de Oficina",
+    "DETALLE": "Comprende los gastos por concepto de adquisiciones de productos de Papeles, Cartones e Impresos y, en general, todo tipo de formularios e impresos y demás productos de esta naturaleza necesarios para el uso o consumo de oficinas. Incluye, además, materiales para impresión, y en general, todo tipo de productos químicos necesarios para el uso o consumo de oficinas.",
+    "RUTA_JERARQUICA": "22.04.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Textos y Otros Materiales de Enseñanza",
+    "DETALLE": "Comprende los gastos por concepto de adquisiciones de materiales básicos de enseñanza, tales como cuadernos, papeles de dibujos, de impresión, calco, recortes, libros de estudios y para bibliotecas, láminas, mapas, y en general todo producto de naturaleza similar necesario para el uso o consumo de los establecimientos de educación en general. Incluye, asimismo, la adquisición de libros y revistas de carácter técnico, láminas, mapas y otros similares, para los organismos del sector público.",
+    "RUTA_JERARQUICA": "22.04.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Productos Químicos",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de productos químicos inorgánicos, sulfato de cobre, soda cáustica, carbonato de sodio y otros compuestos químicos inorgánicos; productos químicos orgánicos, tales como alcoholes, glicerina, aguarrás y otros compuestos orgánicos.",
+    "RUTA_JERARQUICA": "22.04.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Productos Farmacéuticos",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de vitaminas y preparados vitamínicos, productos bacteriológicos, sueros, vacunas, penicilina, estreptomicina y otros antibióticos, cafeína y otros alcaloides opiáceos; productos apoterápicos como plasma humano, insulina, hormonas, medicamentos preparados para uso interno y externo, productos para cirugía y mecánica dental, materiales de curación y otros medicamentos y productos farmacéuticos.",
+    "RUTA_JERARQUICA": "22.04.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Materiales y Utiles Quirúrgicos",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de útiles menores médico-quirúrgicos, tales como jeringas, agujas, gasas, vendajes, material de sutura, guantes para cirujano, tela emplástica, material radiográfico y otros necesarios de naturaleza similar.",
+    "RUTA_JERARQUICA": "22.04.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Fertilizantes, Insecticidas, Fungicidas y Otros",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de abonos naturales de origen animal o vegetal, salitre y otros productos semejantes, como DDT, naftalina, clordano, y otros productos químicos para combatir plagas, insectos, plantas dañinas, etc.",
+    "RUTA_JERARQUICA": "22.04.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Materiales y Utiles de Aseo",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de todo producto destinado a ser consumido o usado en el aseo de las reparticiones del sector público.",
+    "RUTA_JERARQUICA": "22.04.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "008",
+    "DENOMINACIÓN": "Menaje para Oficina, Casino y Otros",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de artículos tales como ceniceros, cuchillería, batería de cocina, candados, platos, vasos, botellas, azucareros, bandejas, alcuzas y demás artículos de esta naturaleza necesarios para el uso en oficinas, casinos y otras dependencias de las reparticiones públicas.",
+    "RUTA_JERARQUICA": "22.04.008",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "009",
+    "DENOMINACIÓN": "Insumos, Repuestos y Accesorios Computacionales",
+    "DETALLE": "Son los gastos por adquisiciones de insumos y/o suministros necesarios para el funcionamiento de los equipos informáticos, tales como cintas, discos, disquetes, papel para impresoras, etc.",
+    "RUTA_JERARQUICA": "22.04.009",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "010",
+    "DENOMINACIÓN": "Materiales para Mantenimiento y Reparaciones de Inmuebles",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de artículos refractarios, vidrios, ladrillos, cemento, yeso, cal, baldosas, mosaicos, bloques y pastelones de cemento, codos, cañerías y fitting, materiales para pintar y barnizar, materiales de cerrajería, maderas, artículos eléctricos, productos aislantes y de impermeabilización, pegamentos, colas, anticorrosivos, desincrustantes, explosivos, papeles decorativos y, en general, todo artículo de naturaleza similar necesario para la mantención y reparación de las reparticiones de los organismos del sector público.",
+    "RUTA_JERARQUICA": "22.04.010",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "011",
+    "DENOMINACIÓN": "Repuestos y Accesorios para Mantenimiento y Reparaciones de Vehículos",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de neumáticos, cámaras, baterías, rodamientos, ejes, piñones, diferenciales, materiales eléctricos, pistones, bloques, motores, bujías, faroles, espejos, vidrios y, en general, todo material de esta naturaleza necesario para la mantención y reparación de vehículos motorizados.",
+    "RUTA_JERARQUICA": "22.04.011",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "012",
+    "DENOMINACIÓN": "Otros Materiales, Repuestos y Utiles Diversos",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de herramientas, materiales, repuestos y otros útiles necesarios para la mantención, seguridad y reparación de bienes inmuebles, instalaciones, maquinarias y equipos no incluidos en los rubros anteriores.",
+    "RUTA_JERARQUICA": "22.04.012",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "013",
+    "DENOMINACIÓN": "Equipos Menores",
+    "DETALLE": "Son los gastos por concepto de adquisiciones de equipos e implementos menores diversos para uso institucional.",
+    "RUTA_JERARQUICA": "22.04.013",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "014",
+    "DENOMINACIÓN": "Productos Elaborados de Cuero, Caucho y Plásticos",
+    "DETALLE": "Son los gastos por concepto de adquisición de productos elaborados de cuero, caucho y plásticos, tales como pieles, cueros, curtidos y por curtir, bolsas, correas, monturas y otros productos de talabartería (a excepción de calzado, carteras y otras prendas de vestir), artículos de caucho tales como mangueras, cojines, etc. (a excepción de neumáticos y cámaras para vehículos motorizados), bolsas de polietileno y artículos de plásticos varios.",
+    "RUTA_JERARQUICA": "22.04.014",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "015",
+    "DENOMINACIÓN": "Productos Agropecuarios y Forestales",
+    "DETALLE": "Son los gastos por concepto de adquisición de productos agropecuarios y forestales necesarios para la confección y mantenimiento de jardines, campos deportivos, y otros de similar naturaleza.",
+    "RUTA_JERARQUICA": "22.04.015",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "016",
+    "DENOMINACIÓN": "Materias Primas y Semielaboradas",
+    "DETALLE": "Son los gastos por concepto de adquisición de materias primas y semielaboradas de origen agropecuario y forestal, minero e industrial que requieran los organismos del sector público, para la producción de bienes, a excepción de aquellos considerados como material de enseñanza.",
+    "RUTA_JERARQUICA": "22.04.016",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "04",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de adquisición de otros materiales de uso o consumo no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.04.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicios Básicos",
+    "DETALLE": "Son los gastos por concepto de consumos de energía eléctrica, agua potable, derechos de agua, compra de agua a particulares, gas de cañería y licuado, correo, servicios telefónicos y otros relacionados con la transmisión de voz y datos. Corresponde registrar aquí el interés que corresponda por la mora en el pago, cuando sea procedente.",
+    "RUTA_JERARQUICA": "22.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Electricidad",
+    "DETALLE": "En esta asignación se incluirán, además, los gastos por concepto de los consumos de energía eléctrica del alumbrado público.",
+    "RUTA_JERARQUICA": "22.05.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Agua",
+    "DETALLE": "En esta asignación se imputarán, además, los gastos por concepto de consumos de agua potable, derechos de agua, compra de agua a particulares y otros análogos, destinados al regadío de parques y jardines de uso público, así como el gasto asociado a los consumos de grifos.",
+    "RUTA_JERARQUICA": "22.05.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Gas",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.05.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Correo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.05.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Telefonía Fija",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.05.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Telefonía Celular",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.05.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Acceso a Internet",
+    "DETALLE": "Son los gastos por concepto de uso del servicio de Internet, referidos a cobros fijos o variables según el consumo.",
+    "RUTA_JERARQUICA": "22.05.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "008",
+    "DENOMINACIÓN": "Enlaces de Telecomunicaciones",
+    "DETALLE": "Son los gastos por contratación de líneas de comunicación con redes o bases de datos públicos y privados, a través de microondas, radiofrecuencia, fibra óptica, satélite, etc. Incluye tanto los gastos de instalación como el costo fijo o variable determinado en el contrato.",
+    "RUTA_JERARQUICA": "22.05.008",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "05",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.05.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Mantenimiento y Reparaciones",
+    "DETALLE": "Son los gastos por servicios que sean necesarios efectuar por concepto de reparaciones y mantenimiento de bienes muebles e inmuebles, instalaciones, construcciones menores y sus artículos complementarios como cortinajes, persianas, rejas de fierro, toldos y otros similares. En caso de que el cobro de la prestación de servicios incluya el valor de los materiales incorporados, el gasto total se imputará a este ítem, en la asignación que corresponda.",
+    "RUTA_JERARQUICA": "22.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Edificaciones",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparación de edificios para oficinas públicas, escuelas, penitenciarias, centros asistenciales y otros análogos. Incluye también los gastos por los servicios adquiridos, para el mantenimiento y reparación de instalaciones como las eléctricas, ascensores, elevadores, agua, gas, aire acondicionado, telecomunicaciones, de radio y televisión.",
+    "RUTA_JERARQUICA": "22.06.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Vehículos",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparación de automóviles, autobuses, camiones, jeep, motos, vehículos de tres ruedas, de equipos ferroviarios, marítimos y aéreos, y de equipos de tracción animal y mecánica.",
+    "RUTA_JERARQUICA": "22.06.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Mobiliarios y Otros",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparación de mobiliario de oficinas y viviendas, muebles de instalaciones militares, policiales, educacionales, sanitarias y hospitalarias, de aduanas, puertos y aeropuertos, etc.",
+    "RUTA_JERARQUICA": "22.06.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Máquinas y Equipos de Oficina",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparación de máquinas calculadoras, contables, relojes de control, máquinas de cálculo electrónico, equipos de aire acondicionado, reguladores de temperatura, calentadores, cocinas, refrigeradores, radios, televisores, aspiradoras, enceradoras, grabadoras, dictáfonos, escritorios, muebles metálicos, kardex, sillas, sillones, muebles de casino, de enseñanza, tales como pizarrones, bancos escolares, etc.",
+    "RUTA_JERARQUICA": "22.06.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Maquinaria y Equipos de Producción",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparaciones de maquinarias y equipos agropecuarios, de maquinarias y equipos industriales, de equipos petroleros, de maquinarias y equipos de servicios productivos, de equipos para tratamiento de aguas, de equipos de refrigeración, etc.",
+    "RUTA_JERARQUICA": "22.06.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Otras Maquinarias y Equipos",
+    "DETALLE": "Comprende los gastos por concepto de mantenimiento y reparaciones de: Equipos Médicos, Sanitarios y de Investigación; Mantenimiento y Reparación de Máquinas y Equipos Viales destinados a la construcción y/o mantenimiento de calles, caminos, construcción de puentes y otras obras; Mantenimiento y Reparación de Máquinas y Equipos de Construcción dedicados a la construcción de edificios, obras de infraestructura, instalaciones adheridas a edificios y al suelo.",
+    "RUTA_JERARQUICA": "22.06.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Mantenimiento y Reparación de Equipos Informáticos",
+    "DETALLE": "Son los gastos por concepto de reparación y mantenimiento de los equipos computacionales y los dispositivos de comunicación, equipos eléctricos, cableados de red e instalaciones eléctricas de exclusivo uso informático.",
+    "RUTA_JERARQUICA": "22.06.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "06",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de mantenimiento y reparación de otras máquinas y equipos no incluidos en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.06.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Publicidad y Difusión",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "07",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Servicios de Publicidad",
+    "DETALLE": "Son los gastos por concepto de publicidad, difusión o relaciones públicas en general, tales como avisos, promoción en periódicos, radios, televisión, cines, teatros, revistas, contratos con agencias publicitarias, servicios de exposiciones y, en general, todo gasto similar que se destine a estos objetivos, sujeto a la normativa del artículo 3° de la ley N° 19.896.",
+    "RUTA_JERARQUICA": "22.07.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "07",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Servicios de Impresión",
+    "DETALLE": "Comprende los gastos por concepto de servicios de impresión de afiches, folletos, revistas y otros elementos que se destinen para estos fines, reproducción de memorias, instrucciones, manuales y otros similares.",
+    "RUTA_JERARQUICA": "22.07.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "07",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Servicios de Encuadernación y Empaste",
+    "DETALLE": "Comprende los gastos por concepto de servicios de encuadernación y empaste de documentos, informes, libros y similares.",
+    "RUTA_JERARQUICA": "22.07.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "07",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de otros servicios de publicidad y difusión no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.07.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicios Generales",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.08",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Servicios de Aseo",
+    "DETALLE": "Son los gastos por concepto de contratación de servicios de limpieza, lavandería, desinfección, extracción de basura, encerado y otros análogos. Incluye, además, los gastos por convenios de extracción de basura domiciliaria, de ferias libres y barrido de calles y derechos por uso de vertederos de basura, de cargo de las Municipalidades.",
+    "RUTA_JERARQUICA": "22.08.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Servicios de Vigilancia",
+    "DETALLE": "Son los gastos por concepto de contratación de servicios de guardias, cámaras de video, alarmas y otros implementos necesarios para resguardar el orden y la seguridad, de las personas y valores que se encuentren en un lugar físico determinado.",
+    "RUTA_JERARQUICA": "22.08.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Servicios de Mantención de Jardines",
+    "DETALLE": "Son los gastos por concepto de servicio de mantención de jardines y áreas verdes, de dependencias de los organismos del sector público y los de cargo de las Municipalidades.",
+    "RUTA_JERARQUICA": "22.08.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Servicios de Mantención de Alumbrado Público",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.08.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Servicios de Mantención de Semáforos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.08.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Servicios de Mantención de Señalizaciones de Tránsito",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.08.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Pasajes, Fletes y Bodegajes",
+    "DETALLE": "Son los gastos por concepto de movilización, locomoción, mudanzas, transportes, pago de permisos de circulación de vehículos y placas patentes para vehículos motorizados, peajes, embalajes, remesas de formularios, materiales, muebles, útiles, enseres, transporte de correspondencia, reembolso al personal por estos mismos conceptos por pagos efectuados de su propio peculio, gastos de carga y descarga, de arrumaje y otros análogos.",
+    "RUTA_JERARQUICA": "22.08.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "008",
+    "DENOMINACIÓN": "Salas Cunas y/o Jardines Infantiles",
+    "DETALLE": "Son los gastos por concepto de contratación de servicios por estos conceptos, de acuerdo con las disposiciones legales vigentes.",
+    "RUTA_JERARQUICA": "22.08.008",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "009",
+    "DENOMINACIÓN": "Servicios de Pago y Cobranza",
+    "DETALLE": "Son los gastos por concepto de contratación de servicios por el pago y/o recaudación de beneficios, y las notificaciones por mora.",
+    "RUTA_JERARQUICA": "22.08.009",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "010",
+    "DENOMINACIÓN": "Servicios de Suscripción y Similares",
+    "DETALLE": "Son los gastos por concepto de suscripciones a revistas y diarios, y suscripciones o contrataciones de servicios nacionales e internacionales de información por medios electrónicos de transmisión de datos, textos o similares.",
+    "RUTA_JERARQUICA": "22.08.010",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "011",
+    "DENOMINACIÓN": "Servicios de Producción y Desarrollo de Eventos",
+    "DETALLE": "Son los gastos por concepto de contratación de personas jurídicas, para la producción y desarrollo integral de eventos sociales, culturales y deportivos, que realizan en beneficio de la comunidad las municipalidades.",
+    "RUTA_JERARQUICA": "22.08.011",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "08",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de otros servicios generales no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.08.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Arriendos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.09",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Arriendo de Terrenos",
+    "DETALLE": "Son los gastos por concepto de arriendo de terrenos con fines de estacionamientos, acopio, etc.",
+    "RUTA_JERARQUICA": "22.09.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Arriendo de Edificios",
+    "DETALLE": "Son los gastos por concepto de arriendo de edificios para oficina, escuela, habitación, etc. Incluye, además, el pago de gastos comunes y las asignaciones para arriendo de locales para oficinas, garantías de arriendo, derechos de llave y otros análogos.",
+    "RUTA_JERARQUICA": "22.09.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Arriendo de Vehículos",
+    "DETALLE": "Son los gastos por concepto de arriendo de vehículos motorizados y no motorizados para cumplimiento de las finalidades de la entidad, ya sean pactados por mes, horas o en otra forma. Incluye arrendamiento de animales cuando sea procedente.",
+    "RUTA_JERARQUICA": "22.09.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Arriendo de Mobiliario y Otros",
+    "DETALLE": "Son los gastos por concepto de arriendo de mobiliario de oficinas y viviendas, muebles de instalaciones militares, policiales, educacionales, sanitarias y hospitalarias, de aduanas, puertos y aeropuertos, etc.",
+    "RUTA_JERARQUICA": "22.09.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Arriendo de Máquinas y Equipos",
+    "DETALLE": "Son los gastos por concepto de arriendo de máquinas y equipos de oficina, agrícolas, industriales, de construcción, otras máquinas y equipos necesarios.",
+    "RUTA_JERARQUICA": "22.09.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Arriendo de Equipos Informáticos",
+    "DETALLE": "Son los gastos por concepto de arriendo de equipos computacionales, periféricos, adaptadores, accesorios, medios de respaldo y otros elementos complementarios, ubicados in situ o remotos. Incluye el arriendo de líneas y dispositivos de comunicaciones.",
+    "RUTA_JERARQUICA": "22.09.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "09",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de arriendo de otros bienes no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.09.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicios Financieros y de Seguros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.10",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Gastos Financieros por Compra y Venta de Títulos y Valores",
+    "DETALLE": "Son los gastos por concepto de prestaciones de servicios realizados por compra y venta de valores.",
+    "RUTA_JERARQUICA": "22.10.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Primas y Gastos de Seguros",
+    "DETALLE": "Son los gastos por concepto de primas de seguro contra daños y otros accidentes a la propiedad como incendios, colisión de vehículos, etc. Se excluye el valor del seguro de transporte internacional cuando se involucra en el costo de artículos, materiales y equipos importados sean o no facturados conjuntamente.",
+    "RUTA_JERARQUICA": "22.10.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Servicios de Giros y Remesas",
+    "DETALLE": "Son los gastos por concepto de servicios de giros y remesas de dinero y valores financieros.",
+    "RUTA_JERARQUICA": "22.10.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Gastos Bancarios",
+    "DETALLE": "Corresponde a los gastos bancarios, no vinculados a los de la deuda interna y externa.",
+    "RUTA_JERARQUICA": "22.10.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "10",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos por concepto de otros servicios financieros y de seguros no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.10.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "11",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Servicios Técnicos y Profesionales",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.11",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "11",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Estudios e Investigaciones",
+    "DETALLE": "Son los gastos por concepto de estudios e investigaciones contratados externamente, tales como servicios de análisis, interpretaciones de asuntos técnicos, económicos y sociales, contrataciones de investigaciones sociales, estadísticas, científicas, técnicas, económicas y otros análogos, que correspondan a aquellos inherentes a la institución que plantea el estudio. Con este ítem no se podrán pagar honorarios a suma alzada a personas naturales. No se incluirán en este ítem los estudios, investigaciones, informes u otros análogos que sirvan de base para decidir y llevar a cabo la ejecución futura de proyectos de inversión o que sean parte integrante de proyectos de inversión, los que corresponde imputar al ítem 31.02 'Proyectos'.",
+    "RUTA_JERARQUICA": "22.11.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "11",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Cursos de Capacitación",
+    "DETALLE": "Corresponde incluir en este rubro los gastos por la prestación de servicios de capacitación o perfeccionamiento necesarios para mejorar la gestión institucional. Tales prestaciones podrán ser convenidas con el personal propio o ajeno al Servicio, o a través de organismos externos de capacitación. Comprende: Pagos a Profesores y Monitores - Cursos contratados con Terceros. Los demás gastos correspondientes a la ejecución de los programas de capacitación que se aprueben, deberán imputarse a los rubros que correspondan a la naturaleza de éstos.",
+    "RUTA_JERARQUICA": "22.11.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "11",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Servicios Informáticos",
+    "DETALLE": "Son los gastos por concepto de contratación de consultorías para la mantención o readecuación de los sistemas informáticos para mantener su vigencia o utilidad.",
+    "RUTA_JERARQUICA": "22.11.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "11",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Otros servicios técnicos o profesionales no contemplados en las asignaciones anteriores.",
+    "RUTA_JERARQUICA": "22.11.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Gastos en Bienes y Servicios de Consumo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "22.12",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Gastos Reservados",
+    "DETALLE": "Son los gastos por su naturaleza se estiman secretos o reservados, y que están sujetos a las normas establecidas en la Ley N° 19.863.",
+    "RUTA_JERARQUICA": "22.12.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Gastos Menores",
+    "DETALLE": "Son los gastos de cualquier naturaleza y de menor cuantía con excepción de remuneraciones, que se giran globalmente y se mantienen en efectivo hasta el monto autorizado de acuerdo con las disposiciones legales vigentes.",
+    "RUTA_JERARQUICA": "22.12.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Gastos de Representación, Protocolo y Ceremonial",
+    "DETALLE": "Son los gastos por concepto de inauguraciones, aniversarios, presentes, atención a autoridades, delegaciones, huéspedes ilustres y otros análogos, en representación del organismo. Con respecto a manifestaciones, inauguraciones, ágapes y fiestas de aniversario, incluidos los presentes recordatorios que se otorguen en la oportunidad, los gastos pertinentes sólo podrán realizarse con motivo de celebraciones que guarden relación con las funciones del organismo respectivo y a los cuales asistan autoridades superiores del Gobierno o del Ministerio correspondiente.",
+    "RUTA_JERARQUICA": "22.12.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Intereses, Multas y Recargos",
+    "DETALLE": "Son los gastos derivados de retrasos o incumplimiento de obligaciones, no incluidos en otros conceptos de gasto.",
+    "RUTA_JERARQUICA": "22.12.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Derechos y Tasas",
+    "DETALLE": "Son los gastos por concepto de pagos realizados en contrapartida a prestaciones obtenidas de un servicio, tales como gastos por derechos notariales, de registro, legalización de documentos y similares. Incluye las tasas municipales y otras que los organismos deban abonar en cumplimiento de sus funciones.",
+    "RUTA_JERARQUICA": "22.12.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Contribuciones",
+    "DETALLE": "Comprende el pago por el tributo que se aplica sobre el avalúo fiscal de las propiedades, determinado por el SII de acuerdo con las normas de la Ley Sobre Impuesto Territorial.",
+    "RUTA_JERARQUICA": "22.12.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "22",
+    "ITEM": "12",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": "Son los gastos no considerados en otros ítem que puedan producirse exclusivamente dentro del año y que constituyan una necesidad indiscutible e ineludible.",
+    "RUTA_JERARQUICA": "22.12.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "PRESTACIONES DE SEGURIDAD SOCIAL",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Prestaciones Previsionales",
+    "DETALLE": "Son los gastos por concepto de jubilaciones, pensiones, montepíos, desahucios y en general cualquier beneficio de similar naturaleza, que se encuentren condicionados al pago previo de un aporte, por parte del beneficiario. También, se imputarán a este ítem los desahucios e indemnizaciones establecidos en estatutos especiales del personal de algunos organismos del sector público; indemnizaciones y rentas vitalicias por fallecimientos en actos de servicio.",
+    "RUTA_JERARQUICA": "23.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Jubilaciones, Pensiones y Montepíos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Bonificaciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Bono de Reconocimiento",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Desahucios e Indemnizaciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Fondo de Seguro Social de los Empleados Públicos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Asignación por Muerte",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Seguro de Vida",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "008",
+    "DENOMINACIÓN": "Devolución de Imposiciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.008",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "009",
+    "DENOMINACIÓN": "Bonificaciones de Salud",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.009",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "010",
+    "DENOMINACIÓN": "Subsidios de Reposo Preventivo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.010",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "011",
+    "DENOMINACIÓN": "Subsidio de Enfermedad y Medicina Curativa",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.011",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "012",
+    "DENOMINACIÓN": "Subsidios por Accidentes del Trabajo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.012",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "013",
+    "DENOMINACIÓN": "Subsidios de Reposo Maternal, Artículo 196 Código del Trabajo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.013",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "014",
+    "DENOMINACIÓN": "Subsidio Cajas de Compensación de Asignación Familiar",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.014",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "01",
+    "ASIG.": "015",
+    "DENOMINACIÓN": "Aporte Fondo de Cesantía Solidario Ley N° 19.728",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.01.015",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Prestaciones de Asistencia Social",
+    "DETALLE": "Los entes previsionales imputarán a este ítem los pagos que efectúen por concepto de seguridad social no condicionadas al pago previo de un aporte, como las asignaciones familiares y materiales a beneficiarios del Título I del DFL. Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.",
+    "RUTA_JERARQUICA": "23.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Asignación Familiar",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Pensiones Asistenciales",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Garantía Estatal Pensiones Mínimas",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Ayudas Económicas y Otros Pagos Preventivos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Subsidio de Reposo Maternal y Cuidado del Niño",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Subsidio de Cesantía",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "012",
+    "DENOMINACIÓN": "Aporte Familiar Permanente de marzo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.012",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "02",
+    "ASIG.": "013",
+    "DENOMINACIÓN": "Garantía Estatal Artículo 82 DL Nº 3.500",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.02.013",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Prestaciones Sociales del Empleador",
+    "DETALLE": "Corresponde a cualquier beneficio de seguridad social pagado por el empleador a sus empleados o ex-empleados. Incluye el aporte patronal a que se refiere el artículo 5° de la ley Nº 18.675, para enterar un capital representativo de una renta vitalicia a los beneficiarios de esta ley.",
+    "RUTA_JERARQUICA": "23.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Indemnización de Cargo Fiscal",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Beneficios Médicos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Fondo Retiro Funcionarios Públicos Ley Nº 19.882",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "23",
+    "ITEM": "03",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Otras indemnizaciones",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "23.03.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "TRANSFERENCIAS CORRIENTES",
+    "DETALLE": "Comprende los gastos correspondientes a donaciones u otras transferencias corrientes que no representan la contraprestación de bienes o servicios. Incluye aportes de carácter institucional y otros para financiar gastos corrientes de instituciones públicas y del sector externo.",
+    "RUTA_JERARQUICA": "24",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Al Sector Privado",
+    "DETALLE": "Son los gastos por concepto de transferencias directas a personas, tales como becas de estudio en el país y en el exterior, ayudas para funerales, premios, donaciones, etc. y las transferencias a instituciones del sector privado, con el fin específico de financiar programas de funcionamiento de dichas instituciones, tales como instituciones de enseñanza, instituciones de salud y asistencia social, instituciones científicas y tecnológicas, instituciones de asistencia judicial, médica, de alimentación, de vivienda, etc. Incluye, además, las transferencias a clubes sociales y deportivos, mutualidades y cooperativas, entre otras.",
+    "RUTA_JERARQUICA": "24.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Al Gobierno Central",
+    "DETALLE": "Son los gastos por concepto de transferencias que se efectúen a los organismos incluidos en la Ley de Presupuestos del Sector Público, clasificadas como ingresos en el subtítulo 05 ítem 02, para efectos de consolidación.",
+    "RUTA_JERARQUICA": "24.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Otras Entidades Públicas",
+    "DETALLE": "Corresponde al gasto por transferencias remitidas a otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a los organismos, tales como municipalidades y fondos establecidos por ley.",
+    "RUTA_JERARQUICA": "24.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Empresas Públicas no Financieras",
+    "DETALLE": "Comprende las transferencias a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",
+    "RUTA_JERARQUICA": "24.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Empresas Públicas Financieras",
+    "DETALLE": "Comprende las transferencias a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",
+    "RUTA_JERARQUICA": "24.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Gobiernos Extranjeros",
+    "DETALLE": "Comprende los gastos por transferencias para cubrir compromisos adquiridos o para contribuir a situaciones de emergencia, a favor de gobiernos extranjeros.",
+    "RUTA_JERARQUICA": "24.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Organismos Internacionales",
+    "DETALLE": "Comprende los gastos por concepto de contribución o cuotas que se deben efectuar a organismos e instituciones internacionales en los que se participe en condiciones de afiliado.",
+    "RUTA_JERARQUICA": "24.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "08",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Instituciones Privadas Ejecutoras de Políticas Públicas",
+    "DETALLE": "Son los gastos por concepto de transferencias realizadas a instituciones del sector privado, a las que se les haya asignado recursos para el cumplimiento de una función propia de la entidad respectiva, de acuerdo a las condiciones fijadas en los convenios que se suscriban al efecto.",
+    "RUTA_JERARQUICA": "24.08",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "24",
+    "ITEM": "09",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Unidades o Programas del Servicio",
+    "DETALLE": "Son los gastos por concepto de transferencias consistentes en asignaciones globales a unidades del propio Servicio, o a programas ejecutados total o parcialmente por éste. Deben ser desglosadas en los distintos conceptos de gasto, en forma previa a su ejecución presupuestaria, de acuerdo con lo que disponga anualmente la ley de presupuestos del Sector Público.",
+    "RUTA_JERARQUICA": "24.09",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "INTEGROS AL FISCO",
+    "DETALLE": "Corresponde a los pagos a la Tesorería Fiscal. Incluye las entregas, que de acuerdo con los artículos 29 y 29 bis del DL. Nº 1.263 de 1975, deban ingresarse a rentas generales de la Nación.",
+    "RUTA_JERARQUICA": "25",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Impuestos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Anticipos y/o Utilidades",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Excedentes de Caja",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Integros al Fisco",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Integros por Recuperación de Licencias Médicas",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Integros por Saldos No Utilizados de Transferencias",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "100",
+    "DENOMINACIÓN": "Integros por Recuperación de Licencias Médicas - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.100",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "101",
+    "DENOMINACIÓN": "Integros por Cobro de Pagos en Exceso - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.101",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "102",
+    "DENOMINACIÓN": "Integros por Cobro de Pagos Duplicados - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.102",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "103",
+    "DENOMINACIÓN": "Integros por Saldos No Utilizados de Transferencias - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.103",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "104",
+    "DENOMINACIÓN": "Otros - GORES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.104",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "201",
+    "DENOMINACIÓN": "Integros por Cobro de Pagos en Exceso",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.201",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "202",
+    "DENOMINACIÓN": "Integros por Cobro de Pagos Duplicados",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.202",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "25",
+    "ITEM": "99",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "25.99.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "26",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "OTROS GASTOS CORRIENTES",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "26",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "26",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Devoluciones",
+    "DETALLE": "Comprende las devoluciones de gravámenes, contribuciones pagadas en exceso, retenciones, garantías, descuentos indebidos, reembolsos y otros.",
+    "RUTA_JERARQUICA": "26.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "26",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Compensaciones por Daños a Terceros y/o a la Propiedad",
+    "DETALLE": "Son los gastos por concepto de pagos como compensación por daños a las personas o a las propiedades causados por organismos del sector público. Pueden ser tanto pagos para cumplimiento de las sentencias que se encuentren ejecutoriadas, incluidas las de origen previsional, dictadas por autoridades competentes de acuerdo con el artículo 752 del Código de Procedimiento Civil u otras disposiciones legales, como pagos de gracia acordados extrajudicialmente.",
+    "RUTA_JERARQUICA": "26.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "26",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "2% Constitucional",
+    "DETALLE": "Son los gastos por concepto de la creación o incremento de asignaciones en otros subtítulos, cuando existan las condiciones de emergencia nacional, en los términos establecidos en el número 22 del artículo 32 de la Constitución Política de la República de Chile.",
+    "RUTA_JERARQUICA": "26.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "26",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Aplicación Fondos de Terceros",
+    "DETALLE": "Para entrega de fondos recaudados a entidades beneficiadas de acuerdo con las disposiciones legales vigentes.",
+    "RUTA_JERARQUICA": "26.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "27",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "APORTE FISCAL LIBRE",
+    "DETALLE": "Para imputación de la entrega de fondos, incluidos en el 'Programa de Caja', a los organismos del sector público, a través del Servicio de Tesorerías.",
+    "RUTA_JERARQUICA": "27",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "28",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "APORTE FISCAL PARA SERVICIO DE LA DEUDA",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "28",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+    "DETALLE": "Comprende los gastos para formación de capital y compra de activos físicos existentes.",
+    "RUTA_JERARQUICA": "29",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Terrenos",
+    "DETALLE": "Son los gastos por concepto de adquisición o expropiación de terrenos. Dichas adquisiciones o expropiaciones no deben corresponder ni ser parte integrante de un proyecto de inversión.",
+    "RUTA_JERARQUICA": "29.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Edificios",
+    "DETALLE": "Son los gastos por concepto de compra o expropiación de viviendas, edificios, locales y otros similares.",
+    "RUTA_JERARQUICA": "29.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Vehículos",
+    "DETALLE": "Son los gastos por concepto de adquisición de equipos empleados para transportar personas y objetos, e incluye la compra de automóviles, station wagons, furgones, buses, buques, aeronaves, remolques y semiremolques y/o cualquier otro tipo de vehículos motorizados no ligados a proyectos de inversión. Incluye vehículos de tracción animal.",
+    "RUTA_JERARQUICA": "29.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Mobiliario y Otros",
+    "DETALLE": "Son los gastos por concepto de adquisición de mobiliario de oficinas y de viviendas, muebles de instalaciones educacionales, hospitalarias, policiales, etc. Asimismo, incluye los gastos en otros enseres destinados al funcionamiento de oficinas, casinos, edificaciones y otras instalaciones públicas.",
+    "RUTA_JERARQUICA": "29.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Máquinas y Equipos",
+    "DETALLE": "Son los gastos por concepto de adquisición de máquinas, equipos y accesorios para el funcionamiento, producción o mantenimiento, que no formen parte de un proyecto de inversión.",
+    "RUTA_JERARQUICA": "29.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "05",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Máquinas y Equipos de Oficina",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "29.05.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "05",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Maquinarias y Equipos para la Producción",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "29.05.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "05",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otras",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "29.05.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Equipos Informáticos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "29.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "06",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Equipos Computacionales y Periféricos",
+    "DETALLE": "Son los gastos por concepto de adquisición de equipos computacionales y unidades complementarias, tales como UPS, lectores de cinta, impresoras, lectoras-grabadoras de CD-ROM, etc.",
+    "RUTA_JERARQUICA": "29.06.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "06",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Equipos de Comunicaciones para Redes Informáticas",
+    "DETALLE": "Son los gastos por concepto de adquisición de equipos de comunicaciones, tales como Router, Hub, Firewall, Balanceador de Carga (CSS), Scanner de Red, Patch Panel, etc.",
+    "RUTA_JERARQUICA": "29.06.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Programas Informáticos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "29.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "07",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Programas Computacionales",
+    "DETALLE": "Son los gastos por concepto de adquisición de uso de software, tales como procesadores de texto, planillas electrónicas, bases de datos, etc.",
+    "RUTA_JERARQUICA": "29.07.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "07",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Sistemas de Información",
+    "DETALLE": "Son los gastos por concepto de software diseñados específicamente o adecuados a las necesidades de la institución, a partir de un producto genérico, o la contratación de un servicio de desarrollo de software del que resulte un producto final, cuya propiedad intelectual pertenecerá a la institución.",
+    "RUTA_JERARQUICA": "29.07.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "29",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Activos no Financieros",
+    "DETALLE": "Son los gastos por concepto de adquisición de otros activos no financieros no especificados en las categorías anteriores. Las adquisiciones que se efectúen con cargo a los ítem anteriores comprenden, cuando sea procedente, los gastos asociados directamente a éstas, tales como derechos de aduana, impuestos y otros.",
+    "RUTA_JERARQUICA": "29.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "ADQUISICION DE ACTIVOS FINANCIEROS",
+    "DETALLE": "Comprende los gastos asociados a la compra de valores mobiliarios e instrumentos financieros que no se liquiden, vendan o rescaten al 31 de diciembre del año en curso.",
+    "RUTA_JERARQUICA": "30",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Compra de Títulos y Valores",
+    "DETALLE": "Comprende la estimación referencial por la compra de bonos y otros valores, previa autorización, según lo dispone el inciso segundo del artículo 3° del D.L. Nº 1.056, de 1975.",
+    "RUTA_JERARQUICA": "30.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Depósitos a Plazo",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Pactos de Retrocompra",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Cuotas de Fondos Mutuos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Bonos o Pagarés",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Letras Hipotecarias",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "01",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "30.01.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Compra de Acciones y Participaciones de Capital",
+    "DETALLE": "Son los gastos por concepto de aportes de capital de carácter no reintegrables, directos o mediante la adquisición de acciones u otros valores representativos de capital a empresas públicas o privadas nacionales u organismos e instituciones internacionales, previa autorización según lo dispone el inciso segundo del artículo 3° del D.L. N° 1.056 de 1975.",
+    "RUTA_JERARQUICA": "30.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Operaciones de Cambio",
+    "DETALLE": "Gastos producidos por la conversión de monedas por traspasos entre los presupuestos en moneda nacional y extranjera.",
+    "RUTA_JERARQUICA": "30.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "30",
+    "ITEM": "99",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Activos Financieros",
+    "DETALLE": "Son los gastos por concepto de compra de otros activos financieros no especificados en las categorías anteriores.",
+    "RUTA_JERARQUICA": "30.99",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "INICIATIVAS DE INVERSION",
+    "DETALLE": "Comprende los gastos en que deba incurrirse para la ejecución de estudios básicos, proyectos y programas de inversión, incluidos los destinados a Inversión Sectorial de Asignación Regional. Los gastos administrativos que se incluyen en cada uno de estos ítem consideran, asimismo, los indicados en el artículo 16 de la Ley N° 18.091, cuando esta norma se aplique.",
+    "RUTA_JERARQUICA": "31",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Estudios Básicos",
+    "DETALLE": "Son los gastos por concepto de iniciativas de inversión destinadas a generar información sobre recursos humanos, físicos o biológicos, que permiten generar nuevas iniciativas de inversión.",
+    "RUTA_JERARQUICA": "31.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Gastos Administrativos",
+    "DETALLE": "Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado.",
+    "RUTA_JERARQUICA": "31.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Consultorías",
+    "DETALLE": "Corresponde a los gastos para pagar a la empresa que se adjudique el desarrollo del estudio básico.",
+    "RUTA_JERARQUICA": "31.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Proyectos",
+    "DETALLE": "Corresponde a los gastos por concepto de estudios preinversionales de prefactibilidad, factibilidad y diseño, destinados a generar información que sirva para decidir y llevar a cabo la ejecución futura de proyectos. Asimismo, considera los gastos de inversión que realizan los organismos del sector público, para inicio de ejecución de obras y/o la continuación de las obras iniciadas en años anteriores, con el fin de incrementar, mantener o mejorar la producción de bienes o prestación de servicios.",
+    "RUTA_JERARQUICA": "31.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Gastos Administrativos",
+    "DETALLE": "Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado. Comprende asimismo, los gastos asociados directamente con la ejecución física de los proyectos, en que incurra la institución mandatada, destinados al control y seguimiento de las actividades que desarrolla la empresa contratada para la ejecución del proyecto, tales como viáticos, pasajes, peajes y combustibles para desarrollar las funciones de inspección fiscal, recepción provisoria y recepción definitiva de las obras, cuando el mandatario no cuente con dichos recursos.",
+    "RUTA_JERARQUICA": "31.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Consultorías",
+    "DETALLE": "Corresponde a los gastos por contratación de personas naturales o jurídicas, que puedan actuar de contraparte técnica para validar los resultados del estudio preinversional contratado, en que incurra la institución mandatada, así como asesorías a la inspección técnica, contratación de estudios y asesorías de especialidades técnicas, cuando se trate de aquellos directamente relacionados con el proyecto durante su ejecución física, siempre y cuando la institución que ha efectuado el proceso de licitación no cuente con el personal idóneo para ejecutar esta tarea.",
+    "RUTA_JERARQUICA": "31.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Terrenos",
+    "DETALLE": "Corresponde al gasto por concepto de compra o expropiaciones de terrenos que son parte integrante de un proyecto de inversión.",
+    "RUTA_JERARQUICA": "31.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "004",
+    "DENOMINACIÓN": "Obras Civiles",
+    "DETALLE": "Comprende los gastos directamente relacionados con la ejecución física de los proyectos, así como también servidumbres de paso, ornamentos artísticos, redes para conexiones informáticas y las inversiones complementarias necesarias para que el proyecto pueda ser ejecutado.",
+    "RUTA_JERARQUICA": "31.02.004",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "005",
+    "DENOMINACIÓN": "Equipamiento",
+    "DETALLE": "Corresponde al gasto por concepto de adquisición de mobiliario cuando formen parte integral de un proyecto.",
+    "RUTA_JERARQUICA": "31.02.005",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "006",
+    "DENOMINACIÓN": "Equipos",
+    "DETALLE": "Corresponde al gasto por concepto de adquisición de máquinas, equipos, hardware y software, cuando formen parte integral de un proyecto.",
+    "RUTA_JERARQUICA": "31.02.006",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "007",
+    "DENOMINACIÓN": "Vehículos",
+    "DETALLE": "Corresponde al gasto por concepto de adquisición de vehículos, cuando éstos sean parte integrante de un proyecto de inversión.",
+    "RUTA_JERARQUICA": "31.02.007",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "02",
+    "ASIG.": "999",
+    "DENOMINACIÓN": "Otros Gastos",
+    "DETALLE": "Corresponde a otros gastos asociados directamente a un proyecto de inversión o contemplados en los ítem anteriores.",
+    "RUTA_JERARQUICA": "31.02.999",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Programas de Inversión",
+    "DETALLE": "Son los gastos por concepto de iniciativas de inversión destinadas a incrementar, mantener o recuperar la capacidad de generación de beneficios de un recurso humano o físico, y que no correspondan a aquellos inherentes a la Institución que formula el programa.",
+    "RUTA_JERARQUICA": "31.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Gastos Administrativos",
+    "DETALLE": "Corresponde a los gastos en que incurre la institución que efectúa el proceso de licitación, como son publicaciones y servicios de impresión y fotocopiado. Comprende asimismo, los gastos asociados directamente al programa, en que incurra la institución mandatada, destinados al control y seguimiento de las actividades que desarrolla la empresa contratada para la ejecución del programa, tales como viáticos, pasajes, peajes y combustibles para desarrollar las funciones de control de los avances y recepción final de los productos contratados, cuando el mandatario no cuente con dichos recursos.",
+    "RUTA_JERARQUICA": "31.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Consultorías",
+    "DETALLE": "Corresponde a la contratación de personas naturales o jurídicas para actuar como contraparte técnica de los programas que se contrate, cuando la institución que efectuó el proceso de licitación no cuenta con el personal idóneo para ejecutar esta tarea.",
+    "RUTA_JERARQUICA": "31.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "31",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Contratación del Programa",
+    "DETALLE": "Corresponde a los gastos para pagar a la empresa que se adjudique el desarrollo del programa.",
+    "RUTA_JERARQUICA": "31.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "PRESTAMOS",
+    "DETALLE": "Comprende los gastos realizados por otorgamiento de los siguientes préstamos:",
+    "RUTA_JERARQUICA": "32",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Asistencia Social",
+    "DETALLE": "Corresponde a los recursos para préstamos de carácter asistencial otorgados para cubrir total o parcialmente gastos de esta naturaleza.",
+    "RUTA_JERARQUICA": "32.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Hipotecarios",
+    "DETALLE": "Corresponde a préstamos otorgados para el financiamiento de viviendas.",
+    "RUTA_JERARQUICA": "32.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Pignoraticios",
+    "DETALLE": "Corresponde a préstamos con prenda otorgados por la Dirección General de Crédito Prendario.",
+    "RUTA_JERARQUICA": "32.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "De Fomento",
+    "DETALLE": "Comprende los préstamos otorgados con el fin de facilitar el desarrollo de determinadas actividades, como también aquellos préstamos otorgados para financiar estudios de pre y postgrado.",
+    "RUTA_JERARQUICA": "32.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Médicos",
+    "DETALLE": "Corresponde a los recursos por concepto de otorgamiento de préstamos para cubrir total o parcialmente gastos de salud.",
+    "RUTA_JERARQUICA": "32.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Anticipos a Contratistas",
+    "DETALLE": "Comprende los anticipos de recursos entregados a contratistas que, de conformidad a los reglamentos de contratación vigentes, se otorgan para la ejecución de estudios de preinversión y proyectos de inversión identificados en los presupuestos de los respectivos organismos.",
+    "RUTA_JERARQUICA": "32.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Anticipos por Cambio de Residencia",
+    "DETALLE": "Comprende los préstamos a que tiene derecho legal el personal, que por razones de trabajo deba cambiar su lugar de residencia.",
+    "RUTA_JERARQUICA": "32.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "32",
+    "ITEM": "09",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Por Ventas a Plazo",
+    "DETALLE": "Comprende los préstamos otorgados por ventas a plazo de bienes, servicios y activos no financieros.",
+    "RUTA_JERARQUICA": "32.09",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "TRANSFERENCIAS DE CAPITAL",
+    "DETALLE": "Comprende todo desembolso financiero, que no supone la contraprestación de bienes o servicios, destinado a gastos de inversión o a la formación de capital.",
+    "RUTA_JERARQUICA": "33",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Al Sector Privado",
+    "DETALLE": "Comprende las transferencias para gastos de capital a personas y entidades privadas tales como colegios, institutos de investigación privados, instituciones que prestan servicios y asistencia judicial, etc.",
+    "RUTA_JERARQUICA": "33.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Al Gobierno Central",
+    "DETALLE": "Corresponde a las transferencias para gastos de capital que se efectúen a los organismos incluidos en la Ley de Presupuestos del Sector Público, clasificadas como ingresos en el subtítulo 13 ítem 02, para efectos de consolidación.",
+    "RUTA_JERARQUICA": "33.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Otras Entidades Públicas",
+    "DETALLE": "Corresponde al gasto por transferencias de capital remitidas a otras entidades que en la Ley de Presupuestos del Sector Público no tienen la calidad superior que identifica a los organismos, tales como municipalidades y fondos establecidos por ley.",
+    "RUTA_JERARQUICA": "33.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Empresas Públicas no Financieras",
+    "DETALLE": "Comprende las transferencias de capital a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, que producen bienes y servicios no financieros.",
+    "RUTA_JERARQUICA": "33.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Empresas Públicas Financieras",
+    "DETALLE": "Comprende las transferencias de capital a empresas del Estado creadas por ley, y aquellas en que el Estado, sus instituciones o empresas tengan aporte de capital igual o superior al cincuenta por ciento, cuya actividad principal sea la intermediación financiera o que realizan actividades financieras auxiliares muy relacionadas con la intermediación financiera.",
+    "RUTA_JERARQUICA": "33.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Gobiernos Extranjeros",
+    "DETALLE": "Corresponde a las transferencias de capital a gobiernos extranjeros.",
+    "RUTA_JERARQUICA": "33.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "33",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "A Organismos Internacionales",
+    "DETALLE": "Corresponde a las transferencias de capital a entidades internacionales.",
+    "RUTA_JERARQUICA": "33.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "SERVICIO DE LA DEUDA",
+    "DETALLE": "Desembolsos financieros, consistentes en amortizaciones, intereses y otros gastos originados por endeudamiento interno o externo.",
+    "RUTA_JERARQUICA": "34",
+    "VALIDACION": "SUBTITULO"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "01",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Amortización Deuda Interna",
+    "DETALLE": "Comprende las remesas o cuotas que se efectúen para extinguir o reducir la deuda pública interna, de acuerdo a las condiciones pactadas.",
+    "RUTA_JERARQUICA": "34.01",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "01",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Rescate de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.01.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "01",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.01.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "01",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.01.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "02",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Amortización Deuda Externa",
+    "DETALLE": "Comprende las remesas o cuotas que se efectúen para extinguir o reducir la deuda pública externa conforme a las condiciones pactadas.",
+    "RUTA_JERARQUICA": "34.02",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "02",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Rescate de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.02.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "02",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.02.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "02",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.02.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "03",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Intereses Deuda Interna",
+    "DETALLE": "Comprende los gastos financieros directos, comisiones, gastos bancarios y otros, generados por el endeudamiento interno.",
+    "RUTA_JERARQUICA": "34.03",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "03",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Por Emisión de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.03.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "03",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.03.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "03",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.03.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "04",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Intereses Deuda Externa",
+    "DETALLE": "Comprende los gastos financieros directos, comisiones, gastos bancarios y otros, generados por el endeudamiento externo.",
+    "RUTA_JERARQUICA": "34.04",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "04",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Por Emisión de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.04.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "04",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.04.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "04",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.04.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "05",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Gastos Financieros Deuda Interna",
+    "DETALLE": "Comprende los gastos por concepto de cumplimiento de compromisos por operaciones complementarias del servicio del crédito.",
+    "RUTA_JERARQUICA": "34.05",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "05",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Por Emisión de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.05.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "05",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.05.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "05",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.05.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "06",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Otros Gastos Financieros Deuda Externa",
+    "DETALLE": "Comprende los gastos por concepto de cumplimiento de compromisos por operaciones complementarias del servicio del crédito.",
+    "RUTA_JERARQUICA": "34.06",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "06",
+    "ASIG.": "001",
+    "DENOMINACIÓN": "Por Emisión de Valores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.06.001",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "06",
+    "ASIG.": "002",
+    "DENOMINACIÓN": "Empréstitos",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.06.002",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "06",
+    "ASIG.": "003",
+    "DENOMINACIÓN": "Créditos de Proveedores",
+    "DETALLE": null,
+    "RUTA_JERARQUICA": "34.06.003",
+    "VALIDACION": "ASIGNACION"
+  },
+  {
+    "SUB.": "34",
+    "ITEM": "07",
+    "ASIG.": null,
+    "DENOMINACIÓN": "Deuda Flotante",
+    "DETALLE": "Corresponde a los compromisos devengados y no pagados al 31 de diciembre del ejercicio presupuestario, en conformidad a lo dispuesto en los artículos N° 12 y N° 19 del D.L. N° 1.263 de 1975.",
+    "RUTA_JERARQUICA": "34.07",
+    "VALIDACION": "ITEM"
+  },
+  {
+    "SUB.": "35",
+    "ITEM": null,
+    "ASIG.": null,
+    "DENOMINACIÓN": "SALDO FINAL DE CAJA",
+    "DETALLE": "Estimación al 31 de diciembre del ejercicio presupuestario.",
+    "RUTA_JERARQUICA": "35",
+    "VALIDACION": "SUBTITULO"
+  }
+]

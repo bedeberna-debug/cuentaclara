@@ -1,0 +1,54 @@
+{
+  "resultado_general": "superado",
+  "criterio": "Siete regresiones aplicables superadas. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta (js/data.js?v=3) es anterior a la linea base y fue documentada en el Anexo 7A; el offline se verifica con las pruebas vigentes (offline_4A y la ruta file:// del lector del lote 02).",
+  "fecha": "2026-11-29",
+  "ejecutados": [
+    {
+      "comando": "node scripts/probar_interaccion_6.js",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansion, contraccion y navegacion dirigida."
+    },
+    {
+      "comando": "node scripts/probar_vinculos_6.js",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 publicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados."
+    },
+    {
+      "comando": "python scripts/controlar_integracion.py",
+      "resultado": "superado",
+      "evidencia": "0 fallidos; estado desplegado_local_prototipo_actualizado.",
+      "informe": "controles/integracion_local.json"
+    },
+    {
+      "comando": "python scripts/controlar_descargas_4A.py",
+      "resultado": "superado",
+      "evidencia": "0 fallidos; 15 descargas, planes y excepcion documental de la cuenta 930.",
+      "informe": "controles/descargas_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_ajustes_6.py",
+      "resultado": "superado",
+      "evidencia": "47 controles, 0 fallidos; Clasificador, planes, procedimientos, popovers, selector lateral y capturas.",
+      "informe": "controles/ajustes_interaccion_6.json"
+    },
+    {
+      "comando": "python scripts/probar_http_4A.py",
+      "resultado": "superado",
+      "evidencia": "15 descargas y 21 rutas principales servidas con HTTP 200.",
+      "informe": "controles/http_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_offline_4A.py",
+      "resultado": "superado",
+      "evidencia": "7 rutas offline operativas; perfiles eliminados.",
+      "informe": "controles/offline_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_offline.py",
+      "resultado": "fallido_control_legado_no_aplicable",
+      "evidencia": "Expectativa obsoleta preexistente (js/data.js?v=3); documentada en Anexo 7A y no contabilizada como regresion del lote.",
+      "informe": "controles/offline.json"
+    }
+  ],
+  "nota": "Requiere servidores temporales: node servidor.mjs --host 127.0.0.1 --port 7100 (http_4A; en esta maquina el puerto 7100 IPv4 debe levantarse aparte porque el cliente Kimi ocupa ::1:7100) y --port 7316 (ajustes_6). Las cuatro materias anteriores navegables sin cambios de contenido; mapa y lector oficial conservan las correcciones del Anexo 7A y 7B."
+}

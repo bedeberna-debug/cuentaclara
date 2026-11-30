@@ -1,0 +1,19 @@
+{
+  "resultado_general": "superado",
+  "archivos": [
+    {
+      "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+      "paginas": 22,
+      "advertencias_inspector": [],
+      "paginas_low_content": [],
+      "revision_visual": [
+        "contact-sheet.png",
+        "page-001.png",
+        "page-011.png",
+        "page-022.png"
+      ],
+      "observacion": "Sin páginas vacías, recortes ni glifos defectuosos; advertencia no oficial visible en portada y pies; última página con cierre de tabla y espacio libre esperado."
+    }
+  ]
+}

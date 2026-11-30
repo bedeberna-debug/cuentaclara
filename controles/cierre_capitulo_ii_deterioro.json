@@ -1,0 +1,159 @@
+{
+  "estado": "cierre_capitulo_ii_deterioro_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "deterioro-de-activos-generadores-y-no-generadores-de-efectivo": {
+      "archivo": "deterioro_activos_generadores_no_generadores.json",
+      "unidades": 123,
+      "sustantivas": 103,
+      "secciones": 10,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 30,
+    "acapites_explicacion_pendiente": 14
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_pre_deterioro_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-30_pre_deterioro",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_deterioro_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 286
+      }
+    },
+    {
+      "id": "veintinueve_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 29,
+        "iguales": 29
+      }
+    },
+    {
+      "id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 123,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 19,
+          "numeral": 55,
+          "letra": 43,
+          "numeral_romano": 5
+        }
+      }
+    },
+    {
+      "id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 103
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "deterioro-de-activos-generadores-y-no-generadores-de-efectivo": 10
+        },
+        "ejemplos": {
+          "deterioro-de-activos-generadores-y-no-generadores-de-efectivo": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_cierre_capitulo_ii",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 30,
+        "pendientes": 14
+      }
+    },
+    {
+      "id": "capitulo_ii_completo",
+      "resultado": "superado",
+      "detalle": {
+        "arrendamientos": "explicacion_detallada",
+        "deterioro-de-activos-generadores-y-no-generadores-de-efectivo": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_deterioro",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 286,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_deterioro",
+      "resultado": "superado",
+      "detalle": {
+        "deterioro-de-activos-generadores-y-no-generadores-de-efectivo": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 20444226,
+        "identico": true
+      }
+    },
+    {
+      "id": "leyenda_estado_unificada",
+      "resultado": "superado",
+      "detalle": {
+        "leyenda_unica": "Explicación detallada"
+      }
+    },
+    {
+      "id": "convencion_editorial_deterioro",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 266,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del cierre del capítulo II; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "La materia usa exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

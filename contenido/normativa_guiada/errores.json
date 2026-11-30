@@ -1,0 +1,284 @@
+{
+  "tema_id": "errores",
+  "estado_revision_editorial": "piloto_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Permite distinguir un error de un cambio de estimación o de política contable, identificar el momento de la corrección y revisar la reexpresión y las revelaciones exigidas por el texto oficial.",
+  "secciones": [
+    {
+      "seccion_id": "errores-concepto-alcance",
+      "titulo": "Qué regula y cómo reconocer un error",
+      "objetivo": "¿Qué hechos constituyen un error según esta Norma y en qué partes de la información financiera pueden presentarse?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:1",
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:3",
+        "cgr-resolucion-1-2026:numeral:errores:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Norma se aplica al Gobierno Central y a las Municipalidades. Su concepto de error reúne dos elementos: existe una omisión o inexactitud y la información fiable estaba disponible cuando se registró el movimiento o se presentaron los estados financieros. El efecto puede alcanzar uno o más periodos anteriores."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Manifestaciones incluidas expresamente por el texto",
+          "items": [
+            "Errores aritméticos.",
+            "Errores en la aplicación de políticas contables.",
+            "Inadvertencia o mala interpretación de hechos.",
+            "Fraudes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El análisis no se limita al importe registrado: un error puede afectar reconocimiento, medición, presentación o información a revelar. Por eso conviene revisar tanto las cifras como la clasificación y las notas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "La disponibilidad de información es una pista, no una conclusión automática",
+          "texto": "Antes de clasificar el hecho, compruebe qué información fiable existía en el momento original. Si el ajuste nace de información nueva o de nuevos acontecimientos, el texto de Estimaciones Contables indica que no se trata de una corrección de error."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+          "texto": "Nueva información o nuevos acontecimientos: cambio de estimación, no error."
+        }
+      ]
+    },
+    {
+      "seccion_id": "errores-secuencia-analisis",
+      "titulo": "Secuencia de análisis antes de corregir",
+      "objetivo": "¿Cómo ordenar la revisión de un ajuste sin convertir la Norma en una calculadora automática?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:5",
+        "cgr-resolucion-1-2026:numeral:errores:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "pasos",
+          "titulo": "Recorrido documentado",
+          "items": [
+            "Describa el hecho, el periodo de origen y el momento en que fue detectado.",
+            "Reconstruya qué información fiable estaba disponible al registrar o presentar originalmente.",
+            "Determine si existe una omisión o inexactitud, nueva información, o un cambio en el tratamiento, reconocimiento o valorización.",
+            "Si es difícil distinguir entre cambio de política y cambio de estimación, aplique el criterio expreso de Estimaciones Contables 7: trátese como cambio de estimación.",
+            "Si se confirma un error, identifique si pertenece al periodo corriente o a periodos anteriores y revise el tratamiento aplicable antes de preparar el ajuste.",
+            "Conserve la relación entre el análisis, las unidades oficiales y las partidas o notas afectadas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Herramienta de estudio",
+          "texto": "Esta secuencia ayuda a ordenar antecedentes; no determina materialidad ni reemplaza el juicio profesional ni la revisión del caso concreto."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+          "texto": "Regla para cambios difíciles de distinguir."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+          "texto": "Qué se considera cambio de política contable."
+        }
+      ]
+    },
+    {
+      "seccion_id": "errores-correccion-momento",
+      "titulo": "Corrección según el periodo y particularidad municipal",
+      "objetivo": "¿Qué tratamiento establece el texto para errores del periodo corriente, errores anteriores y registros municipales con o sin efecto presupuestario?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:5",
+        "cgr-resolucion-1-2026:numeral:errores:6",
+        "cgr-resolucion-1-2026:numeral:errores:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": ["Situación", "Tratamiento señalado por la Norma"],
+          "filas": [
+            ["Error del periodo contable detectado en ese mismo periodo", "Se corrige antes del cierre del ejercicio, como variación del mes en que se cuenta con los antecedentes para ajustar."],
+            ["Error de periodos anteriores", "Se ajusta con efecto en la apertura del ejercicio en curso, corrigiendo saldos iniciales de activos, pasivos y resultados acumulados, según corresponda."],
+            ["Corrección municipal que requiere reconocimiento presupuestario", "Se registra contablemente como variación del mes."],
+            ["Corrección municipal sin efecto en el presupuesto", "Se corrige mediante ajuste a la apertura."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el Sector Municipal, la regla especial se refiere a correcciones de años anteriores y del ejercicio actual relacionadas con cuentas representativas de movimientos financieros no presupuestarios. Esas correcciones pueden o no tener efecto presupuestario; por ello el análisis debe identificar expresamente esa condición."
+        }
+      ]
+    },
+    {
+      "seccion_id": "errores-reexpresion-limitaciones",
+      "titulo": "Reexpresión retroactiva y sus limitaciones",
+      "objetivo": "¿Cómo se corrigen los errores materiales anteriores y qué ocurre cuando la reexpresión es impracticable?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:8",
+        "cgr-resolucion-1-2026:numeral:errores:9",
+        "cgr-resolucion-1-2026:letra:errores:9:a",
+        "cgr-resolucion-1-2026:letra:errores:9:b",
+        "cgr-resolucion-1-2026:numeral:errores:10",
+        "cgr-resolucion-1-2026:numeral:errores:11",
+        "cgr-resolucion-1-2026:numeral:errores:12",
+        "cgr-resolucion-1-2026:numeral:errores:13"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los errores materiales de periodos anteriores se corrigen retroactivamente en los primeros estados financieros formulados después de detectarlos, como si el error nunca hubiera ocurrido. Si se originó en el periodo anterior, se reexpresa la información comparativa; si ocurrió antes del periodo más antiguo presentado, se reexpresan los saldos iniciales de activos, pasivos y patrimonio."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La reexpresión también alcanza otra información de periodos anteriores incluida en las notas, incluso resúmenes históricos, volviendo tan atrás como sea posible."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Cuando sea impracticable",
+          "items": [
+            "La impracticabilidad existe cuando la entidad no puede aplicar el requerimiento después de realizar cualquier esfuerzo razonable.",
+            "Si no puede determinarse el efecto en cada periodo específico de la información comparativa, se reexpresan los saldos iniciales de activos, pasivos y patrimonio del periodo actual.",
+            "Si no puede determinarse el efecto acumulado al inicio del periodo corriente, la comparativa se reexpresa corrigiendo prospectivamente desde la fecha más remota posible."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores intencionados",
+          "texto": "El numeral 8 señala que los estados financieros no cumplen las Normas si contienen errores materiales o inmateriales cometidos intencionadamente para lograr una determinada presentación de la situación, el rendimiento o los flujos."
+        }
+      ]
+    },
+    {
+      "seccion_id": "errores-informacion-revelar",
+      "titulo": "Información a revelar sobre la corrección",
+      "objetivo": "¿Qué datos deben acompañar la corrección de un error de periodos anteriores?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:14",
+        "cgr-resolucion-1-2026:letra:errores:14:a",
+        "cgr-resolucion-1-2026:letra:errores:14:b",
+        "cgr-resolucion-1-2026:letra:errores:14:c",
+        "cgr-resolucion-1-2026:letra:errores:14:d",
+        "cgr-resolucion-1-2026:parrafo:errores:001"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Contenido de la revelación",
+          "items": [
+            "Naturaleza del error detectado del periodo anterior o anteriores.",
+            "Monto de la corrección para cada línea de partida afectada y para cada periodo anterior presentado, en la medida practicable.",
+            "Monto del ajuste al principio del periodo anterior más antiguo presentado.",
+            "Si la reexpresión retroactiva es impracticable para un periodo, las circunstancias que la causan y una descripción de cómo y desde cuándo se corrigió."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El párrafo final de la sección oficial permite omitir esta información en estados financieros de periodos posteriores."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "notas-a-los-estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:notas-a-los-estados-financieros",
+          "texto": "Consulte además el acápite oficial de Notas a los Estados Financieros."
+        }
+      ]
+    },
+    {
+      "seccion_id": "errores-ejemplo-pedagogico",
+      "titulo": "Ejemplo: error aritmético detectado después del cierre",
+      "objetivo": "¿Cómo se conectan el concepto de error, la reexpresión comparativa y la revelación sin convertir el ejemplo en una instrucción contable?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:3",
+        "cgr-resolucion-1-2026:letra:errores:9:a",
+        "cgr-resolucion-1-2026:letra:errores:14:a",
+        "cgr-resolucion-1-2026:letra:errores:14:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Diferencia de $100.000 originada en 2026 y detectada en 2027",
+          "supuestos": [
+            "Caso hipotético: en marzo de 2027 una entidad detecta que una partida de 2026 quedó registrada por $1.150.000.",
+            "La suma correcta, respaldada por información fiable que ya estaba disponible en 2026, era $1.250.000.",
+            "La diferencia es $100.000 y, solo para desarrollar el ejemplo, se considera material."
+          ],
+          "desarrollo": [
+            "La omisión aritmética con información disponible en el momento original encaja con el concepto de error de los numerales 2 y 3.",
+            "Como el error se originó en el periodo anterior presentado, la letra 9 a) orienta la reexpresión de la información comparativa de ese periodo.",
+            "La revisión debe identificar todas las líneas afectadas, sin asumir que el ejemplo define por sí mismo las cuentas o la clasificación.",
+            "La nota debe contemplar la naturaleza del error y el monto por línea y periodo, en la medida practicable, conforme a las letras 14 a) y b)."
+          ],
+          "resultado": "El ejemplo ilustra el recorrido conceptual y documental. No es un caso real, no define una contabilización concreta y no sustituye el análisis de materialidad ni el texto oficial.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:errores:2",
+            "cgr-resolucion-1-2026:numeral:errores:3",
+            "cgr-resolucion-1-2026:letra:errores:9:a",
+            "cgr-resolucion-1-2026:letra:errores:14:a",
+            "cgr-resolucion-1-2026:letra:errores:14:b"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "comparativa-politicas-estimaciones-errores",
+      "titulo": "Comparación común: política, estimación y error",
+      "objetivo": "¿Qué rasgos permiten distinguir las tres materias antes de revisar su tratamiento específico?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:5",
+        "cgr-resolucion-1-2026:numeral:errores:9",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:13",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": ["Materia", "Rasgo distintivo", "Tratamiento general destacado"],
+          "filas": [
+            ["Error", "Omisión o inexactitud respecto de información fiable disponible en el momento original.", "El del periodo corriente se corrige antes del cierre; el material de periodos anteriores se corrige retroactivamente."],
+            ["Cambio de estimación", "Surge de nueva información, nuevos acontecimientos, reevaluación de circunstancias o mayor experiencia; no es corrección de error.", "Se reconoce prospectivamente desde la fecha del cambio, en el periodo del cambio y, si corresponde, en periodos futuros."],
+            ["Cambio de política", "Modifica tratamiento contable, reconocimiento o valorización y debe cumplir las condiciones de Políticas Contables 9.", "La regla general es retroactiva; el cambio de política de contabilización de grupos homogéneos se trata excepcionalmente de forma prospectiva."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla ante dificultad de distinción",
+          "texto": "Cuando sea difícil distinguir un cambio de política de uno de estimación, Estimaciones Contables 7 dispone tratarlo como cambio de estimación. La comparación orienta, pero la base oficial de cada materia prevalece."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "Abrir Estimaciones Contables."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Abrir Políticas Contables."
+        }
+      ]
+    }
+  ]
+}

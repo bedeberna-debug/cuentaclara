@@ -1,0 +1,290 @@
+{
+  "tema_id": "estimaciones-contables",
+  "estado_revision_editorial": "piloto_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el uso del juicio profesional ante la incertidumbre, la diferencia entre nueva información y error, el reconocimiento prospectivo y las revelaciones de los cambios de estimación.",
+  "secciones": [
+    {
+      "seccion_id": "estimaciones-concepto-alcance",
+      "titulo": "Qué regula y por qué las estimaciones son necesarias",
+      "objetivo": "¿Qué es una estimación contable y cómo se relaciona con la fiabilidad de los estados financieros?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:1",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:2",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:3",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Norma se aplica al Gobierno Central y a las Municipalidades. Define la estimación como la determinación del valor o importe de una partida cuando la incertidumbre de hechos económicos exige usar juicio profesional, con información fiable disponible y lo más actualizada posible."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Utilizar estimaciones razonables es una parte esencial de la preparación de estados financieros y no menoscaba su fiabilidad. La necesidad de estimar no equivale, por sí sola, a reconocer un error."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Ejemplos que el propio texto menciona",
+          "items": [
+            "Años de vida útil.",
+            "Valor residual.",
+            "Deterioro de bienes financieros.",
+            "Deterioro de valor de bienes.",
+            "Provisiones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La normativa contable puede permitir estimaciones para determinadas partidas de activos, pasivos, ingresos y gastos. La sección no añade otros supuestos ni métodos a los contemplados en la fuente."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+          "texto": "Consultar la materia oficial de Provisiones."
+        },
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "Consultar la materia oficial de Deterioro."
+        }
+      ]
+    },
+    {
+      "seccion_id": "estimaciones-cambios-distinciones",
+      "titulo": "Cambios de estimación y distinciones esenciales",
+      "objetivo": "¿Cuándo una revisión es un cambio de estimación y no un error o un cambio de política?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:5",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un cambio de estimación ajusta el valor en libros de un activo o pasivo, o el consumo periódico de un activo, después de evaluar la situación actual, los beneficios futuros esperados y las obligaciones asociadas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Antecedente", "Clasificación indicada por el texto"],
+          "filas": [
+            ["Nueva información o nuevos acontecimientos", "Cambio de estimación; no corrección de error."],
+            ["Cambio en los criterios de medición aplicados", "Cambio de política contable; no cambio de estimación."],
+            ["Dificultad para distinguir política y estimación", "Se trata como cambio de estimación."],
+            ["Nueva información o mayor experiencia sobre las circunstancias de la estimación", "Revisión que, por su naturaleza, no se relaciona con periodos anteriores ni es corrección de error."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No todo ajuste de valor es un cambio de estimación",
+          "texto": "Antes de clasificar, determine si cambió la información disponible o si cambió el criterio de medición. La regla de desempate del numeral 7 se aplica cuando la distinción resulta difícil."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:errores:2",
+          "texto": "Concepto oficial de error."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+          "texto": "Cambios de tratamiento, reconocimiento o valorización."
+        }
+      ]
+    },
+    {
+      "seccion_id": "estimaciones-reconocimiento-prospectivo",
+      "titulo": "Reconocimiento prospectivo del cambio",
+      "objetivo": "¿En qué periodo o periodos se reconoce el efecto de un cambio de estimación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:letra:estimaciones-contables:9:a",
+        "cgr-resolucion-1-2026:letra:estimaciones-contables:9:b",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:10"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El efecto se reconoce prospectivamente, es decir, desde la fecha del cambio. Si afecta un solo periodo, se incluye en el resultado de ese periodo; si afecta el periodo del cambio y periodos futuros, se reconoce en todos ellos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el cambio produce modificaciones en activos y pasivos, o se refiere a patrimonio, se reconoce ajustando el valor en libros de la partida correspondiente en el periodo del cambio."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Preguntas para ubicar el efecto",
+          "items": [
+            "¿El efecto se limita al periodo del cambio o también alcanza periodos futuros?",
+            "¿Corresponde reconocerlo en resultado o ajustar el valor en libros de activo, pasivo o patrimonio?",
+            "¿La fecha desde la cual se aplica el cambio está documentada?"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "estimaciones-secuencia-analisis",
+      "titulo": "Secuencia de análisis de una revisión",
+      "objetivo": "¿Cómo documentar el recorrido desde la nueva información hasta el reconocimiento y la revelación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:2",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:5",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:10",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "pasos",
+          "titulo": "Recorrido documentado",
+          "items": [
+            "Identifique la partida sujeta a incertidumbre y la estimación previamente utilizada.",
+            "Registre la nueva información, el nuevo acontecimiento o la experiencia obtenida y su fecha de disponibilidad.",
+            "Evalúe la situación actual y los beneficios futuros u obligaciones asociados que sustentan la revisión.",
+            "Descarte un cambio de criterio de medición; si la distinción con política es difícil, use la regla del numeral 7.",
+            "Determine el valor en libros o consumo periódico que cambia y si el efecto alcanza solo el periodo actual o también los futuros.",
+            "Aplique el reconocimiento prospectivo y prepare la revelación de naturaleza y montos exigida por el numeral 11."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Sin cálculo automático",
+          "texto": "La aplicación no decide la vida útil, el valor residual ni el importe de una provisión. Esos valores deben surgir del análisis documentado de cada caso."
+        }
+      ]
+    },
+    {
+      "seccion_id": "estimaciones-informacion-revelar",
+      "titulo": "Información a revelar y efectos impracticables",
+      "objetivo": "¿Qué debe revelarse sobre los efectos corrientes y futuros de un cambio de estimación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:11",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revela la naturaleza y el monto de cualquier cambio que haya producido efectos en el periodo corriente o que se espere produzca efectos en periodos futuros."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Existe una excepción para el efecto futuro cuando resulte impracticable estimarlo. En ese caso, la entidad debe revelar ese hecho; la impracticabilidad no elimina la revelación, sino que cambia el contenido que debe informarse."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Lista de comprobación editorial",
+          "items": [
+            "Naturaleza del cambio descrita.",
+            "Efecto en el periodo corriente cuantificado cuando corresponda.",
+            "Efecto esperado en periodos futuros cuantificado, o impracticabilidad expresamente revelada."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "notas-a-los-estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:notas-a-los-estados-financieros",
+          "texto": "Consultar el acápite oficial de Notas a los Estados Financieros."
+        },
+        {
+          "tema_id": "impuestos",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:impuestos:10",
+          "texto": "Revisar la referencia interna REF-00189 desde Impuestos 10."
+        }
+      ]
+    },
+    {
+      "seccion_id": "estimaciones-ejemplo-pedagogico",
+      "titulo": "Ejemplo: revisión de vida útil por nueva información",
+      "objetivo": "¿Cómo se ilustra el reconocimiento prospectivo sin reabrir periodos anteriores?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:letra:estimaciones-contables:9:b",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:10",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Consumo anual hipotético de $2.000.000 desde el cambio",
+          "supuestos": [
+            "Caso hipotético: al inicio de 2027 una entidad obtiene nueva información técnica sobre un activo cuyo valor en libros es $12.000.000.",
+            "La nueva evaluación estima una vida útil restante de 6 años y, para simplificar el ejemplo, valor residual cero.",
+            "La información anterior no se considera errónea: el cambio nace de la nueva evaluación."
+          ],
+          "desarrollo": [
+            "La nueva información sustenta un cambio de estimación, no una corrección de error, de acuerdo con el numeral 6.",
+            "Con los supuestos simplificados, el consumo anual ilustrativo desde el cambio es $12.000.000 ÷ 6 = $2.000.000.",
+            "El efecto alcanza el periodo del cambio y los futuros; se reconoce prospectivamente conforme al numeral 9 y su letra b), sin reexpresar periodos anteriores por este hecho.",
+            "La naturaleza y los efectos corrientes y futuros esperados se incorporan al análisis de revelación del numeral 11."
+          ],
+          "resultado": "La cifra solo muestra la aritmética de los supuestos. No es una vida útil normativa, una instrucción adicional de la CGR ni una recomendación para un activo real.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+            "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+            "cgr-resolucion-1-2026:letra:estimaciones-contables:9:b",
+            "cgr-resolucion-1-2026:numeral:estimaciones-contables:11"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "comparativa-politicas-estimaciones-errores",
+      "titulo": "Comparación común: política, estimación y error",
+      "objetivo": "¿Qué rasgos permiten distinguir las tres materias antes de revisar su tratamiento específico?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:5",
+        "cgr-resolucion-1-2026:numeral:errores:9",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:13",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": ["Materia", "Rasgo distintivo", "Tratamiento general destacado"],
+          "filas": [
+            ["Error", "Omisión o inexactitud respecto de información fiable disponible en el momento original.", "El del periodo corriente se corrige antes del cierre; el material de periodos anteriores se corrige retroactivamente."],
+            ["Cambio de estimación", "Surge de nueva información, nuevos acontecimientos, reevaluación de circunstancias o mayor experiencia; no es corrección de error.", "Se reconoce prospectivamente desde la fecha del cambio, en el periodo del cambio y, si corresponde, en periodos futuros."],
+            ["Cambio de política", "Modifica tratamiento contable, reconocimiento o valorización y debe cumplir las condiciones de Políticas Contables 9.", "La regla general es retroactiva; el cambio de política de contabilización de grupos homogéneos se trata excepcionalmente de forma prospectiva."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla ante dificultad de distinción",
+          "texto": "Cuando sea difícil distinguir un cambio de política de uno de estimación, Estimaciones Contables 7 dispone tratarlo como cambio de estimación. La comparación orienta, pero la base oficial de cada materia prevalece."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "Abrir Errores."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Abrir Políticas Contables."
+        }
+      ]
+    }
+  ]
+}

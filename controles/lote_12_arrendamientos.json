@@ -1,0 +1,115 @@
+{
+  "estado": "lote_12_arrendamientos_operativo",
+  "resultado_general": "superado",
+  "lote": "12",
+  "materia": "arrendamientos",
+  "fecha": "2026-11-30",
+  "alcance": "Integración editorial de Arrendamientos (128 unidades, páginas 91-99). Controles acotados: sin repetición de regresiones ya superadas en lotes anteriores.",
+  "metricas_finales": {
+    "materias_detalladas": 29,
+    "acapites_explicacion_pendiente": 15,
+    "materias_piloto": 3,
+    "unidades": 3005,
+    "referencias": 186,
+    "definiciones_glosario": 120,
+    "paginas": 234
+  },
+  "cobertura_editorial": {
+    "secciones": 13,
+    "unidades_cubiertas": 128,
+    "ejemplos": 4,
+    "relaciones": 9,
+    "paginas_pdf": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ]
+  },
+  "respaldo": "trabajo_reconstruccion/_historico/aplicacion_local_2026-11-30_pre_12_arrendamientos",
+  "hashes": "controles/pre_lote_12_arrendamientos_hashes.json",
+  "controles": [
+    {
+      "id": "esquema_editorial",
+      "descripcion": "JSON conforme al esquema vigente y al modelo de bloques admitido",
+      "resultado": "superado",
+      "detalle": "sin desviaciones"
+    },
+    {
+      "id": "trazabilidad_fuentes",
+      "descripcion": "Todas las unidades_fuente existen y pertenecen a la materia",
+      "resultado": "superado",
+      "detalle": "inexistentes=0 externas=0"
+    },
+    {
+      "id": "cobertura_128",
+      "descripcion": "Las 128 unidades oficiales se citan exactamente una vez",
+      "resultado": "superado",
+      "detalle": "citadas=128 faltan=0"
+    },
+    {
+      "id": "estilo_sin_citas_parenteticas",
+      "descripcion": "Sin citas directas «(numeral x)» en los textos explicativos",
+      "resultado": "superado",
+      "detalle": "coincidencias=0"
+    },
+    {
+      "id": "composicion_oficial",
+      "descripcion": "Composición: 1 acápite, 23 secciones, 50 numerales, 49 letras, 1 párrafo y 4 romanos",
+      "resultado": "superado",
+      "detalle": "{\"acapite\": 1, \"letra\": 49, \"numeral\": 50, \"numeral_romano\": 4, \"parrafo\": 1, \"seccion\": 23}"
+    },
+    {
+      "id": "ejemplos_hipoteticos",
+      "descripcion": "Cuatro ejemplos hipotéticos rotulados y con unidades de respaldo",
+      "resultado": "superado",
+      "detalle": "ejemplos=4 rotulados=True"
+    },
+    {
+      "id": "relaciones",
+      "descripcion": "Relaciones explícitas a otras materias, con unidad y materia coherentes",
+      "resultado": "superado",
+      "detalle": "relaciones=9 invalidas=0"
+    },
+    {
+      "id": "preservacion_hashes",
+      "descripcion": "Fuentes canónicas y 28 editoriales previos sin cambios; respaldo disponible",
+      "resultado": "superado",
+      "detalle": "alterados=0; respaldo=True"
+    },
+    {
+      "id": "metricas_mapa",
+      "descripcion": "data.js reporta 29 detalladas, 15 pendientes, 3 pilotos",
+      "resultado": "superado",
+      "detalle": "detalladas=29 pendientes=15 pilotos=3"
+    },
+    {
+      "id": "contadores_globales",
+      "descripcion": "3.005 unidades, 186 referencias, 120 definiciones, 234 páginas",
+      "resultado": "superado",
+      "detalle": "verificación literal en data.js"
+    },
+    {
+      "id": "paquete_consulta",
+      "descripcion": "La materia y sus páginas derivadas están integradas en data/normativa_guiada.json",
+      "resultado": "superado",
+      "detalle": "estado=explicacion_detallada secciones=13 busqueda=17 paginas_ok=True"
+    },
+    {
+      "id": "generacion_determinista",
+      "descripcion": "Segunda generación con salida idéntica (normativa_guiada.json)",
+      "resultado": "superado",
+      "detalle": "hash_antes=d816d27b3ddb despues=d816d27b3ddb"
+    }
+  ],
+  "limitaciones": [
+    "Controles acotados por instrucción del usuario: no se repitieron las suites de regresión de lotes anteriores (interacción, vínculos, ajustes, HTTP, offline), ya superadas; el cambio es aditivo (una entrada en EDITORIAL_FILES y un archivo editorial nuevo).",
+    "La revisión editorial no constituye validación jurídica independiente.",
+    "La contabilización específica de la entrega de un activo en arrendamiento financiero requiere instrucciones de la Contraloría General; esta guía no crea un asiento modelo."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "estado": "lote_12_combinacion_operativo",
+  "resultado_general": "superado",
+  "lote": "12",
+  "materia": "combinacion-de-entidades",
+  "fecha": "2026-11-30",
+  "alcance": "Integración editorial de Combinación de Entidades (114 unidades, páginas 204-210), última materia del capítulo III. Controles acotados: sin repetición de regresiones ya superadas en lotes 01-11.",
+  "metricas_finales": {
+    "materias_detalladas": 42,
+    "acapites_explicacion_pendiente": 2,
+    "materias_piloto": 3,
+    "unidades": 3005,
+    "referencias": 186,
+    "definiciones_glosario": 120,
+    "paginas": 234
+  },
+  "cobertura_editorial": {
+    "secciones": 7,
+    "unidades_cubiertas": 114,
+    "ejemplos": 4,
+    "relaciones": 5,
+    "paginas_pdf": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210
+    ]
+  },
+  "respaldo": "trabajo_reconstruccion/_historico/aplicacion_local_2026-11-30_pre_12_combinacion",
+  "hashes": "controles/pre_lote_12_combinacion_hashes.json",
+  "controles": [
+    {
+      "id": "esquema_editorial",
+      "descripcion": "JSON conforme al esquema vigente (additionalProperties incluido)",
+      "resultado": "superado",
+      "detalle": "sin desviaciones"
+    },
+    {
+      "id": "trazabilidad_fuentes",
+      "descripcion": "Todas las unidades_fuente existen y pertenecen a la materia",
+      "resultado": "superado",
+      "detalle": "inexistentes=0 externas=0"
+    },
+    {
+      "id": "cobertura_114",
+      "descripcion": "Las 114 unidades oficiales se citan exactamente una vez",
+      "resultado": "superado",
+      "detalle": "citadas=114 faltan=0"
+    },
+    {
+      "id": "estilo_sin_citas_parenteticas",
+      "descripcion": "Sin citas directas «(numeral x)» en los textos explicativos",
+      "resultado": "superado",
+      "detalle": "coincidencias=0"
+    },
+    {
+      "id": "composicion_oficial",
+      "descripcion": "Composición: 1 acápite, 9 secciones, 42 numerales, 56 letras, 6 romanos",
+      "resultado": "superado",
+      "detalle": "{\"acapite\": 1, \"letra\": 56, \"numeral\": 42, \"numeral_romano\": 6, \"seccion\": 9}"
+    },
+    {
+      "id": "ejemplos_hipoteticos",
+      "descripcion": "Al menos 4 ejemplos hipotéticos rotulados y con unidades de respaldo",
+      "resultado": "superado",
+      "detalle": "ejemplos=4"
+    },
+    {
+      "id": "relaciones",
+      "descripcion": "Relaciones explícitas a otras materias, todas con unidad válida",
+      "resultado": "superado",
+      "detalle": "relaciones=5"
+    },
+    {
+      "id": "preservacion_hashes",
+      "descripcion": "Fuentes canónicas y 41 editoriales previos sin cambios",
+      "resultado": "superado",
+      "detalle": "alterados=0"
+    },
+    {
+      "id": "metricas_mapa",
+      "descripcion": "data.js reporta 42 detalladas, 2 pendientes, 3 pilotos",
+      "resultado": "superado",
+      "detalle": "detalladas=42 pendientes=2 pilotos=3"
+    },
+    {
+      "id": "contadores_globales",
+      "descripcion": "3.005 unidades, 186 referencias, 120 definiciones, 234 páginas",
+      "resultado": "superado",
+      "detalle": "verificación literal en data.js"
+    },
+    {
+      "id": "generacion_determinista",
+      "descripcion": "Segunda generación con salida idéntica (normativa_guiada.json)",
+      "resultado": "superado",
+      "detalle": "hash_antes=54fc4fa80495 despues=54fc4fa80495"
+    }
+  ],
+  "limitaciones": [
+    "Controles acotados por instrucción del usuario: no se repitieron las suites de regresión de lotes anteriores (interacción, vínculos, ajustes, HTTP, offline), ya superadas; el cambio es aditivo (una entrada en EDITORIAL_FILES y un archivo editorial nuevo).",
+    "La revisión editorial no constituye validación jurídica independiente.",
+    "La materia remite a la NICSP 40 (exención para combinaciones entre entidades bajo control común) solo como contexto; la guía no desarrolla esa norma externa."
+  ]
+}

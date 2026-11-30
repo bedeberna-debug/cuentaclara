@@ -1,0 +1,21 @@
+{
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\Kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_9_bienes_de_uso",
+    "archivos": 174,
+    "bytes": 80782346
+  },
+  "hashes": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "editoriales_anteriores": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+      "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "tema_id": "estados-financieros-separados",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre los Estados Financieros Separados: su ámbito de aplicación en el Gobierno Central y las Municipalidades, su diferencia con los estados financieros individuales, la contabilización de las inversiones por el método de la participación, el reconocimiento de dividendos y el detalle de la información a revelar cuando se presentan estados separados.",
+  "secciones": [
+    {
+      "seccion_id": "efs-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "Explicar cuándo se aplican los Estados Financieros Separados, en qué se diferencian de los individuales y qué autorizaciones se requieren.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:1",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:2",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:3",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:4",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:5"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Esta norma aplica al Gobierno Central y a las Municipalidades. Una entidad que prepara y presenta estados financieros aplicará esta norma en la contabilización de inversiones en entidades controladas, negocios conjuntos y asociadas cuando sea requerido o autorizado por la Contraloría General."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los Estados Financieros Separados son aquellos presentados por una entidad contable que tiene el control y que debe contabilizar sus inversiones en entidades controladas, negocios conjuntos y asociadas de acuerdo con la norma de Inversiones en Asociadas y Negocios Conjuntos. En cambio, los estados financieros de una entidad que no tenga una entidad controlada, una asociada o una participación en un negocio conjunto constituyen Estados Financieros Individuales y no se encuentran dentro del alcance de esta norma."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Una entidad que considere pertinente aplicar esta norma en reemplazo de la norma de Consolidación debe solicitar autorización a la Contraloría General."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estados-financieros-consolidados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-consolidados",
+          "texto": "Aplicar los Estados Financieros Separados en reemplazo de la norma de Consolidación requiere autorización de la Contraloría General."
+        }
+      ]
+    },
+    {
+      "seccion_id": "efs-preparacion",
+      "titulo": "Preparación de Estados Financieros Separados",
+      "objetivo": "Precisar el método de contabilización de las inversiones y el reconocimiento de dividendos en los estados separados.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:6",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad contabilizará las inversiones en entidades controladas, negocios conjuntos y asociadas según el método de la participación. Para todos los demás hechos económicos serán aplicables las normas respectivas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los dividendos o distribuciones similares de una entidad controlada, un negocio conjunto o una asociada se reconocerán en los Estados Financieros Separados de una entidad cuando ésta establezca su derecho a recibir los dividendos o distribuciones similares establecidos."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "inversiones-en-asociadas-y-negocios-conjuntos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:inversiones-en-asociadas-y-negocios-conjuntos",
+          "texto": "En los Estados Financieros Separados las inversiones en entidades controladas, negocios conjuntos y asociadas se contabilizan según el método de la participación, remitiendo a esa norma."
+        }
+      ]
+    },
+    {
+      "seccion_id": "efs-informacion-a-revelar",
+      "titulo": "Información a revelar",
+      "objetivo": "Detallar las revelaciones exigidas a una entidad que presente Estados Financieros Separados.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:8",
+        "cgr-resolucion-1-2026:letra:estados-financieros-separados:8:a",
+        "cgr-resolucion-1-2026:letra:estados-financieros-separados:8:b",
+        "cgr-resolucion-1-2026:romano:estados-financieros-separados:8:b:i",
+        "cgr-resolucion-1-2026:romano:estados-financieros-separados:8:b:ii",
+        "cgr-resolucion-1-2026:romano:estados-financieros-separados:8:b:iii",
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una entidad que presente Estados Financieros Separados revelará el hecho de que los estados financieros son Estados Financieros Separados, que se ha usado la exención que permite no consolidar, el nombre de la entidad cuyos Estados Financieros Consolidados que cumplen con las normas han sido elaborados para uso público, y el sitio web donde se pueden obtener esos Estados Financieros Consolidados."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También revelará una lista de inversiones significativas en entidades controladas, negocios conjuntos y asociadas, incluyendo el nombre de las entidades, la jurisdicción en la que operan si es diferente de la de la entidad controladora, y la proporción de participación en la propiedad mantenida en esas entidades con una descripción de la forma en que se ha determinado la participación en la propiedad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Complementariamente, incluirá una descripción del método utilizado para contabilizar las entidades controladas, negocios conjuntos y asociadas enumeradas en la lista de inversiones significativas."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "efs-referencia",
+      "titulo": "Referencia",
+      "objetivo": "Identificar el fundamento normativo internacional en que se apoya la materia.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estados-financieros-separados:10"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Estados Financieros Separados se ha desarrollado fundamentalmente a partir de la NICSP 34 Estados Financieros Separados, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

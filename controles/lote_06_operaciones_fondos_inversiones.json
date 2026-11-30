@@ -1,0 +1,247 @@
+{
+  "estado": "lote_06_operaciones_fondos_inversiones_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "anticipos-de-fondos": {
+      "archivo": "anticipos_de_fondos.json",
+      "unidades": 13,
+      "sustantivas": 8,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "fondos-en-administracion": {
+      "archivo": "fondos_en_administracion.json",
+      "unidades": 14,
+      "sustantivas": 9,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "fondo-comun-municipal": {
+      "archivo": "fondo_comun_municipal.json",
+      "unidades": 32,
+      "sustantivas": 26,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "inversiones-en-asociadas-y-negocios-conjuntos": {
+      "archivo": "inversiones_en_asociadas_y_negocios_conjuntos.json",
+      "unidades": 55,
+      "sustantivas": 48,
+      "secciones": 7,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 14,
+    "acapites_explicacion_pendiente": 30
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_06_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_lote_06_operaciones_fondos_inversiones",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_06_operaciones_fondos_inversiones_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 227
+      }
+    },
+    {
+      "id": "diez_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 10,
+        "iguales": 10
+      }
+    },
+    {
+      "id": "anticipos-de-fondos_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 13,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 4,
+          "numeral": 8
+        }
+      }
+    },
+    {
+      "id": "anticipos-de-fondos_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 8
+      }
+    },
+    {
+      "id": "fondos-en-administracion_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 14,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 4,
+          "numeral": 9
+        }
+      }
+    },
+    {
+      "id": "fondos-en-administracion_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 9
+      }
+    },
+    {
+      "id": "fondo-comun-municipal_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 32,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 5,
+          "numeral": 16,
+          "letra": 8,
+          "parrafo": 1,
+          "nota_al_pie": 1
+        }
+      }
+    },
+    {
+      "id": "fondo-comun-municipal_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 26
+      }
+    },
+    {
+      "id": "inversiones-en-asociadas-y-negocios-conjuntos_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 55,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 6,
+          "numeral": 29,
+          "letra": 17,
+          "numeral_romano": 2
+        }
+      }
+    },
+    {
+      "id": "inversiones-en-asociadas-y-negocios-conjuntos_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 48
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "anticipos-de-fondos": 5,
+          "fondos-en-administracion": 5,
+          "fondo-comun-municipal": 5,
+          "inversiones-en-asociadas-y-negocios-conjuntos": 7
+        },
+        "ejemplos": {
+          "anticipos-de-fondos": 1,
+          "fondos-en-administracion": 1,
+          "fondo-comun-municipal": 1,
+          "inversiones-en-asociadas-y-negocios-conjuntos": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_06",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 14,
+        "pendientes": 30
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "anticipos-de-fondos": "explicacion_detallada",
+        "fondos-en-administracion": "explicacion_detallada",
+        "fondo-comun-municipal": "explicacion_detallada",
+        "inversiones-en-asociadas-y-negocios-conjuntos": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_06",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 138,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_06",
+      "resultado": "superado",
+      "detalle": {
+        "anticipos-de-fondos": "explicacion_detallada",
+        "fondos-en-administracion": "explicacion_detallada",
+        "fondo-comun-municipal": "explicacion_detallada",
+        "inversiones-en-asociadas-y-negocios-conjuntos": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 19565066,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_06",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 520,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 06; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

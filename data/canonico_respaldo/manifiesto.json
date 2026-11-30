@@ -1,0 +1,14 @@
+{
+  "rotulo": "Datos canónicos de respaldo: resultado total, no conjunto activo de la interfaz",
+  "advertencia": "Estos archivos incluyen cuentas inactivas y no alimentan los conteos, lookups ni árboles de la aplicación.",
+  "archivos": {
+    "plan_publico_resultante_total.jsonl": {
+      "cuentas_totales": 1374,
+      "cuentas_activas_interfaz": 1354
+    },
+    "plan_municipal_resultante_total.jsonl": {
+      "cuentas_totales": 1316,
+      "cuentas_activas_interfaz": 1294
+    }
+  }
+}

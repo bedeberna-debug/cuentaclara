@@ -1,0 +1,319 @@
+{
+ "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+ "estado_revision_editorial": "lote_04_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Explica el tratamiento de costos de estudios básicos, proyectos y programas de inversión en desarrollo: definiciones oficiales, cuentas especiales y acumuladas, término y destino de los costos, control, transferencia a terceros, depreciación cuando el uso precede a la recepción, regularizaciones, deterioro remitido y estudios sin proyecto posterior. Mantiene los costos de programas limitados al Gobierno Central, diferencia los anticipos a contratistas de Anticipos de Fondos y ofrece un caso hipotético de reconocimiento y valorización sin añadir secciones ajenas a la fuente.",
+ "secciones": [
+ {
+ "seccion_id": "ce-alcance",
+ "titulo": "Alcance",
+ "objetivo": "¿A qué entidades se aplica la norma y cómo debe entenderse esa regla junto con las limitaciones posteriores?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:1"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma se aplica al Gobierno Central y a las Municipalidades. Sin embargo, ese alcance general no elimina las delimitaciones específicas: la definición de Programas de Inversión está reservada al Gobierno Central (letra c del numeral 3) y la sección de costos asociados a esos programas declara expresamente esa misma limitación."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "No corresponde transformar las reglas de programas de inversión en una regla municipal general. Para los estudios básicos y proyectos sí existe desarrollo dentro del alcance general; para programas debe verificarse primero que se trate del Gobierno Central."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ce-concepto",
+ "titulo": "Concepto y definiciones",
+ "objetivo": "¿Qué costos regula la norma y cómo define estudios básicos, proyectos y programas de inversión?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:2",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:3",
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:3:a",
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:3:b",
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:3:c"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma regula los costos incurridos en la ejecución de estudios básicos, proyectos y programas de inversión que se encuentran en desarrollo, identificados conforme al artículo 19 bis del decreto ley N° 1.263 de 1975. El objeto es el tratamiento de esos costos durante su ejecución y en los hitos posteriores que la fuente desarrolla; no toda erogación institucional se convierte por ello en un proyecto."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Definiciones del numeral 3",
+ "columnas": [
+ "Categoría",
+ "Alcance de la definición oficial",
+ "Desembolsos mencionados por la fuente"
+ ],
+ "filas": [
+ [
+ "Estudios Básicos —letra a—",
+ "Iniciativas destinadas a generar información sobre recursos humanos, físicos o biológicos que permitan generar nuevas iniciativas de inversión.",
+ "Pueden ser administrativos o de consultorías."
+ ],
+ [
+ "Proyectos —letra b—",
+ "Estudios preinversionales de prefactibilidad, factibilidad y diseño para decidir y ejecutar proyectos futuros; también desembolsos para iniciar obras o continuar obras de años anteriores destinadas a incrementar, mantener o mejorar la producción de bienes o la prestación de servicios.",
+ "Pueden ser administrativos, de consultorías, terrenos, obras civiles, equipamiento, equipos, vehículos y otros directamente asociados a un proyecto."
+ ],
+ [
+ "Programas de Inversión —letra c—",
+ "Solo para el Gobierno Central. Iniciativas destinadas a incrementar, mantener o recuperar la capacidad de generación de beneficios de un recurso humano o físico, que no corresponden a aquellas inherentes a la institución que formula el programa.",
+ "Pueden ser administrativos, de consultorías o de contratación del programa."
+ ]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las tres definiciones no son intercambiables. En particular, los proyectos comprenden tanto estudios preinversionales como desembolsos de ejecución o continuación de obras directamente asociados al proyecto (letra b), mientras que los estudios básicos generan información que puede dar lugar a nuevas iniciativas (letra a). Esa diferencia importa al finalizar: un estudio básico que no origina un proyecto tiene una regla expresa de gasto en el numeral 17."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ce-reconocimiento-valorizacion",
+ "titulo": "Reconocimiento y Valorización",
+ "objetivo": "¿Cómo se acumulan los costos, qué ocurre al término del estudio o proyecto y qué tratamientos específicos exige la fuente durante ese recorrido?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:4",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:5",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:6",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:7",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:8",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:9",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:10",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:11",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:12",
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:12:a",
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:12:b",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:13",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:14",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:15",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:16",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:17"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "pasos",
+ "titulo": "Recorrido general de los costos de estudios y proyectos",
+ "items": [
+ "Durante el año, los hechos económicos de proyectos destinados a la actividad institucional o a la formación de bienes nacionales de uso público se contabilizan en cuentas especiales de activos —Costos de Inversión— por los costos incurridos.",
+ "Al término de cada periodo contable, los movimientos se traspasan a las cuentas Costos Acumulados de Estudios o Proyectos de Inversión, según corresponda, identificando el estudio o proyecto.",
+ "Al término del proyecto, se saldan las cuentas de Costos Acumulados correspondientes y se reconocen los bienes en las cuentas pertinentes conforme a sus criterios de reconocimiento."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para bienes nacionales de uso público debe evaluarse si la entidad controla el activo antes de determinar su reconocimiento. Los bienes nacionales de uso público controlados y los bienes institucionales se reconocen y valorizan al término del proyecto conforme a Bienes de Uso. Si el proyecto no termina en bienes nacionales de uso público bajo control de la entidad ni en un bien institucional, su registro se reconoce como gasto patrimonial al menos en cada fecha de presentación. El destino y el control son hechos decisivos; no se presume el activo por haber acumulado costos."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Transferencia a terceros de bienes construidos o adquiridos",
+ "columnas": [
+ "Clase de bien",
+ "Hito y forma de transferencia señalados por la fuente",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Inmuebles construidos para terceros",
+ "El dominio se entiende transferido mediante el acto administrativo correspondiente una vez emitida el acta de recepción definitiva de la obra por la unidad técnica.",
+ "Numeral 10"
+ ],
+ [
+ "Mobiliario, equipamiento, vehículos y otros muebles adquiridos para terceros",
+ "El dominio se entiende transferido mediante el acto administrativo correspondiente cuando se entregan al asignatario y este los recibe materialmente.",
+ "Numeral 11"
+ ]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "En determinados proyectos, el activo puede estar disponible para uso antes de la recepción definitiva. Durante esa etapa no se contabiliza depreciación acumulada hasta que la entidad traspasa los saldos de costos acumulados a cuentas de bienes de uso. Si el proyecto termina en el mismo ejercicio en que comenzó el uso, el efecto acumulado se contabiliza como gasto patrimonial (letra a); si termina en periodos posteriores al inicio del uso, se contabiliza en resultados acumulados para no distorsionar el resultado del ejercicio en curso (letra b). La entidad debe llevar control administrativo de los bienes y control físico de las especies para consignar la depreciación y demás efectos necesarios cuando incorpore los activos."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Regularizaciones y tratamientos específicos dentro de esta misma sección",
+ "items": [
+ "Bienes en condiciones de ser dados de baja o en mal estado reconocidos en cuentas de proyectos sin recepción definitiva: se regularizan con posterioridad a lo señalado en el numeral 6.",
+ "Bienes con valor menor a tres UTM adquiridos mediante proyectos sin recepción definitiva: al término del proyecto se reconoce el gasto patrimonial correspondiente. El umbral pertenece a este supuesto y no se generaliza a otras materias.",
+ "Indicios de deterioro: se aplica la norma de Deterioro de Activos Generadores y No Generadores de Efectivo. La presente materia no desarrolla fórmulas propias.",
+ "Estudio básico que al finalizar no da origen a un proyecto de inversión: los costos acumulados se traspasan a gasto patrimonial."
+ ]
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Delimitación frente a Bienes de Uso y al gasto",
+ "columnas": [
+ "Etapa o resultado",
+ "Regla de esta materia",
+ "Relación o contraste"
+ ],
+ "filas": [
+ [
+ "Proyecto en ejecución",
+ "Los costos se acumulan en cuentas especiales de activos y luego en cuentas acumuladas identificadas (numerales 4 y 5).",
+ "Bienes de Uso remite a esta norma los bienes construidos o adquiridos mediante iniciativas de inversión hasta su finalización (su numeral 9)."
+ ],
+ [
+ "Bien institucional o bien nacional de uso público controlado al término",
+ "Se saldan los costos acumulados y se reconocen los bienes en las cuentas pertinentes, conforme a Bienes de Uso.",
+ "La medición y reconocimiento posterior corresponden a la materia de destino; no se decide solo por el monto acumulado."
+ ],
+ [
+ "No se forma un bien institucional ni un bien nacional de uso público controlado",
+ "Se reconoce gasto patrimonial al menos en cada fecha de presentación.",
+ "No se mantiene un activo por analogía ni por la sola existencia de desembolsos."
+ ]
+ ]
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Acumulación y destino final de un proyecto institucional",
+ "supuestos": [
+ "Hechos hipotéticos: una municipalidad ejecuta un proyecto de inversión para construir un bien institucional que quedará bajo su control. Durante el año incurre en costos administrativos directamente asociados de 30 y de obras civiles de 70; todas las cifras son ilustrativas y no parámetros oficiales.",
+ "El proyecto está en desarrollo durante el periodo y termina posteriormente con la formación del bien institucional previsto. No se trata de un programa de inversión ni de un bien construido para un tercero.",
+ "Pregunta: ¿cómo se reconocen los costos durante el año, al cierre del periodo y al término del proyecto?"
+ ],
+ "desarrollo": [
+ "Los desembolsos corresponden a las clases que la letra b del numeral 3 asocia directamente a un proyecto: administrativos y de obras civiles.",
+ "Durante el año se reconocen 100 en cuentas especiales de activos —Costos de Inversión— conforme al numeral 4.",
+ "Al término del periodo, esos movimientos se traspasan a Costos Acumulados de Proyectos de Inversión, identificando el proyecto.",
+ "Al finalizar, se saldan los costos acumulados y se reconoce el bien en las cuentas pertinentes; por ser un bien institucional, su reconocimiento y valorización se efectúan conforme a Bienes de Uso.",
+ "Si los hechos fueran distintos y el proyecto no terminara en un bien institucional ni en un bien nacional de uso público controlado, el numeral 9 exigiría gasto patrimonial al menos en cada fecha de presentación."
+ ],
+ "resultado": "Con los hechos hipotéticos, el proyecto acumula 100 durante su ejecución y cierre del periodo, y al término se trasladan esos saldos al reconocimiento del bien institucional conforme a Bienes de Uso. La conclusión no fija una vida útil ni una depreciación, no aplica reglas de programas a la municipalidad y no se extiende a proyectos para terceros o estudios básicos sin proyecto. Las cifras son solo ilustrativas.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:3:b",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:4",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:5",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:6",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:8",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:9"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:bienes-de-uso:9",
+ "texto": "Bienes de Uso remite a esta materia la contabilización durante la iniciativa y recibe el activo institucional al finalizar; esta materia confirma esa conexión en sus numerales 6, 8 y 12 sin confundir la acumulación de costos con el activo terminado."
+ },
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "El numeral 16 remite a la norma específica cuando existen indicios de deterioro; esta guía no crea una sección autónoma ni añade procedimientos de cálculo."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ce-programas-gobierno-central",
+ "titulo": "Costos asociados a programas de inversión —aplica al Gobierno Central—",
+ "objetivo": "¿Cómo se contabilizan los costos y su cierre en programas de inversión, manteniendo visible su ámbito exclusivo?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:18",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:19",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:20",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:21"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "alerta",
+ "texto": "Esta sección aplica al Gobierno Central, en concordancia con la letra c del numeral 3. Sus reglas no constituyen un tratamiento municipal general ni se trasladan a estudios o proyectos por similitud de denominación."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Durante la ejecución, los hechos económicos relacionados con costos de programas se contabilizan en cuentas especiales de activo. Simultáneamente, al devengo se reconoce un gasto patrimonial con abono a la cuenta de aplicación de activo correspondiente. Al término del periodo, los saldos de las cuentas de costos del ejercicio se traspasan a las cuentas de costos acumulados correspondientes."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Cierres que distingue la fuente",
+ "items": [
+ "Programa terminado antes del final del periodo contable: se carga la cuenta de aplicación correspondiente con abono a las cuentas de costos de programas de inversión.",
+ "Programa de arrastre terminado en el ejercicio: se salda la cuenta de costos acumulados con cargo a la cuenta de aplicación correspondiente; antes del cierre definitivo, los costos del periodo de término se traspasan previamente a costos acumulados."
+ ]
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ce-anticipos-contratistas",
+ "titulo": "Anticipos a contratistas",
+ "objetivo": "¿Qué son estos anticipos, cómo se aplican o reembolsan y qué reglas de plazo, contrato y reajustabilidad los rigen?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:22",
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:23"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Los anticipos son sumas estipuladas en contratos de ejecución, reparación o conservación de obras. Su aplicación o reembolso se efectúa en los estados de pago del contratista conforme a las normas establecidas; si se otorgan en UF, quedan sujetos a reajustabilidad. Pueden otorgarse a corto o largo plazo según lo acordado por las partes y deben tratarse conforme a las disposiciones legales y a lo establecido en el contrato."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Elementos que deben verificarse en el contrato y su ejecución",
+ "columnas": [
+ "Elemento",
+ "Regla oficial",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Origen",
+ "Suma estipulada en un contrato de ejecución, reparación o conservación de obras.",
+ "Numeral 22"
+ ],
+ [
+ "Aplicación o reembolso",
+ "Se efectúa en los estados de pago del contratista conforme a las normas establecidas.",
+ "Numeral 22"
+ ],
+ [
+ "Unidad de cuenta",
+ "Si el anticipo se otorga en UF, está sujeto a reajustabilidad.",
+ "Numeral 22"
+ ],
+ [
+ "Plazo y tratamiento",
+ "Puede ser de corto o largo plazo según lo acordado; se rige por disposiciones legales y por el contrato.",
+ "Numeral 23"
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Anticipos a contratistas es un tratamiento específico de esta materia y no debe confundirse automáticamente con Anticipos de Fondos, que corresponde a otro acápite. La fuente de esta sección no añade porcentajes, plazos numéricos ni fórmulas de reajuste: esos extremos no se completan con práctica general."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "anticipos-de-fondos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:anticipos-de-fondos",
+ "texto": "La relación solo delimita dos acápites distintos: los numerales 22 y 23 regulan anticipos estipulados en contratos de obras y aplicados o reembolsados en estados de pago; no se traslada aquí el contenido de Anticipos de Fondos."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ce-referencia",
+ "titulo": "Referencia",
+ "objetivo": "¿Qué antecedentes de desarrollo declara la propia norma?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:costo-de-estudios-proyectos-y-programas-de-inversion:24"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma declara que se desarrolló fundamentalmente a partir de las resoluciones N° 16 de 2015 y N° 3 de 2020, y sus modificaciones, ambas de la Contraloría General de la República. La referencia se conserva como antecedente oficial; las explicaciones de esta materia se sustentan en las unidades integradas y no añaden contenido atribuido a esos textos."
+ }
+ ],
+ "relaciones": []
+ }
+ ]
+}

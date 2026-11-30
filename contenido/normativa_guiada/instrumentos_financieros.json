@@ -1,0 +1,737 @@
+{
+ "tema_id": "instrumentos-financieros",
+ "estado_revision_editorial": "lote_02_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Guía la lectura del acápite Instrumentos Financieros: alcance y conceptos, reconocimiento y clasificación de activos financieros, valorización inicial y posterior por categoría, deterioro, bajas en cuentas, pasivos financieros, información a revelar y referencia oficial, con ejemplos hipotéticos trazados a sus unidades oficiales.",
+ "secciones": [
+ {
+ "seccion_id": "if-alcance-y-lenguaje-basico",
+ "titulo": "Alcance y lenguaje básico de la materia",
+ "objetivo": "¿Qué regula esta materia, a quiénes se aplica y qué significan los conceptos en que se apoya todo el acápite?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:1",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:2",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:3",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:4",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:4:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:4:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:4:c",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:4:c:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:4:c:ii",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:5",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:5:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:5:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:6",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:7",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:8",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:9",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:10"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El acápite se aplica al Gobierno Central y a las Municipalidades. Sus criterios rigen para todos los instrumentos financieros, salvo que exista otra norma con criterios específicos para ellos: esa reserva explica por qué en otras secciones de esta misma explicación aparecen remisiones a normas de Transferencias, Ingresos o Arrendamientos, que se tratan como relaciones explícitas y no como contenido incorporado."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Un instrumento financiero es cualquier contrato que da lugar, simultáneamente, a un activo financiero en una entidad y a un pasivo financiero o un instrumento de patrimonio en otra entidad. La definición tiene dos caras inseparables: el mismo contrato es activo para quien recibe el derecho y pasivo (o patrimonio) para quien asume la obligación. Por eso la materia se organiza en dos recorridos paralelos —activos financieros y pasivos financieros— que se valorizan de manera distinta."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Definiciones oficiales de la sección Conceptos",
+ "items": [
+ "Activo financiero: efectivo; un instrumento de patrimonio de otra entidad; o un derecho contractual de recibir efectivo u otro activo financiero de otra entidad, o de intercambiar activos o pasivos financieros con otra entidad en condiciones potencialmente favorables para la entidad.",
+ "Pasivo financiero: una obligación contractual de entregar efectivo u otro activo financiero a otra entidad, o de intercambiar activos o pasivos financieros en condiciones potencialmente desfavorables para la entidad.",
+ "Instrumento de patrimonio: cualquier contrato que ponga de manifiesto una participación residual en los activos de una entidad, después de deducir todos sus pasivos."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Dos conceptos atraviesan todo el acápite y conviene fijarlos desde el inicio. La pérdida crediticia esperada es el promedio ponderado de las pérdidas crediticias, con los riesgos respectivos de incumplimiento como ponderadores; es la noción central del deterioro. El modelo de gestión es la forma en que la entidad gestiona sus activos financieros para generar flujos de efectivo —obteniendo flujos contractuales, vendiendo activos, o ambas—; es una cuestión de hechos y no una mera afirmación, observable a través de las actividades que la entidad realiza para lograr el objetivo de su modelo, y una misma entidad puede tener más de un modelo, separando sus instrumentos en grupos de activos."
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Conceptos con el alcance que la fuente les da",
+ "texto": "Estas definiciones se explican solo con el contenido de los numerales 3 a 10. La fuente no desarrolla aquí tratamientos especiales por tipo de contrato, ni definiciones adicionales; si una categoría particular de instrumento tiene criterios en otra norma, esa remisión consta en el propio texto y se señala como relación, sin completar el vacío con definiciones externas."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+ "texto": "El Marco Conceptual desarrolla los elementos del estado financiero y las bases de medición que esta materia aplica al valorar instrumentos financieros; la conexión es conceptual y no repite su contenido."
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-reconocimiento-y-clasificacion-de-activos",
+ "titulo": "Reconocimiento y clasificación de activos financieros",
+ "objetivo": "¿Cuándo se reconoce un activo financiero y cómo se decide la categoría en que se medirá posteriormente?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:11",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:12",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:12:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:12:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:13",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:13:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:13:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:14",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:14:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:14:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:15",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:16"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La entidad reconocerá un activo financiero solo cuando se convierta en parte de un contrato adquiriendo un derecho, según las cláusulas del instrumento en cuestión. El reconocimiento no depende de una intención declarada, sino de la incorporación al contrato con el derecho que de él se deriva."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La clasificación se decide sobre la base de dos puntos: a) el modelo de gestión de la entidad para activos financieros y b) las características de los flujos de efectivo contractuales del activo. Sobre esa base, el numeral 12 establece tres categorías de medición posterior: costo amortizado, valor razonable con cambios en patrimonio y valor razonable con cambios en resultados."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Categorías de medición posterior y sus condiciones",
+ "columnas": ["Categoría", "Condición del modelo de gestión", "Condición de flujos contractuales", "Numeral"],
+ "filas": [
+ ["Costo amortizado", "El objetivo es mantener los activos financieros para obtener los flujos de efectivo contractuales", "Las condiciones contractuales dan lugar a flujos que son únicamente pagos del principal e intereses sobre el importe del principal pendiente", "13"],
+ ["Valor razonable con cambios en patrimonio", "El objetivo se logra obteniendo flujos de efectivo contractuales y vendiendo activos financieros", "Las condiciones contractuales dan lugar a flujos que son únicamente pagos del principal e intereses sobre el importe del principal pendiente", "14"],
+ ["Valor razonable con cambios en resultados", "Regla residual: aplica a menos que el activo se mida a costo amortizado conforme al numeral 13 o a valor razonable con cambios en activos netos/patrimonio conforme al numeral 14", "Sin condición adicional en la fuente para esta categoría", "15"]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Dos formas de nombrar la segunda categoría",
+ "texto": "El numeral 15 escribe «valor razonable con cambios en activos netos/patrimonio», mientras las secciones oficiales de la materia se titulan «con cambios en Patrimonio». La explicación conserva ambos términos tal como aparecen en la fuente y los usa como equivalentes enunciados por el propio texto, sin decidir nada que la norma no resuelva."
+ },
+ {
+ "tipo": "pasos",
+ "titulo": "Secuencia de análisis para clasificar un activo (guía de lectura, no clasificador automático)",
+ "items": [
+ "Verifique que exista un contrato del que la entidad sea parte con un derecho adquirido, condición de reconocimiento del numeral 11.",
+ "Identifique el modelo de gestión que aplica al grupo de activos en que se incluye el instrumento: mantener para cobrar, cobrar y vender, u otro; recuerde que es observable en los hechos (numerales 8 a 10).",
+ "Examine las condiciones contractuales: pregunte si los flujos son únicamente pagos del principal e intereses sobre el importe del principal pendiente (letras b de los numerales 13 y 14).",
+ "Si el objetivo es mantener para cobrar y los flujos cumplen esa condición, la medición posterior es a costo amortizado.",
+ "Si el objetivo es obtener flujos contractuales y vender, y los flujos cumplen esa condición, la medición posterior es a valor razonable con cambios en patrimonio.",
+ "En cualquier otro caso, la medición posterior es a valor razonable con cambios en resultados."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La única reclasificación que contempla la fuente ocurre cuando la entidad cambia su modelo de gestión: en ese caso reclasificará todos los activos financieros afectados de acuerdo con los numerales anteriores. El texto no abre otros supuestos de reclasificación, y para los pasivos financieros establece expresamente lo contrario, como se verá en su sección."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Clasificar un activo financiero a partir de hechos explícitos",
+ "supuestos": [
+ "Hipótesis: una municipalidad adquiere valores que le otorgan un derecho contractual a recibir únicamente pagos del principal e intereses sobre el saldo pendiente.",
+ "Hipótesis: el objetivo con que el grupo de valores se gestiona, observable en las actividades de la entidad, es mantenerlos hasta obtener los flujos de efectivo contractuales.",
+ "Pregunta que ayuda a resolver: ¿qué categoría de medición posterior le corresponde a este activo?"
+ ],
+ "desarrollo": [
+ "Se verifica primero el reconocimiento: la entidad es parte de un contrato y adquirió un derecho según sus cláusulas, lo que habilita el reconocimiento.",
+ "El modelo de gestión apuntado es «mantener para obtener los flujos contractuales», una de las formas que la fuente describe (numerales 8 y 9).",
+ "Las condiciones contractuales dan lugar a flujos que son únicamente pagos del principal e intereses sobre el importe del principal pendiente: se cumple la condición de la letra b del numeral 13.",
+ "Con el objetivo de mantener (letra a del numeral 13) y flujos que cumplen la condición, la categoría es medición posterior a costo amortizado."
+ ],
+ "resultado": "Limitado a estos hechos supuestos, el activo se mide posteriormente a costo amortizado. Si el objetivo observable fuera obtener flujos contractuales y vender los valores, la categoría sería valor razonable con cambios en patrimonio: la diferencia entre ambas categorías está en el modelo de gestión y no en el instrumento, que es el mismo. El ejemplo es hipotético e ilustrativo, no una instrucción de la CGR.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:11",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:13",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:14",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:15"
+ ]
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-valorizacion-inicial-de-activos",
+ "titulo": "Valorización inicial de los activos financieros",
+ "objetivo": "¿Con qué monto se registra por primera vez cada categoría de activo financiero?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:17",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:18",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:19",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:20",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:21",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:28",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:29",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:32"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "tabla",
+ "titulo": "Medición inicial por categoría de activo financiero",
+ "columnas": ["Categoría", "Medición inicial", "Costos de transacción", "Numerales"],
+ "filas": [
+ ["Costo amortizado", "Valor razonable más los costos de transacción directamente atribuibles a la adquisición o emisión", "Si no son significativos, se registran en el resultado del ejercicio en que se reconoce el activo", "17 y 18"],
+ ["Valor razonable con cambios en patrimonio", "Valor razonable más los costos de transacción que son directamente atribuibles", "Si no son significativos, se registran en el resultado del ejercicio en que se reconoce el activo", "28 y 29"],
+ ["Valor razonable con cambios en resultados", "Valor razonable, sin incorporar los costos de transacción directamente atribuibles a la compra o emisión", "Se registran como gastos patrimoniales del periodo", "32"]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para las cuentas por cobar a corto plazo, la valorización inicial admite una vía práctica: la entidad las podrá medir por el monto de la factura u otro documento, según corresponda, a la esencia de la transacción. Es una facultad («podrá»), no una obligación de ignorar el valor razonable."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Una precisión importante afecta a los préstamos o cuentas por cobar a largo plazo que se originan en condiciones favorables —sin interés contractual o con un interés con tasa subvencionada—: el valor razonable del instrumento será el valor actual de los flujos de efectivo a cobrar, utilizando como tasa de descuento la tasa de endeudamiento del Fisco para un vencimiento análogo. La diferencia entre ese valor y el monto entregado en préstamo se registra en el resultado del ejercicio en que se contabiliza el activo, como un subsidio, de acuerdo con la norma de Transferencias, siempre que sea significativa. La fuente define como préstamos en condiciones favorables aquellos préstamos recibidos por una entidad por debajo de las condiciones de mercado."
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "La tasa de descuento la fija la propia fuente",
+ "texto": "El numeral 20 señala expresamente la tasa de endeudamiento del Fisco para un vencimiento análogo. La explicación no agrega tasas alternativas, métodos de interpolación ni tratamientos por moneda: lo que la Resolución no desarrolla, esta guía tampoco lo inventa."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 20 remite a la norma de Transferencias para el registro del subsidio que surge en préstamos en condiciones favorables; la remisión consta en el texto oficial y su desarrollo pertenece a esa materia."
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-valorizacion-posterior-de-activos",
+ "titulo": "Valorización posterior de los activos financieros",
+ "objetivo": "¿Cómo se mide cada categoría después del reconocimiento inicial y dónde se reconocen los intereses y los cambios de valor?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:22",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:23",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:24",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:25",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:26",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:27",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:30",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:31",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:33",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:34",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:34:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:34:b"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "tabla",
+ "titulo": "Medición posterior por categoría de activo financiero",
+ "columnas": ["Categoría", "Medición posterior", "Dónde se reconocen los cambios", "Numerales"],
+ "filas": [
+ ["Costo amortizado", "Costo amortizado utilizando el método de la tasa de interés efectiva", "Los intereses devengados se contabilizan en los resultados del ejercicio anual sobre la base de la tasa de interés efectiva", "22 y 25"],
+ ["Valor razonable con cambios en patrimonio", "Por sus valores razonables, con cambios en patrimonio", "Los cambios de valor van a patrimonio conforme al numeral 30", "30"],
+ ["Valor razonable con cambios en resultados", "Por sus valores razonables, sin deducir los costos de transacción en que se pueda incurrir en la disposición", "La ganancia o pérdida por cambio de valor razonable se reconoce en el resultado del periodo, luego de contabilizar intereses devengados, dividendos y diferencias cambiarias si las hubiere", "33"]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La tasa de interés efectiva es la columna vertebral de la medición a costo amortizado: se define como la tasa de descuento que iguala exactamente el valor contable del instrumento con los flujos de efectivo estimados a lo largo de su vida, a partir de sus condiciones contractuales y sin considerar las pérdidas futuras por riesgo de crédito. Para calcularla, la entidad estima los flujos esperados teniendo en cuenta todos los términos contractuales —la fuente menciona pagos anticipados, duración, opciones de compra y similares—, pero no tendrá en cuenta las pérdidas crediticias esperadas."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para los préstamos y cuentas por cobrar de corto plazo que no tengan intereses contractuales, la valorización posterior se determina por la valorización inicial menos la amortización de capital y las pérdidas por deterioro: en este caso la fuente no exige aplicar la tasa de interés efectiva. Sobre el deterioro, la entidad aplicará sus requerimientos tanto a los activos medidos a costo amortizado como a los activos medidos a valor razonable con cambios en patrimonio, materia que tiene su propia sección en esta explicación."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "En la categoría de valor razonable con cambios en resultados, los ingresos se reconocen con reglas propias: los intereses sobre la base de la proporción de tiempo transcurrido, devengados con la tasa de interés efectiva, que considera el rendimiento efectivo del activo (letra a del numeral 34), y los dividendos o sus equivalentes cuando se establezca el derecho a recibirlos por parte de la entidad (letra b del numeral 34)."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Comparar valorización inicial y posterior en una categoría sustentada por la fuente",
+ "supuestos": [
+ "Hipótesis: una entidad registra una cuenta por cobar a corto plazo, sin interés contractual, por el monto de una factura de 1.000.000 (cifra puramente ilustrativa).",
+ "Hipótesis: durante el periodo la entidad cobra 400.000 en amortización de capital y, al cierre, estima pérdidas por deterioro por 50.000 (cifra ilustrativa, sin fórmula oficial detrás).",
+ "Pregunta que ayuda a resolver: ¿cómo se compone el valor posterior de esta cuenta por cobar?"
+ ],
+ "desarrollo": [
+ "La valorización inicial puede efectuarse por el monto de la factura, a la esencia de la transacción, porque es una cuenta por cobar a corto plazo: 1.000.000.",
+ "Al no tener interés contractual, la valorización posterior es la inicial menos la amortización de capital y las pérdidas por deterioro: no hay intereses que devengar ni tasa de interés efectiva que aplicar.",
+ "Con los hechos supuestos: 1.000.000 menos 400.000 cobrados menos 50.000 de deterioro deja 550.000 de valor posterior antes de considerar otros movimientos.",
+ "Las pérdidas por deterioro remiten a los requerimientos del numeral 27, desarrollados en la sección de deterioro de esta misma explicación."
+ ],
+ "resultado": "En esta categoría de corto plazo sin intereses contractuales, la fuente vincula directamente inicial y posterior: el punto de partida es la factura y el valor final resulta de descontar capital cobrado y deterioro. Las cifras son ilustrativas y solo sirven para explicar la regla; no provienen de la Resolución ni constituyen una instrucción operativa de la CGR.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:19",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:26",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:27"
+ ]
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-deterioro-de-activos-financieros",
+ "titulo": "Deterioro de activos financieros",
+ "objetivo": "¿Cuándo un activo financiero está deteriorado, qué monto se reconoce y dónde y cómo se presenta?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:35",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:36",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:37",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:38",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:d",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:e",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:38:f",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:39",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:40",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:41",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:42",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:42:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:42:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:42:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:43",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:44",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:45",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:46",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:46:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:46:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:47",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:48",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:49",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:50"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Un activo financiero presenta deterioro crediticio cuando se han producido uno o más eventos que tienen un impacto negativo en los flujos de efectivo futuros estimados del activo. En cada fecha de presentación la entidad reconocerá un deterioro de valor por pérdidas crediticias esperadas sobre los bienes medidos al costo amortizado o a valor razonable con cambios en patrimonio: según esa enumeración, la categoría de valor razonable con cambios en resultados queda fuera de este tratamiento del deterioro."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El objetivo de estos requerimientos es reconocer las pérdidas crediticias esperadas durante la vida útil de todos los activos financieros para los cuales han ocurrido incrementos significativos en el riesgo crediticio desde el reconocimiento inicial —evaluado sobre una base colectiva o individual—, considerando toda la información razonable y verificable, incluida la que se refiera al futuro."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Indicadores oficiales para identificar la posible existencia de deterioro ",
+ "items": [
+ "Dificultades financieras significativas del emisor o del obligado, según el tipo de instrumento.",
+ "Infracciones de las cláusulas contractuales, tales como incumplimientos o moras en el pago de los intereses o el capital.",
+ "Modalidades de pago que la entidad ha otorgado al deudor por razones económicas o contractuales relacionadas con sus dificultades financieras, y que no le habría facilitado en otras circunstancias.",
+ "Probabilidad de que el deudor entre en insolvencia económica.",
+ "Desaparición de un mercado activo para el activo financiero en cuestión, debido a dificultades financieras.",
+ "Compra o creación del activo financiero con un descuento importante que refleja la pérdida crediticia incurrida."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La medición se bifurca según la evolución del riesgo crediticio. Si el riesgo de un activo financiero se incrementa de forma significativa desde su reconocimiento inicial, la entidad medirá el deterioro por un monto igual a las pérdidas crediticias esperadas durante el tiempo de vida del bien. Si el incremento no es significativo, se calculan las pérdidas esperadas de los próximos 12 meses. El numeral 41 contempla además el caso de la entidad que hubiera medido el deterioro de valor por pérdidas de un activo financiero conforme al numeral 31 y determine en la fecha de presentación actual que el riesgo crediticio no se ha incrementado de forma significativa: en ese caso medirá la corrección de valor por pérdidas por un monto igual a las pérdidas crediticias esperadas en los próximos 12 meses."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las pérdidas crediticias esperadas se miden de forma que reflejen: una probabilidad ponderada no sesgada, determinada mediante la evaluación de un rango de resultados posibles; el valor temporal del dinero; y la información razonable y sustentable disponible sin costo o esfuerzo desproporcionado en la fecha de presentación, sobre sucesos pasados, condiciones actuales y pronósticos de condiciones económicas futuras. La entidad no necesita identificar todos los escenarios posibles, pero considerará el riesgo o probabilidad de que ocurra una pérdida crediticia, reflejando la posibilidad de que ocurra y de que no ocurra, incluso si dicha posibilidad es muy baja. El periodo máximo a considerar es el periodo contractual, incluyendo opciones de ampliación. Si la información de proyección futura de morosidad pasada, individual o colectiva, no está disponible sin costo o esfuerzo desproporcionado, la entidad puede utilizar la información sobre morosidad para determinar si ha habido incrementos significativos en el riesgo crediticio desde el reconocimiento inicial."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Casos en que siempre se mide a pérdidas crediticias esperadas de vida del activo ",
+ "items": [
+ "Cuentas por cobar que proceden de transacciones con contraprestación, que quedan dentro del alcance de las normas específicas de Ingresos de Transacciones con Contraprestación y Transferencias.",
+ "Cuentas por cobar por arrendamientos que proceden de transacciones dentro del alcance de la norma específica de Arrendamientos, si la entidad elige como política contable medir la corrección de valor por pérdida a un importe igual a las pérdidas crediticias esperadas durante el tiempo de vida del activo."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El reconocimiento tiene forma y deberes precisos: la entidad debe mantener la documentación de respaldo utilizada para determinar el monto del deterioro, según la metodología que haya definido para tal efecto, y el deterioro de un activo se reconoce en una cuenta complementaria de activo denominada Deterioro Acumulado de Bienes Financieres, con cargo a gastos patrimoniales."
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Límites reales de la fuente sobre deterioro",
+ "texto": "Primero, los criterios de estimación no se aplican a las cuentas de deudores presupuestarios. Segundo, las cuentas por cobar de ingresos por percibir deben reclasificarse en cuentas de dudosa recuperación antes de aplicar el deterioro, si corresponde. Tercero, la Resolución no desarrolla una fórmula numérica, tasas ni tablas de provisionamiento: esta explicación aplica el deterioro solo conceptualmente y no importa modelos de pérdidas esperadas ajenos a la fuente."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Aplicación conceptual del deterioro, sin cálculos ni modelos ajenos a la fuente",
+ "supuestos": [
+ "Hipótesis: una entidad mantiene cuentas por cobar provenientes de transacciones con contraprestación, medidas a costo amortizado.",
+ "Hipótesis: al cierre del periodo, parte de la cartera muestra moras en el pago de intereses y capital, y la entidad determina que el riesgo crediticio de esa parte se ha incrementado de forma significativa desde el reconocimiento inicial.",
+ "Pregunta que ayuda a resolver: ¿qué reconoce la entidad y con qué lógica de medición, sin disponer de una fórmula oficial?"
+ ],
+ "desarrollo": [
+ "La mora en el pago de intereses o capital es uno de los indicadores oficiales de posible deterioro (letra b del numeral 38), y el deterioro crediticio existe cuando eventos así impactan negativamente los flujos futuros estimados.",
+ "En cada fecha de presentación se reconoce el deterioro por pérdidas crediticias esperadas sobre activos a costo amortizado, con el objetivo de cubrir los incrementos significativos del riesgo crediticio desde el reconocimiento inicial.",
+ "Al haber incremento significativo, la medición corresponde a las pérdidas crediticias esperadas durante el tiempo de vida del bien, reflejando probabilidad ponderada no sesgada, valor temporal del dinero e información razonable y sustentable disponible sin costo o esfuerzo desproporcionado.",
+ "Además, por tratarse de cuentas por cobar de transacciones con contraprestación, la medición siempre es a pérdidas crediticias esperadas de vida del activo (letra a del numeral 46), y el reconocimiento se efectúa en la cuenta complementaria Deterioro Acumulado de Bienes Financieres, con cargo a gastos patrimoniales, con la documentación de respaldo que exige la metodología definida por la entidad."
+ ],
+ "resultado": "La conclusión, limitada a estos hechos supuestos, es doble: existe obligación de reconocer deterioro en cada fecha de presentación y la lógica de medición es la de pérdidas crediticias esperadas —a vida del activo cuando el incremento del riesgo es significativo o cuando opera el numeral 46, y a 12 meses cuando no lo es—. El ejemplo no calcula montos porque la fuente no entrega una fórmula; cualquier cifra sería una invención ajena a la Resolución. Caso hipotético e ilustrativo, no una instrucción de la CGR.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:38",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:39",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:40",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:46"
+ ]
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-baja-en-cuentas-activos-y-pasivos",
+ "titulo": "Baja en cuentas de activos y pasivos financieros",
+ "objetivo": "¿En qué situaciones se da de baja un activo financiero y en cuáles un pasivo financiero, y con qué efecto en los resultados?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:51",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:51:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:51:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:51:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:51:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:52",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:66",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:66:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:66:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:66:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:66:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:67",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:68"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "tabla",
+ "titulo": "Supuestos de baja: activo financiero frente a pasivo financiero",
+ "columnas": ["Lado", "Se da de baja cuando", "Numerales"],
+ "filas": [
+ ["Activo financiero", "Se cobre el activo financiero; se condonen los derechos sobre él; se castigue, de acuerdo con las normas legales vigentes; o se transfiera, es decir, los derechos contractuales a recibir los flujos de efectivo", "51"],
+ ["Pasivo financiero", "Se extinga por pago; el titular renuncie a sus derechos; prescriban las acciones de cobro; o se transfiera, es decir, las obligaciones contractuales", "66"]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El efecto en resultados depende del lado y de la causa. Cuando se produce una condonación respecto de un activo financiero, el gasto se reconoce en los resultados del ejercicio. Cuando se produce una condonación o prescripción de las acciones de cobro respecto de un pasivo financiero, el ingreso se reconoce en los resultados del ejercicio. La simetría de las causales no implica simetría de efectos: la misma figura —la condonación— produce un gasto si afecta un derecho de cobro y un ingreso si afecta una obligación."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Existe además una regla de distribución para la recompra parcial: si la entidad recompra parte de un pasivo financiero, distribuirá su importe en libros previo entre la parte que continúa reconociendo y la parte que da de baja, en función de los valores razonables relativos de una y otra en la fecha de recompra. La diferencia entre el importe en libros de la parte que se da de baja y la contraprestación pagada —incluyendo cualquier activo diferente del efectivo y cualquier pasivo asumido— se reconoce en el resultado."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Lectura comparada de ambos lados: por activos, la baja exige cobro, condonación, castigo conforme a las normas legales vigentes o transferencia de los derechos contractuales; por pasivos, exige extinción por pago, renuncia del titular, prescripción de las acciones de cobro o transferencia de las obligaciones contractuales. El castigo es causal propia del activo y la prescripción causal propia del pasivo; cobro y pago son los supuestos de cumplimiento de cada lado; y la transferencia opera en ambos, pero transfiriendo objetos distintos: derechos a recibir flujos frente a obligaciones contractuales."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Distinción entre una baja de activo y una baja de pasivo",
+ "supuestos": [
+ "Hipótesis: una entidad, durante un mismo ejercicio, cobra totalmente una cuenta por cobar, paga totalmente una obligación con un proveedor y, en un hecho separado, un acreedor renuncia a la totalidad de una deuda que la entidad le mantenía.",
+ "Pregunta que ayuda a resolver: ¿en cuál de estos hechos hay baja de un activo financiero, en cuál baja de un pasivo financiero y qué efecto tiene cada uno en los resultados?"
+ ],
+ "desarrollo": [
+ "El cobro total de la cuenta por cobar es baja de un activo financiero por la letra a del numeral 51; al tratarse del supuesto de cobro, la fuente no asocia a esta baja un gasto por condonación.",
+ "El pago total de la obligación con el proveedor es baja de un pasivo financiero por extinción por pago, letra a del numeral 66.",
+ "La renuncia del acreedor a sus derechos es baja de un pasivo financiero por la letra b del numeral 66, y como se trata de una condonación —la fuente la enuncia junto con la prescripción—, el ingreso se reconoce en los resultados del ejercicio.",
+ "Si el hecho inverso ocurriera —que la entidad condonara un derecho de cobro que mantiene—, la baja sería la de un activo financiero por la letra b del numeral 51 y el gasto se reconocería en los resultados del ejercicio."
+ ],
+ "resultado": "De los tres hechos supuestos, solo el primero da de baja un activo financiero; los otros dos dan de baja pasivos financieros, y solo el tercero genera un efecto en resultados —un ingreso— conforme a los numerales 66 y 67. La conclusión se limita a estos hechos y no extiende las causales más allá del texto oficial. Caso hipotético e ilustrativo, no una instrucción de la CGR.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:51",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:52",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:66",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:67"
+ ]
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-pasivos-financieros",
+ "titulo": "Pasivos financieros: naturaleza, clasificación y valorización",
+ "objetivo": "¿Qué son los pasivos financieros, cómo se clasifican y cómo se valorizan inicial y posteriormente?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:53",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:54",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:55",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:55:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:55:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:56",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:57",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:58",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:59",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:60",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:61",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:62",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:63",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:64",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:65"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Los pasivos financieros pueden ser obligaciones financieras o instrumentos de deuda cuyos pagos son fijos o determinables, que no se negocian en un mercado activo y para los que no se tiene la intención de transferirlos inmediatamente o en un futuro próximo; en las obligaciones financieras se incluyen las cuentas por pagar propias de la actividad habitual de las entidades. La entidad reconocerá un pasivo financiero solo cuando se convierta en parte obligada, según la regulación del instrumento en cuestión."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La clasificación de los pasivos financieros tiene dos vías: a) por su costo amortizado, como regla general, o b) por su valor razonable con cambios en resultados, en cuyo caso deberán ser autorizados por Contraloría General. A diferencia de los activos —que se reclasifican cuando cambia el modelo de gestión —, la entidad no reclasificará pasivo financiero alguno."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Valorización de pasivos financieros por vía de medición",
+ "columnas": ["Momento", "Costo amortizado", "Valor razonable con cambios en resultados", "Numerales"],
+ "filas": [
+ ["Inicial", "Valor razonable deducido por los costos de transacción directamente atribuibles; si los costos no son significativos, se registran en el resultado del ejercicio en que se reconoce el pasivo; a condiciones de mercado, el valor razonable es el monto del otorgamiento o de la contraprestación; préstamos y cuentas por pagar de corto plazo sin intereses contractuales se valorizan por el monto recibido o el valor contractual", "La sección oficial no desarrolla numerales propios de valorización inicial para esta vía; su clasificación exige autorización de Contraloría General", "57 a 60"],
+ ["Posterior", "Costo amortizado utilizando el método de la tasa de interés efectiva; los intereses devengados se contabilizan en los resultados del ejercicio anual con esa base; para cuentas por pagar de corto plazo sin intereses contractuales, la posterior es la inicial menos los pagos efectuados", "Valor razonable vigente", "61 a 63"]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Dos precisiones de la fuente delimitan la obligación por intereses. Primera, solamente corresponde registrar los intereses devengados hasta la fecha: no se debe contabilizar una obligación por intereses asociados a periodos futuros. Segunda, los cálculos de intereses y de la cuota deben realizarse en la moneda de origen y luego hacerse la conversión a la moneda funcional."
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Lo común y lo distinto frente a los activos",
+ "texto": "Lo común: la valorización posterior a costo amortizado usa en ambos lados el método de la tasa de interés efectiva (numerales 22 y 61) y los intereses devengados van a resultados del ejercicio anual (numerales 25 y 62). Lo distinto: en la inicial, los activos a costo amortizado suman los costos de transacción al valor razonable, mientras los pasivos los deducen; los activos a valor razonable con cambios en resultados excluyen los costos de la medición inicial, criterio sin paralelo explícito en la sección de pasivos; y la reclasificación existe para activos por cambio del modelo de gestión, pero no para pasivos."
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-informacion-a-revelar",
+ "titulo": "Información a revelar: asuntos y finalidades",
+ "objetivo": "¿Qué finalidades cumple la información a revelar y cómo organizarla sin recorrer los numerales uno a uno?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:69",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:69:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:69:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:69:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:69:d",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:69:e",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:70",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:70:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:70:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:70:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:70:d",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:70:e",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:71",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:71:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:71:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:71:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:72",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:73",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:73:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:73:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:74",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:74:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:74:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:74:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:75",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:75:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:75:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:76",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:76:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:76:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:76:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:77",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:77:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:77:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:77:c",
+ "cgr-resolucion-1-2026:parrafo:instrumentos-financieros:001",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:78",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:78:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:78:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:78:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:78:d",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:78:e",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:79",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:79:a",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:ii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:iii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:iv",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:v",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:79:a:vi",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:79:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:79:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:79:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:80",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:81",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:81:a",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:a:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:a:ii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:a:iii",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:81:b",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:b:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:b:ii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:81:b:iii",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:82",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:82:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:82:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:82:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:82:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:83",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:83:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:83:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:83:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:84",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:84:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:84:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:85",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:85:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:85:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:85:c",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:86",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:86:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:86:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:87",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:88",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:88:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:88:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:88:c",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:88:c:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:88:c:ii",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:88:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:89",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:89:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:89:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:90",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:90:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:90:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:90:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:90:d",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:91",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:91:a",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:a:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:a:ii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:a:iii",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:a:iv",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:91:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:91:c",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:c:i",
+ "cgr-resolucion-1-2026:romano:instrumentos-financieros:91:c:ii",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:92",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:93",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:93:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:93:b",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:94",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:94:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:94:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:94:c",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:94:d",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:94:e",
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:95",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:95:a",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:95:b",
+ "cgr-resolucion-1-2026:letra:instrumentos-financieros:95:c"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Información a Revelar reúne 27 numerales (69 a 95) y un párrafo no numerado. En lugar de recorrerlos en orden, esta guía los organiza por asuntos y finalidades de revelación. La organización es editorial: los requisitos oficiales son los numerales mismos, que quedan enlazados al final de esta sección para consultar el detalle completo, y ninguna agrupación aquí presentada sustituye el texto oficial ni agrega obligaciones."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Criterios generales y políticas. Para cada tipo de instrumento financiero se revela cuál es su clasificación y su base de medición (letra a del numeral 69), la política contable utilizada para dar de alta y de baja los instrumentos financieros (letra b), las técnicas de valoración y suposiciones aplicadas para determinar los valores razonables (letra c), cómo se reconocen los cambios de valor, en resultados o patrimonio (letra d), y la metodología utilizada para calcular el monto de deterioro de bienes financieros, si este ha ocurrido (letra e). Junto a ello, se revelan —en el estado de situación financiera o en las notas— los importes en libros de cinco categorías: activos a valor razonable con cambios en resultados, activos a costo amortizado, activos a valor razonable con cambios en patrimonio, pasivos a costo amortizado y pasivos a valor razonable con cambios en resultados. Estas revelaciones conectan directamente con las categorías de medición explicadas en las secciones de clasificación y valorización."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Bajas, reclasificaciones y transferencias. Si durante el periodo se dan de baja inversiones en instrumentos de patrimonio medidos a valor razonable con cambios en patrimonio, se revelan las razones para disponer de las inversiones, el valor razonable en la fecha de baja y la ganancia o pérdida acumulada en ese momento. Para presentar en términos netos un activo con un pasivo financiero, la entidad debe tener la intención y un derecho legal exigible y actual de compensar los importes reconocidos, en la medida que esté facultada, y revelará información que permita evaluar el efecto o efecto potencial de los acuerdos de compensación sobre su situación financiera. Los traspasos entre el costo o costo amortizado y el valor razonable exigen revelar el monto reclasificado en o fuera de cada categoría y la razón de la reclasificación, y si en los periodos sobre los que se informa se reclasificó algún activo por cambio del modelo de gestión, se revelan la fecha, la explicación detallada del cambio y su efecto cualitativo, el monto reclasificado a cada categoría o fuera de ellas y cualquier otra información que se considere relevante."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Transferencias que no cumplen las condiciones de baja y garantías tomadas. Cuando la entidad transfiera activos financieros de forma tal que parte o todos no cumplan las condiciones para darse de baja, revelará la naturaleza de los activos, la naturaleza de los riesgos y beneficios inherentes a la propiedad a los que continúe expuesta y, si continúa reconociendo la totalidad de los activos, los valores en libros de éstos y de los pasivos asociados. Los usuarios deben poder comprender la relación entre los activos transferidos no dados de baja en su totalidad y los pasivos asociados, y evaluar la naturaleza y riesgos de la implicación continuada en los activos dados de baja. Si durante el periodo la entidad obtiene activos financieros o no financieros mediante la toma de posesión de garantías colaterales para asegurar el cobro, o ejecuta otras mejoras crediticias, y tales activos cumplen los criterios de reconocimiento, revelará su naturaleza y monto, y —cuando no sean fácilmente convertibles en efectivo— sus políticas para disponer de ellos o utilizarlos en sus operaciones; el numeral 93 reitera esta revelación, con datos cuantitativos resumidos de la exposición al riesgo basados en la información que se suministra internamente al personal clave de la dirección."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Préstamos por pagar e incumplimientos. Para los préstamos por pagar reconocidos al final del periodo se revelan los detalles de los incumplimientos del periodo —respecto del principal, los intereses, los fondos de amortización para el pago de deudas o las condiciones de rescate—, el valor en libros de los préstamos impagos al cierre y si el incumplimiento fue corregido o las condiciones fueron renegociadas antes de la fecha de autorización para la emisión de los estados financieros."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Valor razonable por clase y su jerarquía. Cada clase de bienes y pasivos financieros se revela a valor razonable de forma comparable con los valores en libros, salvo tres excepciones: cuando el valor en libros sea aproximadamente equivalente al valor razonable —la fuente menciona cuentas por pagar o por cobrar a corto plazo—; cuando se trate de una inversión en instrumentos de patrimonio sin precio de mercado activo; y otros casos en que el valor razonable no pueda medirse de forma fiable. En los casos de las letras b y c, un párrafo no numerado del texto oficial exige revelar información que ayude a los usuarios a realizar sus propios juicios sobre el alcance de las posibles diferencias entre el valor libro y el valor razonable: es parte integra del texto oficial y se muestra en el lector. Para las mediciones de valor razonable reconocidas en el Balance General, el numeral 78 exige revelar, por cada tipo de instrumento: el nivel de la jerarquía en que se clasifican en su totalidad —nivel 1, precios cotizados en mercados activos para instrumentos idénticos; nivel 2, precios cotizados en otros mercados; nivel 3, datos no basados en mercados observables—; las transferencias entre los niveles 1 y 2 y sus razones; para el nivel 3, una conciliación de saldos de apertura con saldos de cierre; el monto de las ganancias o pérdidas totales del periodo de instrumentos de nivel 3 reconocidas en resultados y que se mantienen al cierre, con la descripción de dónde se presentan en el Estado de Resultados; y el efecto que se produciría si cambiaran las suposiciones cuando ese efecto fuera significativo."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Préstamos en condiciones favorables. Para ellos se revela una conciliación entre los valores de apertura y cierre en libros, que incluye seis partidas: el valor nominal de nuevos préstamos concedidos en el periodo; el valor razonable ajustado en el momento del reconocimiento inicial; los préstamos reembolsados; las pérdidas por deterioro reconocidas; cualquier incremento del monto descontado procedente del paso del tiempo; y otros cambios. Se agregan el valor nominal de los préstamos al final del periodo, el propósito y los términos de los distintos tipos de préstamos y las suposiciones de valorización (letras b a d)."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Riesgos: marco general y tipos específicos. La entidad revela información que permita evaluar la naturaleza y el alcance de los riesgos que surgen de los instrumentos financieros a los que está expuesta al cierre. Para cada tipo de riesgo se informa, cualitativamente, las exposiciones y cómo surgen; los objetivos, políticas y procesos de gestión del riesgo y los métodos utilizados para medirlos; y cualquier cambio de lo anterior respecto del periodo precedente; y, cuantitativamente, un resumen basado en la información que se suministra internamente al personal clave de la dirección, las concentraciones de riesgo si no resultan aparentes del resumen, e información adicional si fuera necesaria. Concretamente: para el riesgo de crédito, por cada clase de instrumentos, el monto que mejor represente la máxima exposición sin considerar garantías ni mejoras crediticias, la descripción de esas garantías y mejoras, información sobre la calidad crediticia de los activos que no están en mora ni deteriorados y el valor en libros de los activos en mora o deteriorados cuyas condiciones fueron renegociadas; para la mora y el deterioro, el análisis de antigüedad de los activos en mora pero no deteriorados, el análisis de los activos determinados individualmente como deteriorados incluyendo los factores considerados, y la descripción de las garantías tomadas con una estimación de su valor razonable salvo que sea impracticable; para el riesgo de liquidez, un análisis de vencimiento de los pasivos financieros que muestre los vencimientos contractuales restantes y la descripción de cómo se gestiona ese riesgo."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Riesgo de mercado y sensibilidad. Como regla, se revela un análisis de sensibilidad por cada tipo de riesgo de mercado al que la entidad está expuesta al cierre, mostrando cómo podrían verse afectados los resultados y el patrimonio por cambios en la variable relevante; los métodos y suposiciones utilizados; y los cambios habidos desde el periodo anterior con sus razones. Si la entidad elabora un análisis de sensibilidad que refleje las interdependencias entre variables de riesgo —la fuente menciona el valor en riesgo— y lo utiliza para gestionar riesgos financieros, podrá ocupar ese análisis en lugar del especificado, revelando una explicación del método, sus principales parámetros y suposiciones, y del objetivo del método junto con las limitaciones que pudieran hacer que la información no reflejara plenamente el valor razonable de los activos y pasivos implicados. Cuando los análisis revelados no fueren representativos del riesgo inherente —por ejemplo, porque la exposición al cierre no refleja la mantenida durante el periodo—, la entidad revelará ese hecho y la razón por la que cree que carecen de representatividad."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Activos designados a valor razonable con cambios en resultados. Si la entidad designa un activo financiero, o grupo de ellos, como medido a valor razonable con cambios en resultados —la fuente habla de ahorro o desahorro— cuando en otro caso se mediría a valor razonable con cambios en activos netos/patrimonio o al costo amortizado, revelará: el nivel máximo de exposición al riesgo de crédito al cierre; el importe por el cual se mitiga esa exposición mediante derivados de crédito o instrumentos similares; el importe de la variación del periodo y la acumulada del valor razonable atribuible a variaciones del riesgo de crédito del activo, determinado como la variación no atribuible a cambios en las condiciones de mercado que dan lugar a riesgo de mercado —la fuente menciona variaciones de una tasa de interés de referencia observada, del precio de una materia prima cotizada, de una tasa de cambio o de un índice de precios o tasas— o mediante un método alternativo que la entidad considere más fiel; y la variación del valor razonable de los derivados de crédito o instrumentos similares vinculados. Además revelará una descripción detallada de los métodos utilizados para aislar el efecto del riesgo crediticio con la explicación de su adecuación, y si considera que la revelación no representa fielmente la variación del valor razonable atribuible a cambios del riesgo crediticio, las razones de esa conclusión y los factores que estima relevantes."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Resultados del periodo. En las notas se revelan las partidas de ingresos, gastos, ganancias o pérdidas: las ganancias o pérdidas netas por activos y pasivos medidos a valor razonable con cambios en resultados —mostrando por separado las de activos y las de pasivos—, por pasivos y activos medidos al costo amortizado, por inversiones en instrumentos de patrimonio designadas a valor razonable con cambios en patrimonio, y por activos medidos a valor razonable con cambios en activos netos/patrimonio —mostrando separadamente el monto reconocido en patrimonio durante el periodo y el monto de ganancias o pérdidas de años anteriores reclasificado al momento de la baja desde la cuenta de Otros Efectos Patrimoniales a la cuenta de ingresos o gastos patrimoniales que corresponda—; los ingresos por intereses totales y los gastos por intereses totales, calculados con el método del interés efectivo, para activos o pasivos medidos al costo amortizado o a valor razonable con cambios en patrimonio; y los ingresos y gastos por comisiones que surjan de activos o pasivos que no se midan a valor razonable con cambios en el resultado del periodo —distintas de las incluidas en la tasa de interés efectiva— y de actividades mandatarias o de administración que supongan la tenencia o inversión de activos por cuenta de individuos, fideicomisos, planes de prestaciones por retiro y otras instituciones. El numeral 92 agrega un desglose de la ganancia o pérdida reconocida en el Estado de Resultados que surge de la baja de activos financieros medidos al costo amortizado, mostrando por separado las ganancias y las pérdidas de esas bajas."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Gestión del riesgo crediticio y pérdidas esperadas. Finalmente, la entidad explica sus prácticas de gestión del riesgo crediticio y su relación con el reconocimiento y medición de las pérdidas crediticias esperadas, revelando: cómo determinó si el riesgo crediticio se ha incrementado de forma significativa desde el reconocimiento inicial; las definiciones de incumplimiento que utiliza y las razones para seleccionarlas; cómo agrupó los instrumentos si las pérdidas se midieron sobre una base colectiva; cómo determina que los activos financieros presentan deterioro crediticio; y su política de castigo, incluidos los indicadores de que no hay expectativas razonables de recuperación. Estas revelaciones cierran el círculo con la sección de deterioro de esta explicación."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Recurso de orientación: asuntos, finalidades y numerales de la sección Información a Revelar",
+ "columnas": ["Asunto", "Finalidad de la revelación", "Numerales"],
+ "filas": [
+ ["Clasificación, bases de medición y políticas", "Explicar los criterios aplicados: clasificación y base por tipo de instrumento, políticas de alta y baja, técnicas y supuestos de valor razonable, reconocimiento de cambios de valor y metodología de deterioro", "69"],
+ ["Importes en libros por categoría", "Presentar los importes en libros de las cinco categorías de medición, en el estado de situación financiera o en las notas", "70"],
+ ["Bajas de inversiones en patrimonio", "Razones de la disposición, valor razonable a la baja y ganancia o pérdida acumulada", "71"],
+ ["Presentación neta y compensación", "Informar el efecto o efecto potencial de los acuerdos de compensación, dados la intención y el derecho legal exigible y actual", "72"],
+ ["Reclasificaciones", "Montos y razones de los traspasos entre costo o costo amortizado y valor razonable, y del cambio del modelo de gestión", "73 y 90"],
+ ["Transferencias y garantías tomadas", "Activos transferidos que no cumplen condiciones de baja y riesgos y beneficios retenidos; activos obtenidos por garantías colaterales o mejoras crediticias; implicación continuada en activos dados de baja", "74, 75, 93 y 95"],
+ ["Préstamos por pagar e incumplimientos", "Detalle de incumplimientos, valor en libros impagos y correcciones o renegociaciones antes de la autorización de emisión", "76"],
+ ["Valor razonable por clase y jerarquía", "Comparación con valores en libros con sus excepciones y apoyo informativo del párrafo no numerado; nivel de la jerarquía, transferencias, conciliación y sensibilidad del nivel 3", "77, 78 y párrafo"],
+ ["Préstamos en condiciones favorables", "Conciliación de apertura y cierre con seis partidas, valor nominal final, propósito, términos y suposiciones", "79"],
+ ["Riesgos: marco general y por tipo", "Naturaleza y alcance de los riesgos; información cualitativa y cuantitativa por tipo, basada en la información interna de la dirección", "80, 81 y 93"],
+ ["Riesgo de crédito, mora y deterioro", "Máxima exposición, garantías y mejoras crediticias, calidad crediticia, antigüedad de la mora, factores de deterioro y valor de las garantías", "82 y 83"],
+ ["Riesgo de liquidez", "Análisis de vencimientos contractuales restantes y gestión del riesgo", "84"],
+ ["Riesgo de mercado", "Análisis de sensibilidad por tipo de riesgo, métodos, suposiciones y cambios; alternativa de análisis con interdependencias y sus limitaciones; revelación de falta de representatividad", "85, 86 y 87"],
+ ["Designación a valor razonable con cambios en resultados", "Exposición y mitigación del riesgo de crédito, variación del valor razonable atribuible al riesgo crediticio y métodos para determinarla", "88 y 89"],
+ ["Resultados del periodo", "Ganancias y pérdidas netas por categoría con la reclasificación de patrimonio a resultados en la baja, intereses totales, comisiones y desglose por bajas de activos a costo amortizado", "91 y 92"],
+ ["Gestión del riesgo crediticio", "Cómo se determina el incremento significativo del riesgo, definiciones de incumplimiento, agrupación colectiva, criterios de deterioro crediticio y política de castigo", "94"]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Agrupación editorial, no lista oficial de obligaciones",
+ "texto": "El cuadro anterior resume finalidades para orientar la lectura; el orden y el detalle oficiales son los de los numerales 69 a 95 y del párrafo no numerado, todos enlazados como base oficial de esta sección. Ninguna fila del cuadro crea, elimina ni reformula un requisito, y si entre el resumen y el texto oficial apareciera una diferencia, prevalece el texto oficial."
+ }
+ ]
+ },
+ {
+ "seccion_id": "if-referencia-e-integracion",
+ "titulo": "Referencia oficial e integración con el resto de la norma",
+ "objetivo": "¿Qué antecedentes declara la propia norma y cómo se conecta esta materia con las demás sin incorporarlas?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:instrumentos-financieros:96"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección oficial Referencia declara que la norma de Instrumentos Financieros se desarrolló fundamentalmente a partir de las resoluciones N° 16, de 2015, y N° 3, de 2020 y sus modificaciones, de la Contraloría General, y de la NICSP 41 Instrumentos Financieros contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. Estas menciones son antecedentes identificados por la propia norma: se registran como tales y no se incorporan a esta explicación como fuente de contenido, ni se utilizan para completar vacíos."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las conexiones internas que el propio acápite establece son concretas y delimitadas: el numeral 2 reserva los instrumentos financieros para los que otra norma establezca criterios específicos; el numeral 20 remite a la norma de Transferencias para registrar el subsidio de los préstamos en condiciones favorables; el numeral 46 remite a las normas específicas de Ingresos de Transacciones con Contraprestación, Transferencias y Arrendamientos para ciertas cuentas por cobar; y el numeral 49 excluye de los criterios de deterioro a las cuentas de deudores presupuestarios. Cada remisión se señala donde ocurre y su desarrollo pertenece a la materia correspondiente."
+ },
+ {
+ "tipo": "alerta",
+ "titulo": "Prevalencia del documento oficial",
+ "texto": "Las explicaciones y los ejemplos de esta materia son contenido pedagógico trazado a las unidades oficiales: no son texto oficial, ni interpretación de la CGR, ni asesoría financiera. Ante cualquier diferencia entre esta guía y la Resolución N° 1, de 2026, prevalece el documento oficial."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+ "texto": "Los elementos del estado financiero y las bases de medición que esta materia aplica al clasificar y valorizar instrumentos se desarrollan en el Marco Conceptual; la relación es de lectura complementaria."
+ },
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 20 remite a la norma de Transferencias para el registro del subsidio en préstamos en condiciones favorables, y el numeral 46 la menciona entre las normas específicas de ciertas cuentas por cobar."
+ },
+ {
+ "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+ "texto": "El numeral 46 menciona la norma específica de Ingresos de Transacciones con Contraprestación como alcance de ciertas cuentas por cobar cuya corrección de valor siempre se mide a pérdidas crediticias esperadas de vida del activo."
+ },
+ {
+ "tema_id": "arrendamientos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+ "texto": "El numeral 46 menciona la norma específica de Arrendamientos para las cuentas por cobar por arrendamientos, sujetas a la medición a pérdidas crediticias esperadas de vida del activo si la entidad elige esa política contable."
+ }
+ ]
+ }
+ ]
+}

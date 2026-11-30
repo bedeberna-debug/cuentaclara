@@ -1,0 +1,217 @@
+{
+  "tema_id": "multas",
+  "estado_revision_editorial": "lote_07_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el reconocimiento de multas como ingresos desde la cuenta por cobrar y las opciones del sancionado. Desarrolla los principales tipos de multas municipales y las más frecuentes del sector público, la medición al valor nominal descontada por condonaciones, la revelación y un caso hipotético. Remite a Ingresos de Transacciones con Contraprestación e Impuestos sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "mu-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, cómo se define una multa y qué opciones tiene normalmente el individuo o entidad sancionado?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:1",
+        "cgr-resolucion-1-2026:numeral:multas:2",
+        "cgr-resolucion-1-2026:numeral:multas:3",
+        "cgr-resolucion-1-2026:numeral:multas:4",
+        "cgr-resolucion-1-2026:letra:multas:4:a",
+        "cgr-resolucion-1-2026:letra:multas:4:b",
+        "cgr-resolucion-1-2026:letra:multas:4:c",
+        "cgr-resolucion-1-2026:letra:multas:4:d"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Las multas son beneficios económicos o potencial de servicio recibidos o por recibir por una entidad, procedentes de un individuo u otra entidad, por decisión de un tribunal u otro organismo responsable de hacer cumplir la ley, como consecuencia de la infracción de los requerimientos de leyes o regulaciones."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La fuente excluye expresamente las multas derivadas del incumplimiento de contratos: esas se tratan en la norma de Ingresos de Transacciones con Contraprestación. La clasificación de la sanción define la materia aplicable."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Opciones que normalmente tiene el individuo o entidad sancionado",
+          "items": [
+            "Aceptar la multa y pagarla de forma inmediata.",
+            "Aceptar la multa y pagarla con posterioridad.",
+            "Recurrir a los tribunales para ejercer su defensa.",
+            "Cumplir mediante una modalidad distinta al pago."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "La fuente reserva las multas por incumplimiento contractual para esa norma. Esta guía no traslada reglas de contratos a sanciones administrativas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "mu-reconocimiento",
+      "titulo": "Reconocimiento",
+      "objetivo": "¿Cuándo se reconoce la multa, qué ocurre cuando el cumplimiento no es en dinero, cómo se tratan multas recaudadas por cuenta de terceros y las condonaciones?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:5",
+        "cgr-resolucion-1-2026:numeral:multas:6",
+        "cgr-resolucion-1-2026:numeral:multas:7",
+        "cgr-resolucion-1-2026:numeral:multas:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las multas se reconocen como ingresos cuando la cuenta por cobrar cumple la definición de activo. Si el individuo cumple la sanción mediante una modalidad distinta al efectivo, como cárcel o trabajo comunitario, no se genera una cuenta por cobrar y, en consecuencia, no se reconoce una multa."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de reconocimiento específicas",
+          "items": [
+            "Multas recaudadas en representación de un tercero: no son ingreso patrimonial en la entidad recaudadora en su totalidad; se reconoce como pasivo el porcentaje a transferir conforme a la legislación respectiva.",
+            "Condonación de multas: cuando la entidad está facultada para condonar y aplica esa facultad, reconoce una disminución de la cuenta por cobrar y el correspondiente gasto patrimonial."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "mu-principales-tipos",
+      "titulo": "Principales tipos de multas",
+      "objetivo": "¿Cuáles son los principales tipos de multas municipales y las más frecuentes en el sector público?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:9",
+        "cgr-resolucion-1-2026:letra:multas:9:a",
+        "cgr-resolucion-1-2026:letra:multas:9:b",
+        "cgr-resolucion-1-2026:letra:multas:9:c",
+        "cgr-resolucion-1-2026:letra:multas:9:d",
+        "cgr-resolucion-1-2026:letra:multas:9:e",
+        "cgr-resolucion-1-2026:letra:multas:9:f",
+        "cgr-resolucion-1-2026:letra:multas:9:g",
+        "cgr-resolucion-1-2026:letra:multas:9:h",
+        "cgr-resolucion-1-2026:numeral:multas:10",
+        "cgr-resolucion-1-2026:letra:multas:10:a",
+        "cgr-resolucion-1-2026:letra:multas:10:b",
+        "cgr-resolucion-1-2026:letra:multas:10:c",
+        "cgr-resolucion-1-2026:letra:multas:10:d"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Principales tipos de multas municipales",
+          "items": [
+            "Multas impuestas por los Juzgados de Policía Local, de beneficio municipal.",
+            "Multas por infracciones cometidas en comunas que carecen de Juzgados de Policía Local.",
+            "Multas impuestas por un Juzgado de Policía Local de una comuna y cobradas por otra, incorporadas en el registro de multas de tránsito no pagadas.",
+            "Multas impuestas por un Juzgado de Policía Local y pagadas en la misma comuna donde se cometió la infracción, incorporadas en el registro de multas del tránsito no pagadas.",
+            "Multas aplicadas por infracciones a la Ley sobre Expendio y Consumo de Bebidas Alcohólicas.",
+            "Multas de tránsito detectadas por medio de equipos de registro de infracciones.",
+            "Multas impuestas por el Juzgado de Policía Local de una comuna por infracciones en carreteras concesionadas.",
+            "Multas impuestas por el Juzgado de Policía Local por infracciones en carreteras concesionadas que se cobran por un municipio distinto del que aplica la multa."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Multas más frecuentes en el sector público",
+          "items": [
+            "Por vencimiento en el plazo para el cumplimiento tributario.",
+            "Por incumplimiento normativo, por ejemplo multas derivadas de infracciones aduaneras o por infracciones a regulaciones sanitarias.",
+            "Por no pago oportuno de tasas y derechos arancelarios establecidos en leyes y otros cuerpos normativos.",
+            "Producto de procedimientos disciplinarios y sanciones administrativas."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "impuestos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:impuestos",
+          "texto": "Las multas e intereses originados por impuestos se registran en cuentas separadas según su naturaleza, en el momento del hecho económico. El tratamiento tributario del activo por cobrar sigue la materia de Impuestos."
+        }
+      ]
+    },
+    {
+      "seccion_id": "mu-valorizacion-y-revelacion",
+      "titulo": "Valorización y revelación",
+      "objetivo": "¿Cómo se miden las multas, qué descuentos se aplican y qué información exige la revelación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:11",
+        "cgr-resolucion-1-2026:numeral:multas:12",
+        "cgr-resolucion-1-2026:numeral:multas:13",
+        "cgr-resolucion-1-2026:letra:multas:13:a",
+        "cgr-resolucion-1-2026:letra:multas:13:b",
+        "cgr-resolucion-1-2026:letra:multas:13:c",
+        "cgr-resolucion-1-2026:letra:multas:13:d",
+        "cgr-resolucion-1-2026:letra:multas:13:e"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las multas se miden al valor nominal indicado en la legislación, según la naturaleza de la multa u ordenanzas municipales. La multa recibida o por recibir debe estar reducida por el monto de cualquier descuento, modificación o rebaja que la entidad se encuentre facultada para otorgar."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "Políticas contables adoptadas para reconocer ingresos por multas.",
+            "Criterio usado para medir el valor razonable de la entrada de recursos en los principales tipos de ingresos por multas.",
+            "Montos de ingresos por multas reconocidos durante el periodo, en función de los principales tipos y mostrados por separado.",
+            "Monto de cuentas por cobrar reconocidas respecto de ingresos por multas.",
+            "Existencia de montos de cualquier cobro anticipado respecto de multas."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "mu-referencia",
+      "titulo": "Referencia",
+      "objetivo": "¿Cuál es la procedencia internacional declarada por la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma de Multas se ha desarrollado fundamentalmente a partir de la NICSP 23 Ingresos de Transacciones sin Contraprestación, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "mu-caso-condonacion-y-tercero",
+      "titulo": "Caso hipotético: multa por tercero y condonación parcial",
+      "objetivo": "¿Cómo se reconoce una multa recaudada parcialmente en representación de un tercero y cómo se refleja una condonación aplicada posteriormente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:multas:5",
+        "cgr-resolucion-1-2026:numeral:multas:7",
+        "cgr-resolucion-1-2026:numeral:multas:8",
+        "cgr-resolucion-1-2026:numeral:multas:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Multa recaudada con porcentaje a transferir y condonación",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad aplica una multa por 100 con una rebaja facultativa vigente de 10. La legislación ordena transferir el 20 por ciento de lo recaudado a otro organismo. La entidad condona la rebaja al momento del reconocimiento. Las cifras son ilustrativas.",
+            "Más tarde, la entidad condona 15 adicionales de la cuenta por cobrar vigente. Pregunta: ¿qué ingreso, pasivo y gasto se reconocen en cada etapa?"
+          ],
+          "desarrollo": [
+            "Al cumplir la cuenta por cobrar la definición de activo, se reconoce la multa como ingreso. La medición es al valor nominal indicado en la legislación, reducido por la rebaja facultada: en el supuesto, 90.",
+            "Como el 20 por ciento se recauda en representación de un tercero, no todo es ingreso patrimonial: se reconoce un pasivo por 18, porcentaje a transferir según la legislación.",
+            "La condonación adicional de 15 disminuye la cuenta por cobrar y genera el correspondiente gasto patrimonial, reflejando la facultad de condonación aplicada."
+          ],
+          "resultado": "El ingreso hipotético se mide al valor nominal descontado por rebajas, el porcentaje ajenos se presenta como pasivo y la condonación posterior reduce la cuenta por cobrar con gasto patrimonial. Las cifras son ilustrativas y no establecen porcentajes legales ni topes de condonación.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:multas:5",
+            "cgr-resolucion-1-2026:numeral:multas:7",
+            "cgr-resolucion-1-2026:numeral:multas:8",
+            "cgr-resolucion-1-2026:numeral:multas:11"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

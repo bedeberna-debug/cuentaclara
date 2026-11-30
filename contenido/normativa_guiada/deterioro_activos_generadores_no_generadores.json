@@ -1,0 +1,441 @@
+{
+  "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+  "estado_revision_editorial": "lote_10_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el deterioro del valor de los activos generadores y no generadores de efectivo: indicios de deterioro, monto recuperable, valor en uso según el tipo de activo, pérdidas y su asignación, reversión, particularidades de los intangibles e información a revelar.",
+  "secciones": [
+    {
+      "seccion_id": "det-alcance-concepto-y-exclusiones",
+      "titulo": "Alcance, concepto de deterioro y exclusiones",
+      "objetivo": "Definir el deterioro del valor, identificar los elementos fuera del alcance de la norma y distinguir sus dos ámbitos de aplicación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:1",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:2",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:3",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:3:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:3:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:3:c",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:3:d"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. El deterioro del valor es una pérdida en los beneficios económicos o en el potencial de servicio futuro de un activo, adicional y diferente de la pérdida por depreciación y amortización, que se efectúa de manera excepcional. El deterioro puede afectar tanto a los activos generadores como a los no generadores de efectivo."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La norma no es aplicable a las existencias, a los bienes financieros, a los activos que provienen de beneficios a los empleados, ni a los activos biológicos relacionados con la actividad agrícola que se miden según su valor razonable menos los costos de venta."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "existencias",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:existencias",
+          "texto": "Las existencias quedan fuera del alcance de esta norma y siguen su propio tratamiento de medición."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "Los bienes financieros quedan fuera del alcance de esta norma y siguen su propio tratamiento de medición."
+        },
+        {
+          "tema_id": "beneficios-a-los-empleados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:beneficios-a-los-empleados",
+          "texto": "Los activos que provienen de beneficios a los empleados quedan fuera del alcance de esta norma."
+        },
+        {
+          "tema_id": "agricultura",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:agricultura",
+          "texto": "Los activos biológicos agrícolas medidos a valor razonable menos costos de venta quedan fuera del alcance de esta norma."
+        }
+      ]
+    },
+    {
+      "seccion_id": "det-clasificacion-de-activos-e-indicios",
+      "titulo": "Activos generadores y no generadores de efectivo",
+      "objetivo": "Distinguir los dos tipos de activos a los que se aplica la norma y establecer la obligación de evaluar indicios en cada fecha de presentación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:4",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:5",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se consideran activos no generadores de efectivo aquellos bienes que no son destinados a la producción de bienes o a la prestación de servicios para la venta, cuando los beneficios recibidos resultan en un aumento indirecto del patrimonio. Son activos generadores de efectivo los que se mantienen para generar un rendimiento comercial."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad evaluará, en cada fecha de presentación, la existencia de indicios de deterioro, los cuales pueden separarse en fuentes externas o internas de información. Las primeras provienen del entorno de la entidad, mientras que las segundas son originadas en la propia entidad."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "det-fuentes-de-informacion-sobre-deterioro",
+      "titulo": "Fuentes de información sobre indicios de deterioro",
+      "objetivo": "Enumerar los indicios externos e internos que obligan a estimar el monto recuperable del activo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:7",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:7:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:7:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:seccion-fuentes-internas:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:seccion-fuentes-internas:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:seccion-fuentes-internas:c",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:seccion-fuentes-internas:d",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Entre las fuentes externas de información se encuentran el cese o la reducción significativa de la demanda o necesidad de los servicios, la evaluación de cambios significativos ocurridos durante el período o que van a tener lugar en el futuro inmediato o a largo plazo con incidencia adversa sobre la entidad en el entorno tecnológico, ambiental, legal o de políticas gubernamentales en que opera, y la disminución significativa del valor de mercado del activo durante el período, mayor de lo que se esperaría como consecuencia del paso del tiempo o de su uso normal."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Fuentes internas de información",
+          "items": [
+            "Evidencia de obsolescencia o deterioro físico.",
+            "Cambios importantes en cuanto a la utilización del activo durante el ejercicio o en el corto o largo plazo, con incidencia negativa.",
+            "Evidencia acreditada de una disminución del rendimiento del activo.",
+            "Interrupción de la construcción del activo antes de su puesta en condiciones de funcionamiento."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "En caso de identificarse un indicio, la entidad estará obligada a realizar una estimación del monto recuperable del activo."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "det-reconocimiento-y-valorizacion-del-deterioro",
+      "titulo": "Reconocimiento, monto recuperable y valor en uso",
+      "objetivo": "Establecer cuándo se reconoce el deterioro, cómo se mide y cómo se determina el monto recuperable y el valor en uso.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:9",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:10",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:11",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:12",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:13",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:13:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:13:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:14",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:15",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:16",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El deterioro se reconocerá cuando el valor en libros del activo exceda a su monto recuperable, siempre que dicha diferencia sea significativa. El reconocimiento se efectúa en cuentas complementarias de activo, con efecto en un gasto patrimonial, separadamente de la depreciación o amortización. Como consecuencia, los cargos por depreciación se ajustarán en los ejercicios futuros en función del nuevo valor contable revisado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El monto del deterioro corresponde a la diferencia entre el valor en libros y el monto recuperable del activo. El monto recuperable es el mayor entre el valor razonable menos los costos necesarios para la venta y el valor en uso. El valor en uso es representativo del potencial de servicio de un activo, es decir, del aporte que un elemento entrega para que la institución cumpla con sus funciones y objetivos, y se determina dependiendo de si el activo es generador o no generador de efectivo, para lo cual la entidad desarrollará criterios que le permitan ejercer un juicio coherente basado en sus definiciones."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Cuando se produzca una pérdida total por siniestros o defectos de fabricación debidamente acreditados, se procederá a la baja directa del bien, sin necesidad de contabilizar previamente el deterioro. Además, no siempre es necesario determinar ambos valores del monto recuperable: si cualquiera de ellos excediere al valor en libros del activo, éste no habría sufrido deterioro y no sería necesario estimar el otro."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "det-valor-en-uso-de-activos-no-generadores",
+      "titulo": "Valor en uso de activos no generadores de efectivo",
+      "objetivo": "Explicar los tres enfoques para determinar el valor en uso de los activos no generadores, sus conceptos asociados y reglas especiales.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:18",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:18:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:18:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:18:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:19",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:19:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:19:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:19:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:20",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:20:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:20:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:20:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:21",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:22"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El valor en uso de un activo no generador de efectivo se define como el valor presente del potencial de servicios restante del activo, y se determina usando cualquiera de tres enfoques: el costo de reposición depreciado, que se establece como el menor entre el costo de reproducción y el de reposición del activo, menos la depreciación acumulada calculada sobre la base de tal costo para reflejar la parte ya consumida del servicio, respecto de la capacidad óptima que debería tener el activo para su uso actual; el costo de rehabilitación, que corresponde al costo actual de reposición depreciado del activo antes del deterioro menos el costo estimado de rehabilitación necesario para restablecer su capacidad de servicio; y las unidades de servicio, que reducen el costo corriente del potencial de servicio anterior al deterioro al número reducido de unidades de servicio esperadas del activo en su estado de deterioro."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Elección del enfoque según la naturaleza del deterioro",
+          "items": [
+            "Los deterioros identificados por cambios significativos a largo plazo en el entorno tecnológico, legal o de políticas gubernamentales generalmente se miden con un enfoque de costo de reposición depreciado o de unidades de servicio.",
+            "Los deterioros identificados por cambios significativos a largo plazo en el grado de utilización o forma de uso generalmente se miden con un enfoque de costo de reposición depreciado o de unidades de servicio.",
+            "Los deterioros identificados debido a un daño físico se determinan generalmente con un enfoque de costo de rehabilitación o de costo de reposición depreciado."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Conceptos aplicables",
+          "items": [
+            "El costo de reposición es el más económico requerido para que la entidad sustituya el potencial de servicio de un activo a la fecha de presentación.",
+            "El costo de reproducción o réplica es el costo de adquirir un activo nuevo idéntico o con las mismas características y funcionalidades del existente.",
+            "El costo de rehabilitación es el necesario para devolver el potencial de servicio de un activo al nivel anterior al deterioro, a través de reparaciones, restauraciones o la incorporación de repuestos que permitan devolverlo a sus condiciones normales de funcionamiento."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si se identifica deterioro en la obra o equipamiento de un proyecto de inversión, se deberá registrar en el momento en que se determine, y la entidad deberá llevar un control administrativo de los bienes del proyecto para asignar el deterioro a aquellos que corresponda. Si un activo no generador de efectivo contribuye a una unidad generadora de efectivo, se asignará una proporción de su valor en libros a la unidad con anterioridad a la estimación del monto recuperable de ésta; sin embargo, no se reducirá el valor en libros del activo no generador como consecuencia del deterioro de una unidad generadora."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:costo-de-estudios-proyectos-y-programas-de-inversion",
+          "texto": "El deterioro identificado en la obra o equipamiento de un proyecto de inversión se registra en el momento en que se determina, con control administrativo de los bienes del proyecto."
+        }
+      ]
+    },
+    {
+      "seccion_id": "det-activos-generadores-y-unidades-generadoras",
+      "titulo": "Activos generadores de efectivo y unidades generadoras de efectivo",
+      "objetivo": "Definir las unidades generadoras de efectivo, su identificación consistente y las reglas de valor en libros y reclasificación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:23",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:24",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:25",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:26",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:27",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:28",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:29",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:30"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La posesión de un activo para generar rendimiento comercial indica que la entidad pretende generar entradas de efectivo positivas a través de ese activo o de la unidad generadora de efectivo a la que pertenece. Cuando no esté claro si el objetivo fundamental de mantener un activo es generar un rendimiento comercial, es necesario evaluar la significatividad de los flujos de efectivo, pudiendo requerirse un juicio profesional para determinar si el activo es generador o no generador de efectivo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una unidad generadora de efectivo es un grupo identificable de activos, más pequeño que la entidad en su conjunto, mantenido con el objetivo fundamental de generar un rendimiento comercial, que produce entradas de efectivo en buena medida independientes de los flujos derivados de otros activos o grupos de activos. Las unidades se identificarán de manera uniforme de un período a otro y estarán formadas por el mismo activo o tipos de activos, salvo que se justifique un cambio. Si existe un mercado activo para los productos elaborados por un grupo de activos, éstos se identificarán como una unidad generadora de efectivo, incluso si alguno o todos los productos fueran utilizados internamente."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Si existiera algún indicio de deterioro del valor de un activo, el monto recuperable se estimará para el activo considerado individualmente; de no ser posible, se determinará el monto recuperable de la unidad generadora de efectivo a la que el activo pertenece. El valor en libros de una unidad generadora incluye solo los activos que puedan atribuirse directamente o distribuirse según un criterio razonable y congruente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La reclasificación de un activo de una unidad generadora a una no generadora, o viceversa, sólo se producirá cuando exista evidencia clara de que la reclasificación es adecuada. Una reclasificación, por sí sola, no provoca necesariamente una comprobación de deterioro ni una reversión de la pérdida; en la fecha de presentación posterior, la entidad considerará como mínimo los indicios de deterioro habituales."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "det-valor-en-uso-de-activos-generadores-y-perdidas",
+      "titulo": "Valor en uso de activos generadores y pérdidas de la unidad",
+      "objetivo": "Explicar el cálculo del valor en uso por flujos descontados, el reconocimiento de la pérdida de la unidad y su distribución entre los activos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:31",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:32",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:32:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:32:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:33",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:33:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:33:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:34",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:35",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:36",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:36:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:36:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:36:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:37"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El valor en uso de activos generadores de efectivo se calcula como el valor presente neto de sus flujos de efectivo futuros. Su estimación conlleva dos pasos: estimar las entradas y salidas futuras de efectivo derivadas tanto de la utilización continuada del activo como de su venta final o disposición por otra vía, con proyecciones que en general cubrirán como máximo un período de cinco años, y aplicar la tasa de descuento adecuada a esos flujos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tasa o tasas de descuento serán las tasas antes de impuestos que reflejen las evaluaciones actuales del mercado del valor temporal del dinero, representado por la tasa de interés de mercado sin riesgo, y de los riesgos específicos del activo para los cuales las estimaciones de flujos de efectivo futuros no hayan sido ajustadas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una pérdida por deterioro de valor se reconoce para una unidad generadora de efectivo cuando el monto recuperable de la unidad sea menor que su valor en libros. La pérdida se asigna proporcionalmente en función del valor en libros de cada activo que integra la unidad, tratándose esas reducciones como pérdidas por deterioro de los activos individuales. Al distribuirla, el valor en libros de cada activo se reducirá solo hasta el mayor entre su valor razonable menos los costos de venta, si se pudiese determinar, su valor en uso, si se pudiese determinar, y cero. Si una pérdida no puede asignarse a un activo debido a esa restricción, el monto se repartirá proporcionalmente entre los demás activos generadores de efectivo de la unidad."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: deterioro de un activo no generador de efectivo",
+          "supuestos": [
+            "Con cifras ilustrativas, un edificio público destinado a servicios internos tiene un valor en libros de 400.",
+            "Surge evidencia acreditada de daño físico, y se estima un costo de reposición depreciado de 300 y un costo de rehabilitación de 120 para restablecer su capacidad de servicio.",
+            "El valor razonable menos los costos de venta no es determinable para este activo."
+          ],
+          "desarrollo": [
+            "El indicio de daño físico obliga a estimar el monto recuperable del activo.",
+            "Para el daño físico corresponde el enfoque de costo de rehabilitación: valor en uso igual al costo de reposición depreciado de 300 menos el costo de rehabilitación de 120, es decir 180.",
+            "Como el valor razonable menos costos de venta no es determinable, el monto recuperable es el valor en uso, 180, menor que el valor en libros de 400."
+          ],
+          "resultado": "Hechos hipotéticos: se reconoce un deterioro de 220 en cuentas complementarias de activo, con cargo a un gasto patrimonial separado de la depreciación, y los cargos futuros por depreciación se ajustan al nuevo valor contable revisado.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:8",
+            "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:9",
+            "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:12",
+            "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:18:b",
+            "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:19:c"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "det-reversion-y-compensacion",
+      "titulo": "Reversión de las pérdidas y compensaciones de terceros",
+      "objetivo": "Regular la reversión del deterioro, sus límites y el tratamiento separado de las compensaciones.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:38",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:39",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:40",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:41",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:42"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad debe evaluar al final de cada período sobre el que se informa si existe algún indicio de que la pérdida por deterioro de un activo ya no existe o ha disminuido. Si así fuera, deberá reconocer una reversión del deterioro contabilizado en ejercicios anteriores, cuando el valor recuperable sea superior al valor contable. El deterioro por daño físico no es objeto de reversión: en caso de una eventual reparación, los desembolsos deberán analizarse por si corresponden a una erogación capitalizable de acuerdo con la norma de Bienes de Uso."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ajuste por reversión se contabilizará en cuentas separadas, del mismo modo que el deterioro, y en los resultados del período contable; asimismo, los cargos por depreciación de los ejercicios futuros se ajustarán en función del nuevo valor contable revisado. La reversión no podrá hacer que el valor del bien supere el valor en libros que tendría el activo si no se hubiesen reconocido pérdidas por deterioro."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El deterioro del valor es un hecho separable de las reclamaciones de pagos o compensaciones de terceros, así como de cualquier compra posterior o construcción de activos que reemplacen a los elementos deteriorados, y por ello se contabilizarán de forma separada."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Los desembolsos por reparación de un deterioro físico se analizan como posibles erogaciones capitalizables de acuerdo con la norma de Bienes de Uso."
+        }
+      ]
+    },
+    {
+      "seccion_id": "det-deterioro-de-activos-intangibles",
+      "titulo": "Particularidades del deterioro de activos intangibles",
+      "objetivo": "Precisar la aplicación de la norma a los intangibles según la vida útil y la obligación de comprobación anual.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:43",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:44",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:45"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El deterioro de activos intangibles comprende la misma definición y criterios de reconocimiento y valorización establecidos en esta norma, pero se encuentra sujeto a ciertas particularidades."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas según la vida útil del intangible",
+          "items": [
+            "Para los activos intangibles con vida útil finita, el deterioro se evalúa solamente si existen indicios.",
+            "Para los intangibles con vida útil indefinida se evalúa el deterioro anualmente, al término del ejercicio, con independencia de los indicios.",
+            "Bajo el mismo criterio anual se revisan los activos intangibles que no estén todavía disponibles para su uso.",
+            "La comprobación del deterioro puede efectuarse en cualquier momento del período contable, siempre que se efectúe en la misma fecha cada año."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "activos-intangibles",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:activos-intangibles",
+          "texto": "Los criterios de esta norma se aplican a los activos intangibles con las particularidades propias de su vida útil."
+        }
+      ]
+    },
+    {
+      "seccion_id": "det-informacion-a-revelar-y-referencia",
+      "titulo": "Información a revelar y referencia",
+      "objetivo": "Recoger las revelaciones por clase de activo, por segmento y por pérdida material, junto con la fuente internacional de la norma.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:46",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:47",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:47:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:47:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:48",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:49",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:49:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:49:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:50",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:50:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:50:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:50:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:51",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:51:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:51:b",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:52",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:53",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:53:a",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:53:b",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:53:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:a",
+        "cgr-resolucion-1-2026:romano:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:a:i",
+        "cgr-resolucion-1-2026:romano:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:a:ii",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:b",
+        "cgr-resolucion-1-2026:romano:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:b:i",
+        "cgr-resolucion-1-2026:romano:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:b:ii",
+        "cgr-resolucion-1-2026:romano:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:b:iii",
+        "cgr-resolucion-1-2026:letra:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:54:c",
+        "cgr-resolucion-1-2026:numeral:deterioro-de-activos-generadores-y-no-generadores-de-efectivo:55"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revelará los criterios desarrollados para distinguir los activos no generadores de efectivo de los generadores. Para cada clase de activo se revelará el monto de las pérdidas por deterioro reconocidas en resultados durante el período, así como la partida o partidas del Estado de Resultados en las que están incluidas, y el monto de las reversiones de anteriores pérdidas reconocidas en el período, con la partida correspondiente."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Información por pérdida material y agregada",
+          "items": [
+            "Si la entidad presenta información financiera por segmentos, debe revelar para cada segmento el monto de las pérdidas por deterioro reconocidas y el de las reversiones reconocidas en el resultado durante el período.",
+            "Para cada pérdida por deterioro material reconocida o revertida se revelan los sucesos y circunstancias que llevaron al reconocimiento o la reversión, el monto de la pérdida o reversión, y si el monto recuperable es el valor razonable menos los costos de venta o el valor en uso, revelando las bases utilizadas para su determinación.",
+            "Si la pérdida no es material, se revela de manera agregada las principales clases de activos afectadas por pérdidas y reversiones, y los sucesos y circunstancias más importantes que llevaron al reconocimiento o a la reversión.",
+            "La información requerida puede presentarse junto con otra información revelada para cada rubro de activo."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Información específica por tipo de activo",
+          "items": [
+            "Para cada pérdida material de un activo no generador de efectivo: la naturaleza del activo, el segmento al que pertenece si hay información segmentada, y, si el monto recuperable es el valor en uso, el enfoque utilizado para su determinación.",
+            "Para cada activo generador de efectivo: la naturaleza del activo y, si hay información segmentada, el segmento al que pertenece.",
+            "Para cada unidad generadora de efectivo: la descripción de la unidad, el monto de la pérdida o reversión por clase de activo y, si hay información segmentada, por segmento, y los cambios en la agrupación de los activos con las razones para modificar la forma de identificar la unidad.",
+            "Si el monto recuperable es el valor en uso, la tasa o tasas de descuento utilizadas en las estimaciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Deterioro de Activos Generadores y No Generadores de Efectivo se ha desarrollado fundamentalmente a partir de la NICSP 21 Deterioro de Valor de Activos No Generadores de Efectivo y de la NICSP 26 Deterioro de Valor de Activos Generadores de Efectivo, contenidas en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "informacion-financiera-por-segmentos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:informacion-financiera-por-segmentos",
+          "texto": "Las revelaciones por pérdida material incluyen el segmento al que pertenece el activo cuando la entidad presenta información financiera por segmentos."
+        }
+      ]
+    }
+  ]
+}

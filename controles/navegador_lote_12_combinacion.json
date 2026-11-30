@@ -1,0 +1,282 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "materia": "combinacion-de-entidades",
+  "base_http": "http://127.0.0.1:7319",
+  "navegador": "Microsoft Edge headless (CDP)",
+  "fecha": "2026-11-30",
+  "pruebas": [
+    {
+      "id": "portada_acceso_contadores_42_2",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "acceso": true,
+        "contadores": [
+          "3.005",
+          "42",
+          "2"
+        ]
+      }
+    },
+    {
+      "id": "captura_00_portada_42_2_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 107074
+      }
+    },
+    {
+      "id": "editorial_estado_indice_7_secciones_orden",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "Explicación detallada",
+        "enlaces": [
+          "cb-alcance-y-concepto",
+          "cb-contabilizacion-fusiones",
+          "cb-presentacion-estados-financieros",
+          "cb-contabilizacion-adquisiciones",
+          "cb-informacion-fusiones",
+          "cb-informacion-adquisiciones",
+          "cb-referencia"
+        ],
+        "resumen": "Explica cómo reconocer, medir y revelar las combinaciones del sector público en el Gobierno Central y las Municipalidades: la distinción entre fusiones y adquisiciones según la esencia económica, la contabilización de las fusiones por el método de la unión de intereses a valores en libros sin plusvalía, la contabilización de las adquisiciones por el método de la adquisición a valores razonables con plusvalía limitada a sus efectos en efectivo, la presentación del primer conjunto de estados financieros y las revelaciones de fusiones y adquisiciones.",
+        "oficial": true,
+        "articulos": 1
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_cb-alcance-y-concepto",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "cb-alcance-y-concepto",
+        "ejemplos": 1,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 5,
+        "pregunta": true,
+        "resultado": "La combinación se clasifica como fusión, pues los indicadores de contraprestación y de toma de decisiones evidencian su esencia económica, con independencia de la forma legal de la entidad resultante. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_cb-contabilizacion-fusiones",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "cb-contabilizacion-fusiones",
+        "ejemplos": 1,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 7,
+        "pregunta": true,
+        "resultado": "No se reconoce plusvalía; dentro del patrimonio se registran los valores en libros combinados con sus ajustes de políticas y de eliminación. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_cb-contabilizacion-adquisiciones",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "cb-contabilizacion-adquisiciones",
+        "ejemplos": 2,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 7,
+        "pregunta": true,
+        "resultado": "Sin entradas de efectivo ni reducción de salidas de efectivo, no se reconoce plusvalía; la adquisición se mide a valor razonable y se informa conforme a las revelaciones exigidas. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "captura_01_ejemplo_alcance_concepto_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 104354
+      }
+    },
+    {
+      "id": "tabla_indicadores_fusion_grupo_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "cb-alcance-y-concepto",
+        "columnas": [
+          "Grupo de indicadores",
+          "Indicadores oficiales"
+        ],
+        "filas": 2,
+        "fuentes": 25
+      }
+    },
+    {
+      "id": "alerta_editorial_plusvalia_condicionada_efectivo",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "cb-contabilizacion-adquisiciones",
+        "alertas": 1
+      }
+    },
+    {
+      "id": "captura_02_contabilizacion_adquisiciones_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 124568
+      }
+    },
+    {
+      "id": "oficial_9_secciones_raiz_carga_acotada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": [
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:alcance",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:concepto",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:contabilizacion-de-las-fusiones",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:presentacion-de-estados-financieros",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:contabilizacion-de-las-adquisiciones",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:informacion-a-revelar",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:fusiones",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:adquisiciones",
+          "cgr-resolucion-1-2026:seccion:combinacion-de-entidades:referencia"
+        ],
+        "acapites": 1,
+        "montados": 10
+      }
+    },
+    {
+      "id": "oficial_114_unidades_tipos_sin_duplicados",
+      "resultado": "superado",
+      "detalle": {
+        "total": 114,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 9,
+          "numeral": 42,
+          "letra": 56,
+          "numeral_romano": 6
+        },
+        "duplicados": 0
+      }
+    },
+    {
+      "id": "profundo_romano_33_e_i_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:combinacion-de-entidades:33:e",
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "i.\t La eliminación del efecto de las transacciones entre las operaciones que\nse combinan.",
+        "ficha": 1
+      }
+    },
+    {
+      "id": "profundo_romano_37_f_iv_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:combinacion-de-entidades:37:f",
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "iv.\t Participaciones en el patrimonio de la adquirente, incluyendo el número de\ninstrumentos o participaciones emitidas o a emitir y método de medición \ndel valor razonable de esos instrumentos o participaciones.",
+        "ficha": 1
+      }
+    },
+    {
+      "id": "ficha_romano_pdf_208_enlace_y_carril",
+      "resultado": "superado",
+      "detalle": {
+        "unidad": "cgr-resolucion-1-2026:romano:combinacion-de-entidades:33:e:i",
+        "pdf": [
+          "208"
+        ],
+        "profundo": "#/normativa/materia/combinacion-de-entidades/oficial/cgr-resolucion-1-2026%3Aromano%3Acombinacion-de-entidades%3A33%3Ae%3Ai",
+        "lateral": true
+      }
+    },
+    {
+      "id": "captura_03_ficha_romano_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 114150
+      }
+    },
+    {
+      "id": "revelar_fusiones_14_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "total": 14,
+        "tipos": {
+          "numeral": 4,
+          "letra": 8,
+          "numeral_romano": 2
+        }
+      }
+    },
+    {
+      "id": "revelar_adquisiciones_23_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "total": 23,
+        "tipos": {
+          "numeral": 6,
+          "letra": 13,
+          "numeral_romano": 4
+        }
+      }
+    },
+    {
+      "id": "captura_04_revelar_adquisiciones_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 90032
+      }
+    },
+    {
+      "id": "sin_errores_consola",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "sin_errores_http",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    }
+  ],
+  "total": 21,
+  "superados": 21,
+  "fallidos": 0,
+  "errores_consola": [],
+  "errores_http": [],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_14/00_portada_42_2_1440.png",
+      "bytes": 107074
+    },
+    {
+      "archivo": "controles/visuales_14/01_ejemplo_alcance_concepto_1440.png",
+      "bytes": 104354
+    },
+    {
+      "archivo": "controles/visuales_14/02_contabilizacion_adquisiciones_1440.png",
+      "bytes": 124568
+    },
+    {
+      "archivo": "controles/visuales_14/03_ficha_romano_1440.png",
+      "bytes": 114150
+    },
+    {
+      "archivo": "controles/visuales_14/04_revelar_adquisiciones_1440.png",
+      "bytes": 90032
+    }
+  ],
+  "viewports": [
+    {
+      "ancho": 1440,
+      "alto": 1000,
+      "dispositivo": "escritorio"
+    }
+  ]
+}

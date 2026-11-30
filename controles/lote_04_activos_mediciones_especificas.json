@@ -1,0 +1,1296 @@
+{
+  "estado": "lote_04_activos_mediciones_especificas_operativo",
+  "resultado_general": "superado",
+  "lote": "04_activos_mediciones_especificas",
+  "alcance": "Integración editorial independiente de Existencias, Propiedades de Inversión y Costo de Estudios, Proyectos y Programas de Inversión: 156 unidades, 25 secciones oficiales, páginas 51–54, 78–81 y 82–84; sin desarrollo de los otros 35 acápites pendientes.",
+  "precondicion_lote_03": {
+    "estado": "lote_03_bienes_de_uso_operativo",
+    "resultado_general": "superado",
+    "informe": "controles/lote_03_bienes_de_uso.json",
+    "mapa_hash_esperado": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+    "mapa_hash_actual": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+    "materias_detalladas": 6,
+    "acapites_explicacion_pendiente": 38,
+    "procesos_concurrentes_detectados": false
+  },
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_10_activos_mediciones",
+    "archivos": 191,
+    "bytes": 82344571,
+    "disponible": true
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 6,
+    "acapites_explicacion_pendiente": 38
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 9,
+    "acapites_explicacion_pendiente": 35
+  },
+  "cobertura_editorial": {
+    "existencias": {
+      "secciones_guiadas": 8,
+      "ejemplos_hipoteticos": 1,
+      "unidades_disponibles": 59,
+      "unidades_sustantivas": 50,
+      "unidades_citadas": 50,
+      "unidades_faltantes": [],
+      "relaciones": 6,
+      "paginas": [
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    "propiedades-de-inversion": {
+      "secciones_guiadas": 11,
+      "ejemplos_hipoteticos": 2,
+      "unidades_disponibles": 61,
+      "unidades_sustantivas": 49,
+      "unidades_citadas": 49,
+      "unidades_faltantes": [],
+      "relaciones": 14,
+      "paginas": [
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    "costo-de-estudios-proyectos-y-programas-de-inversion": {
+      "secciones_guiadas": 6,
+      "ejemplos_hipoteticos": 1,
+      "unidades_disponibles": 36,
+      "unidades_sustantivas": 29,
+      "unidades_citadas": 29,
+      "unidades_faltantes": [],
+      "relaciones": 3,
+      "paginas": [
+        82,
+        83,
+        84
+      ]
+    }
+  },
+  "archivos_modificados": [
+    "LEEME.md",
+    "contenido/normativa_guiada/mapa_temas.json",
+    "controles/ajustes_interaccion_6.json",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/lote_03_bienes_de_uso.json",
+    "controles/matriz_contenido_normativa_guiada.json",
+    "controles/visuales_6/02_selector_minimizado.png",
+    "controles/visuales_6/04_plan_municipal_dirigido.png",
+    "controles/visuales_6/08_selector_minimizado_oscuro.png",
+    "data/normativa_guiada.json",
+    "js/data.js",
+    "scripts/generar_normativa_guiada.py"
+  ],
+  "archivos_nuevos": [
+    "contenido/normativa_guiada/costo_estudios_proyectos_programas_inversion.json",
+    "contenido/normativa_guiada/existencias.json",
+    "contenido/normativa_guiada/propiedades_de_inversion.json",
+    "controles/lote_04_activos_mediciones_especificas.json",
+    "controles/navegador_lote_04_activos_mediciones.json",
+    "controles/pre_10_activos_mediciones_hashes.json",
+    "controles/regresiones_lote_04_activos_mediciones.json",
+    "controles/visuales_10/00_portada_9_35_1440.png",
+    "controles/visuales_10/04_casos_hipoteticos_1440.png",
+    "controles/visuales_10/05_ejemplos_oficiales_1440.png",
+    "controles/visuales_10/06_nota_3_propiedades_1440.png",
+    "controles/visuales_10/07_ficha_referencia_escritorio.png",
+    "controles/visuales_10/08_movil_375_ficha_inline.png",
+    "controles/visuales_10/09_offline_file_propiedades.png",
+    "controles/visuales_10/editorial_costo-de-estudios-proyectos-y-programas-de-inversion_1440.png",
+    "controles/visuales_10/editorial_existencias_1440.png",
+    "controles/visuales_10/editorial_propiedades-de-inversion_1440.png",
+    "scripts/controlar_lote_04_activos_mediciones.py",
+    "scripts/probar_lote_04_activos_mediciones.js"
+  ],
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "seis_editoriales_anteriores": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+      "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+      "bienes_de_uso.json": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b"
+    }
+  },
+  "controles": [
+    {
+      "id": "precondicion_lote_03",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "lote_03_bienes_de_uso_operativo",
+        "precondicion_registrada": {
+          "estado": "lote_03_bienes_de_uso_operativo",
+          "resultado_general": "superado",
+          "informe": "controles/lote_03_bienes_de_uso.json",
+          "mapa_hash_esperado": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+          "mapa_hash_actual": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+          "materias_detalladas": 6,
+          "acapites_explicacion_pendiente": 38,
+          "procesos_concurrentes_detectados": false
+        }
+      }
+    },
+    {
+      "id": "respaldo_previo_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_10_activos_mediciones",
+        "archivos": 191,
+        "bytes": 82344571
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "seis_editoriales_anteriores_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": {
+          "esperado": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+          "actual": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9"
+        },
+        "estimaciones_contables.json": {
+          "esperado": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+          "actual": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817"
+        },
+        "politicas_contables.json": {
+          "esperado": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+          "actual": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+        },
+        "marco_conceptual.json": {
+          "esperado": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+          "actual": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+        },
+        "instrumentos_financieros.json": {
+          "esperado": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+          "actual": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+        },
+        "bienes_de_uso.json": {
+          "esperado": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b",
+          "actual": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b"
+        }
+      }
+    },
+    {
+      "id": "seis_editoriales_respaldo_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+        "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+        "bienes_de_uso.json": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_finales_9_35",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 9,
+        "acapites_explicacion_pendiente": 35
+      }
+    },
+    {
+      "id": "cobertura_global_una_sola_materia",
+      "resultado": "superado",
+      "detalle": {
+        "asignaciones": 3005,
+        "unicas": 3005
+      }
+    },
+    {
+      "id": "estados_editoriales_y_raices",
+      "resultado": "superado",
+      "detalle": {
+        "pilotos": [
+          "errores",
+          "estimaciones-contables",
+          "politicas-contables"
+        ],
+        "detalladas": [
+          "bienes-de-uso",
+          "costo-de-estudios-proyectos-y-programas-de-inversion",
+          "errores",
+          "estimaciones-contables",
+          "existencias",
+          "instrumentos-financieros",
+          "marco-conceptual",
+          "politicas-contables",
+          "propiedades-de-inversion"
+        ],
+        "pendientes": 35,
+        "raices_detalladas": []
+      }
+    },
+    {
+      "id": "sin_desarrollo_de_otras_materias",
+      "resultado": "superado",
+      "detalle": []
+    },
+    {
+      "id": "unidades_tipos_paginas_existencias",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 59,
+        "paginas": [
+          51,
+          52,
+          53,
+          54
+        ],
+        "tipos": {
+          "acapite": 1,
+          "seccion": 8,
+          "numeral": 30,
+          "letra": 20
+        }
+      }
+    },
+    {
+      "id": "unidades_tipos_paginas_propiedades-de-inversion",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 61,
+        "paginas": [
+          78,
+          79,
+          80,
+          81
+        ],
+        "tipos": {
+          "acapite": 1,
+          "seccion": 11,
+          "numeral": 31,
+          "letra": 17,
+          "nota_al_pie": 1
+        }
+      }
+    },
+    {
+      "id": "unidades_tipos_paginas_costo-de-estudios-proyectos-y-programas-de-inversion",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 36,
+        "paginas": [
+          82,
+          83,
+          84
+        ],
+        "tipos": {
+          "acapite": 1,
+          "seccion": 6,
+          "numeral": 24,
+          "letra": 5
+        }
+      }
+    },
+    {
+      "id": "lote_156_unidades_y_tipos",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 156,
+        "tipos": {
+          "acapite": 3,
+          "seccion": 25,
+          "numeral": 85,
+          "letra": 42,
+          "nota_al_pie": 1
+        }
+      }
+    },
+    {
+      "id": "esquema_nueve_materias",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 9,
+        "errores": []
+      }
+    },
+    {
+      "id": "fuentes_principales_relaciones_y_estados",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "cobertura_editorial_128_unidades_sustantivas",
+      "resultado": "superado",
+      "detalle": {
+        "existencias": {
+          "secciones_guiadas": 8,
+          "ejemplos_hipoteticos": 1,
+          "unidades_disponibles": 59,
+          "unidades_sustantivas": 50,
+          "unidades_citadas": 50,
+          "unidades_faltantes": [],
+          "relaciones": 6,
+          "paginas": [
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        "propiedades-de-inversion": {
+          "secciones_guiadas": 11,
+          "ejemplos_hipoteticos": 2,
+          "unidades_disponibles": 61,
+          "unidades_sustantivas": 49,
+          "unidades_citadas": 49,
+          "unidades_faltantes": [],
+          "relaciones": 14,
+          "paginas": [
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        "costo-de-estudios-proyectos-y-programas-de-inversion": {
+          "secciones_guiadas": 6,
+          "ejemplos_hipoteticos": 1,
+          "unidades_disponibles": 36,
+          "unidades_sustantivas": 29,
+          "unidades_citadas": 29,
+          "unidades_faltantes": [],
+          "relaciones": 3,
+          "paginas": [
+            82,
+            83,
+            84
+          ]
+        }
+      }
+    },
+    {
+      "id": "cuatro_ejemplos_pedagogicos_distribuidos",
+      "resultado": "superado",
+      "detalle": {
+        "total": 4,
+        "ubicaciones": [
+          "existencias/ex-reconocimiento-gasto",
+          "propiedades-de-inversion/pi-reconocimiento",
+          "propiedades-de-inversion/pi-reclasificacion",
+          "costo-de-estudios-proyectos-y-programas-de-inversion/ce-reconocimiento-valorizacion"
+        ]
+      }
+    },
+    {
+      "id": "nota_3_tipo_ubicacion_y_fuente",
+      "resultado": "superado",
+      "detalle": {
+        "id": "cgr-resolucion-1-2026:nota:3",
+        "tipo": "nota_al_pie",
+        "padre": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+        "paginas": [
+          80
+        ]
+      }
+    },
+    {
+      "id": "ejemplos_oficiales_separados",
+      "resultado": "superado",
+      "detalle": {
+        "fuentes": [
+          "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:a",
+          "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:b",
+          "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:c",
+          "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:24"
+        ],
+        "bloques": [
+          "parrafo",
+          "lista",
+          "parrafo"
+        ]
+      }
+    },
+    {
+      "id": "programas_limitados_gobierno_central",
+      "resultado": "superado",
+      "detalle": "La limitación al Gobierno Central es visible y no se añaden secciones de plantilla"
+    },
+    {
+      "id": "anticipos_contratistas_no_confundidos",
+      "resultado": "superado",
+      "detalle": "Los numerales 22 y 23 se explican con relación separada a Anticipos de Fondos"
+    },
+    {
+      "id": "propiedades_revelar_16_unidades",
+      "resultado": "superado",
+      "detalle": {
+        "esperadas": 16,
+        "citadas": 16
+      }
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "superado",
+      "detalle": {
+        "entradas": 96,
+        "errores": []
+      }
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "Normativa, Normativa guiada y descargas reproducidas en js/data.js"
+    },
+    {
+      "id": "sin_fuentes_o_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": "El contenido editorial nuevo no incorpora URL ni fuentes externas"
+    },
+    {
+      "id": "preservacion_frente_respaldo",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_lote": [
+          "LEEME.md",
+          "contenido/normativa_guiada/mapa_temas.json",
+          "controles/ajustes_interaccion_6.json",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/lote_03_bienes_de_uso.json",
+          "controles/matriz_contenido_normativa_guiada.json",
+          "controles/visuales_6/02_selector_minimizado.png",
+          "controles/visuales_6/04_plan_municipal_dirigido.png",
+          "controles/visuales_6/08_selector_minimizado_oscuro.png",
+          "data/normativa_guiada.json",
+          "js/data.js",
+          "scripts/generar_normativa_guiada.py"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_criticos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": [
+          "index.html",
+          "app.html",
+          "js/cuentas.js",
+          "js/app.js",
+          "servidor.mjs",
+          "js/modules/clasificador.js",
+          "js/modules/home.js",
+          "js/modules/normativa.js",
+          "js/modules/plan_municipal.js",
+          "js/modules/plan_publico.js",
+          "js/modules/procedimientos_municipal.js",
+          "js/modules/procedimientos_publico.js"
+        ],
+        "nota": "Entrada, shell, cuentas, servidor y módulos JS sin cambios"
+      }
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 9,
+        "errores": []
+      }
+    },
+    {
+      "id": "contadores_derivados_y_estados_compatibles",
+      "resultado": "superado",
+      "detalle": "Contadores desde mapa; estados y rótulo hipotético procesados genéricamente"
+    },
+    {
+      "id": "generacion_completa_repetible",
+      "resultado": "superado",
+      "detalle": {
+        "identica": true,
+        "error": null,
+        "primera": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "5b161bd6289c748bbcf4828fd515cf90595ba9fd0f1a044d8e93affc6941b710",
+          "contenido/normativa_guiada/mapa_temas.json": "ef6cd0dfe7fb7e18f68ce30c8e92920477a0a1fb23720000a4739d5c6b225eb3",
+          "controles/matriz_contenido_normativa_guiada.json": "7f7309ad464e39f61173b9f0e2e3f974afaa51678fcf68c350168eaf26d50580",
+          "js/data.js": "417325aa09773bffabd0a95000b54ce5ca7979f33bdb1afd0199959bfb684428"
+        },
+        "segunda": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "5b161bd6289c748bbcf4828fd515cf90595ba9fd0f1a044d8e93affc6941b710",
+          "contenido/normativa_guiada/mapa_temas.json": "ef6cd0dfe7fb7e18f68ce30c8e92920477a0a1fb23720000a4739d5c6b225eb3",
+          "controles/matriz_contenido_normativa_guiada.json": "7f7309ad464e39f61173b9f0e2e3f974afaa51678fcf68c350168eaf26d50580",
+          "js/data.js": "417325aa09773bffabd0a95000b54ce5ca7979f33bdb1afd0199959bfb684428"
+        }
+      }
+    },
+    {
+      "id": "hashes_despues_de_regenerar",
+      "resultado": "superado",
+      "detalle": "Fuentes canónicas y seis editoriales anteriores permanecen invariables tras dos generaciones"
+    },
+    {
+      "id": "pruebas_navegador_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado",
+        "pruebas": 48
+      }
+    },
+    {
+      "id": "regresiones_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "anexos_7a_7b_conservados",
+      "resultado": "superado",
+      "detalle": {
+        "anexo_7a": "anexo_7a_mapa_y_lectura_oficial_operativo",
+        "anexo_7b": "anexo_7b_lector_y_secciones_operativo",
+        "nota": "Informes vigentes; sus scripts no se reejecutan porque hardcodean métricas 4/40 anteriores a los lotes editoriales."
+      }
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "5b161bd6289c748bbcf4828fd515cf90595ba9fd0f1a044d8e93affc6941b710",
+      "contenido/normativa_guiada/mapa_temas.json": "ef6cd0dfe7fb7e18f68ce30c8e92920477a0a1fb23720000a4739d5c6b225eb3",
+      "controles/matriz_contenido_normativa_guiada.json": "7f7309ad464e39f61173b9f0e2e3f974afaa51678fcf68c350168eaf26d50580",
+      "js/data.js": "417325aa09773bffabd0a95000b54ce5ca7979f33bdb1afd0199959bfb684428"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "5b161bd6289c748bbcf4828fd515cf90595ba9fd0f1a044d8e93affc6941b710",
+      "contenido/normativa_guiada/mapa_temas.json": "ef6cd0dfe7fb7e18f68ce30c8e92920477a0a1fb23720000a4739d5c6b225eb3",
+      "controles/matriz_contenido_normativa_guiada.json": "7f7309ad464e39f61173b9f0e2e3f974afaa51678fcf68c350168eaf26d50580",
+      "js/data.js": "417325aa09773bffabd0a95000b54ce5ca7979f33bdb1afd0199959bfb684428"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "base_http": "http://127.0.0.1:7319",
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "materias": [
+      "existencias",
+      "propiedades-de-inversion",
+      "costo-de-estudios-proyectos-y-programas-de-inversion"
+    ],
+    "pruebas": [
+      {
+        "id": "portada_tres_materias_y_9_35",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "accesos": [
+            true,
+            true,
+            true
+          ],
+          "contadores": [
+            "3.005",
+            "9",
+            "35"
+          ]
+        }
+      },
+      {
+        "id": "captura_00_portada_9_35_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 107312
+        }
+      },
+      {
+        "id": "editorial_existencias_estado_indice_y_orden",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "enlaces": [
+            "ex-alcance",
+            "ex-concepto",
+            "ex-valorizacion-inicial",
+            "ex-valorizacion-posterior",
+            "ex-metodo-calculo-costo",
+            "ex-reconocimiento-gasto",
+            "ex-informacion-revelar",
+            "ex-referencia"
+          ],
+          "resumen": "Explica Existencias para Gobierno Central y Municipalidades: concepto y supuestos incluidos por la fuente; valorización inicial al costo con inclusiones, exclusiones y reglas especiales; valorización posterior según el propósito de la tenencia; asignación del costo mediante FIFO o CPP; reconocimiento del gasto; información a revelar y referencia oficial. Distingue esas decisiones entre sí y de otras clases de activos, con relaciones explícitas y un caso hipotético trazado a las unidades de esta materia.",
+          "oficial": true,
+          "articulos": 1
+        }
+      },
+      {
+        "id": "captura_editorial_existencias_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 115984
+        }
+      },
+      {
+        "id": "editorial_propiedades-de-inversion_estado_indice_y_orden",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "enlaces": [
+            "pi-alcance",
+            "pi-concepto",
+            "pi-reconocimiento",
+            "pi-valorizacion-inicial",
+            "pi-valorizacion-posterior",
+            "pi-baja",
+            "pi-deterioro",
+            "pi-reclasificacion",
+            "pi-ejemplos-oficiales",
+            "pi-informacion-revelar",
+            "pi-referencia"
+          ],
+          "resumen": "Guía Propiedades de Inversión desde su alcance y concepto hasta reconocimiento, valorización inicial al costo y posterior al valor razonable, baja, deterioro, reclasificación, ejemplos oficiales, revelación y referencia. Distingue estas decisiones entre sí y frente a Bienes de Uso y Existencias solo donde la Resolución lo sustenta; conserva la nota al pie 3 y separa los tres ejemplos oficiales de dos casos pedagógicos hipotéticos con trazabilidad propia.",
+          "oficial": true,
+          "articulos": 1
+        }
+      },
+      {
+        "id": "captura_editorial_propiedades-de-inversion_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 109783
+        }
+      },
+      {
+        "id": "editorial_costo-de-estudios-proyectos-y-programas-de-inversion_estado_indice_y_orden",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "enlaces": [
+            "ce-alcance",
+            "ce-concepto",
+            "ce-reconocimiento-valorizacion",
+            "ce-programas-gobierno-central",
+            "ce-anticipos-contratistas",
+            "ce-referencia"
+          ],
+          "resumen": "Explica el tratamiento de costos de estudios básicos, proyectos y programas de inversión en desarrollo: definiciones oficiales, cuentas especiales y acumuladas, término y destino de los costos, control, transferencia a terceros, depreciación cuando el uso precede a la recepción, regularizaciones, deterioro remitido y estudios sin proyecto posterior. Mantiene los costos de programas limitados al Gobierno Central, diferencia los anticipos a contratistas de Anticipos de Fondos y ofrece un caso hipotético de reconocimiento y valorización sin añadir secciones ajenas a la fuente.",
+          "oficial": true,
+          "articulos": 1
+        }
+      },
+      {
+        "id": "captura_editorial_costo-de-estudios-proyectos-y-programas-de-inversion_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 122763
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_existencias_ex-reconocimiento-gasto",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ex-reconocimiento-gasto",
+          "ejemplos": 1,
+          "rotulos": [
+            "Caso hipotético e ilustrativo"
+          ],
+          "fuentes": 8,
+          "texto": "Ejemplo pedagógicoDe la valorización inicial y posterior al gasto por ventaCaso hipotético e ilustrativoSupuestosHechos hipotéticos: una entidad compra para la venta artículos con precio de 100, descuento comercial de 5 y transporte directamente atribuible de 10; además incurre en 4 de administración indirecta que no contribuye a su condición o ubicación actual y 3 de comercialización. Todas las cifras son ilustrativas y no parámetros oficiales.Al término del ejercicio, antes de venderlos, se supone un costo de 105 y un valor realizable neto de 98. En el periodo siguiente se venden y se registran los ingresos correspondientes.Pregunta: ¿qué costo se reconoce inicialmente, qué medición posterior procede y cuándo se reconoce el gasto?DesarrolloEl costo inicial es 105: precio 100 menos descuento 5, más transporte 10, conforme a los numerales 5 a 7. La administración indirecta de 4 y la comercialización de 3 son gastos excluidos por las letras c y d del numeral 10.Como los artículos se mantienen para comercializar, al menos al término del ejercicio se comparan costo y valor realizable neto y se utiliza el menor (numeral 13). Al ser 98 menor que 105, la diferencia de 7 disminuye las existencias y se reconoce en gasto patrimonial (numeral 15).Al venderse en el periodo siguiente, el valor libro de 98 se reconoce como gasto en el periodo en que se registran los ingresos correspondientes (numeral 26). Este supuesto no incluye una reversión previa a la venta.Bajo los hechos hipotéticos, el reconocimiento inicial es 105; al cierre se rebaja a 98 con un gasto patrimonial de 7; y en la venta posterior se reconoce como gasto el valor libro de 98 junto con los ingresos correspondientes. La conclusión se limita a estos importes y propósito de venta: no determina el tratamiento de existencias destinadas a distribución sin contraprestación ni sustituye la evaluación de nuevas circunstancias. Las cifras son exclusivamente ilustrativas.Texto oficialRegla oficial que ilustra8 conexiones5. · Página PDF 516. · Página PDF 517. · Página PDF 52c) · Página PDF 52d) · Página PDF 5213. · Página PDF 5215. · Página PDF 5226. · Página PDF 54"
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_propiedades-de-inversion_pi-reconocimiento",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "pi-reconocimiento",
+          "ejemplos": 1,
+          "rotulos": [
+            "Caso hipotético e ilustrativo"
+          ],
+          "fuentes": 6,
+          "texto": "Ejemplo pedagógicoClasificación de un inmueble mixto y contraste con otras materiasCaso hipotético e ilustrativoSupuestosHechos hipotéticos: una entidad controla un edificio con dos partes significativas y separables para el análisis: 60% se destina a oficinas administrativas propias y 40% se arrienda en régimen comercial. Los porcentajes son solo ilustrativos, no umbrales oficiales.Se supone que para ambas partes es probable el flujo de beneficios económicos o potencial de servicio y que el costo o valor razonable puede medirse fiablemente.Pregunta: ¿todo el inmueble es propiedad de inversión, todo es bien de uso o corresponde diferenciar sus partes?DesarrolloLa parte arrienda en régimen comercial responde a la finalidad de obtener rentas (numeral 2) y está incluida expresamente por el numeral 3.La parte usada para oficinas propias no tiene esa finalidad de inversión; se distingue del concepto del numeral 2 y se relaciona con Bienes de Uso.Como ambas partes son significativas y tienen usos distintos, el numeral 6 exige aplicar proporcionalidad: 40% como propiedad de inversión y 60% como bien de uso, según los porcentajes supuestos.Para la porción de inversión se verifican además las dos condiciones acumulativas del numeral 5, letras a y b; no se reconoce únicamente por existir un arriendo.Con los hechos hipotéticos, se reconoce proporcionalmente 40% como propiedad de inversión y 60% como bien de uso, una vez cumplidas las condiciones de reconocimiento. El caso no fija una regla porcentual para otras entidades ni clasifica un inmueble destinado a venta ordinaria como propiedad de inversión; ese destino requeriría el análisis separado indicado por el numeral 2 y la relación con Existencias.Texto oficialRegla oficial que ilustra6 conexiones2. · Página PDF 783. · Página PDF 785. · Página PDF 78a) · Página PDF 78b) · Página PDF 786. · Página PDF 78"
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_propiedades-de-inversion_pi-reclasificacion",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "pi-reclasificacion",
+          "ejemplos": 1,
+          "rotulos": [
+            "Caso hipotético e ilustrativo"
+          ],
+          "fuentes": 10,
+          "texto": "Ejemplo pedagógicoTres hechos distintos: venta, cambio de uso y evaluación de deterioroCaso hipotético e ilustrativoSupuestosHechos hipotéticos sobre tres inmuebles independientes: A se vende con ingresos netos ilustrativos de 120 y valor libro de 100; B deja de arrendarse comercialmente y pasa a cumplir función administrativa principal; C se mide al valor razonable y presenta un indicio que la entidad examina como posible deterioro.Las cifras de A son puramente ilustrativas. En B existe un cambio efectivo de función principal. En C no se supone una venta ni un cambio de uso.Pregunta: ¿qué hecho produce baja, cuál reclasificación y cómo opera la remisión de deterioro?DesarrolloA: la venta es causal de baja (letra a del numeral 16). La disminución se contabiliza al valor libro existente (numeral 15) y la diferencia de 20 entre ingresos netos de 120 y valor libro de 100 es una utilidad reconocida como ingreso patrimonial del periodo (numeral 17).B: el cambio de función principal a bien de uso exige reclasificación al valor libro del momento del cambio y en el concepto correspondiente a su naturaleza (numeral 22). No hay venta, permuta, donación ni ausencia esperada de beneficios que configure la baja del numeral 16.C: el numeral 21 remite a la norma de Deterioro, pero la nota al pie 3 establece que las propiedades medidas al valor razonable no están sujetas a deterioro. Su medición sigue los numerales 11 a 13; el indicio no se convierte en una baja ni en una reclasificación.Bajo estos hechos hipotéticos, A se da de baja con una utilidad ilustrativa de 20; B se reclasifica a bien de uso al valor libro sin baja por ese cambio; y C no recibe una aplicación adicional de deterioro mientras se mida al valor razonable, conforme a la nota 3. La conclusión no extiende la venta de A a los otros casos ni crea criterios de deterioro fuera de la remisión oficial.Texto oficialRegla oficial que ilustra10 conexiones15. · Página PDF 7916. · Página PDF 79a) · Página PDF 7917. · Página PDF 7921. · Página PDF 803 · Página PDF 8022. · Página PDF 8011. · Página PDF 7912. · Página PDF 7913. · Página PDF 79"
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_costo-de-estudios-proyectos-y-programas-de-inversion_ce-reconocimiento-valorizacion",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ce-reconocimiento-valorizacion",
+          "ejemplos": 1,
+          "rotulos": [
+            "Caso hipotético e ilustrativo"
+          ],
+          "fuentes": 6,
+          "texto": "Ejemplo pedagógicoAcumulación y destino final de un proyecto institucionalCaso hipotético e ilustrativoSupuestosHechos hipotéticos: una municipalidad ejecuta un proyecto de inversión para construir un bien institucional que quedará bajo su control. Durante el año incurre en costos administrativos directamente asociados de 30 y de obras civiles de 70; todas las cifras son ilustrativas y no parámetros oficiales.El proyecto está en desarrollo durante el periodo y termina posteriormente con la formación del bien institucional previsto. No se trata de un programa de inversión ni de un bien construido para un tercero.Pregunta: ¿cómo se reconocen los costos durante el año, al cierre del periodo y al término del proyecto?DesarrolloLos desembolsos corresponden a las clases que la letra b del numeral 3 asocia directamente a un proyecto: administrativos y de obras civiles.Durante el año se reconocen 100 en cuentas especiales de activos —Costos de Inversión— conforme al numeral 4.Al término del periodo, esos movimientos se traspasan a Costos Acumulados de Proyectos de Inversión, identificando el proyecto (numeral 5).Al finalizar, se saldan los costos acumulados y se reconoce el bien en las cuentas pertinentes (numeral 6); por ser un bien institucional, su reconocimiento y valorización se efectúan conforme a Bienes de Uso (numeral 8).Si los hechos fueran distintos y el proyecto no terminara en un bien institucional ni en un bien nacional de uso público controlado, el numeral 9 exigiría gasto patrimonial al menos en cada fecha de presentación.Con los hechos hipotéticos, el proyecto acumula 100 durante su ejecución y cierre del periodo, y al término se trasladan esos saldos al reconocimiento del bien institucional conforme a Bienes de Uso. La conclusión no fija una vida útil ni una depreciación, no aplica reglas de programas a la municipalidad y no se extiende a proyectos para terceros o estudios básicos sin proyecto. Las cifras son solo ilustrativas.Texto oficialRegla oficial que ilustra6 conexionesb) · Página PDF 824. · Página PDF 825. · Página PDF 826. · Página PDF 838. · Página PDF 839. · Página PDF 83"
+        }
+      },
+      {
+        "id": "captura_04_casos_hipoteticos_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 124561
+        }
+      },
+      {
+        "id": "ejemplos_oficiales_no_son_casos_nuevos",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "pi-ejemplos-oficiales",
+          "ejemplosNuevos": 0,
+          "texto": "Explicación pedagógicaAlgunos ejemplos de Propiedades de Inversión —ejemplos oficiales—¿Qué tres casos enumera literalmente la Resolución como ejemplos de esta categoría?Los siguientes son ejemplos oficiales incluidos en el numeral 24 de la Resolución, no casos pedagógicos creados por la aplicación. Se mantienen separados de los bloques rotulados como hipotéticos y no alteran su procedencia.Casos del numeral 24Un terreno mantenido para obtener plusvalías a largo plazo y no para venderlo dentro del curso ordinario de las operaciones (letra a).Un inmueble o terreno sin un destino determinado (letra b).Un inmueble propiedad de la entidad destinado a arriendo en régimen comercial (letra c).Estos ejemplos ilustran el concepto del numeral 2 y la inclusión del numeral 3: plusvalía sin venta ordinaria, ausencia de destino y arriendo comercial. No sustituyen las condiciones de reconocimiento del numeral 5 ni autorizan a clasificar otros inmuebles sin conocer su finalidad.Texto oficialBase oficial de la sección4 conexiones24. · Página PDF 80a) · Página PDF 80b) · Página PDF 80c) · Página PDF 80",
+          "fuentes": [
+            "#/normativa/materia/propiedades-de-inversion/oficial/cgr-resolucion-1-2026%3Anumeral%3Apropiedades-de-inversion%3A24",
+            "#/normativa/materia/propiedades-de-inversion/oficial/cgr-resolucion-1-2026%3Aletra%3Apropiedades-de-inversion%3A24%3Aa",
+            "#/normativa/materia/propiedades-de-inversion/oficial/cgr-resolucion-1-2026%3Aletra%3Apropiedades-de-inversion%3A24%3Ab",
+            "#/normativa/materia/propiedades-de-inversion/oficial/cgr-resolucion-1-2026%3Aletra%3Apropiedades-de-inversion%3A24%3Ac"
+          ]
+        }
+      },
+      {
+        "id": "captura_05_ejemplos_oficiales_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 119998
+        }
+      },
+      {
+        "id": "oficial_existencias_8_secciones_orden",
+        "resultado": "superado",
+        "detalle": {
+          "secciones": [
+            "cgr-resolucion-1-2026:seccion:existencias:alcance",
+            "cgr-resolucion-1-2026:seccion:existencias:concepto",
+            "cgr-resolucion-1-2026:seccion:existencias:valorizacion-inicial",
+            "cgr-resolucion-1-2026:seccion:existencias:valorizacion-posterior",
+            "cgr-resolucion-1-2026:seccion:existencias:metodo-de-calculo-del-costo-de-existencias",
+            "cgr-resolucion-1-2026:seccion:existencias:reconocimiento-como-un-gasto",
+            "cgr-resolucion-1-2026:seccion:existencias:informacion-a-revelar",
+            "cgr-resolucion-1-2026:seccion:existencias:referencia"
+          ],
+          "acapites": 1,
+          "montados": 9
+        }
+      },
+      {
+        "id": "oficial_existencias_59_unidades_y_tipos",
+        "resultado": "superado",
+        "detalle": {
+          "total": 59,
+          "tipos": {
+            "acapite": 1,
+            "seccion": 8,
+            "numeral": 30,
+            "letra": 20
+          },
+          "duplicados": 0
+        }
+      },
+      {
+        "id": "oficial_propiedades-de-inversion_11_secciones_orden",
+        "resultado": "superado",
+        "detalle": {
+          "secciones": [
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:alcance",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:concepto",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:reconocimiento",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:valorizacion-inicial",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:valorizacion-posterior",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:baja-de-propiedades-de-inversion",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:deterioro",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:reclasificacion",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:algunos-ejemplos-de-propiedades-de-inversion",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:informacion-a-revelar",
+            "cgr-resolucion-1-2026:seccion:propiedades-de-inversion:referencia"
+          ],
+          "acapites": 1,
+          "montados": 13
+        }
+      },
+      {
+        "id": "oficial_propiedades-de-inversion_61_unidades_y_tipos",
+        "resultado": "superado",
+        "detalle": {
+          "total": 61,
+          "tipos": {
+            "acapite": 1,
+            "seccion": 11,
+            "numeral": 31,
+            "letra": 17,
+            "nota_al_pie": 1
+          },
+          "duplicados": 0
+        }
+      },
+      {
+        "id": "oficial_costo-de-estudios-proyectos-y-programas-de-inversion_6_secciones_orden",
+        "resultado": "superado",
+        "detalle": {
+          "secciones": [
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:alcance",
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:concepto",
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:reconocimiento-y-valorizacion",
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:costos-asociados-a-programas-de-inversion-aplica-al-gobierno-central",
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:anticipos-a-contratistas",
+            "cgr-resolucion-1-2026:seccion:costo-de-estudios-proyectos-y-programas-de-inversion:referencia"
+          ],
+          "acapites": 1,
+          "montados": 7
+        }
+      },
+      {
+        "id": "oficial_costo-de-estudios-proyectos-y-programas-de-inversion_36_unidades_y_tipos",
+        "resultado": "superado",
+        "detalle": {
+          "total": 36,
+          "tipos": {
+            "acapite": 1,
+            "seccion": 6,
+            "numeral": 24,
+            "letra": 5
+          },
+          "duplicados": 0
+        }
+      },
+      {
+        "id": "nota_3_asociada_acapite_sin_convertir_en_numeral",
+        "resultado": "superado",
+        "detalle": {
+          "existe": true,
+          "tipo": "nota_al_pie",
+          "visible": true,
+          "bajoAcapite": true,
+          "texto": "3\t\nLas propiedades de inversión medidas al valor razonable no están sujetas a la aplicación de deterioro. Ver numerales \n12 y 13 de la norma de Deterioro de Activos Generadores y no Generadores de Efectivo.",
+          "esperado": "3\t\nLas propiedades de inversión medidas al valor razonable no están sujetas a la aplicación de deterioro. Ver numerales \n12 y 13 de la norma de Deterioro de Activos Generadores y no Generadores de Efectivo.",
+          "toggle": 0,
+          "ficha": 1,
+          "duplicadas": 1
+        }
+      },
+      {
+        "id": "captura_06_nota_3_propiedades_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 96782
+        }
+      },
+      {
+        "id": "profundo_cgr-resolucion-1-2026:letra:existencias:29:g_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "seccionAbierta": true,
+          "padreAbierto": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "g)\t Las circunstancias o hechos imprevistos que han producido la reversión de las\nrebajas de las existencias.",
+          "montados": 17
+        }
+      },
+      {
+        "id": "profundo_cgr-resolucion-1-2026:letra:costo-de-estudios-proyectos-y-programas-de-inversion:12:b_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "seccionAbierta": true,
+          "padreAbierto": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "b) \tPor su parte, si el proyecto termina en periodos posteriores al inicio del uso del\nactivo, el efecto acumulado de la depreciación se contabilizará en resultados \nacumulados de manera de no distorsionar el resultado del ejercicio en curso.",
+          "montados": 23
+        }
+      },
+      {
+        "id": "expansion_independiente_dentro_existencias",
+        "resultado": "superado",
+        "detalle": {
+          "info": true,
+          "alcance": false
+        }
+      },
+      {
+        "id": "expansion_sin_estados_cruzados_entre_materias",
+        "resultado": "superado",
+        "detalle": {
+          "abiertas": [],
+          "infoExistencias": false
+        }
+      },
+      {
+        "id": "ficha_escritorio_sin_salto",
+        "resultado": "superado",
+        "detalle": {
+          "inicio": {
+            "tag": "inicio",
+            "scrollTop": 1689,
+            "unitTop": 271,
+            "panelVisible": null,
+            "panelCount": 0
+          },
+          "abierta": {
+            "tag": "abierta",
+            "scrollTop": 1689,
+            "unitTop": 271,
+            "panelVisible": true,
+            "panelCount": 1
+          }
+        }
+      },
+      {
+        "id": "ficha_pdf_local_y_referencia_resuelta",
+        "resultado": "superado",
+        "detalle": {
+          "unidad": "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:19",
+          "pdf": [
+            "data_sources/NICSP%202026.pdf#page=79",
+            "data_sources/NICSP%202026.pdf#page=80"
+          ],
+          "ref": "#/normativa/materia/instrumentos-financieros/oficial/cgr-resolucion-1-2026%3Aacapite%3Ainstrumentos-financieros",
+          "lateral": true
+        }
+      },
+      {
+        "id": "captura_07_ficha_referencia_escritorio.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 131072
+        }
+      },
+      {
+        "id": "movil_ficha_inline_sin_horizontal",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false
+        }
+      },
+      {
+        "id": "captura_08_movil_375_ficha_inline.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 34160
+        }
+      },
+      {
+        "id": "busqueda_oficial_existencias",
+        "resultado": "superado",
+        "detalle": {
+          "count": 7,
+          "href": "#/normativa/materia/existencias/oficial/cgr-resolucion-1-2026%3Anumeral%3Aexistencias%3A13"
+        }
+      },
+      {
+        "id": "busqueda_oficial_abre_unidad",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_ejemplos_existencias",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "destinos": [
+            "#/normativa/materia/existencias/seccion/ex-reconocimiento-gasto"
+          ]
+        }
+      },
+      {
+        "id": "busqueda_ejemplos_propiedades-de-inversion",
+        "resultado": "superado",
+        "detalle": {
+          "count": 2,
+          "destinos": [
+            "#/normativa/materia/propiedades-de-inversion/seccion/pi-reconocimiento",
+            "#/normativa/materia/propiedades-de-inversion/seccion/pi-reclasificacion"
+          ]
+        }
+      },
+      {
+        "id": "busqueda_ejemplos_costo-de-estudios-proyectos-y-programas-de-inversion",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "destinos": [
+            "#/normativa/materia/costo-de-estudios-proyectos-y-programas-de-inversion/seccion/ce-reconocimiento-valorizacion"
+          ]
+        }
+      },
+      {
+        "id": "busqueda_editorial_abre_seccion_unica",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_existencias_destino",
+        "resultado": "superado",
+        "detalle": {
+          "visible": true,
+          "texto": "g)\t Las circunstancias o hechos imprevistos que han producido la reversión de las\nrebajas de las existencias."
+        }
+      },
+      {
+        "id": "offline_file_existencias_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=54"
+        }
+      },
+      {
+        "id": "offline_file_propiedades-de-inversion_destino",
+        "resultado": "superado",
+        "detalle": {
+          "visible": true,
+          "texto": "3\t\nLas propiedades de inversión medidas al valor razonable no están sujetas a la aplicación de deterioro. Ver numerales \n12 y 13 de la norma de Deterioro de Activos Generadores y no Generadores de Efectivo."
+        }
+      },
+      {
+        "id": "offline_file_propiedades-de-inversion_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=80"
+        }
+      },
+      {
+        "id": "offline_file_costo-de-estudios-proyectos-y-programas-de-inversion_destino",
+        "resultado": "superado",
+        "detalle": {
+          "visible": true,
+          "texto": "b) \tPor su parte, si el proyecto termina en periodos posteriores al inicio del uso del\nactivo, el efecto acumulado de la depreciación se contabilizará en resultados \nacumulados de manera de no distorsionar el resultado del ejercicio en curso."
+        }
+      },
+      {
+        "id": "offline_file_costo-de-estudios-proyectos-y-programas-de-inversion_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=83"
+        }
+      },
+      {
+        "id": "offline_file_ejemplo_editorial",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "captura_09_offline_file_propiedades.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 108709
+        }
+      },
+      {
+        "id": "consola_sin_errores",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      },
+      {
+        "id": "recursos_sin_404",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      }
+    ],
+    "total": 48,
+    "superados": 48,
+    "fallidos": 0,
+    "errores_consola": [],
+    "errores_http": [],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_10/00_portada_9_35_1440.png",
+        "bytes": 107312
+      },
+      {
+        "archivo": "controles/visuales_10/editorial_existencias_1440.png",
+        "bytes": 115984
+      },
+      {
+        "archivo": "controles/visuales_10/editorial_propiedades-de-inversion_1440.png",
+        "bytes": 109783
+      },
+      {
+        "archivo": "controles/visuales_10/editorial_costo-de-estudios-proyectos-y-programas-de-inversion_1440.png",
+        "bytes": 122763
+      },
+      {
+        "archivo": "controles/visuales_10/04_casos_hipoteticos_1440.png",
+        "bytes": 124561
+      },
+      {
+        "archivo": "controles/visuales_10/05_ejemplos_oficiales_1440.png",
+        "bytes": 119998
+      },
+      {
+        "archivo": "controles/visuales_10/06_nota_3_propiedades_1440.png",
+        "bytes": 96782
+      },
+      {
+        "archivo": "controles/visuales_10/07_ficha_referencia_escritorio.png",
+        "bytes": 131072
+      },
+      {
+        "archivo": "controles/visuales_10/08_movil_375_ficha_inline.png",
+        "bytes": 34160
+      },
+      {
+        "archivo": "controles/visuales_10/09_offline_file_propiedades.png",
+        "bytes": 108709
+      }
+    ],
+    "recursos_ultima_pagina": 0,
+    "viewports": [
+      375,
+      1366,
+      1440
+    ]
+  },
+  "regresiones": {
+    "resultado_general": "superado",
+    "criterio": "Siete regresiones aplicables superadas tras la integración del lote 04. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta (referencia embebida js/data.js?v=3, control datos_embebidos_referenciados) es anterior a la línea base y fue documentada en el Anexo 7A; el offline se verifica con las pruebas vigentes (offline_4A y las rutas file:// del lote 04). Las regresiones HTTP y descargas se ejecutaron con un servidor de prueba en 127.0.0.1:7100 que fue detenido y verificado libre antes de validar la evidencia (servidor_prueba_detenido=true).",
+    "fecha": "2026-11-29",
+    "ejecutados": [
+      {
+        "comando": "node scripts/probar_interaccion_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansión, contracción y navegación dirigida."
+      },
+      {
+        "comando": "node scripts/probar_vinculos_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 públicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados.",
+        "informe": "controles/vinculos_cuentas_6.json"
+      },
+      {
+        "comando": "python scripts/controlar_integracion.py",
+        "resultado": "superado",
+        "evidencia": "19 controles superados y 0 fallidos; estado desplegado_local_prototipo_actualizado.",
+        "informe": "controles/integracion_local.json"
+      },
+      {
+        "comando": "python scripts/probar_ajustes_6.py (servidor 7316)",
+        "resultado": "superado",
+        "evidencia": "47 superados / 0 fallidos; 11 capturas visuales generadas en esta ejecución.",
+        "informe": "controles/ajustes_interaccion_6.json"
+      },
+      {
+        "comando": "python scripts/probar_http_4A.py (servidor 7100, detenido tras la prueba)",
+        "resultado": "superado",
+        "evidencia": "15 descargas con MIME, bytes y SHA-256 conformes; 21 rutas principales incluidos 404/403/400.",
+        "informe": "controles/http_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline_4A.py",
+        "resultado": "superado",
+        "evidencia": "7 rutas file:// operativas; perfiles temporales eliminados.",
+        "informe": "controles/offline_4A.json"
+      },
+      {
+        "comando": "python scripts/controlar_descargas_4A.py",
+        "resultado": "superado",
+        "evidencia": "16 controles superados y 0 fallidos; 15 descargas, planes y excepción documental de la cuenta 930; evidencia http_4A vigente con servidor de prueba detenido.",
+        "informe": "controles/descargas_4A.json"
+      }
+    ],
+    "no_aplicables": [
+      {
+        "comando": "python scripts/probar_offline.py",
+        "resultado": "fallido_control_legado_no_aplicable",
+        "evidencia": "Falla solo en datos_embebidos_referenciados por la expectativa js/data.js?v=3 anterior a la línea base (Anexo 7A); no se presenta como superado ni se utiliza para acreditar el offline vigente."
+      }
+    ],
+    "notas": [
+      "Los servidores temporales de los puertos 7319, 7316 y 7100 fueron detenidos al terminar sus pruebas y cada puerto fue verificado libre.",
+      "controlar_descargas_4A.py exige la evidencia http_4A.json con servidor_prueba_detenido=true; el indicador se actualizó solo después de verificar que el puerto 7100 quedó libre.",
+      "Los controles 7A y 7B no se reejecutaron porque hardcodean métricas históricas 4/40; se conservan sus informes vigentes y se ejecutaron las regresiones aplicables documentadas para este lote."
+    ]
+  },
+  "comandos": [
+    "python scripts/generar_datos.py",
+    "node servidor.mjs --host 127.0.0.1 --port 7319",
+    "node scripts/probar_lote_04_activos_mediciones.js",
+    "python scripts/controlar_lote_04_activos_mediciones.py",
+    "Las regresiones y sus comandos se detallan en controles/regresiones_lote_04_activos_mediciones.json"
+  ],
+  "capturas": "controles/visuales_10/",
+  "pendientes_y_limites": [
+    "La explicación detallada cubre nueve materias; 35 acápites permanecen con explicación pendiente.",
+    "Los controles de los Anexos 7A y 7B no se reejecutaron porque hardcodean las métricas 4/40 anteriores a los lotes editoriales; su conservación se acredita con informes vigentes y pruebas de este lote.",
+    "El control legado scripts/probar_offline.py no se marca como superado: conserva la expectativa obsoleta js/data.js?v=3; el offline se verifica con offline_4A y las rutas file:// del lote 04.",
+    "El contenido pedagógico y los cuatro ejemplos hipotéticos no son texto oficial ni interpretación de la CGR; los tres ejemplos del numeral 24 de Propiedades de Inversión son oficiales.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica independiente ni validación por la CGR.",
+    "Las remisiones a otras normas no desarrollan sus procedimientos ni completan vacíos con fuentes externas.",
+    "Procedimientos no fue actualizado con el Manual 2026, límite preexistente y ajeno a este lote.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

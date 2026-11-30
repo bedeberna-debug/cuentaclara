@@ -1,0 +1,70 @@
+{
+  "resultado_general": "superado",
+  "servidor_detenido": true,
+  "servidor": {
+    "comando": "npm run dev -- --host 127.0.0.1 --port 7100",
+    "inicio": "superado",
+    "controles_http": 15,
+    "resultado_http": "superado",
+    "detalle_http": "controles/http.json",
+    "cierre_comprobado": "La URL local dejó de responder antes de registrar este resultado"
+  },
+  "navegador": {
+    "rutas": {
+      "Inicio": "superado",
+      "Normativa": "superado",
+      "Clasificador": "superado",
+      "Plan Municipal": "superado",
+      "Plan Público": "superado",
+      "Procedimientos Municipal": "superado",
+      "Procedimientos Público": "superado"
+    },
+    "normativa": {
+      "busqueda": "de acuerdo con la norma de Cambios en las Estimaciones",
+      "resultados_observados": 1,
+      "apertura_unidad": "cgr-resolucion-1-2026:numeral:impuestos:10",
+      "unidad_correcta_y_texto_literal_visible": true,
+      "enlace_pdf_accionado": true,
+      "pdf_http_200": true,
+      "pdf_content_type": "application/pdf",
+      "pdf_bytes": 7881136,
+      "pdf_sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e"
+    },
+    "planes": {
+      "municipal": {
+        "arbol": "superado",
+        "indice": "superado",
+        "busqueda_codigo_930": "superado",
+        "busqueda_denominacion": "superado",
+        "detalle_930": "930 — Otras Cuentas de Responsabilidades o Derechos Eventuales",
+        "lookup_930": "9.930",
+        "sin_nodo_93": true
+      },
+      "publico": {
+        "arbol": "superado",
+        "indice": "superado",
+        "busqueda_codigo_930": "superado",
+        "busqueda_denominacion": "superado",
+        "detalle_930": "930 — OTRAS CUENTAS DE RESPONSABILIDADES O DERECHOS EVENTUALES",
+        "lookup_930": "9.930",
+        "sin_nodo_93": true
+      }
+    },
+    "tema_claro_oscuro_claro": "superado",
+    "errores_consola_durante_recorrido": [],
+    "solicitudes_dominios_externos": [],
+    "solicitudes_carga_inicial": 11,
+    "respuestas_http_carga_inicial_200": 11,
+    "bytes_transferidos_carga_inicial": 18113658,
+    "dom_content_loaded_ms_observado": 844,
+    "desbordamiento_horizontal_observado": false,
+    "revision_visual": "Inicio y Plan Público revisados mediante capturas; aviso temporal, datos y jerarquía 9 > 930 visibles"
+  },
+  "offline": {
+    "resultado": "superado",
+    "metodo": "Edge headless, apertura file:// sin servidor",
+    "inicio_y_datos_embebidos": "superado",
+    "detalle": "controles/offline.json"
+  },
+  "alcance": "Pruebas básicas de integración y humo; no constituyen revisión exhaustiva de contenido, validación jurídica ni certificación productiva."
+}

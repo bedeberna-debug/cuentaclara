@@ -1,0 +1,61 @@
+{
+  "resultado_general": "superado",
+  "criterio": "Siete regresiones aplicables superadas. Un control legado no aplicable se conserva como fallido y no se contabiliza como regresión del lote porque su expectativa de versión ya era anterior a la línea base.",
+  "ejecutados": [
+    {
+      "comando": "node scripts/probar_interaccion_6.js",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansión, contracción y navegación dirigida."
+    },
+    {
+      "comando": "node scripts/probar_vinculos_6.js",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 públicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados."
+    },
+    {
+      "comando": "python scripts/controlar_integracion.py",
+      "resultado": "superado",
+      "evidencia": "19 controles, 0 fallidos; estado desplegado_local_prototipo_actualizado.",
+      "informe": "controles/integracion_local.json"
+    },
+    {
+      "comando": "python scripts/controlar_descargas_4A.py",
+      "resultado": "superado",
+      "evidencia": "16 controles, 0 fallidos; 15 descargas, planes y excepción documental de la cuenta 930.",
+      "informe": "controles/descargas_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_ajustes_6.py",
+      "resultado": "superado",
+      "evidencia": "47 controles, 0 fallidos; Clasificador, planes, procedimientos, popovers, selector lateral y capturas.",
+      "informe": "controles/ajustes_interaccion_6.json"
+    },
+    {
+      "comando": "python scripts/probar_http_4A.py",
+      "resultado": "superado",
+      "evidencia": "15 descargas y 21 rutas principales superadas, con MIME, tamaño y hash.",
+      "informe": "controles/http_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_offline_4A.py",
+      "resultado": "superado",
+      "evidencia": "7 rutas file:// superadas y perfiles temporales eliminados.",
+      "informe": "controles/offline_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_offline.py",
+      "resultado": "fallido_control_legado_no_aplicable",
+      "aplicable_al_veredicto": false,
+      "evidencia": "La aplicación despliega, muestra Inicio, no presenta error de carga y conserva el aviso temporal. Falla únicamente datos_embebidos_referenciados porque el script exige js/data.js?v=3; la línea base previa ya referenciada una versión posterior.",
+      "cobertura_sustituta": "scripts/probar_offline_4A.py y scripts/probar_lote_01_marco_conceptual.js comprueban file:// con la referencia real actual, recorridos y recursos locales.",
+      "informe": "controles/offline.json"
+    }
+  ],
+  "resumen": {
+    "regresiones_aplicables": 7,
+    "regresiones_aplicables_superadas": 7,
+    "controles_legados_no_aplicables": 1
+  },
+  "preservacion": "js/cuentas.js, app.html, Clasificador, planes, procedimientos, datos, descargas y fuentes se comparan byte por byte en controlar_lote_01_marco_conceptual.py.",
+  "limite": "El control legado no se modificó porque estaba fuera del alcance; su fallo se documenta y no se presenta como superado."
+}

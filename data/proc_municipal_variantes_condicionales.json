@@ -1,0 +1,1717 @@
+[
+  {
+    "Codigo_Proc": "A-02",
+    "Variable": "Momento_del_exceso",
+    "Condicion": "Ejercicio vigente",
+    "Asiento_Aplica": "A-02-A-01 a A-02-A-03",
+    "Diferencia_vs_Alternativa": "Regularización presupuestaria directa; no requiere ajuste a la apertura"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Variable": "Momento_del_exceso",
+    "Condicion": "Ejercicios anteriores",
+    "Asiento_Aplica": "A-02-B-01 a A-02-B-03",
+    "Diferencia_vs_Alternativa": "Ajuste a la apertura contra Resultados Acumulados (31102); requiere autorización CGR previa"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Variable": "Momento_del_exceso",
+    "Condicion": "Ejercicio vigente",
+    "Asiento_Aplica": "A-03-A-01 a A-03-A-03",
+    "Diferencia_vs_Alternativa": "Regularización presupuestaria directa; no requiere ajuste a la apertura"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Variable": "Momento_del_exceso",
+    "Condicion": "Ejercicios anteriores",
+    "Asiento_Aplica": "A-03-B-01 a A-03-B-03",
+    "Diferencia_vs_Alternativa": "Ajuste a la apertura contra Resultados Acumulados (31102); requiere autorización CGR previa; devengamiento obligación contra Otros Gastos Corrientes (21526)"
+  },
+  {
+    "Codigo_Proc": "A-06",
+    "Variable": "Forma_recuperacion",
+    "Condicion": "Recuperación por efectivo",
+    "Asiento_Aplica": "A-06-05",
+    "Diferencia_vs_Alternativa": "Ingreso a disponibilidades (11101/02/03)"
+  },
+  {
+    "Codigo_Proc": "A-06",
+    "Variable": "Forma_recuperacion",
+    "Condicion": "Recuperación por descuento planilla",
+    "Asiento_Aplica": "A-06-06",
+    "Diferencia_vs_Alternativa": "Retención judicial o similar (21413) contra deudor"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Variable": "Tipo_credito",
+    "Condicion": "Documentos protestados",
+    "Asiento_Aplica": "A-07-03",
+    "Diferencia_vs_Alternativa": "Haber: 11601 Documentos Protestados"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Variable": "Tipo_credito",
+    "Condicion": "Deudores detrimento patrimonial",
+    "Asiento_Aplica": "A-07-03",
+    "Diferencia_vs_Alternativa": "Haber: 11605 Deudores Detrimento Patrimonial de Fondos"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Variable": "Posee_Juzgado_Policia_Local",
+    "Condicion": "Municipalidad CON Juzgado de Policía Local",
+    "Asiento_Aplica": "B-02-A-01 a B-02-A-04",
+    "Diferencia_vs_Alternativa": "Cobra multa por otra comuna: 20% beneficio municipal, 80% a transferir"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Variable": "Posee_Juzgado_Policia_Local",
+    "Condicion": "Municipalidad SIN Juzgado de Policía Local",
+    "Asiento_Aplica": "B-02-B-01 a B-02-B-02",
+    "Diferencia_vs_Alternativa": "Recibe 80% de otra municipalidad que cobró la multa"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Variable": "Rol_municipio",
+    "Condicion": "Municipio que COBRA multa por otra (incorporada en Registro)",
+    "Asiento_Aplica": "B-03-A-01 a B-03-A-05",
+    "Diferencia_vs_Alternativa": "20% beneficio municipal, 80%+arancel a Registro"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Variable": "Rol_municipio",
+    "Condicion": "Municipio EMISOR de la multa",
+    "Asiento_Aplica": "B-03-B-01 a B-03-B-02",
+    "Diferencia_vs_Alternativa": "Recibe 80% desde Registro de Multas No Pagadas"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Variable": "Momento_percepcion",
+    "Condicion": "En el MISMO ejercicio presupuestario",
+    "Asiento_Aplica": "B-04-02",
+    "Diferencia_vs_Alternativa": "Percepción directa contra Deudores Presupuestarios"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Variable": "Momento_percepcion",
+    "Condicion": "En ejercicio presupuestario SIGUIENTE",
+    "Asiento_Aplica": "B-04-03",
+    "Diferencia_vs_Alternativa": "Multa va a 1151210 Ingresos por Percibir; arancel se percibe directo"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Variable": "Destino_multa",
+    "Condicion": "60% Municipalidad",
+    "Asiento_Aplica": "B-05-01",
+    "Diferencia_vs_Alternativa": "Cuenta 1150802003 - Multas Ley de Alcoholes De Beneficio Municipal"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Variable": "Destino_multa",
+    "Condicion": "40% Servicios de Salud",
+    "Asiento_Aplica": "B-05-03 a B-05-04",
+    "Diferencia_vs_Alternativa": "Transferencia corriente a Servicios de Salud, depósito en Tesorerías en 5 días"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Variable": "Tipo_multa",
+    "Condicion": "Detectada por equipos de registro de infracciones",
+    "Asiento_Aplica": "B-06-01 a B-06-04",
+    "Diferencia_vs_Alternativa": "100% a Fondo Común Municipal (no queda nada a beneficio municipal)"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Variable": "Envio_Registro",
+    "Condicion": "Multa enviada al Registro de Multas No Pagadas",
+    "Asiento_Aplica": "B-07-06 a B-07-09",
+    "Diferencia_vs_Alternativa": "Se añade arancel de cargo del infractor; pago a Registro"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Variable": "Envio_Registro",
+    "Condicion": "Multa NO enviada al Registro",
+    "Asiento_Aplica": "B-07-01 a B-07-05",
+    "Diferencia_vs_Alternativa": "Solo distribución 50/50 entre municipalidad y Fondo Común, sin arancel"
+  },
+  {
+    "Codigo_Proc": "B-08",
+    "Variable": "Rol_municipio",
+    "Condicion": "Municipio que COBRA multa TAG por otra",
+    "Asiento_Aplica": "B-08-A-01 a B-08-A-06",
+    "Diferencia_vs_Alternativa": "Distribución a Fondo Común (50%), municipio emisor (50%), Registro (arancel)"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Variable": "Rol_municipio",
+    "Condicion": "Municipalidad que CURSÓ la infracción y cobra directamente",
+    "Asiento_Aplica": "B-09-A-01 a B-09-A-02",
+    "Diferencia_vs_Alternativa": "100% beneficio municipal directo"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Variable": "Rol_municipio",
+    "Condicion": "Municipio distinto al que cursó (cobra y debe enterar)",
+    "Asiento_Aplica": "B-09-B-01 a B-09-B-06",
+    "Diferencia_vs_Alternativa": "100% enterado al municipio emisor; municipio emisor recibe como transferencia"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Variable": "Tipo_operacion",
+    "Condicion": "Anticipos de fondos en moneda extranjera",
+    "Asiento_Aplica": "C-02-01 y C-02-02",
+    "Diferencia_vs_Alternativa": "Afecta cuentas del subgrupo 114 (Anticipos y Aplicación de Fondos) vs 21604 Fluctuación de Cambios"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Variable": "Tipo_operacion",
+    "Condicion": "Depósitos de terceros en moneda extranjera",
+    "Asiento_Aplica": "C-02-03 y C-02-04",
+    "Diferencia_vs_Alternativa": "Afecta cuentas del subgrupo 214 (Depósitos de Terceros) vs 11604/21604 Fluctuación de Cambios"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Variable": "Direccion_variacion",
+    "Condicion": "Aumento del tipo de cambio",
+    "Asiento_Aplica": "C-02-01 (anticipos) o C-02-03 (depósitos)",
+    "Diferencia_vs_Alternativa": "Deudor: anticipos/depósitos; Acreedor: fluctuación de cambios"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Variable": "Direccion_variacion",
+    "Condicion": "Disminución del tipo de cambio",
+    "Asiento_Aplica": "C-02-02 (anticipos) o C-02-04 (depósitos)",
+    "Diferencia_vs_Alternativa": "Deudor: fluctuación de cambios; Acreedor: anticipos/depósitos"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Variable": "Tipo_depósito",
+    "Condicion": "Depósito a plazo renovable",
+    "Asiento_Aplica": "D-01-02",
+    "Diferencia_vs_Alternativa": "Capitalización de intereses ganados a la fecha"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Variable": "Tipo_depósito",
+    "Condicion": "Depósito a plazo no renovable",
+    "Asiento_Aplica": "D-01-01, D-01-03, D-01-04",
+    "Diferencia_vs_Alternativa": "No capitaliza intereses; directo a devengamiento y rescate"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Variable": "Gastos_financieros",
+    "Condicion": "Aplica comisión administradora",
+    "Asiento_Aplica": "D-02-05, D-02-06",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago de gastos financieros por comisión"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Variable": "Gastos_financieros",
+    "Condicion": "No aplica comisión",
+    "Asiento_Aplica": "D-02-01 a D-02-04",
+    "Diferencia_vs_Alternativa": "Solo inversión, revalorización, traspaso y percepción"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Variable": "Momento_rescate",
+    "Condicion": "Rescate en mismo ejercicio",
+    "Asiento_Aplica": "D-03-01, D-03-03 a D-03-08",
+    "Diferencia_vs_Alternativa": "No aplica constitución de inversión permanente ni intereses devengados no percibidos"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Variable": "Momento_rescate",
+    "Condicion": "Rescate en ejercicio futuro",
+    "Asiento_Aplica": "D-03-01 a D-03-08",
+    "Diferencia_vs_Alternativa": "Aplica reconocimiento de inversión permanente al 31/12 e intereses devengados no percibidos"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Variable": "Momento_rescate",
+    "Condicion": "Rescate en mismo ejercicio",
+    "Asiento_Aplica": "D-04-01, D-04-05 a D-04-07",
+    "Diferencia_vs_Alternativa": "No aplica constitución de inversión permanente"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Variable": "Momento_rescate",
+    "Condicion": "Rescate en ejercicio futuro",
+    "Asiento_Aplica": "D-04-01 a D-04-07",
+    "Diferencia_vs_Alternativa": "Aplica reconocimiento de inversión permanente al 31/12 y ajuste al valor razonable"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Variable": "Etapa_aporte",
+    "Condicion": "Obligación y egreso del aporte",
+    "Asiento_Aplica": "D-05-01, D-05-02",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago del aporte financiero"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Variable": "Etapa_aporte",
+    "Condicion": "Reembolso en acciones",
+    "Asiento_Aplica": "D-05-03",
+    "Diferencia_vs_Alternativa": "Conversión del aporte en acciones de la empresa"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Variable": "Etapa_aporte",
+    "Condicion": "Renta de acciones",
+    "Asiento_Aplica": "D-05-04, D-05-05",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción de dividendos"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Variable": "Etapa_aporte",
+    "Condicion": "Venta de acciones",
+    "Asiento_Aplica": "D-05-06 a D-05-08",
+    "Diferencia_vs_Alternativa": "Derecho, percepción y costo de venta de acciones"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Variable": "Momento_reajuste",
+    "Condicion": "Reajuste primer año",
+    "Asiento_Aplica": "D-07-03 a D-07-05",
+    "Diferencia_vs_Alternativa": "Reajuste financiero con compensación"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Variable": "Momento_reajuste",
+    "Condicion": "Reajuste después del primer año",
+    "Asiento_Aplica": "D-07-07",
+    "Diferencia_vs_Alternativa": "Reajuste económico directo a la cuenta de anticipos"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Variable": "Recuperación",
+    "Condicion": "Recuperación mediante incorporación a costos",
+    "Asiento_Aplica": "D-07-08 a D-07-10",
+    "Diferencia_vs_Alternativa": "Incorporación a estudios/proyectos y compensación presupuestaria"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Variable": "Origen_deudor",
+    "Condicion": "Deudor en ingresos por percibir",
+    "Asiento_Aplica": "D-08-01",
+    "Diferencia_vs_Alternativa": "Traspaso desde 1151210"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Variable": "Origen_deudor",
+    "Condicion": "Deudor en cuentas por cobrar o préstamos",
+    "Asiento_Aplica": "D-08-02",
+    "Diferencia_vs_Alternativa": "Traspaso desde 12101, 12102, 12306, 12309"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Variable": "Cobranza_judicial",
+    "Condicion": "Pasa a cobranza judicial",
+    "Asiento_Aplica": "D-08-03",
+    "Diferencia_vs_Alternativa": "Traspaso desde 12401 a 12402"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Variable": "Cobranza_judicial",
+    "Condicion": "No pasa a cobranza judicial",
+    "Asiento_Aplica": "D-08-04, D-08-05",
+    "Diferencia_vs_Alternativa": "Recuperación directa desde 12401"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Variable": "Diferencia_deterioro",
+    "Condicion": "Castigo con deterioro previo exacto",
+    "Asiento_Aplica": "D-10-01",
+    "Diferencia_vs_Alternativa": "Castigo contra deterioro acumulado sin diferencia"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Variable": "Diferencia_deterioro",
+    "Condicion": "Castigo sin deterioro previo o con diferencia",
+    "Asiento_Aplica": "D-10-02",
+    "Diferencia_vs_Alternativa": "Reconocimiento de pérdida adicional (53858) o contra deterioro acumulado"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Variable": "Tipo_crédito",
+    "Condicion": "Empréstito interno",
+    "Asiento_Aplica": "D-11-01 a D-11-09",
+    "Diferencia_vs_Alternativa": "Cuentas 23102/23114 y 1151401002"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Variable": "Tipo_crédito",
+    "Condicion": "Crédito de proveedores",
+    "Asiento_Aplica": "D-11-01 a D-11-09",
+    "Diferencia_vs_Alternativa": "Cuentas 23103/23115 y 1151401003"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Variable": "Vigencia",
+    "Condicion": "Corto plazo",
+    "Asiento_Aplica": "D-11-01 a D-11-03, D-11-05 a D-11-09",
+    "Diferencia_vs_Alternativa": "Cuentas 23102, 23103"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Variable": "Vigencia",
+    "Condicion": "Largo plazo",
+    "Asiento_Aplica": "D-11-01 a D-11-04",
+    "Diferencia_vs_Alternativa": "Cuentas 23114, 23115; reclasificación al 31/12"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Variable": "Etapa_servicio",
+    "Condicion": "Obtención del aporte",
+    "Asiento_Aplica": "D-12-01, D-12-02",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción del aporte SUBDERE"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Variable": "Etapa_servicio",
+    "Condicion": "Servicio de la deuda - IT",
+    "Asiento_Aplica": "D-12-03 a D-12-07",
+    "Diferencia_vs_Alternativa": "Devengamiento IT, ajuste UF, obligación, compensación y percepción diferencia"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Variable": "Etapa_servicio",
+    "Condicion": "Reclasificación 31/12",
+    "Asiento_Aplica": "D-12-08",
+    "Diferencia_vs_Alternativa": "Traspaso de corto a largo plazo según vigencia"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Variable": "Tipo_anticipo",
+    "Condicion": "Anticipo Fondo Común Municipal",
+    "Asiento_Aplica": "D-13-GM-01 a D-13-GM-09",
+    "Diferencia_vs_Alternativa": "Gestión municipal: anticipos, remesas y descuento vía IT"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Variable": "Tipo_anticipo",
+    "Condicion": "Anticipo Subvención MINEDUC",
+    "Asiento_Aplica": "D-13-ED-01 a D-13-ED-06",
+    "Diferencia_vs_Alternativa": "Departamento de Educación: subvenciones y descuentos"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Variable": "Tipo_anticipo",
+    "Condicion": "Anticipo Aporte Estatal Salud",
+    "Asiento_Aplica": "D-13-SA-01 a D-13-SA-06",
+    "Diferencia_vs_Alternativa": "Departamento de Salud: atención primaria y descuentos"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Variable": "Forma_devolución",
+    "Condicion": "Descuento remesa mensual FCM",
+    "Asiento_Aplica": "D-13-GM-04 a D-13-GM-06",
+    "Diferencia_vs_Alternativa": "Compensación presupuestaria con remesa del Fondo Común"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Variable": "Forma_devolución",
+    "Condicion": "Descuento recaudación IT",
+    "Asiento_Aplica": "D-13-GM-07 a D-13-GM-09",
+    "Diferencia_vs_Alternativa": "Compensación presupuestaria con recaudación del Impuesto Territorial"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Variable": "Etapa_fondo",
+    "Condicion": "Recepción de fondos",
+    "Asiento_Aplica": "E-01-01",
+    "Diferencia_vs_Alternativa": "Ingreso a disponibilidades y constitución de obligación"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Variable": "Etapa_fondo",
+    "Condicion": "Aplicación de fondos",
+    "Asiento_Aplica": "E-01-02",
+    "Diferencia_vs_Alternativa": "Egreso desde disponibilidades"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Variable": "Etapa_fondo",
+    "Condicion": "Rendición de cuentas",
+    "Asiento_Aplica": "E-01-03",
+    "Diferencia_vs_Alternativa": "Compensación entre obligación y fondos aplicados"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Variable": "Etapa_fondo",
+    "Condicion": "Devolución de saldo",
+    "Asiento_Aplica": "E-01-04",
+    "Diferencia_vs_Alternativa": "Egreso de recursos no utilizados"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Variable": "Origen_fondos",
+    "Condicion": "Subvención de educación",
+    "Asiento_Aplica": "E-02-03 a E-02-05",
+    "Diferencia_vs_Alternativa": "Cuentas 1150503003001 y 1150503003002"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Variable": "Origen_fondos",
+    "Condicion": "Facturación salud",
+    "Asiento_Aplica": "E-02-06, E-02-07",
+    "Diferencia_vs_Alternativa": "Cuenta 1150503006001"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Variable": "Gestión",
+    "Condicion": "Gestión municipal centralizada",
+    "Asiento_Aplica": "E-02-01, E-02-02",
+    "Diferencia_vs_Alternativa": "Recepción y traspaso a servicios incorporados"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Variable": "Gestión",
+    "Condicion": "Servicios incorporados (Educación/Salud)",
+    "Asiento_Aplica": "E-02-03 a E-02-07",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción directa"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Variable": "Etapa_FONASA",
+    "Condicion": "Entrega anticipo",
+    "Asiento_Aplica": "E-03-01",
+    "Diferencia_vs_Alternativa": "Anticipo a rendir cuenta para talonarios"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Variable": "Etapa_FONASA",
+    "Condicion": "Venta y rendición",
+    "Asiento_Aplica": "E-03-02, E-03-03",
+    "Diferencia_vs_Alternativa": "Ingreso por venta y transferencia a FONASA"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Variable": "Etapa_FONASA",
+    "Condicion": "Aplicación anticipo",
+    "Asiento_Aplica": "E-03-04",
+    "Diferencia_vs_Alternativa": "Compensación del anticipo contra obligación"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Variable": "Etapa_FONASA",
+    "Condicion": "Comisiones",
+    "Asiento_Aplica": "E-03-05, E-03-06",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción de comisiones"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Variable": "Responsabilidad",
+    "Condicion": "Sin responsables identificados",
+    "Asiento_Aplica": "E-04-01, E-04-03",
+    "Diferencia_vs_Alternativa": "Castigo presupuestario del detrimento"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Variable": "Responsabilidad",
+    "Condicion": "Con responsabilidad civil acreditada",
+    "Asiento_Aplica": "E-04-01, E-04-04, E-04-05",
+    "Diferencia_vs_Alternativa": "Constitución de deudor y restitución"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Variable": "Responsabilidad",
+    "Condicion": "Crédito incobrable",
+    "Asiento_Aplica": "E-04-06",
+    "Diferencia_vs_Alternativa": "Castigo presupuestario del deudor"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Variable": "Recuperación",
+    "Condicion": "Devolución indebida por FONASA",
+    "Asiento_Aplica": "E-04-02",
+    "Diferencia_vs_Alternativa": "Recuperación de multas objetadas indebidamente"
+  },
+  {
+    "Codigo_Proc": "E-05",
+    "Variable": "Destino_abono",
+    "Condicion": "Abono general",
+    "Asiento_Aplica": "E-05-01, E-05-02",
+    "Diferencia_vs_Alternativa": "Incluye fondos por enterar al Fondo Común Municipal (11108)"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Variable": "Etapa_IPS",
+    "Condicion": "Recepción y traspaso",
+    "Asiento_Aplica": "E-06-01, E-06-02",
+    "Diferencia_vs_Alternativa": "Fondos recibidos y anticipo a funcionarios"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Variable": "Etapa_IPS",
+    "Condicion": "Rendición y reintegro",
+    "Asiento_Aplica": "E-06-03, E-06-04",
+    "Diferencia_vs_Alternativa": "Compensación del anticipo y devolución de excedentes"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Variable": "Etapa_IPS",
+    "Condicion": "Rendición final al IPS",
+    "Asiento_Aplica": "E-06-05, E-06-06",
+    "Diferencia_vs_Alternativa": "Compensación de fondos aplicados y devolución de saldo"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Variable": "Etapa_IPS",
+    "Condicion": "Comisiones",
+    "Asiento_Aplica": "E-06-07, E-06-08",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción de comisiones"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Variable": "Forma_pago",
+    "Condicion": "Pago en una cuota",
+    "Asiento_Aplica": "F-01-01 a F-01-04",
+    "Diferencia_vs_Alternativa": "Devengamiento único, percepción única y pago FCM único"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Variable": "Forma_pago",
+    "Condicion": "Pago en dos cuotas dentro del plazo",
+    "Asiento_Aplica": "F-02-01 a F-02-08",
+    "Diferencia_vs_Alternativa": "Primera cuota + segunda cuota reajustada según IPC febrero-junio"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Variable": "Etapa_cuota",
+    "Condicion": "Primera cuota",
+    "Asiento_Aplica": "F-02-01 a F-02-04",
+    "Diferencia_vs_Alternativa": "Sin reajuste"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Variable": "Etapa_cuota",
+    "Condicion": "Segunda cuota",
+    "Asiento_Aplica": "F-02-05 a F-02-08",
+    "Diferencia_vs_Alternativa": "Con reajuste IPC e intereses/reajustes pagados al FCM"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Variable": "Tipo_pago",
+    "Condicion": "Pago total adeudado ejercicio y períodos anteriores",
+    "Asiento_Aplica": "F-03-A-01, F-03-A-02",
+    "Diferencia_vs_Alternativa": "Incluye permiso vigente, reajustes, multas e intereses"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Variable": "Tipo_pago",
+    "Condicion": "Segunda cuota ejercicio vigente",
+    "Asiento_Aplica": "F-03-B-01, F-03-B-02",
+    "Diferencia_vs_Alternativa": "Reajustes van a 1150302 (ejercicio vigente)"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Variable": "Tipo_pago",
+    "Condicion": "Segunda cuota ejercicios anteriores",
+    "Asiento_Aplica": "F-03-C-01, F-03-C-02",
+    "Diferencia_vs_Alternativa": "Reajustes van a 1151210 (previamente devengados)"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Variable": "Origen_reajuste",
+    "Condicion": "Ejercicio vigente",
+    "Asiento_Aplica": "F-03-A-01, F-03-B-01",
+    "Diferencia_vs_Alternativa": "Cuentas 1150302001001 y 1150302001002"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Variable": "Origen_reajuste",
+    "Condicion": "Ejercicios anteriores",
+    "Asiento_Aplica": "F-03-C-01",
+    "Diferencia_vs_Alternativa": "Cuenta 1151210 Ingresos por Percibir"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Variable": "Aporte_FCM",
+    "Condicion": "Municipio sin aporte al FCM",
+    "Asiento_Aplica": "F-04-A-01, F-04-A-02",
+    "Diferencia_vs_Alternativa": "Solo cuentas 1150301001 (sin 1002) y 43201"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Variable": "Aporte_FCM",
+    "Condicion": "Municipio con aporte al FCM",
+    "Asiento_Aplica": "F-04-B-01 a F-04-B-04",
+    "Diferencia_vs_Alternativa": "Incluye 1150301001002, 22107, 2152403091001. Santiago 55%, Providencia/Las Condes/Vitacura 65%"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Variable": "Mora",
+    "Condicion": "Cuota vencida ejercicio vigente",
+    "Asiento_Aplica": "F-05-01, F-05-02",
+    "Diferencia_vs_Alternativa": "Reajustes e intereses por mora"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Variable": "Origen_deuda",
+    "Condicion": "Permisos de circulación",
+    "Asiento_Aplica": "F-06-03, F-06-04",
+    "Diferencia_vs_Alternativa": "Cuenta 2152403090002"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Variable": "Origen_deuda",
+    "Condicion": "Patentes municipales",
+    "Asiento_Aplica": "F-06-03, F-06-04",
+    "Diferencia_vs_Alternativa": "Cuenta 2152403091002"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Variable": "Origen_deuda",
+    "Condicion": "Multas",
+    "Asiento_Aplica": "F-06-03, F-06-04",
+    "Diferencia_vs_Alternativa": "Cuenta 2152403092"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Variable": "Resultado_liquidación",
+    "Condicion": "Débito fiscal mayor que crédito fiscal",
+    "Asiento_Aplica": "F-07-03, F-07-04",
+    "Diferencia_vs_Alternativa": "Remanente a favor del Fisco; pago mediante 21525"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Variable": "Resultado_liquidación",
+    "Condicion": "Débito fiscal menor que crédito fiscal",
+    "Asiento_Aplica": "F-07-01, F-07-02",
+    "Diferencia_vs_Alternativa": "Remanente a favor institución; conversión a UTM"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Variable": "Momento_reintegro",
+    "Condicion": "Reintegro en MISMO ejercicio",
+    "Asiento_Aplica": "G-04-A-01, G-04-A-02",
+    "Diferencia_vs_Alternativa": "Compensación directa contra deudores por transferencias (12106) y cuentas por pagar (21524/21533)"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Variable": "Momento_reintegro",
+    "Condicion": "Reintegro en ejercicio SIGUIENTE",
+    "Asiento_Aplica": "G-04-B-01, G-04-B-02",
+    "Diferencia_vs_Alternativa": "Reintegro reconocido como ingreso corriente (1150899001) por devoluciones no provenientes de impuestos"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Variable": "Momento_rendicion",
+    "Condicion": "Rendición de cuenta en MISMO ejercicio",
+    "Asiento_Aplica": "G-06-03",
+    "Diferencia_vs_Alternativa": "Traspaso a ingresos patrimoniales grupo 44 (44103/44203)"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Variable": "Momento_rendicion",
+    "Condicion": "Rendición de cuenta en ejercicio SIGUIENTE",
+    "Asiento_Aplica": "G-06-04",
+    "Diferencia_vs_Alternativa": "Traspaso a Otros Ajustes de Ejercicios Anteriores (46399)"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Variable": "Reintegro",
+    "Condicion": "Recursos recibidos y NO utilizados",
+    "Asiento_Aplica": "G-06-05, G-06-06",
+    "Diferencia_vs_Alternativa": "Reintegro obligatorio a rentas generales de la Nación mediante 2152599"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Variable": "Perspectiva_contable",
+    "Condicion": "Gestión Municipal (otorga aporte)",
+    "Asiento_Aplica": "G-07-GM-01, G-07-GM-02",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago desde cuentas 54103 y 2152403101"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Variable": "Perspectiva_contable",
+    "Condicion": "Servicios Incorporados (reciben aporte)",
+    "Asiento_Aplica": "G-07-SI-01, G-07-SI-02",
+    "Diferencia_vs_Alternativa": "Devengamiento y percepción desde cuentas 1150503101 y 44103"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Variable": "Desembolsos_operar",
+    "Condicion": "Aplica gastos para puesta en marcha",
+    "Asiento_Aplica": "H-01-02, H-01-04",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago vía 21522"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Variable": "Provisión_desmantelamiento",
+    "Condicion": "Aplica provisión por desmantelamiento",
+    "Asiento_Aplica": "H-01-06",
+    "Diferencia_vs_Alternativa": "Reconocimiento económico vía 22409. Aplica Q-03"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Variable": "Financiamiento",
+    "Condicion": "Adquisición con pago en ejercicios futuros",
+    "Asiento_Aplica": "H-02-01 a H-02-10",
+    "Diferencia_vs_Alternativa": "Incluye crédito de proveedores, costos transacción, intereses, reclasificación y servicio deuda"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Variable": "Tipo_bien",
+    "Condicion": "Reemplazo en Bienes del Patrimonio Histórico",
+    "Asiento_Aplica": "H-08-01 a H-08-03",
+    "Diferencia_vs_Alternativa": "El repuesto debe ser de mismas características del activo principal"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Variable": "Vida_util",
+    "Condicion": "Vida útil extinguida",
+    "Asiento_Aplica": "H-09-02",
+    "Diferencia_vs_Alternativa": "Ajuste de depreciación acumulada contra el bien"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Variable": "Tipo_detrimento",
+    "Condicion": "Sustracción del bien",
+    "Asiento_Aplica": "H-12-01 a H-12-03",
+    "Diferencia_vs_Alternativa": "Baja patrimonial + cuentas de responsabilidad + cierre por causa fortuita"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Variable": "Tipo_detrimento",
+    "Condicion": "Daño físico total o parcial",
+    "Asiento_Aplica": "H-12-04 a H-12-06",
+    "Diferencia_vs_Alternativa": "Deterioro + baja total o disminución parcial + cuentas responsabilidad"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Variable": "Tipo_detrimento",
+    "Condicion": "Sustracción del bien",
+    "Asiento_Aplica": "H-13-01 a H-13-03, H-13-07",
+    "Diferencia_vs_Alternativa": "Baja + responsabilidad + constitución deudor"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Variable": "Tipo_detrimento",
+    "Condicion": "Daño físico total o parcial",
+    "Asiento_Aplica": "H-13-04 a H-13-06",
+    "Diferencia_vs_Alternativa": "Deterioro + baja/disminución + responsabilidad"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Variable": "Forma_recuperación",
+    "Condicion": "Recuperación monetaria por efectivo",
+    "Asiento_Aplica": "H-13-08, H-13-09",
+    "Diferencia_vs_Alternativa": "Devengamiento diferencial UTM + percepción en caja/bancos"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Variable": "Forma_recuperación",
+    "Condicion": "Recuperación monetaria por planilla",
+    "Asiento_Aplica": "H-13-08, H-13-10",
+    "Diferencia_vs_Alternativa": "Devengamiento diferencial UTM + descuento planilla vía 21521"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Variable": "Forma_recuperación",
+    "Condicion": "Reposición de bienes",
+    "Asiento_Aplica": "H-13-11",
+    "Diferencia_vs_Alternativa": "Reconocimiento de nuevos bienes contra deudor"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en el ejercicio",
+    "Asiento_Aplica": "H-15-01 a H-15-03",
+    "Diferencia_vs_Alternativa": "Devengamiento directo, percepción inmediata y costo de venta"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en ejercicios futuros",
+    "Asiento_Aplica": "H-16-01 a H-16-09",
+    "Diferencia_vs_Alternativa": "Incluye préstamo por venta a plazo, operación ficta compensación, intereses y reclasificación"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en el ejercicio",
+    "Asiento_Aplica": "H-17-01 a H-17-03",
+    "Diferencia_vs_Alternativa": "Devengamiento directo, percepción inmediata y costo de venta"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en ejercicios futuros",
+    "Asiento_Aplica": "H-18-01 a H-18-09",
+    "Diferencia_vs_Alternativa": "Incluye préstamo por venta a plazo, operación ficta compensación, intereses y reclasificación"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Variable": "Desembolsos_operar",
+    "Condicion": "Aplica gastos para puesta en marcha",
+    "Asiento_Aplica": "I-01-03, I-01-04",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago vía 21522"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Variable": "Financiamiento",
+    "Condicion": "Adquisición con pago en ejercicios futuros",
+    "Asiento_Aplica": "I-02-01 a I-02-11",
+    "Diferencia_vs_Alternativa": "Incluye crédito de proveedores, costos transacción, intereses, reclasificación y servicio deuda"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Variable": "Base_valorización",
+    "Condicion": "Avalúo fiscal",
+    "Asiento_Aplica": "I-04-01",
+    "Diferencia_vs_Alternativa": "Valor razonable = avalúo fiscal vigente"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Variable": "Base_valorización",
+    "Condicion": "Tasación comercial",
+    "Asiento_Aplica": "I-04-01",
+    "Diferencia_vs_Alternativa": "Valor razonable = tasación comercial. No reversible a avalúo fiscal posteriormente"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en el ejercicio",
+    "Asiento_Aplica": "I-05-01 a I-05-03",
+    "Diferencia_vs_Alternativa": "Devengamiento directo, percepción inmediata y costo de venta"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en ejercicios futuros",
+    "Asiento_Aplica": "I-06-01 a I-06-09",
+    "Diferencia_vs_Alternativa": "Incluye préstamo por venta a plazo, operación ficta compensación, intereses y reclasificación"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Variable": "Desembolsos_operar",
+    "Condicion": "Aplica gastos para puesta en marcha",
+    "Asiento_Aplica": "J-01-03, J-01-04",
+    "Diferencia_vs_Alternativa": "Devengamiento y pago vía 21522"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Variable": "Desembolsos_operar",
+    "Condicion": "NO aplica gastos para puesta en marcha",
+    "Asiento_Aplica": "J-01-01, J-01-02",
+    "Diferencia_vs_Alternativa": "Solo adquisición y pago directo"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Variable": "Financiamiento",
+    "Condicion": "Adquisición con pago en ejercicios futuros",
+    "Asiento_Aplica": "J-02-01 a J-02-11",
+    "Diferencia_vs_Alternativa": "Incluye crédito de proveedores, costos transacción, intereses, reclasificación y servicio deuda"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Variable": "Fase",
+    "Condicion": "Investigación",
+    "Asiento_Aplica": "J-03-01, J-03-02",
+    "Diferencia_vs_Alternativa": "Gastos expensados vía 532 vs 21522"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Variable": "Fase",
+    "Condicion": "Desarrollo",
+    "Asiento_Aplica": "J-03-03 a J-03-05",
+    "Diferencia_vs_Alternativa": "Capitalización vía 151 vs 21522/21529 y personal municipal 531 vs 21521"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Variable": "Personal_municipal",
+    "Condicion": "Aplica gastos en personal municipal",
+    "Asiento_Aplica": "J-03-04, J-03-05, J-03-06",
+    "Diferencia_vs_Alternativa": "Incluye devengamiento personal, pago y ajuste económico capitalización"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Variable": "Personal_municipal",
+    "Condicion": "NO aplica gastos en personal municipal",
+    "Asiento_Aplica": "J-03-03, J-03-05",
+    "Diferencia_vs_Alternativa": "Solo desembolsos externos de desarrollo"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_movimiento",
+    "Condicion": "Deterioro",
+    "Asiento_Aplica": "J-05-01",
+    "Diferencia_vs_Alternativa": "Reconocimiento de pérdida potencial 56356 vs 153"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_movimiento",
+    "Condicion": "Reversión",
+    "Asiento_Aplica": "J-05-02",
+    "Diferencia_vs_Alternativa": "Recuperación de valor 153 vs 46311"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en el ejercicio",
+    "Asiento_Aplica": "J-08-01 a J-08-03",
+    "Diferencia_vs_Alternativa": "Devengamiento directo, percepción inmediata y costo de venta"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Variable": "Cobro",
+    "Condicion": "Cobro en ejercicios futuros",
+    "Asiento_Aplica": "J-09-01 a J-09-09",
+    "Diferencia_vs_Alternativa": "Incluye préstamo por venta a plazo, operación ficta compensación, intereses y reclasificación"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Variable": "Tipo_activo",
+    "Condicion": "Vida útil finita",
+    "Asiento_Aplica": "J-10-A-01",
+    "Diferencia_vs_Alternativa": "Baja con amortización acumulada 152 y deterioro 153"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Variable": "Tipo_activo",
+    "Condicion": "Vida útil indefinida",
+    "Asiento_Aplica": "J-10-B-01",
+    "Diferencia_vs_Alternativa": "Baja solo con deterioro acumulado 153 (sin amortización)"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Boletas_garantia",
+    "Condicion": "Existen boletas de garantía recibidas",
+    "Asiento_Aplica": "K-01-01, K-01-06",
+    "Diferencia_vs_Alternativa": "Reconocimiento y restitución de garantías en cuentas de control 92301/92302"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Boletas_garantia",
+    "Condicion": "NO existen boletas de garantía",
+    "Asiento_Aplica": "K-01-02 a K-01-05",
+    "Diferencia_vs_Alternativa": "Flujo normal sin cuentas de control de garantías"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Tipo_bien",
+    "Condicion": "Bien de Uso Depreciable",
+    "Asiento_Aplica": "K-01-05",
+    "Diferencia_vs_Alternativa": "Debe: 141"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Tipo_bien",
+    "Condicion": "Infraestructura Pública",
+    "Asiento_Aplica": "K-01-05",
+    "Diferencia_vs_Alternativa": "Debe: 143"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Tipo_bien",
+    "Condicion": "Mobiliario de Uso Público",
+    "Asiento_Aplica": "K-01-05",
+    "Diferencia_vs_Alternativa": "Debe: 18103"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Etapa_proyecto",
+    "Condicion": "Ejecución del proyecto (devengamiento y pago)",
+    "Asiento_Aplica": "K-01-02, K-01-03",
+    "Diferencia_vs_Alternativa": "Acumulación de costos en cuentas 1610"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Etapa_proyecto",
+    "Condicion": "Cierre año (traspaso acumulados)",
+    "Asiento_Aplica": "K-01-04",
+    "Diferencia_vs_Alternativa": "Traspaso a 1610199/1610299"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Variable": "Etapa_proyecto",
+    "Condicion": "Término del proyecto (reconocimiento bien)",
+    "Asiento_Aplica": "K-01-05",
+    "Diferencia_vs_Alternativa": "Traspaso a bienes de uso definitivos"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Variable": "Etapa_estudio",
+    "Condicion": "Ejecución del estudio (devengamiento y pago)",
+    "Asiento_Aplica": "K-02-01, K-02-02",
+    "Diferencia_vs_Alternativa": "Acumulación en 1610101/1610102"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Variable": "Etapa_estudio",
+    "Condicion": "Reconocimiento gasto patrimonial",
+    "Asiento_Aplica": "K-02-03",
+    "Diferencia_vs_Alternativa": "57101 vs 1619901"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Variable": "Etapa_estudio",
+    "Condicion": "Cierre año (traspaso acumulados)",
+    "Asiento_Aplica": "K-02-04",
+    "Diferencia_vs_Alternativa": "1610199 vs 1610101/1610102"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Variable": "Etapa_estudio",
+    "Condicion": "Liquidación del estudio",
+    "Asiento_Aplica": "K-02-05",
+    "Diferencia_vs_Alternativa": "1619901 vs 1610199"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Variable": "Interrupcion",
+    "Condicion": "Interrupción de construcción antes de puesta en funcionamiento",
+    "Asiento_Aplica": "K-03-01",
+    "Diferencia_vs_Alternativa": "Deterioro contra 16201"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Recepcion_obra",
+    "Condicion": "Recepción parcial de la obra",
+    "Asiento_Aplica": "L-01-01",
+    "Diferencia_vs_Alternativa": "Reconocimiento parcial del bien concesionado 147 y pasivos proporcionales"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Recepcion_obra",
+    "Condicion": "Recepción total de la obra",
+    "Asiento_Aplica": "L-01-01",
+    "Diferencia_vs_Alternativa": "Reconocimiento total del bien concesionado 147 y pasivos completos"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Tipo_pasivo",
+    "Condicion": "Obligación financiera de pago diferido",
+    "Asiento_Aplica": "L-01-01",
+    "Diferencia_vs_Alternativa": "Haber: 22202/22205 (Obligaciones de Pago Diferido)"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Tipo_pasivo",
+    "Condicion": "Pasivo por concesión de derechos",
+    "Asiento_Aplica": "L-01-01",
+    "Diferencia_vs_Alternativa": "Haber: 22209/22210 (Pasivos por Concesión de Derechos)"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Intereses_31/12",
+    "Condicion": "Aplica reconocimiento de intereses",
+    "Asiento_Aplica": "L-01-02",
+    "Diferencia_vs_Alternativa": "53301 vs 2311203"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Intereses_31/12",
+    "Condicion": "NO aplica reconocimiento de intereses",
+    "Asiento_Aplica": "L-01-01, L-01-03",
+    "Diferencia_vs_Alternativa": "Solo reconocimiento inicial y reclasificación"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Variable": "Reclasificacion",
+    "Condicion": "Aplica traspaso largo a corto plazo",
+    "Asiento_Aplica": "L-01-03",
+    "Diferencia_vs_Alternativa": "22210/22205 vs 22202/22209"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Variable": "Etapa_explotacion",
+    "Condicion": "Mantenimiento y operación",
+    "Asiento_Aplica": "L-02-01",
+    "Diferencia_vs_Alternativa": "53206 vs 22101"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Variable": "Etapa_explotacion",
+    "Condicion": "Devengamiento y pago transferencias",
+    "Asiento_Aplica": "L-02-02, L-02-03",
+    "Diferencia_vs_Alternativa": "54201 vs 21533 y pago"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Variable": "Etapa_explotacion",
+    "Condicion": "Distribución del pago",
+    "Asiento_Aplica": "L-02-04",
+    "Diferencia_vs_Alternativa": "Asiento económico de distribución (haber no visible en PDF)"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Variable": "Etapa_explotacion",
+    "Condicion": "Amortización pasivo concesión",
+    "Asiento_Aplica": "L-02-05",
+    "Diferencia_vs_Alternativa": "22209 vs 43309"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Variable": "Etapa_explotacion",
+    "Condicion": "Intereses al 31/12",
+    "Asiento_Aplica": "L-02-06",
+    "Diferencia_vs_Alternativa": "53301 vs 2311203"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Valorizacion",
+    "Condicion": "Utilidad por cambio en valor razonable",
+    "Asiento_Aplica": "M-01-03",
+    "Diferencia_vs_Alternativa": "Debe: 15701,15702; Haber: 46329"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Valorizacion",
+    "Condicion": "Pérdida por cambio en valor razonable",
+    "Asiento_Aplica": "M-01-04",
+    "Diferencia_vs_Alternativa": "Debe: 56329; Haber: 15701,15702"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Etapa",
+    "Condicion": "Adquisición y pago",
+    "Asiento_Aplica": "M-01-01, M-01-02",
+    "Diferencia_vs_Alternativa": "Movimientos financieros de adquisición"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Etapa",
+    "Condicion": "Cosecha o recolección",
+    "Asiento_Aplica": "M-01-05",
+    "Diferencia_vs_Alternativa": "Reclasificación a existencias 131"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Tipo_activo",
+    "Condicion": "Plantas, Árboles y/o Bosques",
+    "Asiento_Aplica": "M-01-01 a M-01-05",
+    "Diferencia_vs_Alternativa": "Cuenta 15701"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Variable": "Tipo_activo",
+    "Condicion": "Animales",
+    "Asiento_Aplica": "M-01-01 a M-01-05",
+    "Diferencia_vs_Alternativa": "Cuenta 15702"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Tipo_personal",
+    "Condicion": "Personal de Planta",
+    "Asiento_Aplica": "N-01-01",
+    "Diferencia_vs_Alternativa": "Debe: 53101"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Tipo_personal",
+    "Condicion": "Personal a Contrata",
+    "Asiento_Aplica": "N-01-01",
+    "Diferencia_vs_Alternativa": "Debe: 53102"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Tipo_personal",
+    "Condicion": "Otras Remuneraciones",
+    "Asiento_Aplica": "N-01-01",
+    "Diferencia_vs_Alternativa": "Debe: 53103"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Tipo_personal",
+    "Condicion": "Otros Gastos en Personal",
+    "Asiento_Aplica": "N-01-01",
+    "Diferencia_vs_Alternativa": "Debe: 53104"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Retenciones",
+    "Condicion": "Aplica retenciones previsionales",
+    "Asiento_Aplica": "N-01-02, N-01-03",
+    "Diferencia_vs_Alternativa": "Haber: 21410"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Retenciones",
+    "Condicion": "Aplica retenciones tributarias",
+    "Asiento_Aplica": "N-01-02, N-01-03",
+    "Diferencia_vs_Alternativa": "Haber: 21411"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Retenciones",
+    "Condicion": "Aplica retenciones voluntarias",
+    "Asiento_Aplica": "N-01-02, N-01-03",
+    "Diferencia_vs_Alternativa": "Haber: 21412"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Variable": "Retenciones",
+    "Condicion": "Aplica retenciones judiciales",
+    "Asiento_Aplica": "N-01-02, N-01-03",
+    "Diferencia_vs_Alternativa": "Haber: 21413"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Tipo_comision",
+    "Condicion": "Comisiones de servicios en el país – Planta",
+    "Asiento_Aplica": "N-02-02, N-02-03, N-02-04",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152101004006"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Tipo_comision",
+    "Condicion": "Comisiones de servicios en el exterior – Planta",
+    "Asiento_Aplica": "N-02-02, N-02-03, N-02-04",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152101004007"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Tipo_comision",
+    "Condicion": "Comisiones de servicios en el país – Contrata",
+    "Asiento_Aplica": "N-02-02, N-02-03, N-02-04",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152102004006"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Tipo_comision",
+    "Condicion": "Comisiones de servicios en el exterior – Contrata",
+    "Asiento_Aplica": "N-02-02, N-02-03, N-02-04",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152102004007"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Resultado_liquidacion",
+    "Condicion": "Diferencia a favor del funcionario",
+    "Asiento_Aplica": "N-02-03",
+    "Diferencia_vs_Alternativa": "Pago de diferencia"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Variable": "Resultado_liquidacion",
+    "Condicion": "Diferencia a favor de la institución",
+    "Asiento_Aplica": "N-02-04",
+    "Diferencia_vs_Alternativa": "Reintegro del excedente"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Variable": "Tipo_honorario",
+    "Condicion": "Honorarios a Suma Alzada – Personas Naturales",
+    "Asiento_Aplica": "N-03-01, N-03-02",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152103001"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Variable": "Tipo_honorario",
+    "Condicion": "Honorarios Asimilados a Grados",
+    "Asiento_Aplica": "N-03-01, N-03-02",
+    "Diferencia_vs_Alternativa": "Cuenta: 2152103002"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Variable": "Origen_recursos",
+    "Condicion": "Recursos del Fondo Único de Prestaciones Familiares",
+    "Asiento_Aplica": "N-04-01, N-04-02",
+    "Diferencia_vs_Alternativa": "Ingreso FUPF y pago"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Variable": "Origen_recursos",
+    "Condicion": "Por cuenta del FUPF",
+    "Asiento_Aplica": "N-04-03, N-04-04, N-04-05",
+    "Diferencia_vs_Alternativa": "Anticipo previsional y recuperación"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Variable": "Diferencia_compensacion",
+    "Condicion": "Diferencia a favor del IPS",
+    "Asiento_Aplica": "N-05-01",
+    "Diferencia_vs_Alternativa": "Egreso adicional 11102/11103"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Variable": "Diferencia_compensacion",
+    "Condicion": "Diferencia a favor de la municipalidad",
+    "Asiento_Aplica": "N-05-02",
+    "Diferencia_vs_Alternativa": "Compensación pura 21410 vs 11406"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Variable": "Diferencia_compensacion",
+    "Condicion": "Diferencia no compensada",
+    "Asiento_Aplica": "N-05-03",
+    "Diferencia_vs_Alternativa": "Ingreso efectivo 11101/02/03 vs 11406"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Variable": "Momento_exceso",
+    "Condicion": "Reintegro en el mismo ejercicio",
+    "Asiento_Aplica": "N-06-A-01, N-06-A-02",
+    "Diferencia_vs_Alternativa": "Constitución deudor vs 531 y descuento planilla"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Variable": "Momento_exceso",
+    "Condicion": "Reintegro en ejercicios siguientes",
+    "Asiento_Aplica": "N-06-B-01, N-06-B-02, N-06-B-03",
+    "Diferencia_vs_Alternativa": "Ajuste apertura 31102, devengamiento 1150899001 y descuento planilla"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Variable": "Concepto_recuperacion",
+    "Condicion": "Recuperación de subsidios",
+    "Asiento_Aplica": "N-07-01",
+    "Diferencia_vs_Alternativa": "46101"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Variable": "Concepto_recuperacion",
+    "Condicion": "Reajuste de subsidios recuperados",
+    "Asiento_Aplica": "N-07-02",
+    "Diferencia_vs_Alternativa": "46372"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Variable": "Concepto_recuperacion",
+    "Condicion": "Intereses corrientes sobre subsidios",
+    "Asiento_Aplica": "N-07-03",
+    "Diferencia_vs_Alternativa": "46104"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Variable": "Vigencia",
+    "Condicion": "Corto plazo",
+    "Asiento_Aplica": "N-08-01 a N-08-06",
+    "Diferencia_vs_Alternativa": "Cuenta 22603"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Variable": "Vigencia",
+    "Condicion": "Largo plazo",
+    "Asiento_Aplica": "N-08-01 a N-08-04",
+    "Diferencia_vs_Alternativa": "Cuenta 22607"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Variable": "Ajuste",
+    "Condicion": "Incremento de provisión",
+    "Asiento_Aplica": "N-08-02",
+    "Diferencia_vs_Alternativa": "56317/56320 vs 22603/22607"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de provisión",
+    "Asiento_Aplica": "N-08-03",
+    "Diferencia_vs_Alternativa": "22603/22607 vs 46325/46327"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Variable": "Ajuste",
+    "Condicion": "Incremento de provisión",
+    "Asiento_Aplica": "N-09-02",
+    "Diferencia_vs_Alternativa": "56317 vs 22604"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de provisión",
+    "Asiento_Aplica": "N-09-03",
+    "Diferencia_vs_Alternativa": "22604 vs 46323"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Variable": "Derecho_credito_fiscal",
+    "Condicion": "Entidad tiene derecho a crédito fiscal según DL 825",
+    "Asiento_Aplica": "O-03-01",
+    "Diferencia_vs_Alternativa": "Se utiliza 12103 IVA Crédito Fiscal; si no, el IVA pasa al costo del bien"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Variable": "Derecho_credito_fiscal",
+    "Condicion": "Entidad NO tiene derecho a crédito fiscal",
+    "Asiento_Aplica": "O-03-01",
+    "Diferencia_vs_Alternativa": "El IVA pagado forma parte del costo del bien; no se usa 12103"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Variable": "Forma_reintegro",
+    "Condicion": "Recuperación monetaria por efectivo",
+    "Asiento_Aplica": "O-10-A-06 a O-10-A-07",
+    "Diferencia_vs_Alternativa": "Ingreso a disponibilidades (11101) vs C x C Otros Ingresos Corrientes"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Variable": "Forma_reintegro",
+    "Condicion": "Recuperación monetaria por descuento en planilla",
+    "Asiento_Aplica": "O-10-A-06, O-10-A-08",
+    "Diferencia_vs_Alternativa": "Descuento vía 21521 C x P Gastos en Personal vs 11508"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Variable": "Forma_reintegro",
+    "Condicion": "Reposición de existencias",
+    "Asiento_Aplica": "O-10-B-06",
+    "Diferencia_vs_Alternativa": "Reconocimiento de nuevas existencias (131) contra deudor (12101)"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Variable": "Modalidad_farmacia",
+    "Condicion": "I. Aporte municipal a Corporación para adquisición de medicamentos",
+    "Asiento_Aplica": "O-12-I-01 a O-12-I-02",
+    "Diferencia_vs_Alternativa": "Gestión Municipal registra transferencia corriente al sector privado"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Variable": "Modalidad_farmacia",
+    "Condicion": "II-A. Opción 1: beneficiario paga completamente el medicamento",
+    "Asiento_Aplica": "O-12-II-01 a O-12-II-02, O-12-A-05 a O-12-A-07",
+    "Diferencia_vs_Alternativa": "Departamento de Salud: compra, venta con IVA, costo de venta y percepción en caja"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Variable": "Modalidad_farmacia",
+    "Condicion": "II-B. Opción 2: municipio subvenciona un porcentaje del medicamento",
+    "Asiento_Aplica": "O-12-II-01 a O-12-II-02, O-12-B-05 a O-12-B-10",
+    "Diferencia_vs_Alternativa": "Gestión Municipal aporta diferencia; Departamento Salud vende 100% con deuda financiera por subvención"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Variable": "Modalidad_farmacia",
+    "Condicion": "II-C. Opción 3: municipio subvenciona el 100% del medicamento",
+    "Asiento_Aplica": "O-12-II-01 a O-12-II-02, O-12-C-05 a O-12-C-10",
+    "Diferencia_vs_Alternativa": "Gestión Municipal financia 100%; Departamento Salud vende a precio cero con deuda financiera total"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Variable": "Garantía",
+    "Condicion": "El contrato exige garantía de arriendo",
+    "Asiento_Aplica": "P-01-03 a P-01-04",
+    "Diferencia_vs_Alternativa": "Constitución de deudor (12101) y pago de garantía vía 21522"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Variable": "Garantía",
+    "Condicion": "El contrato NO exige garantía de arriendo",
+    "Asiento_Aplica": "P-01-01 a P-01-02",
+    "Diferencia_vs_Alternativa": "Solo devengamiento y pago de arriendo periódico"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Variable": "Costos_directos",
+    "Condicion": "Existen costos directos iniciales en la negociación y contratación",
+    "Asiento_Aplica": "P-02-03 a P-02-05",
+    "Diferencia_vs_Alternativa": "Capitalización en 15401 y traspaso proporcional a 532 según plazo de contrato"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Variable": "Costos_directos",
+    "Condicion": "NO existen costos directos iniciales",
+    "Asiento_Aplica": "P-02-01 a P-02-02",
+    "Diferencia_vs_Alternativa": "Solo devengamiento y percepción de ingresos por arriendo"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Variable": "Garantía",
+    "Condicion": "El contrato exige garantía de arriendo",
+    "Asiento_Aplica": "P-02-06 a P-02-09",
+    "Diferencia_vs_Alternativa": "Devengamiento, percepción y devolución de garantía vía 1150899999, 22101 y 2152601"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Variable": "Garantía",
+    "Condicion": "El contrato NO exige garantía de arriendo",
+    "Asiento_Aplica": "P-02-01 a P-02-02 (o P-02-03 a P-02-05)",
+    "Diferencia_vs_Alternativa": "Flujo normal sin garantía"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Variable": "Deterioro",
+    "Condicion": "Existen indicios de deterioro del bien en leasing",
+    "Asiento_Aplica": "P-03-13",
+    "Diferencia_vs_Alternativa": "Reconocimiento de deterioro 56353 vs 14816"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Variable": "Deterioro",
+    "Condicion": "NO existen indicios de deterioro",
+    "Asiento_Aplica": "P-03-01 a P-03-12, P-03-14",
+    "Diferencia_vs_Alternativa": "Sin asiento de deterioro"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Variable": "Opción_compra",
+    "Condicion": "Se ejerce la opción de compra al término del contrato",
+    "Asiento_Aplica": "P-03-14",
+    "Diferencia_vs_Alternativa": "Traspaso de cuentas de leasing (144,14914,14816) a bienes de uso (141,142,148,149)"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Variable": "Opción_compra",
+    "Condicion": "NO se ejerce la opción de compra",
+    "Asiento_Aplica": "—",
+    "Diferencia_vs_Alternativa": "Baja patrimonial del bien en leasing; no aplica traspaso a bienes de uso"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Variable": "Resultado_venta",
+    "Condicion": "La venta genera una ganancia (precio venta > valor libro)",
+    "Asiento_Aplica": "P-04-01",
+    "Diferencia_vs_Alternativa": "Utilidad diferida en 18104 vs 453 y 11510"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Variable": "Resultado_venta",
+    "Condicion": "La venta genera una pérdida (precio venta < valor libro)",
+    "Asiento_Aplica": "—",
+    "Diferencia_vs_Alternativa": "Pérdida diferida; asiento no detallado explícitamente en el PDF"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Variable": "Construcción",
+    "Condicion": "El bien está en construcción al inicio del leasing",
+    "Asiento_Aplica": "P-04-06",
+    "Diferencia_vs_Alternativa": "Incluye 14450 Bienes de Uso en Construcción en Leasing"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Variable": "Construcción",
+    "Condicion": "El bien está terminado al inicio del leasing",
+    "Asiento_Aplica": "P-04-06",
+    "Diferencia_vs_Alternativa": "Solo 14401-14405 sin 14450"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Variable": "Utilidad_diferida",
+    "Condicion": "Realización de la utilidad diferida según duración del contrato",
+    "Asiento_Aplica": "P-04-17",
+    "Diferencia_vs_Alternativa": "Traspaso proporcional de 18104 a 46401 al pago de cada cuota"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Variable": "Ajuste",
+    "Condicion": "Incremento de la provisión por cambios en la estimación",
+    "Asiento_Aplica": "Q-01-02",
+    "Diferencia_vs_Alternativa": "56314 vs 22404"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de la provisión por cambios en la estimación",
+    "Asiento_Aplica": "Q-01-03",
+    "Diferencia_vs_Alternativa": "22404 vs 46314"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Variable": "Afectación",
+    "Condicion": "Municipalidades con ingresos afectos a la ley de Impuesto a la Renta",
+    "Asiento_Aplica": "Q-01-01 a Q-01-05",
+    "Diferencia_vs_Alternativa": "Aplica todo el procedimiento"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Variable": "Afectación",
+    "Condicion": "Municipalidades sin ingresos afectos a impuesto a la renta",
+    "Asiento_Aplica": "—",
+    "Diferencia_vs_Alternativa": "No aplica el procedimiento"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Variable": "Vigencia",
+    "Condicion": "Provisión a corto plazo",
+    "Asiento_Aplica": "Q-02-01, Q-02-02, Q-02-04, Q-02-07",
+    "Diferencia_vs_Alternativa": "Cuenta 22405"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Variable": "Vigencia",
+    "Condicion": "Provisión a largo plazo",
+    "Asiento_Aplica": "Q-02-01, Q-02-03, Q-02-05",
+    "Diferencia_vs_Alternativa": "Cuenta 22408"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Variable": "Ajuste",
+    "Condicion": "Incremento de provisión por cambio en estimación o tasa de descuento",
+    "Asiento_Aplica": "Q-02-02, Q-02-03",
+    "Diferencia_vs_Alternativa": "56315/56318 vs 22405/22408"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de provisión por cambio en estimación o tasa de descuento",
+    "Asiento_Aplica": "Q-02-04, Q-02-05",
+    "Diferencia_vs_Alternativa": "22405/22408 vs 46315/46318"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Variable": "Ajuste",
+    "Condicion": "Incremento de provisión por cambios en estimaciones o tasa de descuento",
+    "Asiento_Aplica": "Q-03-02",
+    "Diferencia_vs_Alternativa": "14101/14201 vs 22409"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de provisión dentro del valor libro",
+    "Asiento_Aplica": "Q-03-03",
+    "Diferencia_vs_Alternativa": "22409 vs 14101/14201"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Variable": "Ajuste",
+    "Condicion": "Disminución de provisión excediendo el valor libro",
+    "Asiento_Aplica": "Q-03-04",
+    "Diferencia_vs_Alternativa": "22409 vs 14101/14201 y 46319"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Variable": "Paso_tiempo",
+    "Condicion": "Reconocimiento del incremento por paso del tiempo",
+    "Asiento_Aplica": "Q-03-05",
+    "Diferencia_vs_Alternativa": "56199 vs 22409 usando tasa de endeudamiento del Fisco"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Variable": "Reclasificación",
+    "Condicion": "Reclasificación de largo a corto plazo según contrato",
+    "Asiento_Aplica": "Q-03-06",
+    "Diferencia_vs_Alternativa": "22409 vs 22406"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Variable": "Resultado_ejercicio",
+    "Condicion": "Ingresos Patrimoniales mayores que Gastos Patrimoniales (resultado positivo)",
+    "Asiento_Aplica": "R-02-A-01",
+    "Diferencia_vs_Alternativa": "Debe: 4; Haber: 5,31103"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Variable": "Resultado_ejercicio",
+    "Condicion": "Gastos Patrimoniales mayores que Ingresos Patrimoniales (resultado negativo)",
+    "Asiento_Aplica": "R-02-B-01",
+    "Diferencia_vs_Alternativa": "Debe: 31103; Haber: 4,5"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Variable": "Resultado_fluctuacion",
+    "Condicion": "Resultado positivo de fluctuación de cambios",
+    "Asiento_Aplica": "R-03-A-02, R-03-A-03",
+    "Diferencia_vs_Alternativa": "Reconocimiento presupuestario vía 1150899999 y 46303; cierre de 21604"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Variable": "Resultado_fluctuacion",
+    "Condicion": "Resultado negativo de fluctuación de cambios",
+    "Asiento_Aplica": "R-03-B-02, R-03-B-03",
+    "Diferencia_vs_Alternativa": "Reconocimiento presupuestario vía 56303 y 2152212999; cierre de 11604"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Variable": "Resultado_ejercicio",
+    "Condicion": "Resultado del ejercicio positivo",
+    "Asiento_Aplica": "R-05-A-01",
+    "Diferencia_vs_Alternativa": "Debe: 31103; Haber: 31102"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Variable": "Resultado_ejercicio",
+    "Condicion": "Resultado del ejercicio negativo",
+    "Asiento_Aplica": "R-05-B-01",
+    "Diferencia_vs_Alternativa": "Debe: 31102; Haber: 31103"
+  }
+]

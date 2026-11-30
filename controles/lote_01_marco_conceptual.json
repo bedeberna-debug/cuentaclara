@@ -1,0 +1,991 @@
+{
+  "estado": "lote_01_marco_conceptual_operativo",
+  "resultado_general": "superado",
+  "lote": "01_marco_conceptual",
+  "alcance": "Integración editorial de Marco Conceptual y lector oficial jerárquico reutilizable; sin desarrollo de los otros 40 acápites pendientes.",
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-28_pre_7_marco_conceptual",
+    "archivos": 130,
+    "bytes": 78174979,
+    "disponible": true
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 3,
+    "acapites_explicacion_pendiente": 41
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "cobertura_editorial": {
+    "secciones_marco": 13,
+    "ejemplos_hipoteticos": 3,
+    "unidades_marco_disponibles": 201,
+    "unidades_marco_citadas": 153,
+    "paginas": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "archivos_modificados": [
+    "LEEME.md",
+    "contenido/normativa_guiada/mapa_temas.json",
+    "controles/ajustes_interaccion_6.json",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/matriz_contenido_normativa_guiada.json",
+    "controles/offline.json",
+    "controles/visuales_6/01_inicio_escritorio.png",
+    "controles/visuales_6/02_selector_minimizado.png",
+    "controles/visuales_6/03_clasificador_ing_expandido.png",
+    "controles/visuales_6/04_plan_municipal_dirigido.png",
+    "controles/visuales_6/05_procedimientos_pills.png",
+    "controles/visuales_6/06_popover_cuenta.png",
+    "controles/visuales_6/07_inicio_escritorio_oscuro.png",
+    "controles/visuales_6/08_selector_minimizado_oscuro.png",
+    "controles/visuales_6/09_movil_riel.png",
+    "controles/visuales_6/10_movil_panel_abierto.png",
+    "controles/visuales_6/11_estrecho_768.png",
+    "css/style.css",
+    "data/normativa_guiada.json",
+    "index.html",
+    "js/data.js",
+    "js/modules/home.js",
+    "js/modules/normativa.js",
+    "package.json",
+    "scripts/generar_normativa_guiada.py"
+  ],
+  "archivos_nuevos": [
+    "contenido/normativa_guiada/marco_conceptual.json",
+    "controles/lote_01_marco_conceptual.json",
+    "controles/navegador_lote_01_marco_conceptual.json",
+    "controles/pre_7_marco_conceptual_hashes.json",
+    "controles/regresiones_lote_01_marco_conceptual.json",
+    "controles/visual_lote_01_marco_conceptual.json",
+    "controles/visuales_7/01_profundo_ficha_1440.png",
+    "controles/visuales_7/02_ficha_1024.png",
+    "controles/visuales_7/03_movil_375_ficha.png",
+    "controles/visuales_7/04_estrecho_768_ficha.png",
+    "controles/visuales_7/05_lectura_1440.png",
+    "scripts/controlar_lote_01_marco_conceptual.py",
+    "scripts/probar_lote_01_marco_conceptual.js"
+  ],
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "pilotos": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+    }
+  },
+  "controles": [
+    {
+      "id": "respaldo_previo_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-28_pre_7_marco_conceptual",
+        "archivos": 130,
+        "bytes": 78174979
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "pilotos_hashes_actuales",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+      }
+    },
+    {
+      "id": "pilotos_respaldo_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_finales",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 4,
+        "acapites_explicacion_pendiente": 40
+      }
+    },
+    {
+      "id": "marco_201_unidades_paginas_17_32",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 201,
+        "paginas": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "id": "cobertura_una_sola_materia",
+      "resultado": "superado",
+      "detalle": {
+        "asignaciones": 3005,
+        "unicas": 3005
+      }
+    },
+    {
+      "id": "estados_editoriales",
+      "resultado": "superado",
+      "detalle": {
+        "pilotos": [
+          "errores",
+          "estimaciones-contables",
+          "politicas-contables"
+        ],
+        "detalladas": [
+          "errores",
+          "estimaciones-contables",
+          "marco-conceptual",
+          "politicas-contables"
+        ],
+        "pendientes": 40,
+        "raices_detalladas": []
+      }
+    },
+    {
+      "id": "sin_desarrollo_de_otras_materias",
+      "resultado": "superado",
+      "detalle": []
+    },
+    {
+      "id": "esquema_cuatro_materias",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 4,
+        "errores": []
+      }
+    },
+    {
+      "id": "fuentes_principales_y_relaciones",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "unidades_citadas": 153,
+        "relaciones": 14
+      }
+    },
+    {
+      "id": "cobertura_editorial_y_ejemplos",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": 13,
+        "ejemplos": 3,
+        "secciones_con_ejemplo": [
+          "marco-principios-devengo-presupuesto",
+          "marco-elementos-patrimoniales-presupuestarios",
+          "marco-bases-medicion"
+        ]
+      }
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "superado",
+      "detalle": {
+        "entradas": 40,
+        "errores": []
+      }
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "Normativa, Normativa guiada y descargas reproducidas en js/data.js"
+    },
+    {
+      "id": "sin_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": "El contenido editorial no incorpora URL ni fuentes externas"
+    },
+    {
+      "id": "preservacion_frente_respaldo",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_lote": [
+          "LEEME.md",
+          "contenido/normativa_guiada/mapa_temas.json",
+          "controles/ajustes_interaccion_6.json",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/matriz_contenido_normativa_guiada.json",
+          "controles/offline.json",
+          "controles/visuales_6/01_inicio_escritorio.png",
+          "controles/visuales_6/02_selector_minimizado.png",
+          "controles/visuales_6/03_clasificador_ing_expandido.png",
+          "controles/visuales_6/04_plan_municipal_dirigido.png",
+          "controles/visuales_6/05_procedimientos_pills.png",
+          "controles/visuales_6/06_popover_cuenta.png",
+          "controles/visuales_6/07_inicio_escritorio_oscuro.png",
+          "controles/visuales_6/08_selector_minimizado_oscuro.png",
+          "controles/visuales_6/09_movil_riel.png",
+          "controles/visuales_6/10_movil_panel_abierto.png",
+          "controles/visuales_6/11_estrecho_768.png",
+          "css/style.css",
+          "data/normativa_guiada.json",
+          "index.html",
+          "js/data.js",
+          "js/modules/home.js",
+          "js/modules/normativa.js",
+          "package.json",
+          "scripts/generar_normativa_guiada.py"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_criticos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "Shell histórico, cuentas, Clasificador, planes y procedimientos sin cambios"
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 9,
+        "errores": []
+      }
+    },
+    {
+      "id": "contadores_derivados_y_estados_compatibles",
+      "resultado": "superado",
+      "detalle": "Contadores desde mapa; estados piloto_detallado/explicacion_detallada; selector unitario ausente"
+    },
+    {
+      "id": "generacion_repetible",
+      "resultado": "superado",
+      "detalle": {
+        "identica": true,
+        "error": null,
+        "primera": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "fa0ac486542fa96ae792e06cb2578451153ca31d2634911ebd87df97c32d4257",
+          "contenido/normativa_guiada/mapa_temas.json": "ef7cd41dc06e0b95149fcb88e2d6b97d2aea75ec0cbb788021599d84672de1c5",
+          "controles/matriz_contenido_normativa_guiada.json": "3dbec4da6e220989a32fd8694d8352cf3544e39dd0e2f190d361435725fe32e8",
+          "js/data.js": "36c96ec00620537342d2df8405116da618eaeb58fea9676bfd8f80d24fcf5a3e"
+        },
+        "segunda": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "fa0ac486542fa96ae792e06cb2578451153ca31d2634911ebd87df97c32d4257",
+          "contenido/normativa_guiada/mapa_temas.json": "ef7cd41dc06e0b95149fcb88e2d6b97d2aea75ec0cbb788021599d84672de1c5",
+          "controles/matriz_contenido_normativa_guiada.json": "3dbec4da6e220989a32fd8694d8352cf3544e39dd0e2f190d361435725fe32e8",
+          "js/data.js": "36c96ec00620537342d2df8405116da618eaeb58fea9676bfd8f80d24fcf5a3e"
+        }
+      }
+    },
+    {
+      "id": "hashes_despues_de_regenerar",
+      "resultado": "superado",
+      "detalle": "Fuentes canónicas y pilotos permanecen invariables tras las dos generaciones"
+    },
+    {
+      "id": "pruebas_navegador_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado",
+        "pruebas": 50
+      }
+    },
+    {
+      "id": "revision_visual_superada",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "regresiones_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "fa0ac486542fa96ae792e06cb2578451153ca31d2634911ebd87df97c32d4257",
+      "contenido/normativa_guiada/mapa_temas.json": "ef7cd41dc06e0b95149fcb88e2d6b97d2aea75ec0cbb788021599d84672de1c5",
+      "controles/matriz_contenido_normativa_guiada.json": "3dbec4da6e220989a32fd8694d8352cf3544e39dd0e2f190d361435725fe32e8",
+      "js/data.js": "36c96ec00620537342d2df8405116da618eaeb58fea9676bfd8f80d24fcf5a3e"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "fa0ac486542fa96ae792e06cb2578451153ca31d2634911ebd87df97c32d4257",
+      "contenido/normativa_guiada/mapa_temas.json": "ef7cd41dc06e0b95149fcb88e2d6b97d2aea75ec0cbb788021599d84672de1c5",
+      "controles/matriz_contenido_normativa_guiada.json": "3dbec4da6e220989a32fd8694d8352cf3544e39dd0e2f190d361435725fe32e8",
+      "js/data.js": "36c96ec00620537342d2df8405116da618eaeb58fea9676bfd8f80d24fcf5a3e"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "base_http": "http://127.0.0.1:7317",
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "pruebas": [
+      {
+        "id": "profundo_k_abre_solo_ancestros",
+        "resultado": "superado",
+        "detalle": {
+          "totalSections": 46,
+          "openSections": [
+            "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+          ],
+          "mounted": 63,
+          "targetExists": true,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+          "numeral7Open": true,
+          "objectiveOpen": true,
+          "otherOpenNumerals": [],
+          "selector": 0,
+          "contextButtons": 0,
+          "letterCount": 11
+        }
+      },
+      {
+        "id": "profundo_k_resaltado_y_foco",
+        "resultado": "superado",
+        "detalle": {
+          "totalSections": 46,
+          "openSections": [
+            "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+          ],
+          "mounted": 63,
+          "targetExists": true,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+          "numeral7Open": true,
+          "objectiveOpen": true,
+          "otherOpenNumerals": [],
+          "selector": 0,
+          "contextButtons": 0,
+          "letterCount": 11
+        }
+      },
+      {
+        "id": "profundo_k_texto_literal",
+        "resultado": "superado",
+        "detalle": {
+          "esperado": "k)\t Los gastos y eficiencia de los servicios prestados.",
+          "visible": "k)\t Los gastos y eficiencia de los servicios prestados."
+        }
+      },
+      {
+        "id": "jerarquia_letras_a_k",
+        "resultado": "superado",
+        "detalle": {
+          "letras": 11
+        }
+      },
+      {
+        "id": "sin_selector_unitario_y_sin_raiz_desplegable",
+        "resultado": "superado",
+        "detalle": {
+          "totalSections": 46,
+          "openSections": [
+            "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+          ],
+          "mounted": 63,
+          "targetExists": true,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+          "numeral7Open": true,
+          "objectiveOpen": true,
+          "otherOpenNumerals": [],
+          "selector": 0,
+          "contextButtons": 0,
+          "letterCount": 11
+        }
+      },
+      {
+        "id": "carga_acotada_materia",
+        "resultado": "superado",
+        "detalle": {
+          "totalSections": 46,
+          "openSections": [
+            "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+          ],
+          "mounted": 63,
+          "targetExists": true,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+          "numeral7Open": true,
+          "objectiveOpen": true,
+          "otherOpenNumerals": [],
+          "selector": 0,
+          "contextButtons": 0,
+          "letterCount": 11
+        }
+      },
+      {
+        "id": "expandir_seccion_muestra_numerales",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "numeral_sin_hijos_sin_boton_vacio",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "texto_numeral_1_literal",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "abrir_alcance_no_abre_otras_secciones",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "expandir_seccion_completa",
+        "resultado": "superado",
+        "detalle": {
+          "total": 1,
+          "open": 1,
+          "letters": 11
+        }
+      },
+      {
+        "id": "contraer_seccion_cierra_descendientes",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "reapertura_estado_limpio",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "expandir_solo_letras_numeral_7",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "contraer_solo_letras_numeral_7",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "ficha_unidad_correcta_y_unica",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "unit": "cgr-resolucion-1-2026:numeral:marco-conceptual:7",
+          "pdf": [
+            {
+              "href": "data_sources/NICSP%202026.pdf#page=17",
+              "page": "17"
+            }
+          ],
+          "deep": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Anumeral%3Amarco-conceptual%3A7",
+          "refs": true,
+          "focus": true,
+          "state": {
+            "objetivo": true,
+            "n7": true,
+            "alcance": true
+          }
+        }
+      },
+      {
+        "id": "ficha_pdf_y_profundo",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "unit": "cgr-resolucion-1-2026:numeral:marco-conceptual:7",
+          "pdf": [
+            {
+              "href": "data_sources/NICSP%202026.pdf#page=17",
+              "page": "17"
+            }
+          ],
+          "deep": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Anumeral%3Amarco-conceptual%3A7",
+          "refs": true,
+          "focus": true,
+          "state": {
+            "objetivo": true,
+            "n7": true,
+            "alcance": true
+          }
+        }
+      },
+      {
+        "id": "ficha_no_altera_expansiones",
+        "resultado": "superado",
+        "detalle": {
+          "antes": {
+            "objetivo": true,
+            "n7": true,
+            "alcance": true
+          },
+          "despues": {
+            "objetivo": true,
+            "n7": true,
+            "alcance": true
+          }
+        }
+      },
+      {
+        "id": "panel_lateral_en_escritorio_1440",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "captura_01_profundo_ficha_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 118189
+        }
+      },
+      {
+        "id": "cerrar_ficha_devuelve_foco",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "expansiones_sin_historial",
+        "resultado": "superado",
+        "detalle": {
+          "antes": 2,
+          "despues": 2
+        }
+      },
+      {
+        "id": "redimension_conserva_estados_y_ficha",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "panel_en_linea_en_1024",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "captura_02_ficha_1024.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 76780
+        }
+      },
+      {
+        "id": "teclado_enter_alterna_seccion",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "foco_visible_en_control_teclado",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "objetivos_tactiles_44",
+        "resultado": "superado",
+        "detalle": {
+          "insuficientes": []
+        }
+      },
+      {
+        "id": "contraer_todo",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "contraer_todo_sin_historial",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "entrada_raiz_secciones_contraidas",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_oficial_marco",
+        "resultado": "superado",
+        "detalle": {
+          "count": 5,
+          "href": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Aseccion%3Amarco-conceptual%3Adevengo"
+        }
+      },
+      {
+        "id": "busqueda_abre_destino_oficial",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_editorial_marco",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "navegacion_secciones_explicativas",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "referencia_interna_disponible_en_ficha",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "referencia_entre_materias_destino_exacto",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "piloto_lector_errores",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "piloto_lector_estimaciones-contables",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "piloto_lector_politicas-contables",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "movil_375_sin_horizontal_ni_scroll_anidado",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false,
+          "nested": 0
+        }
+      },
+      {
+        "id": "movil_ficha_en_linea",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false,
+          "nested": 0
+        }
+      },
+      {
+        "id": "captura_03_movil_375_ficha.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 34836
+        }
+      },
+      {
+        "id": "estrecho_768_conserva_ficha_y_estados",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "captura_04_estrecho_768_ficha.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 46918
+        }
+      },
+      {
+        "id": "captura_05_lectura_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 69588
+        }
+      },
+      {
+        "id": "offline_file_profundo",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=17"
+        }
+      },
+      {
+        "id": "consola_sin_errores",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      },
+      {
+        "id": "recursos_sin_404",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      }
+    ],
+    "total": 50,
+    "superados": 50,
+    "fallidos": 0,
+    "errores_consola": [],
+    "errores_http": [],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+        "bytes": 118189
+      },
+      {
+        "archivo": "controles/visuales_7/02_ficha_1024.png",
+        "bytes": 76780
+      },
+      {
+        "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+        "bytes": 34836
+      },
+      {
+        "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+        "bytes": 46918
+      },
+      {
+        "archivo": "controles/visuales_7/05_lectura_1440.png",
+        "bytes": 69588
+      }
+    ],
+    "recursos_ultima_pagina": 0,
+    "viewports": [
+      375,
+      768,
+      1024,
+      1440
+    ]
+  },
+  "revision_visual": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "metodo": "Revisión visual directa de capturas reales de Microsoft Edge, complementada por mediciones DOM en navegador_lote_01_marco_conceptual.json",
+    "viewports_revisados": [
+      375,
+      768,
+      1024,
+      1440
+    ],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+        "resultado": "superado",
+        "observacion": "Panel lateral único, texto oficial sin superposición, controles y foco distinguibles."
+      },
+      {
+        "archivo": "controles/visuales_7/02_ficha_1024.png",
+        "resultado": "superado",
+        "observacion": "Ficha insertada junto a la unidad; la lectura conserva una columna amplia y no presenta desplazamiento horizontal."
+      },
+      {
+        "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+        "resultado": "superado",
+        "observacion": "Selector lateral contraído, destino resaltado, ficha en línea y botón de cierre visible; sin contenido fuera de pantalla."
+      },
+      {
+        "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+        "resultado": "superado",
+        "observacion": "Ficha en línea, metadatos legibles y acceso PDF visible; sin panel superpuesto ni scroll horizontal."
+      },
+      {
+        "archivo": "controles/visuales_7/05_lectura_1440.png",
+        "resultado": "superado",
+        "observacion": "Numerales y letras en lectura continua, segundo nivel claramente diferenciado y foco visible en Ficha y fuente."
+      }
+    ],
+    "comprobaciones": [
+      {
+        "id": "sin_desplazamiento_horizontal",
+        "resultado": "superado"
+      },
+      {
+        "id": "sin_paneles_que_tapen_texto",
+        "resultado": "superado"
+      },
+      {
+        "id": "sin_scroll_vertical_anidado",
+        "resultado": "superado"
+      },
+      {
+        "id": "foco_y_resaltado_visibles",
+        "resultado": "superado"
+      },
+      {
+        "id": "texto_y_controles_legibles",
+        "resultado": "superado"
+      }
+    ],
+    "alcance": "Revisión técnica y visual del lote; no constituye validación jurídica independiente."
+  },
+  "regresiones": {
+    "resultado_general": "superado",
+    "criterio": "Siete regresiones aplicables superadas. Un control legado no aplicable se conserva como fallido y no se contabiliza como regresión del lote porque su expectativa de versión ya era anterior a la línea base.",
+    "ejecutados": [
+      {
+        "comando": "node scripts/probar_interaccion_6.js",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansión, contracción y navegación dirigida."
+      },
+      {
+        "comando": "node scripts/probar_vinculos_6.js",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 públicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados."
+      },
+      {
+        "comando": "python scripts/controlar_integracion.py",
+        "resultado": "superado",
+        "evidencia": "19 controles, 0 fallidos; estado desplegado_local_prototipo_actualizado.",
+        "informe": "controles/integracion_local.json"
+      },
+      {
+        "comando": "python scripts/controlar_descargas_4A.py",
+        "resultado": "superado",
+        "evidencia": "16 controles, 0 fallidos; 15 descargas, planes y excepción documental de la cuenta 930.",
+        "informe": "controles/descargas_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_ajustes_6.py",
+        "resultado": "superado",
+        "evidencia": "47 controles, 0 fallidos; Clasificador, planes, procedimientos, popovers, selector lateral y capturas.",
+        "informe": "controles/ajustes_interaccion_6.json"
+      },
+      {
+        "comando": "python scripts/probar_http_4A.py",
+        "resultado": "superado",
+        "evidencia": "15 descargas y 21 rutas principales superadas, con MIME, tamaño y hash.",
+        "informe": "controles/http_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline_4A.py",
+        "resultado": "superado",
+        "evidencia": "7 rutas file:// superadas y perfiles temporales eliminados.",
+        "informe": "controles/offline_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline.py",
+        "resultado": "fallido_control_legado_no_aplicable",
+        "aplicable_al_veredicto": false,
+        "evidencia": "La aplicación despliega, muestra Inicio, no presenta error de carga y conserva el aviso temporal. Falla únicamente datos_embebidos_referenciados porque el script exige js/data.js?v=3; la línea base previa ya referenciada una versión posterior.",
+        "cobertura_sustituta": "scripts/probar_offline_4A.py y scripts/probar_lote_01_marco_conceptual.js comprueban file:// con la referencia real actual, recorridos y recursos locales.",
+        "informe": "controles/offline.json"
+      }
+    ],
+    "resumen": {
+      "regresiones_aplicables": 7,
+      "regresiones_aplicables_superadas": 7,
+      "controles_legados_no_aplicables": 1
+    },
+    "preservacion": "js/cuentas.js, app.html, Clasificador, planes, procedimientos, datos, descargas y fuentes se comparan byte por byte en controlar_lote_01_marco_conceptual.py.",
+    "limite": "El control legado no se modificó porque estaba fuera del alcance; su fallo se documenta y no se presenta como superado."
+  },
+  "comandos": [
+    "python scripts/generar_datos.py",
+    "node servidor.mjs --host 127.0.0.1 --port 7317",
+    "node scripts/probar_lote_01_marco_conceptual.js",
+    "python scripts/controlar_lote_01_marco_conceptual.py",
+    "Las regresiones y sus comandos se detallan en controles/regresiones_lote_01_marco_conceptual.json"
+  ],
+  "pendientes_y_limites": [
+    "La explicación detallada cubre cuatro materias; 40 acápites permanecen con explicación pendiente.",
+    "Las raíces de capítulo y orientacion-documento no se convierten en acápites explicados.",
+    "El contenido pedagógico y los ejemplos hipotéticos no son texto oficial ni interpretación de la CGR.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica independiente ni validación por la CGR.",
+    "Procedimientos no fue actualizado con el Manual 2026, limite preexistente y ajeno a este lote.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

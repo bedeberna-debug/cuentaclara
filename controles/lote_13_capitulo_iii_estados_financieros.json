@@ -1,0 +1,276 @@
+{
+  "estado": "lote_13_capitulo_iii_estados_financieros_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "estados-financieros": {
+      "archivo": "estados_financieros.json",
+      "unidades": 22,
+      "sustantivas": 17,
+      "secciones": 2,
+      "ejemplos": 1
+    },
+    "estado-de-situacion-financiera": {
+      "archivo": "estado_situacion_financiera.json",
+      "unidades": 20,
+      "sustantivas": 12,
+      "secciones": 3,
+      "ejemplos": 1
+    },
+    "estado-de-resultados": {
+      "archivo": "estado_resultados.json",
+      "unidades": 3,
+      "sustantivas": 1,
+      "secciones": 1,
+      "ejemplos": 0
+    },
+    "estado-de-situacion-presupuestaria": {
+      "archivo": "estado_situacion_presupuestaria.json",
+      "unidades": 15,
+      "sustantivas": 12,
+      "secciones": 3,
+      "ejemplos": 1
+    },
+    "estado-de-flujos-de-efectivo": {
+      "archivo": "estado_flujos_efectivo.json",
+      "unidades": 48,
+      "sustantivas": 40,
+      "secciones": 5,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 35,
+    "acapites_explicacion_pendiente": 9
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_13_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-30_pre_lote_13_capitulo_iii_estados",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_13_capitulo_iii_estados_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 290
+      }
+    },
+    {
+      "id": "treinta_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 30,
+        "iguales": 30
+      }
+    },
+    {
+      "id": "estados-financieros_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 22,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 4,
+          "numeral": 11,
+          "letra": 6
+        }
+      }
+    },
+    {
+      "id": "estados-financieros_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 17
+      }
+    },
+    {
+      "id": "estado-de-situacion-financiera_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 20,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 7,
+          "letra": 5
+        }
+      }
+    },
+    {
+      "id": "estado-de-situacion-financiera_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 12
+      }
+    },
+    {
+      "id": "estado-de-resultados_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 1,
+          "numeral": 1
+        }
+      }
+    },
+    {
+      "id": "estado-de-resultados_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 1
+      }
+    },
+    {
+      "id": "estado-de-situacion-presupuestaria_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 15,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 2,
+          "numeral": 12
+        }
+      }
+    },
+    {
+      "id": "estado-de-situacion-presupuestaria_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 12
+      }
+    },
+    {
+      "id": "estado-de-flujos-de-efectivo_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 48,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 12,
+          "letra": 28
+        }
+      }
+    },
+    {
+      "id": "estado-de-flujos-de-efectivo_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 40
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "estados-financieros": 2,
+          "estado-de-situacion-financiera": 3,
+          "estado-de-resultados": 1,
+          "estado-de-situacion-presupuestaria": 3,
+          "estado-de-flujos-de-efectivo": 5
+        },
+        "ejemplos": {
+          "estados-financieros": 1,
+          "estado-de-situacion-financiera": 1,
+          "estado-de-resultados": 0,
+          "estado-de-situacion-presupuestaria": 1,
+          "estado-de-flujos-de-efectivo": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_13",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 35,
+        "pendientes": 9
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "estados-financieros": "explicacion_detallada",
+        "estado-de-situacion-financiera": "explicacion_detallada",
+        "estado-de-resultados": "explicacion_detallada",
+        "estado-de-situacion-presupuestaria": "explicacion_detallada",
+        "estado-de-flujos-de-efectivo": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_13",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 304,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_13",
+      "resultado": "superado",
+      "detalle": {
+        "estados-financieros": "explicacion_detallada",
+        "estado-de-situacion-financiera": "explicacion_detallada",
+        "estado-de-resultados": "explicacion_detallada",
+        "estado-de-situacion-presupuestaria": "explicacion_detallada",
+        "estado-de-flujos-de-efectivo": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 20535253,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_13",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 336,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 13; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "tema_id": "beneficios-sociales",
+  "estado_revision_editorial": "lote_08_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el reconocimiento, medición y revelación de los pasivos por planes de beneficios sociales como transferencias de efectivo a individuos u hogares elegibles. Desarrolla el suceso pasado que origina el pasivo, la mejor estimación, el valor presente con la tasa de endeudamiento del Fisco, la valorización posterior con reajustes por UF y UTM y las revelaciones. Incluye un caso hipotético y remite a Transferencias, Instrumentos Financieros y Beneficios a los Empleados sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "bs-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, qué exclusiones establece y cómo define beneficios sociales y riesgos sociales?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:1",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:2",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:3",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:3:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:3:b",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:3:c",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:4",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:4:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:4:b",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:5"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. No es de aplicación para transferencias de efectivo que se contabilicen bajo el alcance de la norma de Instrumentos Financieros o de Beneficios a los Empleados."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Definición de beneficios sociales",
+          "items": [
+            "Transferencias de efectivo proporcionadas a individuos u hogares específicos que cumplen con criterios de elegibilidad.",
+            "Proporcionadas para reducir el efecto de riesgos sociales.",
+            "Proporcionadas para abordar las necesidades de la sociedad en su conjunto."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los riesgos sociales son sucesos o circunstancias relacionadas con las características de los individuos u hogares, como edad, salud, pobreza y estatus de empleo, que pueden afectar de forma adversa su bienestar, imponiendo exigencias adicionales sobre sus recursos o reduciendo sus ingresos."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El suceso pasado que da origen al pasivo por un plan de beneficios sociales es el perfeccionamiento de los criterios de elegibilidad por cada beneficiario para recibir un pago. El foco del reconocimiento está en la elegibilidad, no en el pago."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "transferencias",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+          "texto": "Los beneficios sociales son transferencias de efectivo con destinatarios y criterios específicos definidos en esta materia. La guía no traslada reglas generales de transferencias a los planes de beneficios sociales."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La fuente excluye de esta norma las transferencias de efectivo contabilizadas bajo Instrumentos Financieros. La delimitación del alcance sigue esa exclusión."
+        },
+        {
+          "tema_id": "beneficios-a-los-empleados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:beneficios-a-los-empleados",
+          "texto": "Las transferencias de efectivo bajo el alcance de Beneficios a los Empleados quedan fuera de esta norma. Su tratamiento pertenece a esa materia."
+        }
+      ]
+    },
+    {
+      "seccion_id": "bs-reconocimiento",
+      "titulo": "Reconocimiento",
+      "objetivo": "¿En qué condiciones se reconocen el pasivo y el gasto por un plan de beneficios sociales y qué ocurre con pagos anticipados?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:6",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:6:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:6:b",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:7",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:8",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad reconocerá un pasivo por un plan de beneficios sociales cuando tenga una obligación presente que da lugar a una salida de recursos que surge de un suceso pasado y esa obligación presente pueda medirse de forma fiable."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de reconocimiento",
+          "items": [
+            "La incertidumbre respecto de la salida de recursos no impide el reconocimiento del pasivo, salvo que sea tan grande que no puedan cumplirse las características cualitativas de relevancia y representación fiel.",
+            "El gasto por el plan se reconoce en el mismo momento en que se reconoce el pasivo.",
+            "No se reconoce gasto cuando el pago se realiza antes de que se satisfagan todos los criterios de elegibilidad para el próximo pago."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "bs-valorizacion-inicial",
+      "titulo": "Valorización inicial",
+      "objetivo": "¿Cómo se mide el pasivo y el gasto inicialmente y qué tasa de descuento se aplica?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:10",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:11",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:12",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:13",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:14",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:15"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El pasivo se mide por la mejor estimación de los costos, es decir, los pagos por beneficios sociales, en que incurrirá la entidad para cumplir las obligaciones presentes. La mejor estimación tiene en cuenta el posible efecto de sucesos posteriores sobre los pagos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el pasivo no se espere liquidar antes de doce meses del final del periodo sobre el que se informa, se reconoce a valor presente usando la tasa de descuento especificada por la fuente. El gasto se mide inicialmente por un importe equivalente al importe del pasivo así medido."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Pago anticipado y tasa de descuento",
+          "items": [
+            "Pago realizado antes de satisfacer todos los criterios de elegibilidad para el próximo pago: se reconoce un pago anticipado como activo por el importe del efectivo transferido, salvo que el monto pase a ser irrecuperable, en cuyo caso se reconoce como gasto.",
+            "La tasa usada para descontar refleja el valor temporal del dinero y corresponde a la tasa de endeudamiento del Fisco para un vencimiento análogo."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "La mejor estimación de los costos del plan y sus revisiones se enmarcan en la materia de Estimaciones Contables. Esta guía aplica ese enfoque sin desarrollar su norma específica."
+        }
+      ]
+    },
+    {
+      "seccion_id": "bs-valorizacion-posterior",
+      "titulo": "Valorización posterior",
+      "objetivo": "¿Cómo evoluciona el pasivo con los pagos, el descuento y la actualización de unidades reajustables?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:16",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:17",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:18",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El pasivo se reduce a medida que se realizan los pagos por beneficios sociales. Cualquier diferencia entre el costo de realización de los pagos y el valor en libros del pasivo se reconoce en el resultado del periodo en el que se liquida el pasivo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de actualización",
+          "items": [
+            "Pasivo descontado: en cada periodo se incrementa el pasivo y se reconoce el gasto por intereses hasta liquidarlo, para reflejar la reversión del descuento.",
+            "Pasivo aún por liquidarse: se revisa en cada fecha de presentación y se ajusta a la mejor estimación actual de los costos.",
+            "Pasivos expresados en unidades reajustables, tales como UF y UTM: se actualizan al menos antes de cada pago y en cada fecha de presentación."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "bs-informacion-a-revelar",
+      "titulo": "Información a revelar",
+      "objetivo": "¿Qué información exige la norma sobre características, factores externos, desembolsos y modificaciones de los planes?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:20",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:20:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:20:b",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:21",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:21:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:21:b",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:21:c",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:21:d",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:22",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:23",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:23:a",
+        "cgr-resolucion-1-2026:letra:beneficios-sociales:23:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revelará información que explique las características de sus planes de beneficios sociales y los factores demográficos, económicos y otros externos que podrían afectarlos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Contenido de las revelaciones",
+          "items": [
+            "Naturaleza de los beneficios proporcionados, como beneficios por desempleo o beneficios a la infancia.",
+            "Características clave de los planes: marco legislativo, resumen de los principales criterios de elegibilidad y declaración sobre cómo obtener información adicional.",
+            "Descripción de la forma en que se financian los planes.",
+            "Descripción de los factores clave demográficos, económicos y otros externos que influyen en el nivel de desembolso, presentable de forma agregada cuando afecten de manera similar a varios planes.",
+            "Desembolso total en beneficios sociales reconocido en el estado de resultados, desglosado por la naturaleza del beneficio.",
+            "Descripción de cualquier modificación significativa de los planes durante el periodo, con el efecto esperado; incluye cambios en el nivel de beneficios y en los criterios de elegibilidad, así como en los individuos y hogares cubiertos."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "bs-referencia-y-caso",
+      "titulo": "Referencia y caso hipotético",
+      "objetivo": "¿Cuál es la procedencia internacional declarada y cómo se reconoce y mide un pasivo por beneficios sociales a valor presente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:5",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:10",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:12",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:13",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:15",
+        "cgr-resolucion-1-2026:numeral:beneficios-sociales:24"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma de Beneficios Sociales se ha desarrollado fundamentalmente a partir de la NICSP 42 Beneficios Sociales, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Pasivo a valor presente por plan de beneficios sociales",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad administra un plan cuyo próximo pago, perfeccionados los criterios de elegibilidad de los beneficiarios, se realizará en 18 meses. La mejor estimación de los pagos es 110, expresada en una unidad reajustable. La tasa de endeudamiento del Fisco para un vencimiento análogo es 5 por ciento anual. Las cifras son ilustrativas.",
+            "Pregunta: ¿cómo se mide el pasivo y el gasto inicialmente?"
+          ],
+          "desarrollo": [
+            "El suceso pasado que origina el pasivo ya ocurrió: los beneficiarios perfeccionaron los criterios de elegibilidad.",
+            "Como el pago no se liquidará antes de doce meses, el pasivo se reconoce a valor presente aplicando la tasa de descuento indicada por la fuente: 110 descontado a 5 por ciento anual por el plazo correspondiente.",
+            "El gasto inicial es equivalente al importe del pasivo medido; en cada periodo posterior se reconoce el gasto por intereses por reversión del descuento y se actualiza el pasivo por la unidad reajustable antes de cada pago y en cada fecha de presentación.",
+            "Cuando se realice el pago, el pasivo se reduce y cualquier diferencia frente al valor en libros se reconoce en el resultado del periodo de la liquidación."
+          ],
+          "resultado": "El ejemplo hipotético muestra el reconocimiento del pasivo desde la elegibilidad, su medición a valor presente con la tasa del Fisco y las actualizaciones posteriores. Las cifras son ilustrativas y no establecen tasas de descuento reales ni montos del plan.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:beneficios-sociales:5",
+            "cgr-resolucion-1-2026:numeral:beneficios-sociales:10",
+            "cgr-resolucion-1-2026:numeral:beneficios-sociales:12",
+            "cgr-resolucion-1-2026:numeral:beneficios-sociales:13",
+            "cgr-resolucion-1-2026:numeral:beneficios-sociales:15"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

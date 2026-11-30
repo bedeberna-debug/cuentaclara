@@ -1,0 +1,66 @@
+{
+  "algoritmo": "linea_base_vinculos",
+  "sectores": {
+    "municipal": {
+      "citas_totales": 2116,
+      "exactas": 168,
+      "normalizadas_unicas_instancias": 1938,
+      "normalizadas_unicas_codigos_distintos": 404,
+      "ambiguas": 0,
+      "sin_cuenta_activa": 10,
+      "inactiva_en_plan_2027": 0,
+      "no_encontrada": 10,
+      "referencia_encargo": {
+        "total": 2116,
+        "exactas": 168,
+        "normalizadas": 1938,
+        "sin_activa": 10,
+        "ambiguas": 0
+      },
+      "coincide_con_referencia": true,
+      "pendientes_detalle": {
+        "12418": "no_encontrada",
+        "53858": "no_encontrada",
+        "46327": "no_encontrada",
+        "2311001": "no_encontrada",
+        "46401": "no_encontrada",
+        "56318": "no_encontrada",
+        "46318": "no_encontrada",
+        "46319": "no_encontrada"
+      },
+      "ambiguedades_detalle": {}
+    },
+    "publico": {
+      "citas_totales": 1710,
+      "exactas": 127,
+      "normalizadas_unicas_instancias": 1553,
+      "normalizadas_unicas_codigos_distintos": 361,
+      "ambiguas": 0,
+      "sin_cuenta_activa": 30,
+      "inactiva_en_plan_2027": 0,
+      "no_encontrada": 30,
+      "referencia_encargo": {
+        "total": 1710,
+        "exactas": 127,
+        "normalizadas": 1553,
+        "sin_activa": 30,
+        "ambiguas": 0
+      },
+      "coincide_con_referencia": true,
+      "pendientes_detalle": {
+        "155": "no_encontrada",
+        "156": "no_encontrada",
+        "17101": "no_encontrada",
+        "15501": "no_encontrada",
+        "15601": "no_encontrada",
+        "15602": "no_encontrada",
+        "22602": "no_encontrada",
+        "46326": "no_encontrada",
+        "23110": "no_encontrada",
+        "46318": "no_encontrada",
+        "46319": "no_encontrada"
+      },
+      "ambiguedades_detalle": {}
+    }
+  }
+}

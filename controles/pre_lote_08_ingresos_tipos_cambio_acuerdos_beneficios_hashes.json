@@ -1,0 +1,1226 @@
+{
+ "archivos": 244,
+ "bytes": 86812715,
+ "entradas": [
+  {
+   "ruta": ".gitignore",
+   "sha256": "2f9aebd7a15d0a9e62d69bff1c888bb93ec5eab506a9db272de622defda4735c",
+   "bytes": 30
+  },
+  {
+   "ruta": "_respaldar_lote08.py",
+   "sha256": "078cac9780b34887624fcf020d9436cae26ef46bbea0b156ce4289100201fe87",
+   "bytes": 1625
+  },
+  {
+   "ruta": "app.html",
+   "sha256": "150c7df1605e66352925a6addaf140ced13d3e6ec087b33f8956da9335e4889a",
+   "bytes": 5147210
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\activos_intangibles.json",
+   "sha256": "5fd4e4a8877ba614d86089c12580e4f322c580d9e0140c81b9d08d17f2b515c1",
+   "bytes": 65693
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\ajustes_a_disponibilidades.json",
+   "sha256": "8ba3bbb825be222b5801fd1bacb2596c603702920888aceb3292d3b8e37f58e0",
+   "bytes": 10021
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\anticipos_de_fondos.json",
+   "sha256": "e33fb9c5e1451bf6eabc2bae6309dcb270d00be69357dd843f66450d6dcc938e",
+   "bytes": 10561
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\bienes_de_uso.json",
+   "sha256": "a541dc0a176924d8322bb03eff0e4a86aa5c0f6d37095bbe6115821c1aed8266",
+   "bytes": 74235
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\costo_estudios_proyectos_programas_inversion.json",
+   "sha256": "852f93f0221e1455b4914aa6ffcd048b0744a962393dc54efaf866c6ac3205d3",
+   "bytes": 20291
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\detrimento.json",
+   "sha256": "d5617cc4f23b4539add3ab061f4c2ded136efdb4bf02aeea4cc07824a85dd636",
+   "bytes": 11701
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\errores.json",
+   "sha256": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+   "bytes": 16319
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\esquema_contenido.json",
+   "sha256": "b4af813d40033f847d7277d91409dbdca174d97e6b02f825ff548580d7c79ea1",
+   "bytes": 2553
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\estimaciones_contables.json",
+   "sha256": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+   "bytes": 15903
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\existencias.json",
+   "sha256": "1fa00a4caca60d54802a465847159fc8e7ba0aa99e04d42cf05ff379f63ee166",
+   "bytes": 24187
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\fondo_comun_municipal.json",
+   "sha256": "ca0dbeb42bc6e083bcc7e0399506bab77bf947005b6fbf65b3d39a605831b479",
+   "bytes": 15853
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\fondos_en_administracion.json",
+   "sha256": "0bb446d1f213013b7bdbce5d30a940e2d918845b5b6e2d2c310d99cc3b3e08ed",
+   "bytes": 11665
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\impuestos.json",
+   "sha256": "b55b5b2d3d09493c037aaf9d1917a768326cf941b579639cb10fe235e6754c33",
+   "bytes": 12844
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\instrumentos_financieros.json",
+   "sha256": "6f82ae40c4615cfeec85a8114b787f62136efae78cacaabc9225f252bcd88338",
+   "bytes": 71851
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\inversiones_en_asociadas_y_negocios_conjuntos.json",
+   "sha256": "4aa014c758f40197bd453ec82de9813e5f361f6506d0b87671d25aa75f1089af",
+   "bytes": 24700
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\mapa_temas.json",
+   "sha256": "cc7f228dcfb0dccc8048b208604fcc88a0f3c1d219e822d2533cbbff2b9297b2",
+   "bytes": 717498
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\marco_conceptual.json",
+   "sha256": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+   "bytes": 48390
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\multas.json",
+   "sha256": "20db2cc467cf6b1c9edc61f753056e51d34dd8b85411d6c6174aa6b79c31e177",
+   "bytes": 12800
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\politicas_contables.json",
+   "sha256": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+   "bytes": 17845
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\propiedades_de_inversion.json",
+   "sha256": "fce99627557b9b666cd81706eed27db0144d85283cae29988efbfc824f829986",
+   "bytes": 31647
+  },
+  {
+   "ruta": "contenido\\normativa_guiada\\transferencias.json",
+   "sha256": "645e672428d63f24f9be7ed616c595a7ef135ce72dfe661296e95707c1bef2dc",
+   "bytes": 17850
+  },
+  {
+   "ruta": "controles\\ajustes_interaccion_6.json",
+   "sha256": "33764d7832bc33fedc3851acbef18e6efdd8fb43c85be5bae9ce3ba9558ae9c2",
+   "bytes": 8412
+  },
+  {
+   "ruta": "controles\\anexo_7a_mapa_y_lectura_oficial.json",
+   "sha256": "5d2f2067cfd02c9f885780145742e7d88bdab3da24cfd78f820a7b795240d516",
+   "bytes": 16181
+  },
+  {
+   "ruta": "controles\\anexo_7b_lector_y_secciones.json",
+   "sha256": "370e39d8afed38a94dc441cb0419fba62bf74fdff68028cb452e0d9881a6be3a",
+   "bytes": 15555
+  },
+  {
+   "ruta": "controles\\descargas_4A.json",
+   "sha256": "ad1b90544aa1b4a9e88e188aa8b76c5fad309ab05e6a488338013639f7fc7df4",
+   "bytes": 14190
+  },
+  {
+   "ruta": "controles\\http.json",
+   "sha256": "e674f6432b17e688db6ae0eca7ee0e2dc5ab2ac03dfff7c48000447dc770bff6",
+   "bytes": 2796
+  },
+  {
+   "ruta": "controles\\http_4A.json",
+   "sha256": "40889ecc8582a3f8e0b651734981fd3c5816c233b57644434a7a078d9757ec7a",
+   "bytes": 10546
+  },
+  {
+   "ruta": "controles\\integracion_local.json",
+   "sha256": "9078fcf3bfc6b21022b7c93e5a42a9a90ebee90e55c1b6345c9e16ba4d03bd57",
+   "bytes": 27327
+  },
+  {
+   "ruta": "controles\\linea_base_7a.json",
+   "sha256": "85588fe42150b91c4bdd79978cec9f98e9b6132c46acbd552a51261bc65a1958",
+   "bytes": 1359
+  },
+  {
+   "ruta": "controles\\linea_base_7a_pre.json",
+   "sha256": "f42c98422b4b68ffe8cf44506c79a97abf77d09121feeef3e6937a1c060a34a1",
+   "bytes": 1530
+  },
+  {
+   "ruta": "controles\\linea_base_7b_pre.json",
+   "sha256": "027d8163eb206d502e15beb4ec07f9aba18bced3e96f98f758c25f8473a47f66",
+   "bytes": 2021
+  },
+  {
+   "ruta": "controles\\linea_base_vinculos_6.json",
+   "sha256": "883ca68429a60f9ec30c6b7dff0da4f668fb4ac316d11ff4a81e7461cb75ee4c",
+   "bytes": 1891
+  },
+  {
+   "ruta": "controles\\lote_01_marco_conceptual.json",
+   "sha256": "87e4a79841a577fe342e97969d80b3213496928f3b52b923f0c60f7ad69134b8",
+   "bytes": 33429
+  },
+  {
+   "ruta": "controles\\lote_02_instrumentos_financieros.json",
+   "sha256": "05d3a77c0d69d976bd4098c4b945abdb7ab383fadcdb28dcf7a27509e093a00d",
+   "bytes": 32891
+  },
+  {
+   "ruta": "controles\\lote_03_bienes_de_uso.json",
+   "sha256": "99764490b86c6665d0df4a9da053e3bb29955efd22dd91c1c0d361800650b798",
+   "bytes": 37107
+  },
+  {
+   "ruta": "controles\\lote_04_activos_mediciones_especificas.json",
+   "sha256": "19eaae74014a2e69443aafd963a27797fec842350bb9567d12dfa1f581fb2e09",
+   "bytes": 58994
+  },
+  {
+   "ruta": "controles\\lote_05_activos_intangibles.json",
+   "sha256": "9f86596c3ca5aa8e1668f6c93528e2b796395fba37455b177a1b50547a283111",
+   "bytes": 56124
+  },
+  {
+   "ruta": "controles\\lote_06_operaciones_fondos_inversiones.json",
+   "sha256": "c641a5abceed480c41ce31bd8b4ece34f065671d37bdc0392ed1ac20cec8920b",
+   "bytes": 6900
+  },
+  {
+   "ruta": "controles\\lote_07_impuestos_transferencias_multas_disponibilidades_detrimento.json",
+   "sha256": "0b449f03a62d9432ab76fdbd024d9630e6ef078a7d01dd691ea74bd4e8d9513e",
+   "bytes": 7290
+  },
+  {
+   "ruta": "controles\\matriz_contenido_normativa_guiada.json",
+   "sha256": "aa0cb7ede0574807deabde324f1cf7cb0df1106b6a4065afe0ae5763f1c7c7f2",
+   "bytes": 439583
+  },
+  {
+   "ruta": "controles\\navegador_4A.json",
+   "sha256": "876ebf5d909317e0bc729fdc9cd2b24359b03679159edaae2d123f321057a4e9",
+   "bytes": 9215
+  },
+  {
+   "ruta": "controles\\navegador_lote_01_marco_conceptual.json",
+   "sha256": "2ad760b2f67d4a7105cba18e11a32e6f0ed56c4af13da8dd984d90e127a52767",
+   "bytes": 21425
+  },
+  {
+   "ruta": "controles\\navegador_lote_02_instrumentos_financieros.json",
+   "sha256": "f9cefbc6662ba0ce54cfe4b800d95d27c0161270ccc18c0327ef65f3ce901807",
+   "bytes": 12017
+  },
+  {
+   "ruta": "controles\\navegador_lote_03_bienes_de_uso.json",
+   "sha256": "3efdbbfedfb2c1d2484e1a71da6088afcbdbb4f73fcbca16dfe3467a5058c33f",
+   "bytes": 13749
+  },
+  {
+   "ruta": "controles\\navegador_lote_04_activos_mediciones.json",
+   "sha256": "fe72c6e9c2a5da3643f736218e0df5ea0a0edea2c2df36d6905d23ecf6227992",
+   "bytes": 29278
+  },
+  {
+   "ruta": "controles\\navegador_lote_05_activos_intangibles.json",
+   "sha256": "1e0ea2d8f027a03bfc611cc1d62a87b3d54b862e3d7944c84524ce44d665679f",
+   "bytes": 26499
+  },
+  {
+   "ruta": "controles\\navegador_normativa_guiada_5.json",
+   "sha256": "6b1eaef6dbb599e2ebac067536d5b95d2d4bd6c8f37a223de523dd882692a975",
+   "bytes": 25067
+  },
+  {
+   "ruta": "controles\\normativa_guiada_5.json",
+   "sha256": "2ad4123bfaa62d8803547c39fe1c960fc3836d8fd20f723a73c99d1df7f491c2",
+   "bytes": 42338
+  },
+  {
+   "ruta": "controles\\offline.json",
+   "sha256": "23796a97fdeed24b6bcb292af5412369b69ddc47a39d33cd39f3a0c928b7da36",
+   "bytes": 525
+  },
+  {
+   "ruta": "controles\\offline_4A.json",
+   "sha256": "4950318171aa3e654913a62810a8c15a25481de17cecb7fa404ceb72c288c62b",
+   "bytes": 8809
+  },
+  {
+   "ruta": "controles\\pdf_4A.json",
+   "sha256": "522159a13efebf0e742799d62c434738955fdd7f45a3450640c7e45762aef15c",
+   "bytes": 670
+  },
+  {
+   "ruta": "controles\\pre_10_activos_mediciones_hashes.json",
+   "sha256": "915c5012fddb38480896b46bba439fc3a5d73e45dd4a87fce4f794ee177d078f",
+   "bytes": 1825
+  },
+  {
+   "ruta": "controles\\pre_11_activos_intangibles_hashes.json",
+   "sha256": "ce9c7028405a026b4250de9e9c15aa7c984d4155006afa9b1133829aeda6db8e",
+   "bytes": 26032
+  },
+  {
+   "ruta": "controles\\pre_4A_hashes.json",
+   "sha256": "700d60b8241a180829a2dbebc76b92db63a2d3ee604107fa6babc4f6eaec761e",
+   "bytes": 3068
+  },
+  {
+   "ruta": "controles\\pre_6_hashes.json",
+   "sha256": "372ee59940f1b718f486bccd31a23441c8e6494a858c61039ac802f251063441",
+   "bytes": 16025
+  },
+  {
+   "ruta": "controles\\pre_7_marco_conceptual_hashes.json",
+   "sha256": "8817bd9d641f2a8d1af6948ff7cc37fe41bd79b2a48281911575810a0087722f",
+   "bytes": 1100
+  },
+  {
+   "ruta": "controles\\pre_7a_hashes.json",
+   "sha256": "a51875daf0430e3905ff3f2ff77b777c9e1d5b277b8777a90047374cc1f01783",
+   "bytes": 1086
+  },
+  {
+   "ruta": "controles\\pre_7b_hashes.json",
+   "sha256": "be0fda2f0a7886bafe2336ec1cf3ae65c254ae45a4e1a541fa009d6f41c86053",
+   "bytes": 17096
+  },
+  {
+   "ruta": "controles\\pre_8_hashes.json",
+   "sha256": "fc6ba538b6d19ada4b9c21bddc745992ee68b87765e624cd93887dcb92a5c955",
+   "bytes": 17882
+  },
+  {
+   "ruta": "controles\\pre_8_instrumentos_financieros_hashes.json",
+   "sha256": "de04ddc68b95abf115db9f1e82f9032476a8a366c185cd2708b18d65f6b01d44",
+   "bytes": 1236
+  },
+  {
+   "ruta": "controles\\pre_9_bienes_de_uso_hashes.json",
+   "sha256": "428c3c3e5ce77106ccc579b97792fe47313ad56feb0007472d0083dbb5f0dc17",
+   "bytes": 1157
+  },
+  {
+   "ruta": "controles\\pre_9_hashes.json",
+   "sha256": "343e35e52ed66580b912f5f7b460b0629851caca87dd339fb159e342a3b2fb4a",
+   "bytes": 1320
+  },
+  {
+   "ruta": "controles\\pre_lote_06_operaciones_fondos_inversiones_hashes.json",
+   "sha256": "41a45355b8cae3747608c626f5b483b5ddd12ece511f04a4c9043a724c4bfc66",
+   "bytes": 43945
+  },
+  {
+   "ruta": "controles\\pre_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento_hashes.json",
+   "sha256": "df6ba8dff481ea9579aface188dcd10291401b1885a3a20939317ef8d020b09d",
+   "bytes": 40521
+  },
+  {
+   "ruta": "controles\\pruebas_humo.json",
+   "sha256": "54cd267e3e6ae9889b7f6c80b53c02497140e30e5810487fa53f1014230651f9",
+   "bytes": 2668
+  },
+  {
+   "ruta": "controles\\pruebas_humo.md",
+   "sha256": "7fbb3c71f6f17ca1e747c53203ed9a5c8e77a94d1ee68b371200ef95faf03c1b",
+   "bytes": 2114
+  },
+  {
+   "ruta": "controles\\regresiones_lote_01_marco_conceptual.json",
+   "sha256": "062182eb27f289bc82acb5dd6589c9687c2e12d9b22ceeda63dc8c0113f318c5",
+   "bytes": 3123
+  },
+  {
+   "ruta": "controles\\regresiones_lote_02_instrumentos_financieros.json",
+   "sha256": "b493fc125786f861c03843b0c02003ce857c273fbab92b1f78e9e6b9fa92b615",
+   "bytes": 2836
+  },
+  {
+   "ruta": "controles\\regresiones_lote_03_bienes_de_uso.json",
+   "sha256": "006ded534a57662d0aaa1240771d0334c6b8e9cc7b1d6be9284eadf3fd32e4c3",
+   "bytes": 3295
+  },
+  {
+   "ruta": "controles\\regresiones_lote_04_activos_mediciones.json",
+   "sha256": "23a7ca146713a54adf5d579bab7509085497a71b21c9aafa6554df4ea1463ab0",
+   "bytes": 3575
+  },
+  {
+   "ruta": "controles\\regresiones_lote_05_activos_intangibles.json",
+   "sha256": "74784ec572e9dc5916b2010fe73cbd62ff4dc86b20ff6e4eac1d17b6debc048c",
+   "bytes": 3598
+  },
+  {
+   "ruta": "controles\\vinculos_cuentas_6.json",
+   "sha256": "ade094596fe28a9e4ed779e466dadae47ec5baeaa4e3b3aeb3a1c145f0e7e4dd",
+   "bytes": 2730
+  },
+  {
+   "ruta": "controles\\visual_lote_01_marco_conceptual.json",
+   "sha256": "24225a1d40932199a2de2aadf2a27912797347fee7107a1cf755f24146eb22c1",
+   "bytes": 1951
+  },
+  {
+   "ruta": "controles\\visual_normativa_guiada_5.json",
+   "sha256": "ef8a53820eff5e666b384bf71e74fc58ff75f47adde196b83ab110d72a658860",
+   "bytes": 2622
+  },
+  {
+   "ruta": "controles\\visuales_10\\00_portada_9_35_1440.png",
+   "sha256": "d02d6ee70a13af6e993f0d3e6a9d24860e6db1f9feca576d187cbbe6d8780e16",
+   "bytes": 107312
+  },
+  {
+   "ruta": "controles\\visuales_10\\04_casos_hipoteticos_1440.png",
+   "sha256": "60a8afaf0fd5c0ac0e3c3d66a544727df0824ae0a5f4b1c97a4bada10ec7b3e0",
+   "bytes": 124561
+  },
+  {
+   "ruta": "controles\\visuales_10\\05_ejemplos_oficiales_1440.png",
+   "sha256": "b766aea6caa5cd35abf2f3329be511719eaa5ddda00e47e548f78e2cbdaf70d3",
+   "bytes": 119998
+  },
+  {
+   "ruta": "controles\\visuales_10\\06_nota_3_propiedades_1440.png",
+   "sha256": "32b62d673caf49b6bfc9c2aaf74c902469169694b76b45dfb28e6f09356b9fee",
+   "bytes": 96782
+  },
+  {
+   "ruta": "controles\\visuales_10\\07_ficha_referencia_escritorio.png",
+   "sha256": "932a95f2f8fcfb79e00704c4761ae3e7b5a555ee759bcf728dcd7af0c8c4c721",
+   "bytes": 131072
+  },
+  {
+   "ruta": "controles\\visuales_10\\08_movil_375_ficha_inline.png",
+   "sha256": "04b64f36f9927e4299baae8701d66e890e00bdac9afb4167433b1d46850e6cb0",
+   "bytes": 34160
+  },
+  {
+   "ruta": "controles\\visuales_10\\09_offline_file_propiedades.png",
+   "sha256": "5b99f477347a84f8d3b05385e99469198224dd3c0afdd85fb2bf2d8da089b7f7",
+   "bytes": 108709
+  },
+  {
+   "ruta": "controles\\visuales_10\\editorial_costo-de-estudios-proyectos-y-programas-de-inversion_1440.png",
+   "sha256": "a431956fd3518faaeefec0307dfb12a1c585f5cb82dd14ee8cf04ea4866f7579",
+   "bytes": 122763
+  },
+  {
+   "ruta": "controles\\visuales_10\\editorial_existencias_1440.png",
+   "sha256": "72e24cecb29597eba3163a16e956129b38310328531453599ebb61402e3ca6e3",
+   "bytes": 115984
+  },
+  {
+   "ruta": "controles\\visuales_10\\editorial_propiedades-de-inversion_1440.png",
+   "sha256": "3c5029c50f592c6d19cae004bb91527505f3ffc020796180e68fb15292018dd7",
+   "bytes": 109783
+  },
+  {
+   "ruta": "controles\\visuales_11\\00_portada_10_34_1440.png",
+   "sha256": "408ac02bb9c69fad04b007bc300c1adb169d0eb8258e3a732badb9369ab1a11f",
+   "bytes": 107308
+  },
+  {
+   "ruta": "controles\\visuales_11\\01_materia_editorial_1440.png",
+   "sha256": "6137ff6cc22d0230752245c2c07c4ed547e5e71fbd11a51e8c92465a71b379ad",
+   "bytes": 130373
+  },
+  {
+   "ruta": "controles\\visuales_11\\02_caso_sitios_web_1440.png",
+   "sha256": "21cf02206a052ad12a549113d08c57daee13b0ba4ddb88c4365fa885bb55dc33",
+   "bytes": 121031
+  },
+  {
+   "ruta": "controles\\visuales_11\\03_tabla_vida_util_1440.png",
+   "sha256": "6f4e52656bc70e83db1378d2c6b844b4939bbfb5a0b49da178fa0307deda3457",
+   "bytes": 120848
+  },
+  {
+   "ruta": "controles\\visuales_11\\04_parrafo_valorizacion_1440.png",
+   "sha256": "24923e39aba2c9cd637b956fd914eec6338180117c868c1d89c6b15320763876",
+   "bytes": 90482
+  },
+  {
+   "ruta": "controles\\visuales_11\\05_romano_ficha_1440.png",
+   "sha256": "72707dcddd620f5fa3b8e476f7fd82c1f16f0ef6f3aea45c7bc1a9716630968e",
+   "bytes": 111577
+  },
+  {
+   "ruta": "controles\\visuales_11\\06_revelar_expandida_1440.png",
+   "sha256": "03fac32486c3169f891473c0ec743d6937e2969baa01cd818ea2735e78185699",
+   "bytes": 91030
+  },
+  {
+   "ruta": "controles\\visuales_11\\07_seccion_sin_descendientes_1440.png",
+   "sha256": "b0206e2eba4a24ef7737a0785884c2d0639e8ab1af517ec32e214c1ec4ef1b43",
+   "bytes": 97850
+  },
+  {
+   "ruta": "controles\\visuales_11\\08_ficha_referencia_escritorio.png",
+   "sha256": "8a4ff5811eaba9d28603f94373565806c1f8a4c87f2cb164826a30e576da5962",
+   "bytes": 127410
+  },
+  {
+   "ruta": "controles\\visuales_11\\09_movil_375_ficha_inline.png",
+   "sha256": "c2a7a3241830b37bace7ea6372752621e496ef85cba5c3a62d6cbc59c8dc70a2",
+   "bytes": 36708
+  },
+  {
+   "ruta": "controles\\visuales_11\\10_offline_file_ejemplo.png",
+   "sha256": "d3726643e1a58574e8b5e94eea5ca18d592f00dd6dd90e9063c184592c789834",
+   "bytes": 112572
+  },
+  {
+   "ruta": "controles\\visuales_5\\portada_1024.png",
+   "sha256": "093be50fc070999246e356e1c7a70e400bad091b83e1f752c1cf6b59fbf9f11d",
+   "bytes": 73135
+  },
+  {
+   "ruta": "controles\\visuales_5\\portada_emulada_375.png",
+   "sha256": "d5d482bf2016e929a110c005af5bf03281946226207e140bb20768855f21c493",
+   "bytes": 57608
+  },
+  {
+   "ruta": "controles\\visuales_5\\portada_real_1440.png",
+   "sha256": "312a0646a64b1f1f7fce1ebaf51ba7a677e4e0b3f17fc64b7ee3fbeae4cab027",
+   "bytes": 103386
+  },
+  {
+   "ruta": "controles\\visuales_5\\seccion_1440.png",
+   "sha256": "6e97fd80f608f693210c52e3ef8710c78ebd77d2d838d03659a9346afbc3e9fe",
+   "bytes": 102989
+  },
+  {
+   "ruta": "controles\\visuales_5\\seccion_768.png",
+   "sha256": "2117cfec1cf6e103bc0f33038d287bec371c7fa41a5d1082b3a1619b71185173",
+   "bytes": 47979
+  },
+  {
+   "ruta": "controles\\visuales_5\\unidad_1440.png",
+   "sha256": "0751e171ad8b2360c3cfe88c96c844df529d01ce48454b346a6dcb1ea44d1717",
+   "bytes": 83065
+  },
+  {
+   "ruta": "controles\\visuales_5\\unidad_oscura_824.png",
+   "sha256": "ba18b2ea55a9798b09c5dbc1036c45015331a4760c7c952e7ff3c61e45b51999",
+   "bytes": 83322
+  },
+  {
+   "ruta": "controles\\visuales_6\\01_inicio_escritorio.png",
+   "sha256": "b9214473da17a18e294f92ffd7421b2049a93a06c47913f32c54a99a208dc3a9",
+   "bytes": 133564
+  },
+  {
+   "ruta": "controles\\visuales_6\\02_selector_minimizado.png",
+   "sha256": "4eb25ca84ce1b62ef972d4c10cddaadf34e9ef8e37871ecec5d4feb524d2b5a9",
+   "bytes": 111245
+  },
+  {
+   "ruta": "controles\\visuales_6\\03_clasificador_ing_expandido.png",
+   "sha256": "7f5230160aea49198d38022e87a224fb3ba702de0e4e7c5d243bdbcb5618ed1c",
+   "bytes": 87975
+  },
+  {
+   "ruta": "controles\\visuales_6\\04_plan_municipal_dirigido.png",
+   "sha256": "434552a8f3577967f43a872bc6da44256c2912d84761151af580c37b78a8295a",
+   "bytes": 86034
+  },
+  {
+   "ruta": "controles\\visuales_6\\05_procedimientos_pills.png",
+   "sha256": "3697305351072cb4e5b00c0deaf0ef7c2b0164238e412f52264503de7b4fb889",
+   "bytes": 101164
+  },
+  {
+   "ruta": "controles\\visuales_6\\06_popover_cuenta.png",
+   "sha256": "6f767e3cb682c795ff565b1edd3f16da1b19c7a5d8385120e25feee67a7623e3",
+   "bytes": 111225
+  },
+  {
+   "ruta": "controles\\visuales_6\\07_inicio_escritorio_oscuro.png",
+   "sha256": "b7ff1713f7afc8912511650afb7002ec33a1c758556f3af5007609020d21eccc",
+   "bytes": 133992
+  },
+  {
+   "ruta": "controles\\visuales_6\\08_selector_minimizado_oscuro.png",
+   "sha256": "bb3876a5ec49312856db605f8db0ff34a29d38064ba3e73f74363d2ac9018021",
+   "bytes": 111367
+  },
+  {
+   "ruta": "controles\\visuales_6\\09_movil_riel.png",
+   "sha256": "70a9ed0c82cb4bcd555df1b528f7fc055ccfd91681f5b391b637e75ca334fc48",
+   "bytes": 46361
+  },
+  {
+   "ruta": "controles\\visuales_6\\10_movil_panel_abierto.png",
+   "sha256": "421508318976d8a08fcd34e55a641341809157d7d7aadeb951b440b85b649024",
+   "bytes": 50535
+  },
+  {
+   "ruta": "controles\\visuales_6\\11_estrecho_768.png",
+   "sha256": "a6a57f5f5d380e32c54a5630b06f7a9c8361030b9bd413b1cd715feef2228390",
+   "bytes": 67233
+  },
+  {
+   "ruta": "controles\\visuales_6\\12_clasificador_colores_nivel.png",
+   "sha256": "04b30395651a09765f05e4fcf52039ede9ded2c0693ca5fa3ef22353d4af284c",
+   "bytes": 85666
+  },
+  {
+   "ruta": "controles\\visuales_6\\13_clasificador_sin_color.png",
+   "sha256": "ad77c7068dd48b0a8471a808cfdad1820a404a18600ac8bb5cd5e3b4c40756ea",
+   "bytes": 53842
+  },
+  {
+   "ruta": "controles\\visuales_6\\14_plan_niveles_profundos.png",
+   "sha256": "7cfd1c2492d16ab06184c5f2feb99922e05d22a6005ff4e52c03142b20335732",
+   "bytes": 92843
+  },
+  {
+   "ruta": "controles\\visuales_6\\15_clasificador_colores_oscuro.png",
+   "sha256": "eb8f2c63e533f745b308c2b28f9d991364c310ae624bf5db39dbaad595c447ce",
+   "bytes": 91572
+  },
+  {
+   "ruta": "controles\\visuales_6\\16_clasificador_independencia_ing.png",
+   "sha256": "902c1a9ea702ffd48af055823750088aea76e50c740cc0f185fdbf7bcbb14868",
+   "bytes": 97091
+  },
+  {
+   "ruta": "controles\\visuales_6\\17_procedimientos_todas_las_fichas.png",
+   "sha256": "15c736054d811c7b17187f42c78194acea636a689d71b725be6de62b0ff0800d",
+   "bytes": 121852
+  },
+  {
+   "ruta": "controles\\visuales_6\\18_tarjeta_superior_modulo.png",
+   "sha256": "c079ff012caa156d0bd2e874a74825ea947d9b4da1624afb413584431ed739ee",
+   "bytes": 74070
+  },
+  {
+   "ruta": "controles\\visuales_7\\00_mapa_1440.png",
+   "sha256": "5ca4876054fa6509b7f02176b3967f977dd132c5f60013f5e4a4fa087b24a742",
+   "bytes": 107021
+  },
+  {
+   "ruta": "controles\\visuales_7\\01_profundo_ficha_1440.png",
+   "sha256": "c5bfd86e1b042a5398549863cb18007bf0eeb501eb957092ea1ba469092ce5a7",
+   "bytes": 115150
+  },
+  {
+   "ruta": "controles\\visuales_7\\02_ficha_1024.png",
+   "sha256": "1c2369e1d8d40bd8491486c8229d2a206e9348717edc937dba8e28cedb8d414b",
+   "bytes": 76650
+  },
+  {
+   "ruta": "controles\\visuales_7\\03_movil_375_ficha.png",
+   "sha256": "4a9adff622c6836ea9a608f9a5c645e9a6b1e354bd028d6172cf1aeae1928ad9",
+   "bytes": 33409
+  },
+  {
+   "ruta": "controles\\visuales_7\\04_estrecho_768_ficha.png",
+   "sha256": "e1ac2198e644342855e57734fd6fac9925794392ab792ca0a2dbb38b7b830f43",
+   "bytes": 47734
+  },
+  {
+   "ruta": "controles\\visuales_7\\05_lectura_1440.png",
+   "sha256": "4f0fc789fae17a3c153831323761e4aa5989ea614a0a4fe5499b5fbaa8bcef14",
+   "bytes": 65388
+  },
+  {
+   "ruta": "controles\\visuales_7\\06_ficha_secuencia_1440.png",
+   "sha256": "32010f61e7cdf4b3eb7c42b95d4ddd8d4ab488deecd0e04ac3fce81c75e42386",
+   "bytes": 97677
+  },
+  {
+   "ruta": "controles\\visuales_7\\07_secciones_desplegable_1440.png",
+   "sha256": "bfa1fad9f459397bbcab0677185c3b4884c3c0ed97b493f73a8c84fe69cab66d",
+   "bytes": 111817
+  },
+  {
+   "ruta": "controles\\visuales_8\\00_materia_editorial_1440.png",
+   "sha256": "b20e627475711938c436c8267e76a8cc8c59146815b88a471841212dd62ab4bf",
+   "bytes": 126445
+  },
+  {
+   "ruta": "controles\\visuales_8\\01_revelar_editorial_1440.png",
+   "sha256": "98ca888fb1f6e8cc0f4515f770b35dd06acc3684b918bdebdefe4e23997a363f",
+   "bytes": 126945
+  },
+  {
+   "ruta": "controles\\visuales_8\\02_romano_ficha_1440.png",
+   "sha256": "15615c1699309a7d0cbde3b19716872f682d069ab356e866e9f65e4087a5e7c4",
+   "bytes": 105708
+  },
+  {
+   "ruta": "controles\\visuales_8\\03_seccion_sin_descendientes_1440.png",
+   "sha256": "fac9f087c6371e028ef4589a73d1b53be2de982a60330954c6f4186a9e2f0cf6",
+   "bytes": 93745
+  },
+  {
+   "ruta": "controles\\visuales_8\\04_titulos_repetidos_1440.png",
+   "sha256": "3977528b1dcf641018dafb93093da6923fd68207fd7219fff0e9dc94ba67dd63",
+   "bytes": 99834
+  },
+  {
+   "ruta": "controles\\visuales_8\\05_revelar_expandida_1440.png",
+   "sha256": "1cefacf4a01e99ee89ba8cafcdb369a156610a2121d423b8a0c9e1495eb3490f",
+   "bytes": 99793
+  },
+  {
+   "ruta": "controles\\visuales_8\\06_movil_375_ficha.png",
+   "sha256": "e6e45de141eb3003d973b858f0c011163968c8d7952c2d74148812a5e15218ad",
+   "bytes": 36252
+  },
+  {
+   "ruta": "controles\\visuales_9\\00_materia_editorial_1440.png",
+   "sha256": "b5b3b083cfce3b3b2d8b3266ec6d7e9f2cdd656eb3f47c8008ede7755b9388de",
+   "bytes": 125125
+  },
+  {
+   "ruta": "controles\\visuales_9\\01_modelos_tabla_1440.png",
+   "sha256": "a30c7a2071e0a53b99717e421ffce0367e1b53db313d090dda9c0d55c531d774",
+   "bytes": 127206
+  },
+  {
+   "ruta": "controles\\visuales_9\\02_bienes_especiales_1440.png",
+   "sha256": "196aad914d7de21fb8922b78bbdaabe42d3598bfb628bf07c306ed76c0d62b37",
+   "bytes": 125964
+  },
+  {
+   "ruta": "controles\\visuales_9\\03_revelar_editorial_1440.png",
+   "sha256": "9368e79dc2184c4d39cae2151b354ee7b66f1b4a250048aede59938d4fc490ee",
+   "bytes": 123772
+  },
+  {
+   "ruta": "controles\\visuales_9\\04_romano_ficha_1440.png",
+   "sha256": "ee873b09af8c2d23187734af1d3442cd7d5fe62de73a9a0e8fd1eb8f6865ba85",
+   "bytes": 110480
+  },
+  {
+   "ruta": "controles\\visuales_9\\05_nota_al_pie_1440.png",
+   "sha256": "3fd417ee1802ff528d0b98d5629272a17cdbbcf5246f7e945ab8f970e30018c5",
+   "bytes": 84511
+  },
+  {
+   "ruta": "controles\\visuales_9\\06_seccion_sin_descendientes_1440.png",
+   "sha256": "40d40dcabe0f6897b6f39863c66e7ff0d2d690616705b5457b9be2fa1a9108a0",
+   "bytes": 100251
+  },
+  {
+   "ruta": "controles\\visuales_9\\07_revelar_expandida_1440.png",
+   "sha256": "1f5e01af09c282c8bc129c1c21303bff88617e5242d47993b5eb96949a04ceeb",
+   "bytes": 98793
+  },
+  {
+   "ruta": "controles\\visuales_9\\08_movil_375_ficha.png",
+   "sha256": "bdb22668abb502abbb422e4a1481d5a7ae02dd71470cc12c68b16246cfbee7cc",
+   "bytes": 36180
+  },
+  {
+   "ruta": "controles\\xlsx_4A.json",
+   "sha256": "b77a8d2f0d6295321a6e3dc57cb3c1aba257a93c9c2f5104a584a079c1ebc25e",
+   "bytes": 4018
+  },
+  {
+   "ruta": "css\\style.css",
+   "sha256": "87c985e96e9eb7a80ad9b907c998e259a67c7c8f52b37f6c8bf11afe6c2096b7",
+   "bytes": 60063
+  },
+  {
+   "ruta": "data\\canonico_respaldo\\manifiesto.json",
+   "sha256": "8c2c125203ea461701d37efcf4fe133498b4b166b477b446d0e8e8adbff26860",
+   "bytes": 508
+  },
+  {
+   "ruta": "data\\canonico_respaldo\\plan_municipal_resultante_total.jsonl",
+   "sha256": "1eda606fb6ebdaa47f90d405a88b1374d5cb968ef70814269308acc0c88f9612",
+   "bytes": 1323290
+  },
+  {
+   "ruta": "data\\canonico_respaldo\\plan_publico_resultante_total.jsonl",
+   "sha256": "7a3f5aeeb8373e84d58f27a22702644db6116ee63649561c84dc73dea2ebbda9",
+   "bytes": 1388473
+  },
+  {
+   "ruta": "data\\clasificador.json",
+   "sha256": "0eecd092ff94415a975948e28008e9f680eecea010a7a49bf73d51d0584a2f8d",
+   "bytes": 149873
+  },
+  {
+   "ruta": "data\\definiciones_municipal.json",
+   "sha256": "e2ceb93dbf8e8c0b7ca75e521a4a0efd40e65492586fc97830724963aa5cef14",
+   "bytes": 16986
+  },
+  {
+   "ruta": "data\\definiciones_publico.json",
+   "sha256": "252a310b409bfd04a78a9290f0f77b5b2609daea5ebd5168756f58594ce5dc55",
+   "bytes": 20526
+  },
+  {
+   "ruta": "data\\descargas.json",
+   "sha256": "ced24d3900ad65a5099e1298644f614ca33286d8bad2d39e65efdba11e3923fe",
+   "bytes": 9641
+  },
+  {
+   "ruta": "data\\lookup_municipal.json",
+   "sha256": "3341af4726779db3b0fb05a95cb305871d6d9c23744b56abf2e93c5e42daf89f",
+   "bytes": 658283
+  },
+  {
+   "ruta": "data\\lookup_publico.json",
+   "sha256": "17bc8f384e29c62fd8887dcb24d7d2e178eb2ed80b863534e444679a6d12f3ba",
+   "bytes": 672338
+  },
+  {
+   "ruta": "data\\normativa.json",
+   "sha256": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+   "bytes": 6684732
+  },
+  {
+   "ruta": "data\\normativa_guiada.json",
+   "sha256": "4cd3f3a6b82f2a80ea14f7b2a3bd572cc7976e8fdbec66fdf99182516a596b90",
+   "bytes": 1986342
+  },
+  {
+   "ruta": "data\\normativa_search_index.json",
+   "sha256": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+   "bytes": 2352213
+  },
+  {
+   "ruta": "data\\plan_municipal.json",
+   "sha256": "0a9c5df39ef243ffb4e52b85ef4365aa9ad44e8dda8a03a450a9fc6365b67b1b",
+   "bytes": 2719003
+  },
+  {
+   "ruta": "data\\plan_municipal_tree.json",
+   "sha256": "5aae93e7aeed7dbae6732bfc0440dfcf7be4b2c8c75c4b8bacb3c57d31e26453",
+   "bytes": 4928119
+  },
+  {
+   "ruta": "data\\plan_publico.json",
+   "sha256": "55cf6194fcb183976dc1399e8efbc1309bd0c377b4b3532f1390d5f9d71ba546",
+   "bytes": 2682735
+  },
+  {
+   "ruta": "data\\plan_publico_tree.json",
+   "sha256": "739801d238442a7ee4f22b66462b5a5b403592045daf7f02ee25e714b0c82ba5",
+   "bytes": 4557042
+  },
+  {
+   "ruta": "data\\proc_municipal_asientos_modelo.json",
+   "sha256": "8c22ee0c3a364f45c198d2af66e4824e930bf5658fcfa5cab5ae15d9afc6ace8",
+   "bytes": 225953
+  },
+  {
+   "ruta": "data\\proc_municipal_documentos_respaldo.json",
+   "sha256": "a7a388d156256cd9a7c3da233d2801e24a02a86f9e59cb6856003a94f4378997",
+   "bytes": 91080
+  },
+  {
+   "ruta": "data\\proc_municipal_notas_explicativas.json",
+   "sha256": "4e48a8fa0c481171c595bd4b5d38ef68fc3a3309b00eaa15ada405e6ad7289ed",
+   "bytes": 120765
+  },
+  {
+   "ruta": "data\\proc_municipal_procedimientos.json",
+   "sha256": "cd0cdaa943d6279cab9ec35e2401929611732d5c648eb059ce57d04436253284",
+   "bytes": 73826
+  },
+  {
+   "ruta": "data\\proc_municipal_variantes_condicionales.json",
+   "sha256": "3a0e7bc9bed935c38f35d38d35fb30d863b8c44ddc9315796d968df3522e8479",
+   "bytes": 62107
+  },
+  {
+   "ruta": "data\\proc_publico_asientos_modelo.json",
+   "sha256": "9766fc9df04957f48815e4ea1db4a59be267eae23e1e98c5d159c384740fb1fe",
+   "bytes": 195549
+  },
+  {
+   "ruta": "data\\proc_publico_documentos_respaldo.json",
+   "sha256": "c554069f5e54b9d67ea0249140a46e13c80ef813e01d8edc3a96e8669add560f",
+   "bytes": 654
+  },
+  {
+   "ruta": "data\\proc_publico_notas_explicativas.json",
+   "sha256": "6866bf3a8cf1f43741f50b6fbe827ae2cc6175c76f3220040cf91053b1e424f4",
+   "bytes": 154437
+  },
+  {
+   "ruta": "data\\proc_publico_procedimientos.json",
+   "sha256": "a7aed24fe2859e32eb25d2e1eb970885346e043220d741758302b7c1837d9239",
+   "bytes": 58451
+  },
+  {
+   "ruta": "data\\proc_publico_variantes_condicionales.json",
+   "sha256": "71bc53a939c3bbe718009f8a9b9ea932c2d6dafa3596075e48dbc3db1fc4f268",
+   "bytes": 8327
+  },
+  {
+   "ruta": "data\\procedimientos_municipal.json",
+   "sha256": "7ff7146bd2f1127e39478f862abac37540799b54c4aea58f2fb619b9da7afdb2",
+   "bytes": 534222
+  },
+  {
+   "ruta": "data\\procedimientos_publico.json",
+   "sha256": "2fe499211c54f236919e714d8f16ea784de52fe92da2a4e41dec63ab7e62eb3d",
+   "bytes": 465587
+  },
+  {
+   "ruta": "data\\referencias_internas.json",
+   "sha256": "49295b63b20d4b0474b7519a4df666d200808288fa171e3bfac02368dc610214",
+   "bytes": 109684
+  },
+  {
+   "ruta": "data_sources\\NICSP 2026.pdf",
+   "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+   "bytes": 7881136
+  },
+  {
+   "ruta": "data_sources\\Oficio CGR N° OF213259.pdf",
+   "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+   "bytes": 376870
+  },
+  {
+   "ruta": "data_sources\\Oficio N° 17.461.pdf",
+   "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+   "bytes": 1363556
+  },
+  {
+   "ruta": "data_sources\\Plan_de_Cuentas_Sector_Municipal_CORREGIDO.xlsx",
+   "sha256": "4ef19812dc3dcfed098a445bb3c2201bf456e138d01bf4c9367d0e99c478f581",
+   "bytes": 88588
+  },
+  {
+   "ruta": "descargas\\clasificador\\clasificador_presupuestario.csv",
+   "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+   "bytes": 81454
+  },
+  {
+   "ruta": "descargas\\clasificador\\clasificador_presupuestario.xlsx",
+   "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+   "bytes": 43206
+  },
+  {
+   "ruta": "descargas\\clasificador\\clasificador_presupuestario_consulta.pdf",
+   "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+   "bytes": 88672
+  },
+  {
+   "ruta": "descargas\\normativa\\base_normativa_canonica.json",
+   "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+   "bytes": 4756983
+  },
+  {
+   "ruta": "descargas\\planes\\plan_municipal_activo_2027.csv",
+   "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+   "bytes": 1052847
+  },
+  {
+   "ruta": "descargas\\planes\\plan_municipal_activo_2027.xlsx",
+   "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+   "bytes": 337376
+  },
+  {
+   "ruta": "descargas\\planes\\plan_publico_activo_2027.csv",
+   "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+   "bytes": 1065688
+  },
+  {
+   "ruta": "descargas\\planes\\plan_publico_activo_2027.xlsx",
+   "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+   "bytes": 330642
+  },
+  {
+   "ruta": "descargas\\procedimientos\\procedimientos_municipal.json",
+   "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+   "bytes": 1376473
+  },
+  {
+   "ruta": "descargas\\procedimientos\\procedimientos_publico.json",
+   "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+   "bytes": 898970
+  },
+  {
+   "ruta": "index.html",
+   "sha256": "417ff2053b2670fcee2f8034ff41f128e921c50acada055b49a477b0314bbe5c",
+   "bytes": 5432
+  },
+  {
+   "ruta": "js\\app.js",
+   "sha256": "cb732432e7e51ca094a47e720e19bb8a065b51d4b732ced26e72671065aa3141",
+   "bytes": 28997
+  },
+  {
+   "ruta": "js\\cuentas.js",
+   "sha256": "ac6102043428b4f739955e0cda9bd9658cdcc12bcebaa1cf31cc1566752f3e3b",
+   "bytes": 4445
+  },
+  {
+   "ruta": "js\\data.js",
+   "sha256": "a66e4e05608ee88f8c0dc9a3ad71f0b34fad3eadca3d5e11d68fc8b0d1d076f1",
+   "bytes": 19709882
+  },
+  {
+   "ruta": "js\\modules\\clasificador.js",
+   "sha256": "1e903e70a369b8663dd209ddf00140449ebb5fb6cd135ceae5320c3d5e1da8d4",
+   "bytes": 9883
+  },
+  {
+   "ruta": "js\\modules\\home.js",
+   "sha256": "de8c08626a2d8364ebd5a14bf771c434fb37afa9422f9ff78b93e469a98f95c9",
+   "bytes": 2368
+  },
+  {
+   "ruta": "js\\modules\\normativa.js",
+   "sha256": "36990ef25f8a976f4d472f53ac8a833448d09735d0f87087e768103179192a9f",
+   "bytes": 59265
+  },
+  {
+   "ruta": "js\\modules\\plan_municipal.js",
+   "sha256": "6118f793aa02052347edd1586bf57477d09b30aaeacaae0617167bd1ac05f1d1",
+   "bytes": 13251
+  },
+  {
+   "ruta": "js\\modules\\plan_publico.js",
+   "sha256": "a7cd2aecb66b16de2802c63fc36441033e9a1a5c140a716352c9c40617514214",
+   "bytes": 13139
+  },
+  {
+   "ruta": "js\\modules\\procedimientos_municipal.js",
+   "sha256": "c4c93405d9b755623ec4edfd83cc7d60a1a2019cc0a441d1ba5ebb4b4687ead2",
+   "bytes": 16003
+  },
+  {
+   "ruta": "js\\modules\\procedimientos_publico.js",
+   "sha256": "901b37c038491873f4c5b32ca6a7445b73f672d9f804d8f2847dc39b3b160805",
+   "bytes": 15962
+  },
+  {
+   "ruta": "LEEME.md",
+   "sha256": "14a2360d150f7aa994f2592f6f53bea1403c04a7d958d50811d43c33b8b9bd6f",
+   "bytes": 46519
+  },
+  {
+   "ruta": "package.json",
+   "sha256": "061ab0d28bc3dc55cb28e890b2eb3aeef275bc5e203ee09c453395dff85a180b",
+   "bytes": 1015
+  },
+  {
+   "ruta": "scripts\\_respaldo_7b.py",
+   "sha256": "61a486ded91b10eca5b514f402ebee9b7a96c4223b08c0f9100bfc5ac82798a0",
+   "bytes": 1289
+  },
+  {
+   "ruta": "scripts\\_respaldo_8.py",
+   "sha256": "9f0cc1282ee2f746c15f25b34f3a74084b02e78a5b5a0a3fb32fdff1378d3f94",
+   "bytes": 1294
+  },
+  {
+   "ruta": "scripts\\calcular_linea_base_6.py",
+   "sha256": "b225765ed23c5c9620f2b7919c949369c81d56d6547ff00d312c54af999c093d",
+   "bytes": 6282
+  },
+  {
+   "ruta": "scripts\\capturas_alcances_28.js",
+   "sha256": "cf045feef43f27bbe21519865d174f12181fd4b8e1161166cd1284f2a5372bfe",
+   "bytes": 1629
+  },
+  {
+   "ruta": "scripts\\controlar_anexo_7a_mapa_lectura.py",
+   "sha256": "0b32c60ce183a2a26db3d91154710baa445a37f69cc943da1ea012c1733d10cf",
+   "bytes": 19355
+  },
+  {
+   "ruta": "scripts\\controlar_anexo_7b_lector_secciones.py",
+   "sha256": "12a850f1ce75d88434904d016696113e452bff5d16653e81e5031933b87d4729",
+   "bytes": 18875
+  },
+  {
+   "ruta": "scripts\\controlar_descargas_4A.py",
+   "sha256": "83f43191d75b37d3cbd1e2b7f2deb080254dbac09da981d796603a78d3094863",
+   "bytes": 18727
+  },
+  {
+   "ruta": "scripts\\controlar_integracion.py",
+   "sha256": "2b517bc215227577a492fe0fce413b1b920f0558e2b4374c20f61edddc105a85",
+   "bytes": 17356
+  },
+  {
+   "ruta": "scripts\\controlar_lote_01_marco_conceptual.py",
+   "sha256": "8221f007c8e20d332b5a5ed0a1af05862168074e93ccc72278f94d38c65ba6e9",
+   "bytes": 22870
+  },
+  {
+   "ruta": "scripts\\controlar_lote_02_instrumentos_financieros.py",
+   "sha256": "0f4fecce1eac379561fe36d060e79370cb2daa290d29687abf4963a089006ee2",
+   "bytes": 25508
+  },
+  {
+   "ruta": "scripts\\controlar_lote_03_bienes_de_uso.py",
+   "sha256": "223b68cf9bb0ed549ecab725135f62d6b4956d4f158b83590cb87e11debec00a",
+   "bytes": 26871
+  },
+  {
+   "ruta": "scripts\\controlar_lote_04_activos_mediciones.py",
+   "sha256": "42185535fb3c0fbecbfaf2f2def56f20ea9e18269b9c0f55ea74f8bfd48d5947",
+   "bytes": 31658
+  },
+  {
+   "ruta": "scripts\\controlar_lote_05_activos_intangibles.py",
+   "sha256": "b4ce59fc447255b61439b627e4576b0c621b184837b9e6e1f5d2610b1ab77c07",
+   "bytes": 31920
+  },
+  {
+   "ruta": "scripts\\controlar_lote_06_operaciones_fondos_inversiones.py",
+   "sha256": "48c637e7bb5e480c424bda0295c9dc3ef1ef5f542abe8c82fd1ba577d6a46910",
+   "bytes": 16063
+  },
+  {
+   "ruta": "scripts\\controlar_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento.py",
+   "sha256": "14449cfa322319afcdc56a728438b6162aa036159be574f5714cb446f6ad2e82",
+   "bytes": 16825
+  },
+  {
+   "ruta": "scripts\\controlar_normativa_guiada.py",
+   "sha256": "4a080319c42c56c842f4084cccd2b0dca761d49208e36141572449ae13a6a0cf",
+   "bytes": 13910
+  },
+  {
+   "ruta": "scripts\\generar_datos.py",
+   "sha256": "410013dc7af616f1308e4b58b4fe19aabd9741416523249a7e0f7b50d8b3607b",
+   "bytes": 21343
+  },
+  {
+   "ruta": "scripts\\generar_descargas_4A.py",
+   "sha256": "01fde256d7aa513aba24fd0c0c083b74f6d781958ce1534acda3ce02db2bb0f2",
+   "bytes": 18011
+  },
+  {
+   "ruta": "scripts\\generar_normativa_guiada.py",
+   "sha256": "1cc1f1804bf1b3e982e8c0a8d313af02192ccc58af43e1775c3204c31870f0da",
+   "bytes": 20286
+  },
+  {
+   "ruta": "scripts\\medir_linea_base_7a.js",
+   "sha256": "0a99239540b2c2637bfb99a60d8ae71006dc7717b668ca86f864e7b459db9350",
+   "bytes": 8687
+  },
+  {
+   "ruta": "scripts\\medir_linea_base_7b.js",
+   "sha256": "02a115c194a78444b840bcaff3143c42d0c94ff9f923ba1d13e474f990707a73",
+   "bytes": 7199
+  },
+  {
+   "ruta": "scripts\\probar_ajustes_6.py",
+   "sha256": "ed73e175fb23c2eaf05d90e97740865a23182127e9f619dae41996326f00f5f4",
+   "bytes": 10775
+  },
+  {
+   "ruta": "scripts\\probar_http.py",
+   "sha256": "882719a4075300e317e0d3fdaf5ef72ced0263111f7bfa391498c554ddd1bf4e",
+   "bytes": 2783
+  },
+  {
+   "ruta": "scripts\\probar_http_4A.py",
+   "sha256": "c5b40b1b2f52027e01d475f5f319c1d84dc2f4e20dba49e27a12025f1beb1ed4",
+   "bytes": 4381
+  },
+  {
+   "ruta": "scripts\\probar_interaccion_6.js",
+   "sha256": "9bef35b2a5b55923c17367b1213f2ffa15cb10432f6857590f8e220a3bff60eb",
+   "bytes": 7088
+  },
+  {
+   "ruta": "scripts\\probar_lote_01_marco_conceptual.js",
+   "sha256": "c74f170d6e4aac78b7c542339a74d87435d1f8b2ec8cef7f8696fc70ce703bdb",
+   "bytes": 43118
+  },
+  {
+   "ruta": "scripts\\probar_lote_02_instrumentos_financieros.js",
+   "sha256": "6cf382130582b73ed87d1ec5dbd733e0be034a71c0dd23061a937804deb17d2e",
+   "bytes": 28876
+  },
+  {
+   "ruta": "scripts\\probar_lote_03_bienes_de_uso.js",
+   "sha256": "4f019d383007366ff95951fc7a7ff7fc1a693c85fc7ee990fbc42faef5fc195e",
+   "bytes": 28939
+  },
+  {
+   "ruta": "scripts\\probar_lote_04_activos_mediciones.js",
+   "sha256": "5a416627ce8d2e1ae1be8564638ef7400ba3d3026cf49f6a031beb57923a7410",
+   "bytes": 26918
+  },
+  {
+   "ruta": "scripts\\probar_lote_05_activos_intangibles.js",
+   "sha256": "9d7733d8c3a65b3e79513189465c2f30e80c9cf27280596cb565934ae2bfa6a8",
+   "bytes": 30553
+  },
+  {
+   "ruta": "scripts\\probar_normativa_guiada_5.py",
+   "sha256": "8f9b1c2d6491c83e80105ba3c868bfb49ef74b72d2954abac1ed64534f59f283",
+   "bytes": 16344
+  },
+  {
+   "ruta": "scripts\\probar_offline.py",
+   "sha256": "d1d0d1e1fc674ba66748734ca75aacd0ac9ed5c8b71d3032964c82c434624e53",
+   "bytes": 2475
+  },
+  {
+   "ruta": "scripts\\probar_offline_4A.py",
+   "sha256": "48b64a7c23f5c51c995b4f38cc00bafd969d596e89f4c59d34e4991d291cb0f8",
+   "bytes": 6862
+  },
+  {
+   "ruta": "scripts\\probar_vinculos_6.js",
+   "sha256": "98917740baa3eb3eab7060964168847b17df6be894bb446e68b1b65002b62685",
+   "bytes": 5766
+  },
+  {
+   "ruta": "scripts\\puerta_xlsx_4A.py",
+   "sha256": "99a9a9c8620770cd469b1aa5bb6988fc0d250bd5bb30a9f1a23a2622e02527d8",
+   "bytes": 3148
+  },
+  {
+   "ruta": "scripts\\repro_indep.js",
+   "sha256": "378e806d75fa0155f67aad9338e95417565cdc2c8619d528a890be8b07a52887",
+   "bytes": 1460
+  },
+  {
+   "ruta": "scripts\\verificar_alcances_28.js",
+   "sha256": "0279f99dffbfe98463710818b9055879345702c7f163d46a10d80f00ff94f490",
+   "bytes": 3477
+  },
+  {
+   "ruta": "scripts\\visuales_6_harness.html",
+   "sha256": "f7a24edaecdf7ee32525a45b85acf678e1adca892c8f47cb1728ef561a1294cb",
+   "bytes": 5438
+  },
+  {
+   "ruta": "servidor.mjs",
+   "sha256": "ca8d876cca0b7efa1af76ec79ed0136ba2b24074a9bfa768c5b401c9203f65ee",
+   "bytes": 3834
+  }
+ ]
+}

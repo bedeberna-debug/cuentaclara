@@ -1,0 +1,2424 @@
+[
+  {
+    "Codigo_Proc": "A-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Ajustes a Disponibilidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Errores.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Errores.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Ajustes a Disponibilidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Ajustes a Disponibilidades e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Facúltese a las municipalidades para que, una vez agotados los medios de cobro de toda clase de créditos, previa certificación del secretario municipal, mediante decreto alcaldicio, emitido con acuerdo del concejo, los declaren incobrables y los castiguen de su contabilidad una vez transcurrido, a lo menos, cinco años desde que se hicieron exigibles. (Artículo N°66 Ley de Rentas Municipales).",
+    "Aplica_A": "ASIENTO_N_3"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Art. 8°, Ley N° 18.681, de 1987, que complementó el art. 22 de la ley N° 18.287, de 1984, establece que las municipalidades que perciban ingresos por conceptos de multas por infracciones cometidas en otra comuna que carezca de Juez de Policía Local, debe remitir el 80% del total percibido a la municipalidad de la comuna en cuyo territorio se cometió la infracción.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Conforme a la Ley N° 19.676, art. 1, número 7 se establece que la Municipalidad que reciba el pago de la multa impuesta por un Juzgado de Policía Local de otra comuna, percibirá un 20% de ella y remitirá al Registro un 80% restante, junto con el arancel que a éste le corresponda, para que proceda a eliminar la anotación del infractor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Conforme con el Decreto Supremo N° 152, de 2000, artículo N° 7, del Ministerio de Transportes y Telecomunicaciones, se establece que el Registro de Multas de Tránsito No Pagadas se financiará con el cobro de aranceles por las actuaciones que se realicen, cuyo porcentaje sobre el valor de la multa se fijará en las bases de licitación respectiva y será de cargo de la persona cuyo nombre figura inscrito el vehículo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El Decreto Supremo N° 61 de 2008, de los Ministerios de Justicia y de Transportes y Telecomunicaciones, que aprueba el Reglamento del Registro de Multas del Tránsito No Pagadas, establece en el artículo 1°, que el Registro Civil e Identificación llevará el Registro de Multas de Tránsito No Pagadas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 1150503100 C x C Transferencias Corrientes- De Otras Entidades Públicas– De Otras Municipalidades, deberá ser desagregada internamente de modo que permita identificar la naturaleza del ingreso (Tipo de multa u otro).",
+    "Aplica_A": "ASIENTO_B-03-B-01"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Ley N° 19.676, art. 1 número 7 establece que si el pago de una multa ya registrada efectuada en la Tesorería Municipal correspondiente al lugar en que se cometió la infracción o en la entidad recaudadora con la que haya celebrado convenio esa municipalidad, ésta informará al Registro de este hecho y le enviará el arancel respectivo dentro del plazo establecido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La Ley N° 19.925 sobre Expendio y Consumo de Bebidas Alcohólicas, Artículo N° 57, establece que del total de las sumas que ingresen por concepto de multas aplicadas por infracción a las disposiciones de esta ley el 40% se destinará a los Servicios de Salud para la rehabilitación de personas alcohólicas, y el 60%, a las municipalidades, para la fiscalización de dichas infracciones y para el desarrollo de los programas de prevención y rehabilitación de personas alcohólicas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Conforme al Reglamento de la Ley N° 19.925, Decreto N° 172, de 2004, del Ministerio de Salud, artículo 17, 'El 40% de las sumas por concepto de multas a que se refiere el artículo 57 de la Ley N° 19.925, será depositado por las municipalidades en el Servicio de Tesorerías, dentro de los primeros 5 días del mes siguiente a su recaudación.'",
+    "Aplica_A": "ASIENTO_B-05-04"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Conforme al artículo 14, inciso tercero, número 6 del D.F.L N° 1, de 2006 que fija el texto Refundido, Coordinado y Sistematizado de la Ley N° 18.695, Orgánica Constitucional de Municipalidades, 'El cien por ciento de lo recaudado por multas impuestas por los Juzgados de Policía Local, por infracciones o contravenciones a las normas de tránsito, detectadas por medio de equipos de registro de infracciones', debe ser enterado al Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Se entenderá por Equipos de Registro, lo que establece el artículo 1°, del Decreto 196, de 2014, 'Que los equipos de registro y de detección de infracciones a que se refiere el inciso segundo del artículo 4º del DFL Nº 1 de 2007, citado en el Visto, comprenden todos aquellos equipos de registro y detección de imágenes que sean aptos para producir fe, y que se utilicen para supervigilar y denunciar las infracciones o contravenciones a las disposiciones de la Ley de Tránsito...'",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El artículo 5° de la Ley N° 20.410, introduce modificaciones a la Ley N° 18.695, Orgánica Constitucional de Municipalidades, estableciendo que sólo el 50% de las multas por infracciones o contravenciones al artículo 118 bis de la Ley N° 18.290, pasarán a integrar el Fondo Común Municipal, quedando el 50% restante a beneficio de la municipalidad en que se hubiera aplicado dicha multa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Multas.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Conforme a lo establecido en las leyes Números 21.083 y 18.287, y el Reglamento de Operación, se entenderá que las multas por las infracciones contenidas en el número 4 del artículo 199 y número 42 del artículo 200, de la Ley de Tránsito, corresponden en su totalidad a multas de tránsito a beneficio de la municipalidad en que se cursó la infracción, ya que no establece un pago de arancel a la municipalidad que cobra la multa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 1150503100 C x C Transferencias Corrientes- De Otras Entidades Públicas– De Otras Municipalidades, deberá ser desagregada internamente de modo que permita identificar la naturaleza del ingreso (Tipo de multa u otro).",
+    "Aplica_A": "ASIENTO_B-09-B-05"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Anticipo de Fondos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La entidad pública contratada para la administración del estudio, proyecto u obra, según corresponda debe registrar los recursos para gastos administrativos como intermediación financiera aplicando el procedimiento de Fondos en Administración Recibidos por Entidades Públicas que no los Incorporan a su Presupuesto.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los anticipos de fondos otorgados a terceros en monedas extranjeras registradas en moneda nacional, deben reajustarse mensualmente, de acuerdo con el tipo de cambio observado que determina el Banco Central de Chile para las respectivas monedas, vigente al último día hábil bancario del mes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los depósitos de terceros en monedas extranjeras registradas en moneda nacional, deben reajustarse mensualmente, de acuerdo con el tipo de cambio observado que determina el Banco Central de Chile para las respectivas monedas, vigente al último día hábil bancario del mes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Anticipos de Fondos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para el registro del deterioro y castigo de Instrumentos Financieros se debe aplicar procedimiento D – 09 Deterioro de Bienes Financieros y su Reversión y D - 10 Castigo de Bienes Financieros, respectivamente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades requerirán autorización del Ministerio de Hacienda para invertir en el mercado de capitales, de acuerdo a lo establecido en el artículo 3°, del decreto ley N° 1.056, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades requerirán autorización del Ministerio de Hacienda para invertir en el mercado de capitales, de acuerdo a lo establecido en el artículo 3°, del decreto ley N° 1.056, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades requerirán autorización del Ministerio de Hacienda para invertir en el mercado de capitales, de acuerdo a lo establecido en el artículo 3°, del decreto ley N° 1.056, de 1975.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La participación del Sector Municipal en el mercado de capitales se encuentra regulada en las normas establecidas para ello y solo podrán hacer depósitos o adquirir instrumentos financieros en el mercado de capitales, previa autorización del Ministerio de Hacienda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los servicios e instituciones centralizados o descentralizados de la administración del Estado, previa autorización, podrán efectuar a cualquier empresa eléctrica aportes de financiamiento reembolsables de acuerdo con lo dispuesto en los artículos 75 y 76 del DFL N° 1, de Minería, de 1982, y podrán convenir con la empresa eléctrica, la devolución de los aportes en acciones comunes de la empresa respectiva. (Art. 1° Ley N° 18.554).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El devengamiento de la obligación financiera derivada del otorgamiento de aportes con financiamientos reembolsables, debe contabilizarse en el momento que se materialice su entrega.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los aportes efectuados a las empresas de servicios públicos son devueltos a través de acciones de las mismas empresas, las cuales deben ser enajenadas dentro de los plazos legalmente establecidos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La enajenación debe ser efectuada dentro del plazo de un año Ley N° 18.681, Art. 2°, Inciso 2°. Dictamen N° 14.390, de 1997.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los servicios e instituciones centralizados o descentralizados de la administración del Estado, previa autorización, podrán efectuar a cualquier empresa eléctrica aportes de financiamiento reembolsables de acuerdo con lo dispuesto en los artículos 75 y 76 del DFL N° 1, de Minería, de 1982, y podrán convenir con la empresa eléctrica, la devolución de los aportes en acciones comunes de la empresa respectiva. (Art. 1° Ley N° 18.554).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Instrumentos Financieros y Costos de Estudios y Proyectos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El reajuste de los anticipos a contratistas que se apliquen en el mismo ejercicio contable en que fueron otorgados, debe considerar, además, la regularización de las respectivas cuentas de Deudores y Acreedores Presupuestarios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para el reconocimiento del deterioro de estos recursos, en caso de corresponder, se debe aplicar el Procedimiento 'D-09 Deterioro de Bienes Financieros y su Reversión'.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Facúltese a las municipalidades para que, una vez agotados los medios de cobro de toda clase de créditos, previa certificación del secretario municipal, mediante decreto alcaldicio, emitido con acuerdo del concejo, los declaren incobrables y los castiguen de su contabilidad una vez transcurrido, a lo menos, cinco años desde que se hicieron exigibles. (Artículo N°66 Ley de Rentas Municipales).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Lo anterior según lo establece el art. 14 de la Ley 20.128, de 2006, Sobre Responsabilidad Fiscal, en concordancia con el art. 50, de Ley N° 18.695, de 2006, Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El servicio de la deuda, deberá efectuarse en un plazo máximo de cinco años que se contarán a partir de transcurridos un año desde la fecha en que se entere el último desembolso del aporte reembolsable convenido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El Servicio de Tesorerías descontará en forma automática las cuotas pactadas exclusivamente de los montos que le corresponde percibir a la Municipalidad por recaudación del impuesto territorial u otros ingresos propios permanentes recaudados por dicho servicio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El pago de la deuda se efectuará en cuotas anuales, las que se descontarán mensualmente por el Servicio de Tesorerías, de acuerdo a la tabla que proporcionará la Subsecretaría de Desarrollo Regional y Administrativo y se calculará en Unidades de Fomento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El artículo tercero de las disposiciones transitorias de la Ley N° 20.387, extiende la facultad concedida por el artículo 8° de la Ley N° 20.198, a los municipios para solicitar anticipos de la participación que corresponda a la municipalidad en el Fondo Común Municipal, con la finalidad de pagar la bonificación establecida en su artículo 1°.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El artículo 8°, letra a), de la ley N° 20.198, dispone que la municipalidad interesada en solicitar los anticipos antes referidos deberá suscribir un convenio con la Subsecretaría de Desarrollo Regional y Administrativo, el cual deberá ser visado por la Dirección de Presupuestos del Ministerio de Hacienda, y en el que se determinarán los montos que se anticiparán y las condiciones que tales anticipos se descontarán de futuras cuotas del Fondo Común Municipal o de los montos que les corresponda por recaudación del impuesto territorial.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Fondos en Administración.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Anticipos de Fondos e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Previo a la venta de órdenes de atención y conforme al convenio suscrito con FONASA, las Municipalidades deben conceder un anticipo que garantice el retiro de talonarios de atención, programas médicos y programas integrales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Por la venta de documentos, la Municipalidad tiene derecho al cobro de una comisión a FONASA.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Anticipos de Fondos y Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "En el evento que se produzcan hurto, robo, destrucción, pérdida y errores en las órdenes de atención, la Municipalidad debe pagar la suma de 30 unidades arancelarias por cada orden. Si se detectaren cobros excesivos, FONASA procede a efectuar las devoluciones correspondientes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La tipificación de cualquiera de las situaciones nombradas constituye un detrimento patrimonial de fondos, por el valor de la multa.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si con posterioridad se comprueba que dicho menoscabo fue ocasionado por causa fortuita o fuerza mayor, o bien cuando no haya sido posible identificar a los responsables, la regularización del detrimento de fondos se deberá contabilizar con cargo a Acreedores Presupuestarios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Disponibilidades e Ingresos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Fondos en Administración, Anticipos de Fondos e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Impuestos y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El impuesto por permiso de circulación de vehículos percibido por las municipalidades, debe ser distribuido en un 37,5% como ingreso de beneficio municipal y el 62,5% restante para el Fondo Común Municipal, de acuerdo con lo establecido en la legislación vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Impuestos y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La segunda cuota del permiso de circulación será reajustada de acuerdo a la variación que experimente el índice de precios al consumidor, entre los meses de febrero y junio, ambos inclusive, del año de recepción, según lo establecido en la legislación vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Impuestos y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los ingresos por concepto de reajustes derivados del atraso en el pago de este impuesto, se contabilizarán en las cuentas 1150302001001 De Beneficio Municipal y 1150302001002 De Beneficio Fondo Común Municipal, cuando provengan del ejercicio vigente y estén contabilizados o no; también los que provengan del ejercicio anterior que no estén contabilizados. En la cuenta 1151210 Ingresos por Percibir se registrarán cuando provengan de ejercicios anteriores, previamente devengados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los intereses y multas son de beneficio municipal en un 100%, de acuerdo a lo establecido en la legislación vigente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las multas que procedan de acuerdo a la legislación vigente se contabilizarán en los mismos términos que los intereses.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Impuestos, Ingresos de Transacciones con Contraprestación y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La Municipalidad de Santiago aporta al Fondo Común Municipal el 55% de lo que recauda por el pago de patentes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las Municipalidades de Providencia, Las Condes y Vitacura aportan al Fondo Común Municipal el 65% de lo que recauda por el pago de patentes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Impuestos, Ingresos de Transacciones con Contraprestación y Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 1150301001001 Patentes Municipales, incluye los reajustes por mora en el pago de este impuesto, cuando corresponda.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma del Fondo Común Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Ingreso de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Este Procedimiento debe ser utilizado por los municipios que sean contribuyentes de la Ley de Impuesto a las Ventas y Servicios y que tengan derecho a utilizar el crédito fiscal contra el débito fiscal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Mensualmente la entidad afectada debe proceder a la compensación del impuesto al valor agregado, mediante la comparación de las cuentas representativas del débito y crédito fiscal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si el débito fiscal es mayor al crédito fiscal, la diferencia constituye un remanente a favor del Fisco.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si el débito fiscal es menor que el crédito fiscal, la diferencia constituye un remanente a favor de la institución, que debe convertirse a unidades tributarias mensuales, de acuerdo con la legislación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a entidades que entregan recursos con restricciones específicas en la utilización de dichos recursos, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las transferencias a instituciones del Sector Público, efectuadas en conformidad a la ley, deberán rendirse de acuerdo con la Resolución N° 30, de esta Contraloría General.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La transferencia se medirá por su valor nominal en el momento del reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a entidades que reciben recursos con restricciones específicas para su utilización, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las transferencias recibidas de instituciones del Sector Público, efectuadas en conformidad a la ley, deberán rendirse de acuerdo con la Resolución N° 30, de esta Contraloría General.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La transferencia se medirá por su valor nominal en el momento del reconocimiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a entidades que entregan recursos que están sujetos a restricciones específicas en la utilización de dichos recursos, pero no reintegrables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no suponen la contraprestación de bienes o servicios. Decreto de Hacienda N° 854.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las transferencias a personas o instituciones del Sector Privado, efectuadas en conformidad a la ley, deberán rendirse de acuerdo con la Resolución N° 30, de esta Contraloría General.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las transferencias corrientes o de capital son gastos que no representan la contraprestación de bienes o servicios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento incluye aquellas transferencias otorgadas por los municipios a las corporaciones municipales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las transferencias a personas o instituciones del Sector Privado, efectuadas en conformidad a la ley, deberán rendirse de acuerdo con la Resolución N° 30, de esta Contraloría General.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El traspaso a las cuentas de gastos patrimoniales del grupo 54, Transferencias Otorgadas, de los montos consignados en Deudores por Transferencias Reintegrables deberán tener como respaldo los informes financieros, de inversión y utilización de los fondos transferidos según corresponda.",
+    "Aplica_A": "ASIENTO_G-04-03"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629, de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está dirigido a los municipios que reciben recursos que están sujetos a condiciones específicas en su utilización.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El traspaso a las cuentas de ingresos patrimoniales del grupo 44, Transferencias Recibidas, de los montos consignados en Acreedores por Transferencias deben efectuarse con el respaldo de los informes financieros de inversión y utilización de los fondos transferidos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los recursos recibidos y no utilizados se deben reintegrar a rentas generales de la Nación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El procedimiento establecido para la recepción de los aportes extraordinarios por parte de los servicios incorporados, es aplicable a los programas presupuestarios: Educación, Salud y Cementerios.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a Caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629, de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los bienes de uso serán reconocidos cuando su costo unitario, o por grupo homogéneo, sea mayor o igual a 3 UTM.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Independiente cual sea el valor de los bienes muebles, individual o grupo homogéneo, debe mantenerse un control administrativo, que incluya el control físico de las especies.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los terrenos y los edificios se contabilizan por separado, aun cuando se adquieran conjuntamente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La Provisión por Desmantelamiento debe contabilizarse de acuerdo al procedimiento Q-03 Provisión por Desmantelamiento y/o Rehabilitación de un Bien de Uso.",
+    "Aplica_A": "ASIENTO_H-01-06"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Bienes de Uso e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para adquirir a plazo, considerando lo establecido en el artículo 63, letra e) y artículo 65, letra j), de la Ley N° 18.695, de 2006, Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_H-02-05"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades necesitarán autorización previa del Ministerio de Hacienda para comprometerse mediante contratos de arrendamiento de bienes con opción de compra o adquisición a otro título del bien arrendado y para celebrar cualquier tipo de contratos o convenios que originen obligaciones de pago a futuro por la obtención de la propiedad o el uso y goce de ciertos bienes, y determinados servicios. Lo anterior según lo establece el art. 14 de la Ley 20.128, de 2006, Sobre Responsabilidad Fiscal, en concordancia con el art. 50, de Ley N° 18.695, de 2006, Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El comodato o préstamo de uso es un contrato en que una de las partes entrega a la otra gratuitamente una especie, mueble o inmueble, para que haga uso de ella, y con cargo de restituir la misma especie en el tiempo convenido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El comodato o préstamo de uso es un contrato en que una de las partes entrega a la otra gratuitamente una especie, mueble o inmueble, para que haga uso de ella, y con cargo de restituir la misma especie en el tiempo convenido.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los desembolsos posteriores al reconocimiento inicial por concepto de reparaciones mayores, mejoras y adiciones que incrementen en forma sustancial su vida útil o su capacidad productiva o eficiencia original, siempre y cuando su monto sea superior a 3 UTM, debiendo contabilizarse en la cuenta de bienes de uso correspondiente.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Las erogaciones capitalizables que se ejecuten mediante iniciativas de inversión, deberán reconocerse mediante el procedimiento K-01 Inversiones en Proyectos destinados a la Formación de Bienes Institucionales y Bienes Nacionales de Uso Público.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Para el caso de los reemplazos de los componentes de los Bienes del Patrimonio Histórico, Artístico, Científico y/o Cultural, éstos deben corresponder a bienes de las mismas características del activo principal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La depreciación se calculará y registrará en forma mensual, a contar del mes siguiente en que los bienes están disponibles para su uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La vida útil de un bien debe revisarse al término de cada ejercicio. Si como consecuencia del análisis, las expectativas de vida útil difieren significativamente de las estimaciones previas, el municipio deberá modificar la vida útil del activo para ajustar la depreciación por los años restantes.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuota de la depreciación para los años restantes se debe recalcular producto de erogaciones capitalizables, cambio en la vida útil, deterioro y/o cambio en el valor residual.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Deterioro de Activos Generadores y No Generadores de Efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Bienes de Uso y Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si producto del daño físico parcial se realizan desembolsos que cumplen con los criterios de erogaciones capitalizables, establecidos en la norma de Bienes de Uso, éstas deben contabilizarse de acuerdo al procedimiento H-07 Erogaciones Capitalizables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si producto del daño físico parcial se realizan desembolsos que cumplen con los criterios de erogaciones capitalizables, establecidos en la norma de Bienes de Uso, éstas deben contabilizarse de acuerdo al procedimiento H-07 Erogaciones Capitalizables.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-14",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Bienes de Uso.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-14",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Bienes de Uso e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Bienes de Uso e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para efectuar venta de activos a plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_H-16-04"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Bienes de Uso e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Bienes de Uso e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para efectuar venta de activos a plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_H-18-04"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las mejoras, reparaciones o adiciones, de propiedades de inversión, deberán ser registradas como gasto patrimonial, dado que estos activos se valorizan al modelo del valor razonable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Este procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para adquirir a plazo, considerando lo establecido en el artículo 63, letra e) y artículo 65, letra j), de la Ley N° 18.695, de 2006 Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades necesitarán autorización previa del Ministerio de Hacienda para comprometerse mediante contratos de arrendamiento de bienes con opción de compra o adquisición a otro título del bien arrendado y para celebrar cualquier tipo de contratos o convenios que originen obligaciones de pago a futuro por la obtención de la propiedad o el uso y goce de ciertos bienes, y determinados servicios. Lo anterior según lo establece el art. 14 de la Ley 20.128, de 2006, Sobre Responsabilidad Fiscal, en concordancia con el art. 50, de Ley N° 18.695, de 2006, Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las mejoras, reparaciones o adiciones, de propiedades de inversión, deberán ser registradas como gasto patrimonial, dado que estos activos se valorizan al modelo del valor razonable.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_I-02-06"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Numero_Nota": 6,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "En cada fecha de presentación la municipalidad debe medir al valor razonable todas sus propiedades de inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El valor razonable de una propiedad de inversión corresponderá a su avalúo fiscal vigente o al valor asignado a través de una tasación comercial, si dispone de ella.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si la municipalidad utiliza el avalúo fiscal, podrá posteriormente utilizar la tasación comercial, pero no en caso contrario.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Antes de la venta de una propiedad de inversión se deberá realizar el Procedimiento I-04 Valorización posterior de las Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en las normas de Propiedades de Inversión e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Antes de la venta de una propiedad de inversión se deberá realizar el Procedimiento I-04 Valorización posterior de las Propiedades de Inversión.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para efectuar venta de activos a plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_I-06-04"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Activos Intangibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Activos Intangibles e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para adquirir a plazo, considerando lo establecido en el artículo 63, letra e) y artículo 65, letra j), de la Ley N° 18.695, de 2006 Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_J-02-06"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las municipalidades necesitarán autorización previa del Ministerio de Hacienda para comprometerse mediante contratos de arrendamiento de bienes con opción de compra o adquisición a otro título del bien arrendado y para celebrar cualquier tipo de contratos o convenios que originen obligaciones de pago a futuro por la obtención de la propiedad o, el uso y goce de ciertos bienes, y determinados servicios. Lo anterior según lo establece el art. 14 de la Ley 20.128, de 2006, Sobre Responsabilidad Fiscal, en concordancia con el art. 50, de Ley N° 18.695, de 2006, Orgánica Constitucional de Municipalidades.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Activos Intangibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Activos Intangibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Activos Intangibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Activos Intangibles y Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Activos Intangibles y Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Activos Intangibles.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Activos Intangibles e Instrumentos Financieros.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe utilizarse por las instituciones públicas que están autorizadas legalmente para efectuar venta de activos a plazo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La percepción y pago presupuestario constituye una operación ficta, que al momento de su ocurrencia no genera modificación en las disponibilidades.",
+    "Aplica_A": "ASIENTO_J-09-04"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Activos Intangibles y Deterioro de Activos Generadores y No Generadores de Efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Costos de Estudios y Proyectos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Respecto de los Bienes Nacionales de Uso Público, la municipalidad deberá evaluar si controla el activo con el fin de determinar si corresponde el reconocimiento del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Costos de Estudios y Proyectos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Deterioro de Activos Generadores y No Generadores de Efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "El presente procedimiento está referido al registro contable del deterioro de valor producido por la interrupción de la construcción de un activo, antes de su puesta en funcionamiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "K-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Costos de Estudios y Proyectos e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Concesiones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento se debe aplicar cuando la municipalidad es concedente, es decir, concede el derecho de uso del activo concesionado al operador. A su vez, el operador es una entidad que utiliza el activo concesionado para proporcionar un servicio por cuenta del municipio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Dado que existe una diversidad de combinaciones de transacciones y hechos económicos que pueden originarse de un contrato de concesión, el procedimiento que aquí se indica debe aplicarse en la medida que exista una congruencia entre el acuerdo y las contabilizaciones indicadas, en caso contrario deberá solicitarse un pronunciamiento a este Organismo Contralor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Concesiones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Este procedimiento se debe aplicar cuando la municipalidad es concedente, es decir, concede el derecho de uso del activo concesionado al operador. A su vez, el operador es una entidad que utiliza el activo concesionado para proporcionar un servicio por cuenta del municipio.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Dado que existe una diversidad de combinaciones de transacciones y hechos económicos que pueden originarse de un contrato de concesión, el procedimiento que aquí se indica debe aplicarse en la medida que exista una congruencia entre el acuerdo y las contabilizaciones indicadas, en caso contrario deberá solicitarse un pronunciamiento a este Organismo Contralor.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Agricultura.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Beneficios a los Empleados y Anticipos de Fondos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La entidad pagadora debe retener un porcentaje de impuesto sobre el monto íntegro de las rentas ganadas por el prestador de servicios, en conformidad con la ley N° 21.133, de 2020, cifra que debe ser enterada en arcas fiscales dentro de los doce primeros días del mes siguiente. (Circular del SII. Nº 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los profesionales liberales, los técnicos profesionales no universitarios y los que desempeñen cualquier profesión u ocupación lucrativa comprendida en el Nº 2 del artículo 42 de la Ley sobre Impuesto a la Renta, se encuentran obligados a emitir boleta por los ingresos u honorarios que perciban. (Circular del SII. Nº 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La entidad pública podrá emitir boleta de servicios por cuenta de terceras personas, cuando estas últimas tengan el carácter de prestadores de servicios ocasionales; sean contribuyentes de difícil fiscalización, o presten servicios en forma personal en los que prima su habilidad esencialmente manual. (Circular del SII. Nº 35, de 1985).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las personas contratadas a honorarios en la administración pública están afectas al impuesto único a los trabajadores establecido en el Nº 1 del artículo 43 de la Ley sobre Impuesto a la Renta, respecto de las citadas remuneraciones, siempre que reúnan los siguientes requisitos copulativos, de acuerdo a lo preceptuado en el artículo 16 del DL. Nº 824, de 1974, y Circulares del SII. Nºs. 35 y 49, ambas de 1985. a) Que sus emolumentos se fijen de acuerdo a lo dispuesto en el artículo 33 del DL. Nº 249, de 1973, sobre Escala Única de Sueldos. b) Que presten sus servicios sujetos a jornada diaria de trabajo, y c) Que las remuneraciones sean percibidas en cuotas mensuales.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "La recuperación de las asignaciones familiares pagadas a trabajadores que se rigen por el Código del Trabajo, se efectúa mediante su compensación con los valores a enterar en el Instituto de Previsión Social, por concepto de imposiciones y aporte patronal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "En el momento que se determine la existencia de un pago de gastos en personal en exceso, debe constituirse en deudor al funcionario afectado y a los organismos correspondientes (Entidad de Previsión, Fonasa, etc.)",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Si el Contralor General autoriza al funcionario para efectuar el reintegro de su sueldo líquido en cuotas, el reajuste que corresponda aplicar conforme a la jurisprudencia administrativa vigente, debe contabilizarse como un incremento de los derechos por cobrar.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Para efectos contables, se considera que el derecho de la municipalidad para percibir los ingresos por subsidios se hace exigible, una vez conocida la resolución de la ISAPRE o COMPIN que aprueba, reduce o amplíe la licencia médica presentada para su tramitación, o bien, transcurridos los plazos sin que éstas emitan el pronunciamiento respectivo, se deberá emitir el documento de cobro correspondiente y simultáneamente contabilizar la cuenta por cobrar que corresponda (dictamen N° 37.924, de 2017).",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Beneficios a los Empleados.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el Clasificador Presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los bienes de consumo son considerados gastos patrimoniales, pero si la municipalidad ha decidido llevar un control contable de ellos como existencia, en atención a su materialidad, se debe asegurar que al término del periodo contable se reconozcan los bienes consumidos como gastos patrimoniales. En caso contrario, debe aplicar el procedimiento O-02.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La Entidad debe mantener un control administrativo, que incluya el control físico de las especies.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La cuenta 12103 IVA – Crédito Fiscal debe utilizarse exclusivamente por las entidades que tengan derecho al crédito fiscal, en conformidad con el DL N° 825, de 1974, Ley sobre Impuesto a las Ventas y Servicios, y sus modificaciones. En caso contrario, el impuesto pagado en la compra pasa a formar parte del costo del bien.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-06",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Existencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-06",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-07",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Existencias y Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-07",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Existencias y Transferencias.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las Existencias entregadas en donación se deben medir al valor libro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Detrimento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Existencias e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en las normas de Existencias e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las ventas realizadas en una farmacia municipal se encuentran afectas al Impuesto al Valor Agregado, ya que constituyen un hecho gravado con dicho impuesto conforme a las reglas generales establecidas en el artículo 2°, N° 1, del D.L. N° 825, de 1974.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Mensualmente la municipalidad afectada debe proceder a la compensación del Impuesto al Valor Agregado, mediante la comparación de las cuentas representativas del débito y crédito fiscal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Como norma de control interno los ingresos a caja –en efectivo y cheques– deben depositarse íntegramente en la cuenta corriente bancaria respectiva, al día hábil siguiente después de recibidos, oficio C.G.R. N° 11.629 de 1982. Para el registro contable se debe cargar la cuenta 11102 Banco Estado o 11103 Bancos del Sistema Financiero con abono a la cuenta 11101 Caja.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Numero_Nota": 5,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Arrendamientos.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en la norma de Arrendamientos, Propiedades de Inversión e Ingresos de Transacciones con Contraprestación.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directos iniciales, incurridos por el arrendador en la negociación y contratación de un arrendamiento operativo, se agregan al valor libro del activo arrendado.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Los costos directos iniciales que fueron incorporados al valor libro del activo arrendado se reconocen como gastos a lo largo del plazo de arrendamiento, sobre la misma base que los ingresos del arrendamiento, es decir, de acuerdo al plazo fijado por el contrato.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en las normas de Arrendamientos y Deterioro de Activos Generadores y No Generadores de Efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Al término de cada periodo, se deberá evaluar si existen indicios de deterioro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento se debe considerar lo establecido en las normas de Arrendamientos y Deterioro de Activos Generadores y No Generadores de Efectivo.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "En los casos de bienes de uso en construcción en leasing, una vez finalizada la obra y su respectiva recepción final, se debe reclasificar en la cuenta de Edificaciones en Leasing si el plazo de la obra es menor al contrato de arrendamiento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Al término de cada periodo, se deberá evaluar si existen indicios de deterioro.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Numero_Nota": 4,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Provisiones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El presente procedimiento debe ser aplicado por aquellas municipalidades que generan ingresos que están afectos a la ley de Impuesto a la Renta.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Provisiones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la norma de Provisiones.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "La provisión se debe revisar al final de cada ejercicio y se ajustará, si corresponde, para reflejar la mejor estimación existente en ese momento.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El incremento de la provisión para reflejar el paso del tiempo, se reconocerá como gasto patrimonial, por lo menos, al término de cada ejercicio, utilizando la tasa de endeudamiento del Fisco.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-01",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la Operatoria Contable, contenido en el capítulo IV de la resolución N° 3, de 2020, NICSP - CGR – Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-01",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la Operatoria Contable, contenido en el capítulo IV de la resolución N° 3, de 2020, NICSP - CGR – Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Las cuentas con índice¹ deben ser registradas al más bajo nivel de desagregación que indica el clasificador presupuestario o el Plan de Cuentas para el Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la Operatoria Contable, contenido en el capítulo IV de la resolución N° 3, de 2020, NICSP - CGR – Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Al 31 de diciembre la diferencia de cambio resultante, se debe contabilizar con afectación al presupuesto de ingresos y gastos, según corresponda, en moneda nacional.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la Operatoria Contable, contenido en el capítulo IV de la resolución N° 3, de 2020, NICSP - CGR – Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Los traspasos contables se deben registrar en el mes de enero, quedando saldadas las cuentas 12192 y 22192.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Numero_Nota": 3,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "Cada municipio tendrá la responsabilidad de asegurarse que los deudores y acreedores presupuestarios, correspondan a ingresos y gastos devengados y que cuenten con la documentación de respaldo, considerando los criterios establecidos en el oficio CGR N° 20.101, de 2016.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Numero_Nota": 1,
+    "Tipo_Nota": "ACLARATORIO",
+    "Texto_Nota": "Para la aplicación del presente procedimiento, se debe considerar lo establecido en la Operatoria Contable, contenido en el capítulo IV de la resolución N° 3, de 2020, NICSP - CGR – Sector Municipal.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Numero_Nota": 2,
+    "Tipo_Nota": "RESTRICTIVO",
+    "Texto_Nota": "El saldo de la cuenta 31103 Resultado del Ejercicio, originado por el cierre de las cuentas de Ingresos y Gastos Patrimoniales, deben ser traspasados a la cuenta 31102 Resultados Acumulados, como movimiento de variaciones del mes de enero.",
+    "Aplica_A": "TODO_EL_PROCEDIMIENTO"
+  }
+]

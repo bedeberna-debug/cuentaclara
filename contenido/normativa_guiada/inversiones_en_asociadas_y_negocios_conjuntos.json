@@ -1,0 +1,353 @@
+{
+  "tema_id": "inversiones-en-asociadas-y-negocios-conjuntos",
+  "estado_revision_editorial": "lote_06_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica la contabilidad de inversiones en entidades asociadas y negocios conjuntos mediante el método de la participación. Desarrolla el alcance, los conceptos de asociada, negocio conjunto, acuerdo conjunto y control conjunto, la presunción e indicadores de influencia significativa, los límites frente a Instrumentos Financieros y Estados Financieros Consolidados, el ajuste anual del valor libro, el tratamiento de pérdidas, cambios patrimoniales, políticas uniformes, discontinuación del método y deterioro. Incluye un caso hipotético y conserva la remisión expresa a la NICSP 36 del Manual 2022.",
+  "secciones": [
+    {
+      "seccion_id": "ianc-alcance-y-definiciones",
+      "titulo": "Alcance y definiciones",
+      "objetivo": "¿Qué inversiones regula la norma, qué relaciones se reconocen y qué conceptos permiten distinguirlas?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:1",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:2",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:3",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:4",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:5",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:5:a",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:5:b",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:6",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Su objetivo es prescribir la contabilidad de inversiones en asociadas y negocios conjuntos y establecer los requerimientos para aplicar el método de la participación cuando el inversor mantiene influencia significativa o control conjunto y la inversión representa una participación cuantificable en la propiedad."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Conceptos de partida",
+          "columnas": [
+            "Concepto",
+            "Definición y elementos de análisis"
+          ],
+          "filas": [
+            [
+              "Asociada",
+              "Entidad sobre la cual el participante posee influencia significativa y que no es una entidad controlada ni una participación en un negocio conjunto."
+            ],
+            [
+              "Negocio conjunto",
+              "Acuerdo conjunto mediante el cual dos o más partes se comprometen a emprender una actividad para obtener beneficios económicos o potencial de servicio, bajo control conjunto. El acuerdo debe identificar las decisiones esenciales que requieren consentimiento de todos los participantes y las decisiones que requieren una mayoría determinada."
+            ],
+            [
+              "Acuerdo conjunto",
+              "Acuerdo mediante el cual dos o más partes mantienen control conjunto."
+            ],
+            [
+              "Control conjunto",
+              "Control compartido por medio de un acuerdo vinculante que existe solo cuando las decisiones sobre actividades relevantes requieren el consentimiento unánime de todas las partes que comparten el control."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "No basta con que exista inversión o participación en la propiedad. La aplicación de esta norma exige identificar la relación correcta: asociada con influencia significativa o negocio conjunto con control conjunto. Las inversiones fuera de esos supuestos siguen otras normas."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "acuerdos-conjuntos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:acuerdos-conjuntos",
+          "texto": "La materia de Acuerdos Conjuntos es vecina conceptual de esta norma. Aquí el foco está en la inversión contabilizada por método de la participación; la otra materia puede desarrollar con mayor detalle la forma y funcionamiento del acuerdo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ianc-influencia-significativa-y-limites",
+      "titulo": "Influencia significativa y límites de la norma",
+      "objetivo": "¿Cómo se presume o evidencia la influencia significativa y cuándo la inversión sale del ámbito de esta materia?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:8",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:9",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:9:a",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:9:b",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:9:c",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:9:d",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:9:e",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:10",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:11",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:12",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:12:a",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:12:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se presume influencia significativa cuando la participación en la propiedad se materializa en acciones o derechos y el participante posee, directamente o indirectamente a través de entidades controladas, veinte por ciento o más de los derechos de voto de la entidad participada. La presunción admite prueba en contrario si puede demostrarse claramente la inexistencia de influencia."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Vías para evidenciar influencia significativa",
+          "items": [
+            "Representación en el consejo de administración u órgano equivalente de dirección de la entidad participada.",
+            "Participación en procesos de fijación de políticas, incluidas decisiones sobre dividendos o distribuciones generales.",
+            "Transacciones de importancia relativa entre la entidad y la participada.",
+            "Intercambio de personal directivo.",
+            "Suministro de información técnica esencial."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La evaluación considera también los derechos de voto potenciales que sean ejercitables o convertibles en ese momento, incluidos los derechos de voto potenciales poseídos por entidades controladas. La influencia significativa se pierde cuando desaparece el poder de participar en las decisiones de política financiera y de operación de la participada."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Límites expresos del ámbito",
+          "columnas": [
+            "Situación",
+            "Consecuencia normativa"
+          ],
+          "filas": [
+            [
+              "Participación inferior al veinte por ciento del poder de voto",
+              "Se presume ausencia de influencia significativa, salvo prueba clara en contrario, y la inversión se reconoce y valoriza conforme a Instrumentos Financieros."
+            ],
+            [
+              "Participación superior al cincuenta por ciento del poder de voto",
+              "Se asume entidad controlada y corresponde aplicar la norma de Estados Financieros Consolidados."
+            ]
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La letra a del numeral 12 remite a Instrumentos Financieros cuando se presume ausencia de influencia significativa. La presente materia no desarrolla la medición posterior de esa inversión financiera."
+        },
+        {
+          "tema_id": "estados-financieros-consolidados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-consolidados",
+          "texto": "La letra b del numeral 12 identifica una participación superior al cincuenta por ciento como entidad controlada y remite a Estados Financieros Consolidados. Ese umbral opera como límite del método de la participación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ianc-metodo-de-la-participacion",
+      "titulo": "Método de la participación y valor libro",
+      "objetivo": "¿Cómo se reconoce la inversión, cómo se ajusta por resultados, dividendos, pérdidas y cambios patrimoniales, y qué uniformidad exige la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:13",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:14",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:15",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:16",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:17",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:18",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La inversión en una asociada o negocio conjunto se clasifica como activo no corriente y se contabiliza por el método de la participación. Bajo este método, la inversión se reconoce inicialmente al costo y después se ajusta por los cambios posteriores al reconocimiento inicial en la parte del inversor del patrimonio de la asociada o negocio conjunto."
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Ajuste anual y reconocimiento de resultados",
+          "items": [
+            "Reconocer la inversión inicialmente al costo.",
+            "Incrementar o disminuir anualmente el valor libro por la proporción que corresponde al participante en el resultado de la entidad participada.",
+            "Reconocer esa participación en el resultado de la entidad participante.",
+            "Reducir el valor libro de la inversión por los dividendos recibidos de la participada.",
+            "Realizar ajustes por la porción proporcional de cambios patrimoniales no reconocidos en el resultado de la entidad participada, reconociendo la parte correspondiente directamente en el patrimonio."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Pérdidas, recuperación y uniformidad",
+          "items": [
+            "Si los resultados negativos superan el valor libro, la inversión se valoriza a cero.",
+            "Las pérdidas adicionales solo se reconocen como pasivo cuando existan obligaciones legales o implícitas.",
+            "Si posteriormente aparecen resultados positivos, su reconocimiento se retoma solo después de que la porción positiva iguale la porción de pérdidas no reconocidas.",
+            "Los estados financieros de la asociada o negocio conjunto deben elaborarse con políticas contables uniformes; si no, se ajustan para corresponderlas con las de la entidad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El límite de cero no borra por sí solo el seguimiento de la inversión. Después de agotado el valor libro, solo las obligaciones legales o implícitas habilitan reconocer pérdidas adicionales como pasivo; cualquier recuperación posterior sigue primero la regla de compensación de pérdidas no reconocidas."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ianc-discontinuacion-del-metodo",
+      "titulo": "Discontinuación del método de la participación",
+      "objetivo": "¿Cuándo se deja de aplicar el método, qué ocurre con reducciones parciales y cómo se trata la participación conservada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:20",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:21",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:22",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:22:a",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:22:b",
+        "cgr-resolucion-1-2026:romano:inversiones-en-asociadas-y-negocios-conjuntos:22:b:i",
+        "cgr-resolucion-1-2026:romano:inversiones-en-asociadas-y-negocios-conjuntos:22:b:ii",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:22:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El método se deja de aplicar desde la fecha en que cesa la influencia significativa o el control conjunto. Si la participación se reduce pero la inversión continúa siendo asociada o negocio conjunto, la proporción de ganancias o pérdidas reconocidas previamente en patrimonio se transfiere directamente a resultados acumulados."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Caminos de discontinuación",
+          "columnas": [
+            "Destino de la inversión",
+            "Tratamiento señalado por la fuente"
+          ],
+          "filas": [
+            [
+              "La inversión pasa a ser entidad controlada",
+              "Se contabiliza conforme a la norma de Combinaciones de Negocios y a la norma de Estados Financieros Consolidados."
+            ],
+            [
+              "La participación conservada es un activo financiero",
+              "Se mide al valor razonable en el reconocimiento inicial como activo financiero y se reconocen en resultado las diferencias entre el valor razonable de la participación conservada más el producto de la venta parcial, por una parte, y el valor en libros de la inversión en la fecha de abandono del método, por otra."
+            ],
+            [
+              "Cualquier discontinuación del método",
+              "Los importes reconocidos anteriormente directamente en patrimonio en relación con esa inversión se contabilizan en resultados acumulados."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La discontinuación no significa automáticamente reconocer todo en resultados del periodo. La fuente asigna un destino distinto según la relación que surge: control, activo financiero o cierre del método con saldos patrimoniales previos."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "combinacion-de-entidades",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:combinacion-de-entidades",
+          "texto": "Cuando la antigua asociada o negocio conjunto pasa a ser controlada, la letra a del numeral 22 remite a Combinaciones de Negocios y Estados Financieros Consolidados. Esta materia no desarrolla el reconocimiento de la combinación."
+        },
+        {
+          "tema_id": "estados-financieros-consolidados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-consolidados",
+          "texto": "El paso a entidad controlada activa la norma de consolidación. El método de la participación se interrumpe desde la fecha del cambio de relación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ianc-deterioro-de-la-inversion",
+      "titulo": "Deterioro de la inversión",
+      "objetivo": "¿Qué evidencia objetiva exige la fuente, cómo se distinguen las pérdidas ya producidas de las expectativas futuras y cuándo se aplica la norma específica?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:23",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:24",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:25",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:26",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:26:a",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:26:b",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:26:c",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:26:d",
+        "cgr-resolucion-1-2026:letra:inversiones-en-asociadas-y-negocios-conjuntos:26:e",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:27",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:28"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Después de aplicar el método de la participación y reconocer las pérdidas correspondientes a la participación en resultados, la entidad evalúa si existe evidencia objetiva de deterioro del valor de la inversión. La pérdida exige un evento posterior al reconocimiento inicial cuyo impacto sobre los flujos de efectivo futuros estimados pueda medirse con fiabilidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Evidencia objetiva incluida en la fuente",
+          "items": [
+            "Dificultades financieras significativas de la asociada o negocio conjunto.",
+            "Infracciones contractuales, como incumplimientos o demoras en pagos de la asociada o negocio conjunto.",
+            "Concesiones otorgadas por razones económicas o legales relacionadas con dificultades financieras de la participada, que no se habrían otorgado en otras circunstancias.",
+            "Probabilidad de quiebra u otra reorganización financiera de la asociada o negocio conjunto.",
+            "Desaparición de un mercado activo para la inversión debido a dificultades financieras de la participada."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para instrumentos de patrimonio, también constituye evidencia la información sobre cambios significativos adversos en el entorno tecnológico, de mercado, económico o legal en que opera la participada, o una disminución significativa y prolongada del valor razonable por debajo del costo. No basta una pérdida esperada por sucesos futuros, sea cual fuere su probabilidad."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La evaluación de deterioro se realiza después del ajuste por participación en resultados. Si los indicios indican que la inversión puede estar deteriorada, la fuente ordena aplicar la norma específica de Deterioro de Activos Generadores y No Generadores de Efectivo."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "El numeral 28 remite expresamente a la norma de deterioro cuando la evidencia objetiva indica que la inversión puede estar deteriorada. Esta guía no sustituye ese procedimiento ni añade cálculos propios."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ianc-caso-metodo-de-la-participacion",
+      "titulo": "Caso hipotético: resultado, dividendos y límite de pérdidas",
+      "objetivo": "¿Cómo cambia el valor libro de una inversión bajo el método de la participación y cuál es el efecto de una pérdida que supera ese saldo?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:13",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:14",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:15",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:16",
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Inversión en asociada con resultado positivo y límite posterior",
+          "supuestos": [
+            "Hechos hipotéticos: una entidad reconoce inicialmente al costo una inversión de 100 en una asociada. Todas las cifras son ilustrativas.",
+            "Durante el primer periodo, su proporción en el resultado positivo de la asociada es 20 y recibe dividendos por 8. En un periodo posterior la proporción de resultados negativos es 130 y no existen obligaciones legales ni implícitas que comprometan pérdidas adicionales.",
+            "Pregunta: ¿cómo evoluciona el valor libro inicialmente y qué efecto tiene la pérdida posterior?"
+          ],
+          "desarrollo": [
+            "El reconocimiento inicial es 100, conforme al método de la participación.",
+            "La parte proporcional en el resultado positivo, 20, incrementa el valor libro a 120 y se reconoce en el resultado de la entidad participante.",
+            "Los dividendos recibidos, 8, reducen el valor libro a 112; no se reconocen nuevamente como resultado porque ya se reflejó la participación en el resultado de la asociada.",
+            "En el periodo de pérdidas, la parte proporcional negativa de 130 disminuiría el valor libro por debajo de cero. La fuente exige detener la valorización de la inversión en 0.",
+            "Las pérdidas adicionales solo se reconocerían como pasivo si existieran obligaciones legales o implícitas. Como el supuesto las excluye, no se registra un pasivo por el exceso de 18.",
+            "Si la asociada genera resultados positivos posteriores, su reconocimiento se retoma solo después de recuperar la porción de pérdidas no reconocida."
+          ],
+          "resultado": "El valor libro hipotético pasa de 100 a 120 por la participación en resultados y luego a 112 por dividendos. La pérdida posterior lo reduce a cero, sin reconocer pasivo por el exceso mientras no existan obligaciones legales o implícitas. El ejemplo no fija porcentajes de participación ni trata la medición de deterioro, que sigue la norma específica.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:13",
+            "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:14",
+            "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:15",
+            "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:16",
+            "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:17"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ianc-referencia-internacional",
+      "titulo": "Referencia internacional",
+      "objetivo": "¿Qué antecedente internacional declara la propia norma y cómo se conserva ese vínculo?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:inversiones-en-asociadas-y-negocios-conjuntos:29"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma se ha desarrollado fundamentalmente a partir de la NICSP 36 Inversiones en Asociadas y Negocios Conjuntos, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La aplicación operativa de esta aplicación sigue centrada en la Resolución integrada; la referencia internacional no incorpora contenido adicional al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

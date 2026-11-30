@@ -1,0 +1,108 @@
+{
+  "estado": "lote_11_provisiones_operativo",
+  "resultado_general": "superado",
+  "lote": "11",
+  "materia": "provisiones-activos-contingentes-y-pasivos-contingentes",
+  "fecha": "2026-11-30",
+  "alcance": "Integración editorial de Provisiones, Activos Contingentes y Pasivos Contingentes (108 unidades, páginas 106-113). Controles acotados: sin repetición de regresiones ya superadas en lotes 01-10.",
+  "metricas_finales": {
+    "materias_detalladas": 28,
+    "acapites_explicacion_pendiente": 16,
+    "materias_piloto": 3,
+    "unidades": 3005,
+    "referencias": 186,
+    "definiciones_glosario": 120,
+    "paginas": 234
+  },
+  "cobertura_editorial": {
+    "secciones": 10,
+    "unidades_cubiertas": 108,
+    "ejemplos": 4,
+    "relaciones": 7,
+    "paginas_pdf": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ]
+  },
+  "respaldo": "trabajo_reconstruccion/_historico/aplicacion_local_2026-11-30_pre_11_provisiones",
+  "hashes": "controles/pre_lote_11_provisiones_hashes.json",
+  "controles": [
+    {
+      "id": "esquema_editorial",
+      "descripcion": "JSON conforme al esquema vigente (additionalProperties incluido)",
+      "resultado": "superado",
+      "detalle": "sin desviaciones"
+    },
+    {
+      "id": "trazabilidad_fuentes",
+      "descripcion": "Todas las unidades_fuente existen y pertenecen a la materia",
+      "resultado": "superado",
+      "detalle": "inexistentes=0 externas=0"
+    },
+    {
+      "id": "cobertura_108",
+      "descripcion": "Las 108 unidades oficiales se citan exactamente una vez",
+      "resultado": "superado",
+      "detalle": "citadas=108 faltan=0"
+    },
+    {
+      "id": "estilo_sin_citas_parenteticas",
+      "descripcion": "Sin citas directas «(numeral x)» en los textos explicativos",
+      "resultado": "superado",
+      "detalle": "coincidencias=0"
+    },
+    {
+      "id": "composicion_oficial",
+      "descripcion": "Composición: 1 acápite, 14 secciones, 41 numerales, 62 letras, 10 romanos",
+      "resultado": "superado",
+      "detalle": "{\"acapite\": 1, \"letra\": 31, \"numeral\": 55, \"numeral_romano\": 7, \"parrafo\": 1, \"seccion\": 13}"
+    },
+    {
+      "id": "ejemplos_hipoteticos",
+      "descripcion": "Al menos 4 ejemplos hipotéticos rotulados y con unidades de respaldo",
+      "resultado": "superado",
+      "detalle": "ejemplos=4"
+    },
+    {
+      "id": "relaciones",
+      "descripcion": "Relaciones explícitas a otras materias, todas con unidad válida",
+      "resultado": "superado",
+      "detalle": "relaciones=7"
+    },
+    {
+      "id": "preservacion_hashes",
+      "descripcion": "Fuentes canónicas y 27 editoriales previos sin cambios",
+      "resultado": "superado",
+      "detalle": "alterados=0"
+    },
+    {
+      "id": "metricas_mapa",
+      "descripcion": "data.js reporta 28 detalladas, 16 pendientes, 3 pilotos",
+      "resultado": "superado",
+      "detalle": "detalladas=28 pendientes=16 pilotos=3"
+    },
+    {
+      "id": "contadores_globales",
+      "descripcion": "3.005 unidades, 186 referencias, 120 definiciones, 234 páginas",
+      "resultado": "superado",
+      "detalle": "verificación literal en data.js"
+    },
+    {
+      "id": "generacion_determinista",
+      "descripcion": "Segunda generación con salida idéntica (normativa_guiada.json)",
+      "resultado": "superado",
+      "detalle": "hash_antes=f194d2112a8b despues=f194d2112a8b"
+    }
+  ],
+  "limitaciones": [
+    "Controles acotados por instrucción del usuario: no se repitieron las suites de regresión de lotes anteriores (interacción, vínculos, ajustes, HTTP, offline), ya superadas; el cambio es aditivo (una entrada en EDITORIAL_FILES y un archivo editorial nuevo).",
+    "La revisión editorial no constituye validación jurídica independiente.",
+    "La norma remite la valorización de la Provisión por Incentivo al Retiro a la legislación vigente; la guía no desarrolla esa legislación externa."
+  ]
+}

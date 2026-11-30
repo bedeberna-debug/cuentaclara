@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Harness temporal de verificación visual del Encargo 6.
+     NO forma parte de la aplicación: solo se usa desde scripts/probar_ajustes_6.py
+     con Microsoft Edge headless para capturar estados de la interfaz real.
+     Parámetros: ?route=...&collapsed=1&accion=...&theme=dark -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>harness visuales 6</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+  iframe { width: 100vw; height: 100vh; border: 0; display: block; }
+</style>
+</head>
+<body>
+<iframe id="app" src="/index.html"></iframe>
+<script>
+  const params = new URLSearchParams(location.search);
+  const route = params.get('route') || '';
+  const accion = params.get('accion') || '';
+  const f = document.getElementById('app');
+  f.src = '/index.html' + route;
+
+  f.addEventListener('load', () => {
+    const doc = f.contentWindow.document;
+    const win = f.contentWindow;
+    if (params.get('theme') === 'dark') {
+      win.document.documentElement.setAttribute('data-theme', 'dark');
+    }
+    setTimeout(() => {
+      if (params.get('collapsed') === '1') {
+        doc.getElementById('sidebar-toggle').click();
+      }
+      if (accion === 'expandir-ing') {
+        const btn = [...doc.querySelectorAll('button.tree-toggle')]
+          .find(b => (b.getAttribute('aria-label') || '').includes('ING'));
+        if (btn) btn.click();
+      }
+      if (accion === 'color-nivel-off') {
+        const btn = doc.getElementById('btn-color-nivel');
+        if (btn) btn.click();
+      }
+      if (accion === 'test-indep') {
+        win.__testStates = [];
+        const grab = (tag) => {
+          const st = [...doc.querySelectorAll('button.tree-toggle')]
+            .map(b => (b.getAttribute('aria-label') || '').replace(/^Contraer |^Expandir /, '') + '=' + b.getAttribute('aria-expanded'))
+            .join(',');
+          win.__testStates.push(tag + ':[' + st + ']');
+        };
+        grab('inicial');
+        const esRaiz = (b, codigo) => /^(Contraer|Expandir) /.test(b.getAttribute('aria-label') || '') &&
+          (b.getAttribute('aria-label') || '').endsWith(' ' + codigo);
+        const ing = [...doc.querySelectorAll('button.tree-toggle')].find(b => esRaiz(b, 'ING'));
+        if (ing) ing.click();
+        setTimeout(() => {
+          grab('tras-ING');
+          const gas = [...doc.querySelectorAll('button.tree-toggle')].find(b => esRaiz(b, 'GAS'));
+          if (gas) gas.click();
+          setTimeout(() => { grab('tras-GAS'); }, 300);
+        }, 300);
+      }
+      if (accion === 'expandir-todos-proc') {
+        const btn = doc.getElementById('btn-expand-all');
+        if (btn) btn.click();
+      }
+      if (accion === 'abrir-primer-proc') {
+        const header = doc.querySelector('#procedimientos-list .accordion-header');
+        if (header) header.click();
+      }
+      if (accion === 'abrir-proc') {
+        const cod = params.get('proc') || '';
+        const item = [...doc.querySelectorAll('#procedimientos-list .accordion-item')]
+          .find(it => {
+            const pill = it.querySelector('.pill');
+            return pill && pill.textContent.trim() === cod;
+          });
+        const header = item ? item.querySelector('.accordion-header') : null;
+        if (header) header.click();
+      }
+      if (accion === 'popover-pill') {
+        const header = doc.querySelector('#procedimientos-list .accordion-header');
+        if (header) header.click();
+        setTimeout(() => {
+          const pill = doc.querySelector('#procedimientos-list [data-pill-code]');
+          if (pill) pill.click();
+        }, 400);
+      }
+      // Sonda para verificación por --dump-dom (el iframe no se serializa)
+      // test-indep necesita más tiempo: el tercer estado se graba a los 600 ms.
+      const probeDelay = accion === 'test-indep' ? 1200 : 500;
+      setTimeout(() => {
+        const probe = document.createElement('pre');
+        probe.id = 'probe';
+        const sidebar = doc.getElementById('sidebar');
+        const toggle = doc.getElementById('sidebar-toggle');
+        const backdrop = doc.getElementById('sidebar-backdrop');
+        const pills = [...doc.querySelectorAll('[data-pill-code]')]
+          .map(p => [p.dataset.pillCode, p.className, p.getAttribute('title') || '', p.getAttribute('aria-label') || ''].join(' | '));
+        const pop = doc.getElementById('popover');
+        const openCards = doc.querySelectorAll('#procedimientos-list .accordion-item.open').length;
+        const withContent = doc.querySelectorAll('#procedimientos-list .accordion-item.open .accordion-body-inner').length;
+        const hero = doc.querySelector('.module-hero');
+        probe.textContent = [
+          'SIDEBAR:' + (sidebar ? sidebar.className : 'none'),
+          'TOGGLE:' + (toggle ? toggle.getAttribute('aria-expanded') : 'none'),
+          'BACKDROP:' + (backdrop ? backdrop.className : 'none'),
+          'POPOVER:' + (pop && pop.classList.contains('visible') ? doc.getElementById('popover-denom').textContent : 'hidden'),
+          'PILLS:' + pills.length,
+          'PROCOPEN:' + openCards + ',' + withContent,
+          'HERO:' + (hero ? '1:' + hero.querySelector('h1').textContent : '0'),
+          'TESTSTATES:' + ((win.__testStates || []).join(' ; ') || 'none'),
+          ...pills
+        ].join('\n');
+        document.body.appendChild(probe);
+      }, probeDelay);
+    }, 300);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+{
+  "tema_id": "concesiones",
+  "estado_revision_editorial": "lote_09_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre la contabilización de los acuerdos de concesión de servicios públicos desde la perspectiva de la concedente: reconocimiento del activo concesionado, pasivos asociados, tratamiento por fases, reclasificaciones, información a revelar y referencia normativa.",
+  "secciones": [
+    {
+      "seccion_id": "co-alcance-y-concepto",
+      "titulo": "Alcance y concepto del acuerdo de concesión",
+      "objetivo": "Delimitar qué contratos califican como acuerdos de concesión de servicios públicos y precisar los roles y elementos que los componen.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:1",
+        "cgr-resolucion-1-2026:numeral:concesiones:2",
+        "cgr-resolucion-1-2026:letra:concesiones:2:a",
+        "cgr-resolucion-1-2026:letra:concesiones:2:b",
+        "cgr-resolucion-1-2026:numeral:concesiones:3",
+        "cgr-resolucion-1-2026:numeral:concesiones:4",
+        "cgr-resolucion-1-2026:numeral:concesiones:5",
+        "cgr-resolucion-1-2026:letra:concesiones:5:a",
+        "cgr-resolucion-1-2026:romano:concesiones:5:a:i",
+        "cgr-resolucion-1-2026:romano:concesiones:5:a:ii",
+        "cgr-resolucion-1-2026:letra:concesiones:5:b",
+        "cgr-resolucion-1-2026:romano:concesiones:5:b:i",
+        "cgr-resolucion-1-2026:romano:concesiones:5:b:ii",
+        "cgr-resolucion-1-2026:numeral:concesiones:6",
+        "cgr-resolucion-1-2026:numeral:concesiones:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades y se ocupa de los acuerdos de concesión de servicios públicos. Un acuerdo de este tipo es un contrato entre una entidad pública, la concedente, y un tercero de naturaleza privada, nacional o extranjero, el concesionario, en el que se cumplen dos condiciones acumulativas: el concesionario utiliza el activo de concesión para proporcionar un servicio público que satisface necesidades de la comunidad en nombre de la concedente durante un periodo fijo o variable determinado según el modelo de negocios adjudicado, y el concesionario es compensado por sus servicios durante el periodo del acuerdo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Roles dentro del acuerdo",
+          "items": [
+            "La concedente es quien otorga el derecho de uso del activo concesionado, que puede incluir bienes nacionales de uso público o fiscales destinados a los servicios convenidos, manteniendo el control de ellos.",
+            "El concesionario es la entidad que utiliza el activo concesionado para proporcionar los servicios públicos pactados, sujeta al control de la concedente.",
+            "El activo concesionado es el utilizado para proporcionar servicios públicos en el contrato de concesión y su origen define parte del tratamiento contable posterior."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Origen posible del activo concesionado",
+          "items": [
+            "Proporcionado por el concesionario, ya sea construyendo, desarrollando o adquiriendo el activo con el propósito de prestar los servicios públicos previstos, o poniendo a disposición de la concesión un activo ya existente.",
+            "Proporcionado por la concedente, ya sea porque el activo existe a la fecha del acuerdo y se pone a disposición de la concesión, o porque el concesionario realiza mejoras a un activo ya existente de la concedente para cumplir el acuerdo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Los bienes concesionados se tratan de acuerdo con la norma de Bienes de Uso u otra que corresponda según su naturaleza. Además, quedan fuera del alcance de esta norma los acuerdos que no implican prestación de servicios públicos y los acuerdos con componentes de servicio y gestión en que el activo no es controlado por la concedente, como los contratos de servicios."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Los bienes concesionados se tratan conforme a la norma de Bienes de Uso, u otra según corresponda, por lo que su medición y depreciación se rigen por esa materia."
+        }
+      ]
+    },
+    {
+      "seccion_id": "co-reconocimiento-del-activo",
+      "titulo": "Reconocimiento del activo concesionado",
+      "objetivo": "Establecer las condiciones bajo las cuales la concedente reconoce como activo concesionado lo construido, adquirido o mejorado por el concesionario.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:8",
+        "cgr-resolucion-1-2026:letra:concesiones:8:a",
+        "cgr-resolucion-1-2026:letra:concesiones:8:b",
+        "cgr-resolucion-1-2026:numeral:concesiones:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La concedente reconocerá como activo concesionado, ya sea un activo que el concesionario proporciona o una mejora realizada por este a un activo ya existente de la concedente, cuando se cumplan conjuntamente dos condiciones de control: la concedente controla o regula la naturaleza de los servicios que deberá proporcionar el concesionario con el activo, a quién debe proporcionarlos y a qué precio; y, al término del contrato, la concedente controla, mediante la propiedad, el derecho de uso, el goce u otra modalidad, cualquier participación residual significativa en el activo."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Si el acuerdo de concesión abarca la totalidad de la vida útil del activo concesionado y no existe una participación residual, basta con que se cumpla la primera condición de control sobre la naturaleza, los destinatarios y el precio del servicio para que se deba reconocer el activo concesionado."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "co-pasivo-y-compensacion",
+      "titulo": "Pasivo asociado y métodos de compensación al concesionario",
+      "objetivo": "Explicar cómo la concedente reconoce el pasivo que acompaña al activo concesionado y los métodos de compensación que determinan su clasificación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:10",
+        "cgr-resolucion-1-2026:numeral:concesiones:11",
+        "cgr-resolucion-1-2026:letra:concesiones:11:a",
+        "cgr-resolucion-1-2026:letra:concesiones:11:b",
+        "cgr-resolucion-1-2026:romano:concesiones:11:b:i",
+        "cgr-resolucion-1-2026:romano:concesiones:11:b:ii",
+        "cgr-resolucion-1-2026:numeral:concesiones:12",
+        "cgr-resolucion-1-2026:numeral:concesiones:13",
+        "cgr-resolucion-1-2026:numeral:concesiones:14",
+        "cgr-resolucion-1-2026:numeral:concesiones:15",
+        "cgr-resolucion-1-2026:numeral:concesiones:16"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando la concedente reconoce un activo de concesión de servicios, reconoce simultáneamente un pasivo, salvo que el activo sea proporcionado por la concedente sin que exista una mejora por parte del concesionario. Como contraprestación del activo, la compensación al concesionario puede realizarse por uno o ambos métodos siguientes: mediante pagos al concesionario, lo que origina un pasivo financiero, o mediante compensación por otros medios, lo que origina un pasivo por concesión de derechos, sea por el otorgamiento al concesionario del derecho a cobrar una tarifa a los usuarios por los servicios asociados al activo, sea mediante el acceso a otro activo generador de ingresos para uso del concesionario."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Valorización inicial según el método de compensación",
+          "items": [
+            "Existe obligación incondicional de pagar efectivo u otro activo financiero cuando la concedente se ha comprometido a pagar montos específicos por el servicio de construcción o mejora; ese pasivo financiero se contabiliza según el método de pagos y se valoriza inicialmente por el valor actual de dichos pagos.",
+            "Cuando la concedente otorga al concesionario el derecho a obtener ingresos por el uso de terceros u otro activo generador de ingresos, se contabiliza un pasivo por concesión de derechos, valorizado por el mismo valor del activo concesionado, ajustado por cualquier otra contraprestación entre las partes.",
+            "Si se constituyen ambos pasivos, se reconocen en la proporción en que cada uno contribuye a la adquisición del activo: el pasivo por concesión de derechos es la diferencia entre el valor del activo y el monto del pasivo financiero, e incluye de forma implícita cualquier monto garantizado al concesionario."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El activo que se construya o mejore para ser utilizado en una concesión de servicios públicos se reconoce desde la etapa de construcción como activo concesionado, al mismo tiempo que se reconocen los pasivos correspondientes."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: concesión con compensación mixta",
+          "supuestos": [
+            "Con cifras ilustrativas, un municipio celebra un acuerdo de concesión en que un concesionario construye una planta de tratamiento por un valor de servicios de construcción facturado de 1.000.",
+            "La compensación pactada combina pagos fijos por 400, con compromiso incondicional de pago, y el derecho a cobrar tarifa a los usuarios por el servicio asociado al activo."
+          ],
+          "desarrollo": [
+            "La concedente reconoce el activo concesionado por 1.000 al avanzar la construcción, junto con los pasivos correspondientes.",
+            "Por los pagos comprometidos reconoce un pasivo financiero valorizado inicialmente por el valor actual de los pagos, por ejemplo 350.",
+            "La diferencia, 650, se reconoce como pasivo por concesión de derechos, que incluye de forma implícita cualquier monto garantizado al concesionario."
+          ],
+          "resultado": "Hechos hipotéticos: al finalizar la construcción, el activo concesionado queda reconocido por 1.000, con un pasivo financiero por el valor actual de los pagos fijos y un pasivo por concesión de derechos por la diferencia, ambos trazables al acuerdo.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:concesiones:10",
+            "cgr-resolucion-1-2026:numeral:concesiones:11",
+            "cgr-resolucion-1-2026:numeral:concesiones:12",
+            "cgr-resolucion-1-2026:numeral:concesiones:15"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La obligación incondicional de pagar efectivo u otro activo financiero se contabiliza como pasivo financiero, categoría que se rige por la norma de Instrumentos Financieros."
+        }
+      ]
+    },
+    {
+      "seccion_id": "co-fase-de-construccion",
+      "titulo": "Fase de construcción del activo concesionado",
+      "objetivo": "Describir cómo se valoriza el activo concesionado mientras se construye o mejora y cómo se verifica al término de esa fase.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:17",
+        "cgr-resolucion-1-2026:numeral:concesiones:18",
+        "cgr-resolucion-1-2026:numeral:concesiones:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras se construye o mejora un activo concesionado, este se valoriza por el equivalente al valor de los servicios de construcción facturados por el concesionario, en la medida en que se avance en la ejecución de esos servicios. Al finalizar la fase de construcción, el pasivo total reconocido, compuesto por el pasivo financiero o el pasivo por concesión de derechos según corresponda, debe estar valorizado por el mismo monto acumulado del activo concesionado, menos las amortizaciones o disminuciones efectuadas a los pasivos, más los pagos que el concesionario efectúe a la concedente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al finalizar la fase de construcción se deben verificar los bienes recibidos, registrándolos separadamente de acuerdo con su naturaleza y distribuyendo el valor total de la inversión entre cada uno de los activos."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "co-fase-de-explotacion",
+      "titulo": "Fase de explotación: activo y pasivos asociados",
+      "objetivo": "Explicar el tratamiento del activo concesionado en explotación y la evolución de los pasivos financiero y por concesión de derechos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:20",
+        "cgr-resolucion-1-2026:numeral:concesiones:21",
+        "cgr-resolucion-1-2026:numeral:concesiones:22",
+        "cgr-resolucion-1-2026:numeral:concesiones:23",
+        "cgr-resolucion-1-2026:numeral:concesiones:24",
+        "cgr-resolucion-1-2026:numeral:concesiones:25",
+        "cgr-resolucion-1-2026:numeral:concesiones:26"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La concedente aplica la norma de Bienes de Uso a los activos concesionados en fase de explotación desde que están disponibles para su uso, reconociendo la depreciación, el deterioro y las erogaciones capitalizables correspondientes. Respecto de los pasivos, el pasivo financiero se reduce por los pagos efectuados al concesionario y, al término de cada ejercicio, se ajusta para quedar valorizado según el tratamiento del costo amortizado utilizando el método de la tasa de interés efectiva, de manera análoga a lo indicado en la norma de Instrumentos Financieros."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "De acuerdo con las condiciones del contrato, la concedente reconoce un ingreso y disminuye el pasivo por concesión de derechos a medida que se cumple el plazo de concesión de servicios, de manera lineal si el plazo es fijo; si el plazo es variable, el registro se efectúa en función del factor que determina el cumplimiento del contrato. Cuando el término del contrato depende de lo que ocurra primero entre una cantidad fija de años y el cumplimiento de una condición, la disminución del pasivo por concesión de derechos se determina con base en la alternativa que muestre la mayor reducción respecto del monto total del pasivo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Acuerdos con aportes de más de una entidad pública",
+          "items": [
+            "Si la concesión recibe aportes de dos o más entidades públicas, la entidad que controla el activo debe recopilar la información de todos los pagos asociados al acuerdo para calcular el monto del pasivo financiero y su posterior amortización.",
+            "En el cálculo del pasivo financiero se consideran los pagos de otras entidades públicas al concesionario cuando se encuentran asociados al equilibrio económico del acuerdo.",
+            "Al momento de ejecutarse los desembolsos por terceros, la concedente distribuye dichos montos entre el pago de intereses, el gasto por mantenimiento y operación y la amortización, según corresponda, de acuerdo con una metodología apropiada."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "En fase de explotación, la concedente aplica la norma de Bienes de Uso a los activos concesionados desde que están disponibles para su uso."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "El pasivo financiero se ajusta según el costo amortizado con el método de la tasa de interés efectiva, de manera análoga a la norma de Instrumentos Financieros."
+        }
+      ]
+    },
+    {
+      "seccion_id": "co-reclasificacion-y-termino",
+      "titulo": "Reclasificación del activo y término de la concesión",
+      "objetivo": "Precisar las reclasificaciones del activo concesionado y las consecuencias contables del término, ordinario o anticipado, de la concesión.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:27",
+        "cgr-resolucion-1-2026:numeral:concesiones:28",
+        "cgr-resolucion-1-2026:numeral:concesiones:29",
+        "cgr-resolucion-1-2026:numeral:concesiones:30",
+        "cgr-resolucion-1-2026:letra:concesiones:30:a",
+        "cgr-resolucion-1-2026:letra:concesiones:30:b",
+        "cgr-resolucion-1-2026:letra:concesiones:30:c",
+        "cgr-resolucion-1-2026:letra:concesiones:30:d",
+        "cgr-resolucion-1-2026:numeral:concesiones:31"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando la concesión recae sobre un activo existente de la concedente, esta debe reclasificarlo dentro de la categoría de bienes de uso como activo concesionado, manteniendo su valor en libros. En esa reclasificación sin mejora financiada por el concesionario, la concedente no reconoce pasivo. Al finalizar el periodo de concesión, el activo concesionado se reclasifica en la categoría de bienes de uso que corresponda según su naturaleza, salvo que se vuelva a realizar una concesión."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Causales de extinción de la concesión",
+          "items": [
+            "Cumplimiento del plazo por el que se otorgó.",
+            "Incumplimiento grave de las obligaciones impuestas al concesionario.",
+            "Mutuo acuerdo entre la concedente y el concesionario.",
+            "Otras causales estipuladas en el contrato de concesión."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Si una concesión termina anticipadamente, los pasivos asociados deben extinguirse conforme a las condiciones del acuerdo de liquidación establecidas en el contrato y se procede a reclasificar el activo."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Los activos existentes se reclasifican como activo concesionado dentro de la categoría de bienes de uso, y al término de la concesión el activo retorna a esa categoría según su naturaleza."
+        }
+      ]
+    },
+    {
+      "seccion_id": "co-otros-ingresos-gastos-y-contingentes",
+      "titulo": "Otros ingresos, gastos, provisiones y partidas contingentes",
+      "objetivo": "Ordenar el tratamiento de los flujos distintos al modelo de concesión y de las partidas provisionales o contingentes asociadas al acuerdo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:32",
+        "cgr-resolucion-1-2026:numeral:concesiones:33",
+        "cgr-resolucion-1-2026:numeral:concesiones:34",
+        "cgr-resolucion-1-2026:numeral:concesiones:35",
+        "cgr-resolucion-1-2026:numeral:concesiones:36",
+        "cgr-resolucion-1-2026:numeral:concesiones:37"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La concedente contabiliza cualquier ingreso o gasto distinto de los asociados al modelo de concesión de derechos al concesionario de acuerdo con la norma de Ingresos de Transacciones con Contraprestación, Transferencias o Arrendamientos, según corresponda. Los aportes de terceros a la concesión constituyen una donación e ingresan como ingreso para la concedente, y el valor total del pasivo originalmente reconocido debe reducirse inmediatamente por el monto del aporte."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La concedente reconoce como gastos solo los costos de mantenimiento y operación traspasados por el concesionario; el monto traspasado se calcula utilizando el mismo ponderador determinado para establecer el pasivo financiero en los casos en que se reconoce un pasivo por concesión de derechos. Si producto del desenlace de un litigio se efectúan desembolsos que incrementan los beneficios económicos futuros o el potencial de servicio del activo, éstos se tratan como erogaciones capitalizables; en caso contrario, corresponden a gastos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los otros pasivos, distintos de los derivados de los métodos de compensación, o las provisiones que surjan de un acuerdo de concesión de servicios se contabilizan en conformidad con las normas de Instrumentos Financieros o de Provisiones, según corresponda. Los activos o pasivos contingentes que surjan de estos acuerdos se tratan de acuerdo con la norma de Activos Contingentes y Pasivos Contingentes."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "Los ingresos o gastos distintos de los asociados al modelo de concesión se contabilizan según la norma de Ingresos de Transacciones con Contraprestación, según corresponda."
+        },
+        {
+          "tema_id": "transferencias",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+          "texto": "Los ingresos o gastos distintos de los asociados al modelo de concesión pueden corresponder a transferencias, cuya norma regula su reconocimiento."
+        },
+        {
+          "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+          "texto": "Las provisiones y los activos o pasivos contingentes que surjan del acuerdo de concesión se tratan según la norma de Provisiones, Activos Contingentes y Pasivos Contingentes."
+        }
+      ]
+    },
+    {
+      "seccion_id": "co-informacion-y-referencia",
+      "titulo": "Información a revelar y referencia normativa",
+      "objetivo": "Recoger las revelaciones exigidas por acuerdo de concesión y la identificación de la fuente internacional de la norma.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:concesiones:38",
+        "cgr-resolucion-1-2026:letra:concesiones:38:a",
+        "cgr-resolucion-1-2026:letra:concesiones:38:b",
+        "cgr-resolucion-1-2026:letra:concesiones:38:c",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:i",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:ii",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:iii",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:iv",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:v",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:vi",
+        "cgr-resolucion-1-2026:romano:concesiones:38:c:vii",
+        "cgr-resolucion-1-2026:letra:concesiones:38:d",
+        "cgr-resolucion-1-2026:numeral:concesiones:39",
+        "cgr-resolucion-1-2026:numeral:concesiones:40"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para determinar la información a revelar apropiada en las notas se considerarán todos los aspectos de un acuerdo de concesión de servicios. En cada periodo sobre el que se informa, la concedente revelará una descripción del acuerdo y los términos significativos que puedan afectar al monto, calendario y certeza de los flujos de efectivo futuros, así como los cambios en el acuerdo que concurran durante el periodo sobre el que se informa."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Naturaleza y alcance a revelar",
+          "items": [
+            "Los derechos a utilizar activos especificados.",
+            "Los derechos a esperar que el concesionario proporcione servicios especificados en relación con el acuerdo.",
+            "Los activos de concesión de servicios reconocidos como activos durante el periodo, incluyendo activos existentes de la concedente reclasificados como activos de concesión.",
+            "Los derechos a recibir activos especificados al final del acuerdo.",
+            "Las alternativas de renovación y cese, los demás derechos y obligaciones, y las obligaciones de proporcionar al concesionario acceso a activos de concesión u otros activos generadores de ingresos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La información requerida se proporciona individualmente para cada acuerdo de concesión de servicios significativo, o de forma agregada para cada clase de acuerdos, entendiendo por clase una agrupación de acuerdos que involucran servicios de naturaleza similar. La norma de Concesiones se ha desarrollado fundamentalmente a partir de la NICSP 32 Acuerdos de Concesión de Servicios: La Concedente, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

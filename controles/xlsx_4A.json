@@ -1,0 +1,78 @@
+{
+  "resultado_general": "superado",
+  "archivos": [
+    {
+      "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+      "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+      "original_sin_modificar": true,
+      "recalc": {
+        "status": "success",
+        "method": "formulas",
+        "recalculated": true,
+        "delivery_file_recalculated": false,
+        "verification_file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\clasificador\\clasificador_presupuestario_gate_input_recalc_verify.xlsx",
+        "warnings": [],
+        "note": "Verification file: C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\clasificador\\clasificador_presupuestario_gate_input_recalc_verify.xlsx (do NOT deliver this — it strips charts/styles). Deliver the original file."
+      },
+      "verify": {
+        "status": "pass",
+        "file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\clasificador\\clasificador_presupuestario.xlsx",
+        "formula_count": 0,
+        "formula_cache_missing_count": 0,
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": []
+      },
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+      "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+      "original_sin_modificar": true,
+      "recalc": {
+        "status": "success",
+        "method": "formulas",
+        "recalculated": true,
+        "delivery_file_recalculated": false,
+        "verification_file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_publico_activo_2027_gate_input_recalc_verify.xlsx",
+        "warnings": [],
+        "note": "Verification file: C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_publico_activo_2027_gate_input_recalc_verify.xlsx (do NOT deliver this — it strips charts/styles). Deliver the original file."
+      },
+      "verify": {
+        "status": "pass",
+        "file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_publico_activo_2027.xlsx",
+        "formula_count": 0,
+        "formula_cache_missing_count": 0,
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": []
+      },
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+      "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+      "original_sin_modificar": true,
+      "recalc": {
+        "status": "success",
+        "method": "formulas",
+        "recalculated": true,
+        "delivery_file_recalculated": false,
+        "verification_file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_municipal_activo_2027_gate_input_recalc_verify.xlsx",
+        "warnings": [],
+        "note": "Verification file: C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_municipal_activo_2027_gate_input_recalc_verify.xlsx (do NOT deliver this — it strips charts/styles). Deliver the original file."
+      },
+      "verify": {
+        "status": "pass",
+        "file": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\descargas\\planes\\plan_municipal_activo_2027.xlsx",
+        "formula_count": 0,
+        "formula_cache_missing_count": 0,
+        "error_count": 0,
+        "warning_count": 0,
+        "issues": []
+      },
+      "resultado": "superado"
+    }
+  ],
+  "copias_auxiliares_eliminadas": true
+}

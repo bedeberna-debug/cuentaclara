@@ -1,0 +1,868 @@
+{
+ "tema_id": "activos-intangibles",
+ "estado_revision_editorial": "lote_05_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Guía Activos Intangibles para Gobierno Central y Municipalidades: alcance, identificabilidad, control y reconocimiento; adquisición separada y generación interna con investigación, desarrollo y costos atribuibles; valorización inicial y posterior; erogaciones capitalizables; vida útil finita e indefinida y amortización; deterioro y bajas; particularidades de sistemas de información, licencias, sitios web, patentes, derechos de autor y aprovechamientos de agua; información a revelar y referencia oficial. Incluye cuatro casos hipotéticos trazados a las unidades de esta materia, sin importar reglas, vidas útiles ni parámetros externos.",
+ "secciones": [
+ {
+ "seccion_id": "ai-alcance-y-concepto",
+ "titulo": "Alcance y concepto: identificabilidad y componentes mixtos",
+ "objetivo": "¿A quiénes se aplica la norma, qué condiciones definen un activo intangible y cómo se analiza un activo que combina elementos tangibles e intangibles?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:1",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:2",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:2:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:2:b",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:3",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:4",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:4:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:4:b",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:5",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:6",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:7"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma se aplica al Gobierno Central y a las Municipalidades. No se aplica para contabilizar activos intangibles que estén dentro del alcance de otras normas: antes de usar las reglas de este acápite corresponde verificar que no exista otra norma cuyo alcance comprenda el activo. Esta explicación no determina ese alcance por analogía ni incorpora reglas de otras materias."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El numeral 2 reúne rasgos que deben leerse conjuntamente: el activo intangible es identificable, no monetario y sin apariencia física; además, la entidad lo controla para usarlo en la producción o suministro de bienes y servicios, para propósitos administrativos o para generar recursos (letra a), y se espera utilizarlo durante más de un periodo contable (letra b). La ausencia de apariencia física no basta por sí sola: identificabilidad, control, finalidad y duración esperada forman parte de la definición."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Dos vías alternativas de identificabilidad ",
+ "items": [
+ "Separabilidad: puede ser vendido, transferido, arrendado o intercambiado, individualmente o como parte de un contrato asociado a un activo o pasivo relacionado. No se exige que la entidad tenga la intención de separarlo (letra a).",
+ "Origen en acuerdos vinculantes: surge de derechos contractuales u otros derechos legales, aunque esos derechos no sean transferibles o separables de la entidad o de otros derechos y obligaciones (letra b). Un acuerdo vinculante es un pacto que confiere a las partes derechos y obligaciones similares a los que tendrían si la forma fuera la de un contrato."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Cuando un activo incluye elementos tangibles e intangibles, la entidad debe evaluar y distribuir el costo entre ellos, salvo que un elemento no cumpla el criterio de materialidad respecto del valor total. Para decidir si el conjunto se considera bien de uso o activo intangible, el numeral 7 exige un juicio sobre cuál elemento tiene un peso más significativo. Sus ejemplos oficiales son los programas de navegación de un avión y el sistema operativo de un computador, tratados como bienes de uso por ser parte integrante del equipo; cuando los programas no son parte integrante, se tratan como activos intangibles."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Identificabilidad, control, reconocimiento y valorización responden a preguntas distintas. Que un derecho provenga de un acuerdo vinculante puede satisfacer la identificabilidad (letra b del numeral 4), pero no demuestra por sí solo el control del numeral 8 ni las condiciones acumulativas del numeral 16. Del mismo modo, distribuir el costo de un componente mixto según los numerales 6 y 7 no equivale todavía a reconocerlo: faltan las pruebas de reconocimiento y de umbral que se explican a continuación."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:marco-conceptual:61",
+ "texto": "El numeral 61 del Marco Conceptual define un activo como un recurso controlado por la entidad como consecuencia de un suceso pasado; el numeral 2 de esta materia precisa los atributos del activo intangible sin reemplazar esa definición general."
+ },
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 7 ordena evaluar si pesa más el elemento tangible o intangible y ejemplifica programas integrantes de un equipo como bienes de uso; la relación delimita la clasificación sin trasladar umbrales, valorización o depreciación de una materia a otra."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-control-y-reconocimiento",
+ "titulo": "Control de un Activo y Reconocimiento",
+ "objetivo": "¿Cómo se demuestra el control, qué servicios o pagos no crean un intangible y qué condiciones y umbral deben cumplirse para reconocerlo?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:8",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:9",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:10",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:11",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:12",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:13",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:14",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:15",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:16",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:c",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:17"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El control exige dos capacidades: obtener los beneficios económicos futuros o el potencial de servicio de los recursos subyacentes y restringir el acceso de terceros a esos beneficios o potencial. Los derechos legales exigibles ante los tribunales normalmente justifican esa capacidad y, sin ellos, es más difícil demostrar control; sin embargo, la exigibilidad legal no es una condición necesaria. Por ello, propiedad formal y control no son conceptos intercambiables, y un contrato debe analizarse por las capacidades que efectivamente confiere."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Desembolsos que la sección de control separa del activo",
+ "items": [
+ "Capacitación destinada a aumentar conocimientos o habilidades de los usuarios: no incrementa el valor de activos controlados y se reconoce como gasto del periodo.",
+ "Componentes de capacitación, servicio al cliente o mesa de ayuda incluidos en la compra: debe identificarse la parte del precio atribuible a esos servicios y clasificarla como gasto patrimonial en el periodo correspondiente, porque no generan un activo controlado.",
+ "Suscripciones: dan acceso al contenido durante el periodo contratado, no generan un activo controlado y se consideran gasto.",
+ "Licencias de software y programas cuyo acceso, por acuerdo vinculante, depende de pagos periódicos durante un plazo determinado: la duración y las renovaciones no originan control del activo subyacente y los pagos periódicos son gastos; lo pagado al cierre para consumir en el ejercicio siguiente se reconoce como gasto anticipado."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La fuente distingue el acceso periódico de una inversión inicial significativa. Si un intangible requiere esa inversión y pagos periódicos por uso, se registra inicialmente por el valor de la inversión cuando cumple los criterios de reconocimiento; los pagos posteriores para mantener el acceso son gastos del periodo y no aumentan el activo. Otros desembolsos que no cumplen los criterios, pero se pagan por adelantado, se reconocen en Gastos Anticipados y el gasto patrimonial se reconoce mensualmente por su consumo. Un pago anticipado, por tanto, no transforma en intangible un desembolso que no satisface la definición y el reconocimiento."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El numeral 15 regula un supuesto específico: posterior al término del acuerdo vinculante, si se mantiene el control del activo, se considera la suma de los montos estipulados en el contrato y sus renovaciones que cumplan los criterios normativos para formar parte del costo, cargando la cuenta del subgrupo de Activos Intangibles correspondiente con abono a Acreedores. Esta regla no debe extenderse a los pagos periódicos de acceso que los numerales 12 y 13 tratan como gasto: primero debe establecerse qué acuerdo y qué control existen en los hechos."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Reconocimiento: tres condiciones acumulativas y un umbral",
+ "items": [
+ "Cumplir la definición de activo intangible del numeral 2 (letra a del numeral 16).",
+ "Que sea probable que los beneficios económicos futuros o el potencial de servicio atribuidos al activo fluyan a la entidad (letra b del numeral 16).",
+ "Que el valor razonable o el costo pueda medirse fiablemente (letra c del numeral 16).",
+ "Además, el costo de adquisición individual o por grupo homogéneo debe ser mayor o igual a treinta Unidades Tributarias Mensuales (UTM); los activos o grupos homogéneos inferiores a ese monto se consideran gastos del ejercicio."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Control no equivale a reconocimiento: un recurso puede superar el análisis del numeral 8 y aun así no reconocerse si falta alguna condición del numeral 16 o no alcanza el umbral del numeral 17. Tampoco reconocimiento equivale a valorización: solo después de superar esas puertas corresponde determinar el costo según la forma de obtención. El umbral de treinta UTM pertenece a esta materia; no se sustituye por el umbral de Bienes de Uso."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:marco-conceptual:63",
+ "texto": "El numeral 63 del Marco Conceptual explica el control como capacidad de usar el recurso o derivarlo a terceros para obtener su potencial de servicio o beneficios; el numeral 8 de Activos Intangibles añade expresamente la capacidad de restringir el acceso de terceros."
+ },
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:letra:marco-conceptual:64:b",
+ "texto": "El acceso al activo o la capacidad de denegar o restringirlo es un indicador de control en el Marco Conceptual; el numeral 65 de esa materia advierte que sus indicadores no son concluyentes, por lo que esta relación apoya el análisis sin sustituir la regla específica del numeral 8."
+ },
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:letra:marco-conceptual:64:d",
+ "texto": "La existencia de un derecho exigible al potencial de servicio o a los beneficios es otro indicador del Marco Conceptual; se relaciona con la justificación normal del control mediante derechos legales descrita por el numeral 8, que a la vez señala que esa exigibilidad no es indispensable."
+ },
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:marco-conceptual:85",
+ "texto": "El Marco Conceptual define el reconocimiento como el proceso de incorporar saldos en los rubros de los estados financieros; los numerales 16 y 17 establecen las condiciones específicas para que un intangible llegue a ese proceso."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-adquisicion-y-generacion-interna",
+ "titulo": "Adquisición separada y Activos Intangibles Generados Internamente",
+ "objetivo": "¿Qué diferencia una adquisición a un tercero de un desarrollo propio, cómo se separan investigación y desarrollo y qué costos o exclusiones establece la fuente?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:18",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:19",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:20",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:20:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:20:b",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:21",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:22",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:23",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:24",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:d",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:e",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:25",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:d",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:e",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:25:f",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:26",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:26:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:26:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:26:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:26:d",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:27",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:c",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:28",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:29"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Un activo intangible adquirido separadamente es obtenido de un tercero; uno generado internamente es desarrollado por la entidad, total o parcialmente. La diferencia no es una simetría de tratamientos: la adquisición remite luego a los componentes del costo de compra, mientras que la generación interna exige clasificar el proceso, distinguir fases y demostrar condiciones antes de reconocer costos de desarrollo."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para evaluar el reconocimiento de un intangible generado internamente, la entidad clasifica su generación en investigación y desarrollo. Investigación es el estudio original y planificado para obtener nuevos conocimientos científicos o tecnológicos. Desarrollo es la aplicación concreta de logros de investigación u otros conocimientos científicos a un plan o diseño particular para generar sistemas u otros elementos nuevos o sustancialmente mejorados, antes de comenzar su utilización. Si no se pueden distinguir ambas fases o no existe un sistema de contabilidad de costos que permita identificarlas, todos los desembolsos del proyecto se tratan como soportados solo en investigación."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Investigación: gasto y actividades enumeradas por la fuente ",
+ "items": [
+ "Actividades dirigidas a obtener nuevos conocimientos (letra a).",
+ "Búsqueda, evaluación y selección final de aplicaciones de resultados de investigación u otros conocimientos (letra b).",
+ "Búsqueda de alternativas para materiales, aparatos, productos, procesos, sistemas o servicios (letra c).",
+ "Formulación, diseño, evaluación y selección final de posibles alternativas nuevas o mejoradas para materiales como dispositivos, productos, procesos, sistemas o servicios (letra d).",
+ "Estudios de factibilidad y viabilidad (letra e). Los desembolsos por investigación se reconocen como gastos del ejercicio cuando se producen."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Desarrollo: seis condiciones que deben demostrarse todas ",
+ "items": [
+ "Viabilidad técnica para completar el activo y dejarlo disponible para utilización o venta (letra a).",
+ "Intención de completarlo para usarlo o venderlo (letra b).",
+ "Capacidad para utilizarlo o venderlo (letra c).",
+ "Forma en que generará probables beneficios económicos futuros o potencial de servicio: debe demostrarse un mercado para el producto o para el activo mismo o, si se usará internamente, su utilidad para la entidad (letra d).",
+ "Disponibilidad de recursos técnicos, financieros o de otro tipo para completar el desarrollo y usar o vender el activo (letra e).",
+ "Capacidad para medir fiablemente el desembolso atribuible al activo durante su desarrollo (letra f). El numeral 25 permite reconocer el activo durante su desarrollo solo si la entidad demuestra todas estas condiciones."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Como ejemplos de desarrollo, la fuente enumera el diseño, construcción y prueba previa de modelos y prototipos; el diseño, construcción y prueba de una alternativa elegida para materiales, dispositivos, procesos, sistemas o servicios nuevos o mejorados; y la construcción de sitios web y aplicaciones informáticas (letras a a c del numeral 26). La letra d de ese mismo numeral no describe otra actividad: dispone que el costo del intangible generado internamente sea la suma de desembolsos incurridos desde la fecha en que cumple las condiciones de reconocimiento e indica el numeral 19. La guía conserva esa remisión literal y relaciona su regla de inicio con las condiciones detalladas en el numeral 25, sin reescribir el texto oficial."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Costos directamente atribuibles y contenido",
+ "items": [
+ "Materiales y servicios utilizados o consumidos en la generación del activo (letra a del numeral 27).",
+ "Sueldos y honorarios derivados de su generación (letra b del numeral 27).",
+ "Desembolsos para registrar derechos legales de propiedad (letra c del numeral 27).",
+ "Para intangibles que almacenan contenido, el desarrollo de este integra el costo solo si los desembolsos se atribuyen directamente a preparar el activo para operar de la forma prevista y cumple los criterios de reconocimiento, en particular entregar beneficio económico o potencial de servicio. Esta regla general no elimina la regla específica de gasto para el contenido de sitios web de la letra d del numeral 67."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "No se reconocen como intangibles las marcas, nombres de revistas registrados, sellos o denominaciones editoriales, listas de usuarios de un servicio u otras partidas similares generadas internamente. El numeral 29 funda la exclusión en que esos desembolsos no pueden distinguirse de los realizados para desarrollar las operaciones de la entidad en su conjunto y en que no existe un mercado activo porque cada uno de esos activos es único. La exclusión es para generación interna; no se extiende automáticamente a partidas adquiridas sin el análisis correspondiente."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Evaluación hipotética de un sistema generado internamente y de sus costos",
+ "supuestos": [
+ "Hechos hipotéticos: una entidad desarrolla totalmente un sistema de información propio. Durante la investigación incurre en 30 por estudios de factibilidad y búsqueda de alternativas; todas las cifras son ilustrativas y no parámetros oficiales.",
+ "En una fecha posterior y claramente identificada suponga que la entidad demuestra las seis condiciones del numeral 25, distingue las fases en su contabilidad de costos y el costo individual cumple el umbral de treinta UTM. Desde entonces incurre en 40 de materiales y servicios, 20 de sueldos directamente derivados de la generación y 5 para registrar derechos legales; por separado paga 8 de capacitación de usuarios.",
+ "Pregunta: ¿qué desembolsos son gasto y cuáles pueden integrar el costo del intangible bajo estos hechos?"
+ ],
+ "desarrollo": [
+ "Los 30 de factibilidad y búsqueda de alternativas corresponden a actividades de investigación de las letras c y e del numeral 24: son gasto del ejercicio cuando se producen. No se incorporan retrospectivamente al costo porque la letra d del numeral 26 fija el inicio de la suma desde la fecha de cumplimiento de las condiciones.",
+ "Desde la fecha supuesta, los 40 de materiales y servicios, los 20 de sueldos y los 5 de registro de derechos son ejemplos de costos directamente atribuibles de las letras a, b y c del numeral 27. También se cumplen, por hipótesis, las condiciones acumulativas del numeral 25, las condiciones generales del numeral 16 y el umbral del numeral 17.",
+ "Los 8 de capacitación no integran el costo: el numeral 9 dispone que esos desembolsos son gasto del periodo porque aumentan conocimientos o habilidades de los usuarios y no el valor de activos controlados."
+ ],
+ "resultado": "Con estos hechos hipotéticos, el gasto de investigación es 30, el costo de desarrollo directamente atribuible asciende a 65 y la capacitación de 8 es gasto. La conclusión depende de la separación documentada de fases, de la fecha supuesta de cumplimiento y de que todos los criterios y el umbral se satisfagan; si no fuera posible distinguir investigación y desarrollo o medirlas en un sistema de costos, el numeral 23 exigiría tratar los desembolsos como investigación. Las cifras son exclusivamente ilustrativas.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:9",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:16",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:17",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:19",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:23",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:24",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:24:e",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:25",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:26:d",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:27",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:27:c"
+ ]
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ai-valorizacion-inicial",
+ "titulo": "Valorización Inicial: adquisición, desarrollo y otras incorporaciones",
+ "objetivo": "¿Por cuánto se mide inicialmente un intangible, qué costos incluye o excluye y qué reglas existen para pagos a plazo y transacciones sin contraprestación?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:30",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:31",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:31:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:31:b",
+ "cgr-resolucion-1-2026:parrafo:activos-intangibles:001",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:32",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:33",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:34",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:35",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:36",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:37",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:38"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La medición inicial es el costo de adquisición o, si el intangible fue generado internamente, sus costos de desarrollo. En una adquisición separada, el costo comprende el precio con aranceles de importación e impuestos indirectos no recuperables, después de deducir descuentos comerciales y rebajas (letra a del numeral 31), y los costos directamente atribuibles a prepararlo para su uso previsto, como remuneraciones u honorarios de habilitación y comprobación de funcionamiento adecuado (letra b). El párrafo independiente que sigue en la estructura oficial completa la regla: los desembolsos que no están directamente relacionados se consideran gastos."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "En la generación interna, el costo comprende todos los costos directamente atribuibles necesarios para crear, producir y preparar el activo para que opere de la forma prevista, sin perder el límite temporal y las condiciones de los numerales 25 a 28. En ambos casos, el reconocimiento de costos en el valor libro finaliza cuando el activo está en condiciones necesarias para operar como se previó. Como regla general, los desembolsos sobre una partida intangible son gastos patrimoniales al incurrir en ellos, salvo que formen parte del costo de un activo que cumple los criterios de reconocimiento."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Si el pago se realiza a plazo, el costo es el equivalente al precio contado y la diferencia es gasto financiero. La fuente no incorpora en esta sección una tasa o fórmula para calcular esa diferencia, por lo que esta guía tampoco la añade."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Transacciones sin contraprestación, donaciones y valor de tasación",
+ "items": [
+ "Adquisición mediante transacción sin contraprestación, donación u otra entre entidades públicas: el receptor reconoce el valor libro del otorgante más todos los desembolsos inherentes; si ese valor se desconoce, no es fiable o no representa el potencial de servicio, utiliza el costo de reposición.",
+ "Donación recibida del Sector Privado: el receptor reconoce el valor informado por el donante si es fiable; si se desconoce, no es fiable o no representa el potencial de servicio, utiliza el costo de reposición según la información disponible a la fecha, más todos los desembolsos inherentes a la operación.",
+ "Valor razonable sin mercado de referencia fiable: puede establecerse con el valor de tasación determinado por el organismo o profesional competente designado por la entidad. La fuente no fija aquí una metodología de tasación adicional."
+ ]
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Control, reconocimiento y costo de un intangible adquirido separadamente",
+ "supuestos": [
+ "Hechos hipotéticos: una entidad obtiene de un tercero una licencia de software separable, con derechos que le permiten obtener potencial de servicio y restringir el acceso de terceros. Se espera usarla por más de un periodo y no depende de pagos periódicos para mantener el acceso.",
+ "La operación incluye un precio total de 120, del cual 20 corresponde a capacitación identificada por separado, y exige 10 de honorarios directamente atribuibles a dejar la licencia en condiciones de uso. Todas las cifras son ilustrativas. Se supone que los beneficios o potencial de servicio son probables, la medición es fiable y el costo individual del activo alcanza o supera treinta UTM.",
+ "Pregunta: ¿el contrato basta para reconocer todo lo pagado como intangible o deben separarse componentes?"
+ ],
+ "desarrollo": [
+ "La licencia obtenida de un tercero es una adquisición separada y su separabilidad satisface una vía de identificabilidad (letra a del numeral 4). Por hipótesis cumple la definición del numeral 2 y el control del numeral 8; el contrato por sí solo no sustituye ninguna de esas pruebas.",
+ "También se cumplen por hipótesis las tres condiciones del numeral 16 y el umbral del numeral 17. El reconocimiento, por tanto, resulta de todos esos hechos y no únicamente de la firma del acuerdo.",
+ "Del precio de 120 se separan 20 de capacitación, gasto patrimonial según los numerales 9 y 10. Los 100 restantes corresponden al precio atribuible al activo y se suman 10 de honorarios directamente relacionados con su preparación según la letra b del numeral 31. El costo inicial es 110 conforme al numeral 30."
+ ],
+ "resultado": "Bajo los hechos hipotéticos se reconoce un intangible por 110 y un gasto por capacitación de 20; el desembolso total de la operación es 130. La conclusión se limita a esta licencia controlada, no periódica, con servicios identificados y con todos los criterios y el umbral cumplidos. No fija un valor oficial de UTM ni convierte las cifras ilustrativas en parámetros normativos.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:2",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:4:a",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:8",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:9",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:10",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:16",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:16:c",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:17",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:18",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:30",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:31:b"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:marco-conceptual:94",
+ "texto": "El Marco Conceptual describe el costo como el monto pagado o la contraprestación entregada para obtener un activo al adquirirlo o desarrollarlo; los numerales 30 a 38 precisan los componentes y reglas propias de Activos Intangibles."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-erogaciones-capitalizables",
+ "titulo": "Erogaciones Capitalizables posteriores al registro inicial",
+ "objetivo": "¿Qué mejoras, adiciones, actualizaciones o mantenciones aumentan el activo y cuáles se reconocen como gasto?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:39",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:40",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:41",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:42"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La pregunta de esta sección no es cuánto costó inicialmente el intangible, sino si un desembolso posterior incrementa al activo principal. Las mejoras y adiciones que aumentan sustancialmente su vida útil, cuando corresponda, o incrementan su capacidad productiva o eficiencia original constituyen incrementos del activo si su monto es superior a treinta UTM; si no supera ese monto, se registran como gastos patrimoniales. Deben examinarse tanto la naturaleza del efecto como el umbral específico de esta regla."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las actualizaciones y mantenciones mayores que cumplan con el criterio del numeral 33 se capitalizan y amortizan hasta la próxima actualización o mantención. La referencia al numeral 33 se conserva tal como aparece en la Resolución; ese numeral trata el pago a plazo y no desarrolla expresamente un criterio de actualización o mantención. Esta explicación no lo sustituye por una remisión distinta ni crea un criterio faltante: señala el límite y mantiene visibles el numeral 40 y su destino oficial."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las reparaciones o mantenciones menores son gastos patrimoniales: son acciones destinadas a conservar el intangible en condiciones normales de funcionamiento, restaurando o manteniendo los beneficios económicos futuros o potenciales de servicio estimados originalmente. Mantener el rendimiento original no es lo mismo que aumentar sustancialmente la vida útil, capacidad o eficiencia exigida por el numeral 39."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Si un sistema originalmente no cumplió las características para ser reconocido como intangible, sus erogaciones capitalizables o mejoras deben reconocerse como tales por sí solas solo si cumplen el umbral de reconocimiento de la norma. La fuente no autoriza a incorporarlas retroactivamente a un activo que no fue reconocido; exige analizar la mejora por sí misma y aplicar el umbral."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "La comparación se limita a la estructura de la decisión: ambas materias separan erogaciones posteriores, pero Activos Intangibles aplica sus propios numerales 39 a 42 y su umbral de treinta UTM; no se copian reglas de Bienes de Uso."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-valorizacion-posterior-y-amortizacion",
+ "titulo": "Valorización Posterior, vida útil y amortización",
+ "objetivo": "¿Cómo evoluciona el valor libro, cómo se distingue una vida útil finita de una indefinida y qué reglas de amortización corresponden a cada una?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:43",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:44",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:45",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:45:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:45:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:45:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:45:d",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:46",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:47",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:48",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:49",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:50",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:50:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:50:b",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:51",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:52",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:53",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:54",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:55",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:56"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La valorización posterior parte del valor inicial, se incrementa por todas las erogaciones capitalizables posteriores y se reduce por la amortización acumulada y las pérdidas por deterioro. Al activar un intangible debe evaluarse si su vida útil es finita o indefinida. Esa clasificación no es una elección libre ni una tabla predeterminada: depende de los hechos y factores que la propia fuente enumera."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Factores para determinar la vida útil ",
+ "items": [
+ "Uso esperado del activo por la entidad (letra a).",
+ "Información pública sobre estimaciones de vida útil de intangibles similares con utilización parecida (letra b).",
+ "Periodo de control y límites legales o similares sobre el uso, como fechas de caducidad de arrendamientos relacionados (letra c).",
+ "Dependencia de la vida útil del activo respecto de las vidas útiles de otros activos poseídos por la entidad (letra d)."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La vida útil es finita cuando pueden determinarse los periodos en que se espera que el activo genere entradas netas de efectivo, proporcione potencial de servicio o se utilice en la producción de bienes y servicios públicos. Es indefinida cuando, analizados todos los factores relevantes, no existe un límite previsible de ese periodo. Indefinida no significa que la fuente haya declarado una duración infinita: significa ausencia de un límite previsible según ese análisis."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para intangibles que surgen de acuerdos vinculantes, la vida útil no excederá el periodo del acuerdo, aunque puede ser inferior según el tiempo de uso esperado. Si el acuerdo renovable tiene plazo limitado, se incluyen renovaciones solo si existe evidencia que respalde la renovación sin costo significativo y el elemento cumple los criterios de reconocimiento. No corresponde asumir renovaciones automáticas."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La amortización es la distribución sistemática del potencial de servicio durante la vida útil. El método debe reflejar mejor el patrón de consumo esperado de beneficios económicos o potencial de servicio; si ese patrón no puede determinarse fiablemente, se adopta el método lineal. Comienza cuando el activo está disponible para utilizarse, en condiciones de operar como se previó, y finaliza antes de la fecha establecida si se clasifica como mantenido para la venta o se da de baja. El cálculo y registro son mensuales desde el mes siguiente a su disponibilidad y hasta extinguir la vida útil estimada, con valor residual de $0 al final salvo que la entidad demuestre uno distinto."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La vida útil y el método se revisan, como mínimo, al término del ejercicio; los cambios se contabilizan como Cambios en las Estimaciones Contables y se registran conforme a esa norma. La amortización no se interrumpe cuando el intangible deja de utilizarse, salvo que esté completamente amortizado."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Recurso comparativo: vida útil finita e indefinida según las unidades oficiales",
+ "columnas": [
+ "Aspecto",
+ "Vida útil finita",
+ "Vida útil indefinida"
+ ],
+ "filas": [
+ [
+ "Criterio de clasificación",
+ "Pueden determinarse los periodos de generación de efectivo, potencial de servicio o uso en bienes y servicios públicos.",
+ "Analizados todos los factores relevantes, no existe un límite previsible para esos periodos."
+ ],
+ [
+ "Amortización",
+ "Distribución sistemática durante la vida útil; método según patrón de consumo o lineal si no puede determinarse fiablemente.",
+ "No se amortiza."
+ ],
+ [
+ "Inicio y registro",
+ "Disponibilidad para uso; cálculo mensual desde el mes siguiente y hasta extinguir la vida útil estimada (numerales 50 y 51).",
+ "No hay amortización que iniciar o registrar mientras se mantenga esta clasificación."
+ ],
+ [
+ "Valor residual",
+ "$0 al término del periodo proyectado, salvo demostración de un valor residual distinto.",
+ "La sección de vida indefinida no establece una regla de valor residual asociada a amortización porque no se amortiza (numerales 54 y 55)."
+ ],
+ [
+ "Revisión",
+ "Vida útil y método, como mínimo al término del ejercicio; cambios según Estimaciones Contables.",
+ "Cada periodo sobre el que se informa para evaluar si los hechos y circunstancias aún respaldan la vida indefinida."
+ ],
+ [
+ "Cambio de clasificación o cese",
+ "La amortización cesa anticipadamente si se clasifica como mantenido para la venta o se da de baja; no se interrumpe por dejar de usarse, salvo amortización completa (numerales 50 y 53).",
+ "Reconsiderarla como finita es un indicio de posible deterioro y exige evaluarlo; desde la fuente no se deduce una tasa o vida útil automática."
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Amortización, deterioro y disminución no son sinónimos. La amortización distribuye sistemáticamente el potencial de servicio de un intangible con vida finita; el deterioro se aplica según la norma específica remitida por el numeral 57; y la baja responde a las circunstancias del numeral 58. El valor libro puede reflejar amortización y pérdidas por deterioro sin que el activo se haya dado de baja."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "estimaciones-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+ "texto": "El numeral 52 ordena contabilizar los cambios de vida útil y método como Cambios en las Estimaciones Contables y registrarlos conforme a esa norma; la relación es expresa y no añade un procedimiento no contenido aquí."
+ },
+ {
+ "tema_id": "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas",
+ "texto": "La letra a del numeral 50 prevé el término anticipado de la amortización si el activo se clasifica como mantenido para la venta; esta guía no desarrolla los criterios de esa clasificación ni anticipa otra materia."
+ },
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:marco-conceptual:95",
+ "texto": "El Marco Conceptual explica que, después del reconocimiento inicial, el costo puede asignarse a periodos futuros mediante amortización, reducirse por deterioro e incrementarse por adiciones y mejoras; el numeral 43 contiene la composición específica para intangibles."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-deterioro-y-disminuciones",
+ "titulo": "Deterioro y Disminuciones de Activos Intangibles",
+ "objetivo": "¿Qué remisión rige el deterioro y en qué circunstancias el texto ordena dar de baja un intangible?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:57",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:58",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:58:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:58:b"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Deterioro contiene una remisión: para aplicarlo debe considerarse la norma de Deterioro de Activos Generadores y no Generadores de Efectivo. Este acápite no desarrolla indicadores generales, cálculos ni umbrales propios de deterioro. Sí señala un caso de conexión: reconsiderar una vida útil indefinida como finita es un indicio de posible deterioro y exige evaluarlo, sin sustituir la norma remitida."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Aunque el rótulo oficial es Disminuciones de Activos Intangibles, su regla operativa se refiere a la baja. El numeral 58 dispone que un intangible se dará de baja en caso de venta, permuta o donación (letra a), o cuando no se espere obtener beneficios económicos futuros o potencial de servicio por su uso o disposición por otra vía (letra b). La sección no desarrolla otras formas de disminución ni un efecto de resultado adicional; no corresponde completarlos con reglas de otra materia."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Tres hechos hipotéticos: amortización, evaluación de deterioro y baja",
+ "supuestos": [
+ "Hechos hipotéticos sobre tres intangibles independientes: A tiene vida útil finita, está disponible para uso, no se ha amortizado completamente y deja temporalmente de utilizarse; B presenta hechos que la entidad debe examinar como posible deterioro, sin que se haya dispuesto su venta; C se vende.",
+ "No se suministran cifras porque la pregunta es conceptual. Los hechos no implican que A o B cumplan una causal de baja ni que C deba seguir amortizándose después de la baja.",
+ "Pregunta: ¿qué fenómeno corresponde distinguir en cada caso?"
+ ],
+ "desarrollo": [
+ "A: la amortización distribuye sistemáticamente el potencial de servicio y no se interrumpe porque el activo deje de utilizarse, salvo que esté completamente amortizado. El cálculo y registro son mensuales conforme al numeral 51.",
+ "B: el numeral 57 remite la aplicación del deterioro a la norma específica. Este ejemplo no inventa una pérdida, importe o cálculo: solo identifica que corresponde evaluarlo bajo esa remisión. Si el hecho fuera una reconsideración de vida indefinida a finita, el numeral 56 lo trata como indicio de posible deterioro.",
+ "C: la venta es una causal expresa de baja según la letra a del numeral 58. No se trata de una amortización acelerada ni de una pérdida por deterioro. Si otro activo no ofreciera beneficios futuros o potencial de servicio por uso o disposición, aplicaría la letra b."
+ ],
+ "resultado": "Con los hechos hipotéticos, A continúa su amortización, B se evalúa bajo la norma de Deterioro sin anticipar un resultado y C se da de baja por venta. La conclusión no transforma toda disminución de valor en baja ni toda baja en deterioro, y no proporciona importes o procedimientos que esta materia no desarrolla.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:49",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:51",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:53",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:56",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:57",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:58",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:58:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:58:b"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "El numeral 57 remite la aplicación del deterioro a esa norma; el enlace permite abrir su lectura oficial sin desarrollar aquí sus reglas ni anticipar un lote futuro."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-sistemas-y-licencias",
+ "titulo": "Sistemas de Información y Licencias Computacionales",
+ "objetivo": "¿Qué particularidades definen los sistemas de información y las licencias de software y cómo se separan servicios, plazos y renovaciones?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:59",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:60",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:61",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:62",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:63",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:64"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección oficial Principales tipos de Intangibles es un rótulo sin descendientes; las reglas aparecen en las secciones siguientes y no falta contenido en la aplicación. Sistemas de Información comprende el software diseñado específicamente o adecuado a las necesidades institucionales a partir de un producto genérico, o la contratación de un servicio de desarrollo del que resulta un producto final cuya propiedad intelectual pertenece a la institución. Esa definición particular no reemplaza las condiciones generales de control, reconocimiento y valorización."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las licencias computacionales pueden incluir software o hardware, pero esta norma considera intangible solamente la licencia de software. Una licencia de software es un contrato entre dos partes para utilizarlo bajo términos y condiciones como precio, plazo y garantía; si esas características cumplen los criterios de la norma, se reconoce un intangible. El nombre comercial de licencia no basta: deben revisarse las cláusulas y los criterios generales, incluidos los pagos periódicos de los numerales 12 y 13."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Reglas específicas para contratos de licencia",
+ "items": [
+ "Contrato mixto con adquisición de intangible y prestación de servicio: el costo del activo solo incluye los montos asociados a la adquisición; el servicio no integra el activo y corresponde a gasto con contraprestación.",
+ "Duración menor o igual a un año: la licencia se reconoce como gasto del periodo.",
+ "Plazo limitado renovable: la vida útil incluye renovaciones solo si existe evidencia que respalde la renovación sin costo significativo. Esta regla debe leerse junto con el límite general del acuerdo y los criterios de reconocimiento del numeral 48."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "No todas las reglas de una categoría se trasladan a la otra. La propiedad intelectual del producto final forma parte de la definición de Sistemas de Información del numeral 59; el numeral 60 limita expresamente el tratamiento como licencia computacional al software, no al hardware; y el gasto por duración menor o igual a un año es una regla específica de licencias del numeral 63. La clasificación y los hechos contractuales deben preceder a la conclusión."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ai-sitios-web",
+ "titulo": "Sitios Web: beneficio demostrable y tratamiento por fases",
+ "objetivo": "¿Cuándo un sitio web propio puede reconocerse como intangible generado internamente y cómo se clasifican los desembolsos de planificación, desarrollo, diseño y contenido?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:65",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:66",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:67",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:d"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El sitio web propiedad de una entidad, surgido del desarrollo y disponible para acceso interno o externo, es un intangible generado internamente sujeto a esta norma si genera beneficio económico o potencial de servicio demostrable. Si fue desarrollado solo o fundamentalmente para promocionar y anunciar sus propios servicios y productos, la entidad no podrá demostrar probables beneficios económicos futuros o potencial de servicio y todos los desembolsos de desarrollo se reconocen como gasto al incurrir en ellos."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Desarrollo y operación de un sitio web propio ",
+ "columnas": [
+ "Fase o componente oficial",
+ "Tratamiento y ejemplos de la fuente"
+ ],
+ "filas": [
+ [
+ "Planificación",
+ "Gasto al incurrir en los desembolsos: estudios de viabilidad, definición de objetivos y especificaciones, evaluación de alternativas y selección de preferencias (letra a)."
+ ],
+ [
+ "Desarrollo de aplicación e infraestructura tecnológica",
+ "Forman parte del costo: por ejemplo, obtención del nombre de dominio, desarrollo de aplicaciones informáticas operativas, instalación de aplicaciones desarrolladas y pruebas de fiabilidad (letra b)."
+ ],
+ [
+ "Diseño gráfico",
+ "Los desembolsos asociados forman parte del costo del intangible (letra c)."
+ ],
+ [
+ "Desarrollo de contenido",
+ "Gasto al incurrir en los desembolsos: creación, compra, preparación y carga de información gráfica o de texto (letra d)."
+ ]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La tabla no elimina las puertas generales de reconocimiento. Primero se analiza si el sitio satisface el numeral 65 y no cae en la exclusión promocional del numeral 66; luego se clasifican los desembolsos conforme al numeral 67 y se contrastan con las reglas generales de investigación, desarrollo, costo y umbral. La regla específica de gasto para contenido de sitios web de la letra d del numeral 67 es la que gobierna esa fase."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Aplicación hipotética de las fases de un sitio web institucional",
+ "supuestos": [
+ "Hechos hipotéticos: una entidad desarrolla un sitio web propio disponible para acceso externo que prestará un servicio institucional demostrable y no fue creado solo o fundamentalmente para promocionar sus propios servicios o productos. Se supone que cumple todos los criterios de reconocimiento y el umbral aplicable.",
+ "Incurre en estudios de viabilidad y definición de objetivos; obtiene un dominio, desarrolla e instala aplicaciones operativas y realiza pruebas de fiabilidad; ejecuta diseño gráfico; y crea y carga textos e imágenes. No se asignan cifras para evitar presentar valores ilustrativos como umbrales oficiales.",
+ "Pregunta: ¿qué fases integran el costo y cuáles se llevan a gasto bajo estos hechos?"
+ ],
+ "desarrollo": [
+ "El servicio demostrable y la finalidad no promocional permiten superar el análisis específico de los numerales 65 y 66; esto no sustituye las demás condiciones, que se dan por cumplidas solo como supuesto del caso.",
+ "Los estudios de viabilidad y definición de objetivos pertenecen a planificación y son gasto según la letra a del numeral 67.",
+ "El dominio, las aplicaciones operativas, su instalación y las pruebas de fiabilidad integran el costo como desarrollo de aplicación e infraestructura tecnológica según la letra b; el diseño gráfico también integra el costo según la letra c.",
+ "La creación y carga de textos e imágenes corresponden a desarrollo de contenido y se reconocen como gasto al incurrir en ellos según la letra d."
+ ],
+ "resultado": "Con los hechos hipotéticos, planificación y contenido son gastos; desarrollo de aplicación e infraestructura tecnológica y diseño gráfico integran el costo. Si el sitio hubiera sido desarrollado solo o fundamentalmente para promoción propia, el numeral 66 llevaría todos sus desembolsos de desarrollo a gasto. La conclusión se limita a las fases descritas y no añade vidas útiles ni importes.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:16",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:17",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:65",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:66",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:67",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:67:d"
+ ]
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ai-patentes-autor-y-agua",
+ "titulo": "Patentes y Derechos de Autor; Derechos de Aprovechamientos de Agua",
+ "objetivo": "¿Qué define la fuente sobre estas categorías y qué consecuencia específica establece para su vida útil sin extenderla a otras?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:68",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:69",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:70",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:71",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:72"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Una patente es un derecho de exclusividad concedido por el Estado para proteger y explotar una invención durante el tiempo determinado por la ley, tiempo que corresponde a su vida útil. El derecho de autor protege los derechos que adquieren los autores por el solo hecho de crear obras de la inteligencia en dominios literarios, artísticos y científicos, cualquiera sea su forma de expresión, y los derechos conexos; la fuente menciona libros, obras musicales, pinturas, esculturas, películas y software entre otras obras. No se deduce de esa definición una vida útil única para todos los derechos de autor."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El derecho de aprovechamiento es un derecho real sobre las aguas que consiste en su uso y goce con los requisitos y reglas del Código de Aguas. Es del dominio de su titular y debe otorgarse por escritura pública e inscribirse en el Registro de Propiedad de Aguas del Conservador de Bienes Raíces respectivo para que el titular pueda usarlo, gozarlo y disponer de él conforme a ley."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Para el derecho de aprovechamiento de aguas, el numeral 72 concluye que no existe un límite predecible del periodo en que generará entradas netas de efectivo o proporcionará potencial de servicio: su vida útil es indefinida. En consecuencia, no se amortiza mientras mantenga esa clasificación y su vida útil se revisa cada periodo informado. Esta conclusión específica no se extiende a patentes, derechos de autor, licencias o sistemas, cuya vida útil debe analizarse con sus propias reglas y factores."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Las definiciones de estas categorías no sustituyen los criterios generales de reconocimiento, medición fiable y umbral. La fuente sí da una regla temporal explícita para patentes —el tiempo determinado por ley— y otra para aprovechamientos de agua —vida útil indefinida—; para derechos de autor no establece en esta sección una duración o amortización específica. Completar ese vacío con una práctica general sería añadir contenido no autorizado."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "ai-informacion-a-revelar",
+ "titulo": "Información a Revelar: asuntos, clases y finalidad",
+ "objetivo": "¿Qué metodologías, bases, movimientos y datos complementarios deben revelarse, distinguiendo los intangibles generados internamente de los demás?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:73",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:73:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:73:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:73:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:73:d",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:74",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:74:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:74:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:74:c",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:74:d",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:i",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:ii",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:iii",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:iv",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:75",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:75:a",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:75:b",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:75:c",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:75:c:i",
+ "cgr-resolucion-1-2026:romano:activos-intangibles:75:c:ii",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:75:d",
+ "cgr-resolucion-1-2026:letra:activos-intangibles:75:e",
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:76"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Los numerales 73 a 76 contienen requisitos oficiales de revelación. Esta sección los agrupa editorialmente por asuntos para facilitar su preparación y revisión; la agrupación no es una lista oficial nueva ni cambia el alcance de cada unidad. El numeral 74 exige información para cada clase de intangible distinguiendo los generados internamente de los demás."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Metodologías, bases y cambios relevantes ",
+ "items": [
+ "Metodología de reconocimiento aplicada tanto a intangibles generados internamente como adquiridos (letra a).",
+ "Bases de valorización inicial y posterior (letra b).",
+ "Descripción de erogaciones capitalizables y otros cambios relevantes que afecten el valor inicial (letra c).",
+ "Para intangibles con vida útil indefinida, metodología de evaluación de deterioro aplicada (letra d)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Información por clase: vida útil y amortización ",
+ "items": [
+ "Si las vidas útiles son indefinidas o finitas (letra a).",
+ "Para vidas útiles finitas: vidas útiles, tasas y métodos de amortización utilizados (letra b). La obligación de revelar tasas no crea tasas oficiales generales: se informan las utilizadas por la entidad.",
+ "Partida o partidas del Estado de Resultados en las que está incluida la amortización (letra c)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Conciliación del valor libro ",
+ "items": [
+ "Incrementos, indicando por separado los procedentes de desarrollos internos y los adquiridos por separado (romano i).",
+ "Monto de amortización reconocida durante el periodo (romano ii).",
+ "Monto de pérdidas por deterioro reconocidas y de pérdidas por deterioro revertidas durante el periodo (romano iii).",
+ "Otros cambios (romano iv). La letra d exige una conciliación entre valores en libros al principio y al final del periodo mostrando estos movimientos."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Datos complementarios y situaciones específicas ",
+ "items": [
+ "Intangible con vida útil indefinida: valor en libros y razones que respaldan esa evaluación (letra a).",
+ "Intangible individual significativo: descripción, valor en libros y periodo restante de amortización (letra b).",
+ "Intangibles adquiridos mediante transacción sin contraprestación y registrados inicialmente a valor razonable: ese valor razonable inicial (letra c, romano i) y su valor en libros (letra c, romano ii).",
+ "Intangibles con restricciones de titularidad, como garantías de deudas: su valor en libros (letra d).",
+ "Monto de compromisos contractuales para adquirir activos intangibles (letra e)."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Si fuera posible, también se revela el valor agregado de los desembolsos por investigación y desarrollo reconocidos como gastos durante el periodo. La expresión «si fuera posible» pertenece al requisito y no debe omitirse al presentarlo como una obligación incondicional."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Ejemplo editorial de presentación —no formato oficial—: una entidad podría ordenar su nota en cuatro bloques: políticas y bases del numeral 73; detalle por clase y conciliación del numeral 74; datos específicos del numeral 75; y el agregado condicionado del numeral 76. Este orden solo ayuda a comprobar cobertura. Los requisitos son las unidades citadas, no el orden sugerido, y la entidad debe conservar la distinción entre generación interna y demás intangibles."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Resumen de control por asunto y finalidad informativa",
+ "columnas": [
+ "Asunto",
+ "Finalidad",
+ "Unidades oficiales"
+ ],
+ "filas": [
+ [
+ "Reconocimiento, valorización y cambios",
+ "Explicar las metodologías y bases aplicadas y los cambios relevantes del valor inicial.",
+ "Numeral 73, letras a) a c)"
+ ],
+ [
+ "Deterioro de vida indefinida",
+ "Explicitar la metodología de evaluación aplicada a esos activos.",
+ "Numeral 73, letra d)"
+ ],
+ [
+ "Vida útil y amortización por clase",
+ "Informar clasificación, vidas, tasas, métodos y ubicación de amortización en resultados.",
+ "Numeral 74, letras a) a c)"
+ ],
+ [
+ "Movimientos del valor libro",
+ "Conciliar apertura y cierre con incrementos separados, amortización, deterioro, reversiones y otros cambios.",
+ "Numeral 74, letra d), romanos i) a iv)"
+ ],
+ [
+ "Situaciones específicas y compromisos",
+ "Revelar vida indefinida, activos significativos, incorporaciones sin contraprestación, restricciones y compromisos.",
+ "Numeral 75 y sus letras y numerales romanos"
+ ],
+ [
+ "Investigación y desarrollo gastados",
+ "Informar, si fuera posible, el valor agregado reconocido como gasto del periodo.",
+ "Numeral 76"
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "politicas-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+ "texto": "La revelación de metodologías de reconocimiento y bases de valorización del numeral 73 se relaciona con las políticas aplicadas por la entidad; el requisito concreto que gobierna a los intangibles permanece en los numerales 73 a 76."
+ },
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "La letra d del numeral 73 exige revelar la metodología de deterioro para vida útil indefinida y el numeral 74 exige movimientos de pérdidas y reversiones; la aplicación del deterioro continúa remitida por el numeral 57."
+ }
+ ]
+ },
+ {
+ "seccion_id": "ai-referencia",
+ "titulo": "Referencia",
+ "objetivo": "¿Qué antecedente documental declara la sección oficial y cómo se utiliza sin convertirlo en una fuente adicional de esta guía?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:activos-intangibles:77"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Referencia declara que la norma de Activos Intangibles se desarrolló fundamentalmente a partir de la NICSP 31 Activos Intangibles, contenida en la edición 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público. Esta mención es parte del texto oficial integrado."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "La referencia documental no se utiliza como fuente sustantiva adicional. No se abre ni incorpora contenido de la NICSP 31 para completar vacíos, corregir remisiones o añadir vidas útiles, métodos, valores residuales o tratamientos. Todas las afirmaciones normativas de esta explicación se respaldan en unidades del acápite Activos Intangibles; las demás materias aparecen solo como relaciones explícitas y delimitadas."
+ }
+ ],
+ "relaciones": []
+ }
+ ]
+}

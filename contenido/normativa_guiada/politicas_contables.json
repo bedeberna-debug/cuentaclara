@@ -1,0 +1,310 @@
+{
+  "tema_id": "politicas-contables",
+  "estado_revision_editorial": "piloto_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Orienta sobre la determinación y aplicación uniforme de políticas contables, las condiciones para cambiarlas, el tratamiento retroactivo, las excepciones y la información a revelar.",
+  "secciones": [
+    {
+      "seccion_id": "politicas-concepto-alcance",
+      "titulo": "Qué regula y qué son las políticas contables",
+      "objetivo": "¿Qué comprende la determinación de políticas y la contabilización de sus cambios?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:politicas-contables:1",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:2",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:3"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Norma se aplica al Gobierno Central y a las Municipalidades, tanto para determinar políticas contables como para contabilizar sus cambios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las políticas contables son los principios, bases, convenciones, reglas y procedimientos específicos adoptados por la entidad para registrar hechos económicos y preparar y presentar estados financieros. La definición abarca decisiones que orientan el registro y también la presentación."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Materia relacionada, pero no equivalente",
+          "texto": "Un cambio en criterios de medición es un cambio de política, mientras que un ajuste sustentado en nueva información puede ser un cambio de estimación. Revise la comparación común y las unidades oficiales antes de clasificar."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+          "texto": "Distinción entre criterio de medición y estimación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "politicas-determinacion-juicio",
+      "titulo": "Determinación de políticas y juicio profesional",
+      "objetivo": "¿Qué ocurre cuando no existe una política definida y qué fuentes ordena consultar el texto?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:politicas-contables:4",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:5",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:6",
+        "cgr-resolucion-1-2026:letra:politicas-contables:6:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:6:b",
+        "cgr-resolucion-1-2026:romano:politicas-contables:6:b:i",
+        "cgr-resolucion-1-2026:romano:politicas-contables:6:b:ii",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:7",
+        "cgr-resolucion-1-2026:letra:politicas-contables:7:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:7:b",
+        "cgr-resolucion-1-2026:letra:politicas-contables:7:c",
+        "cgr-resolucion-1-2026:letra:politicas-contables:7:d"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las políticas principales son las establecidas por la Contraloría General de la República en esta normativa o en otros documentos complementarios. Si la CGR no ha definido una política determinada, la entidad debe establecerla formalmente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En ausencia de una política específicamente aplicable, la entidad usa juicio profesional para suministrar información relevante para la rendición de cuentas y las decisiones de los usuarios, y fiable según las condiciones del numeral 6."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Fiabilidad descrita por el numeral 6",
+          "items": [
+            "Representación fidedigna de la situación financiera, el resultado y los flujos de efectivo.",
+            "Cumplimiento de las características cualitativas: oportunidad, comprensibilidad, comparabilidad y verificabilidad."
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Orden de fuentes establecido por el numeral 7",
+          "items": [
+            "Normas Contables de la CGR sobre temas similares y relacionados, en las formas documentales que menciona el texto.",
+            "Requerimientos de NICSP que tratan temas similares y relacionados.",
+            "Definiciones y criterios del marco conceptual o de otras NICSP distintas de las del punto anterior.",
+            "Adicionalmente, los pronunciamientos recientes de otros organismos y prácticas aceptadas solo en la medida permitida por la letra d), sin conflicto con las fuentes anteriores."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Alcance de este piloto",
+          "texto": "La secuencia reproduce pedagógicamente el orden de consulta de la fuente local. Este encargo no incorpora NICSP externas, manuales, oficios adicionales ni doctrina para completar vacíos."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "marco-conceptual",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+          "texto": "Abrir el Marco Conceptual oficial."
+        }
+      ]
+    },
+    {
+      "seccion_id": "politicas-uniformidad-cambios",
+      "titulo": "Aplicación uniforme y condiciones para cambiar",
+      "objetivo": "¿Cuándo puede cambiar una política y qué situaciones no constituyen un cambio?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:politicas-contables:8",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:9",
+        "cgr-resolucion-1-2026:letra:politicas-contables:9:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:9:b",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:10",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:12",
+        "cgr-resolucion-1-2026:letra:politicas-contables:12:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:12:b",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:13"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las políticas se aplican uniformemente a hechos económicos similares, salvo que una norma expresa exija o permita categorías con políticas diferentes. Normalmente abarcan un periodo indefinido y deben mantenerse como mínimo durante un ejercicio contable."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Condiciones alternativas del numeral 9",
+          "items": [
+            "El cambio es establecido por la CGR o por una modificación legal.",
+            "En materias no definidas por la CGR, la entidad considera que el cambio produce información más fiable y relevante sobre los efectos de transacciones, eventos y condiciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El numeral 11 considera cambio de política el cambio en el tratamiento contable, reconocimiento o valorización de un hecho económico."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Situaciones que el numeral 12 excluye",
+          "items": [
+            "Aplicar una política a hechos que difieren sustancialmente de los ocurridos previamente.",
+            "Aplicar una nueva política a hechos que no ocurrieron antes o que fueron inmateriales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Excepción prospectiva",
+          "texto": "El numeral 13 establece que, excepcionalmente, el cambio de política de contabilización de grupos homogéneos se trata de forma prospectiva. No extienda esa excepción a otros cambios sin base oficial."
+        }
+      ]
+    },
+    {
+      "seccion_id": "politicas-reexpresion-limitaciones",
+      "titulo": "Tratamiento retroactivo y limitaciones",
+      "objetivo": "¿Cómo se refleja un cambio de política en comparativas, saldos iniciales y resultado del periodo?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:politicas-contables:14",
+        "cgr-resolucion-1-2026:letra:politicas-contables:14:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:14:b",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:15",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:16",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:17",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:18"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los cambios se corrigen retroactivamente en los primeros estados financieros formulados después de modificar la política, como si esta se hubiera aplicado siempre. Se reexpresa la comparativa del periodo anterior o los saldos iniciales cuando el cambio afecta al periodo más antiguo presentado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El efecto no se incluye en el resultado del periodo del cambio: se refleja en comparativas y saldos iniciales. Otra información histórica incluida respecto de periodos anteriores también se reexpresa volviendo tan atrás como sea posible."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Impracticabilidad",
+          "items": [
+            "Existe cuando la entidad no puede aplicar el requerimiento después de cualquier esfuerzo razonable.",
+            "Si no puede determinarse el efecto por periodo específico, se reexpresan saldos iniciales de activos, pasivos y patrimonio del periodo actual.",
+            "Si no puede determinarse el efecto acumulado al inicio del periodo corriente, la comparativa se reexpresa prospectivamente desde la fecha más remota posible."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Leer junto con la excepción del numeral 13",
+          "texto": "El tratamiento retroactivo de esta sección convive con la excepción prospectiva para grupos homogéneos. La clasificación del cambio debe quedar resuelta antes de elegir el tratamiento."
+        }
+      ]
+    },
+    {
+      "seccion_id": "politicas-informacion-revelar",
+      "titulo": "Información a revelar en cambios voluntarios",
+      "objetivo": "¿Qué debe informarse cuando un cambio voluntario tiene o podría tener efectos corrientes, anteriores o futuros?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:politicas-contables:19",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:b",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:c",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:d",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:e",
+        "cgr-resolucion-1-2026:parrafo:politicas-contables:001"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El numeral 19 delimita los cambios voluntarios que tienen efecto corriente o anterior, tendrían efecto si no fuera impracticable determinar el ajuste, o podrían afectar periodos futuros. Para esos casos establece la revelación."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Contenido requerido",
+          "items": [
+            "Naturaleza del cambio.",
+            "Razones por las cuales la nueva política suministra información más fiable y relevante.",
+            "Ajuste por cada línea afectada del periodo corriente y de cada periodo anterior presentado, en la medida practicable.",
+            "Ajuste relativo a periodos anteriores presentados, en la medida practicable.",
+            "Ante impracticabilidad, circunstancias y descripción de cómo y desde cuándo se aplicó el cambio."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El párrafo posterior señala que esta información puede omitirse en estados financieros de periodos posteriores. La interfaz conserva la grafía oficial «Está información» al abrir esa unidad, sin corregirla editorialmente."
+        }
+      ]
+    },
+    {
+      "seccion_id": "politicas-ejemplo-pedagogico",
+      "titulo": "Ejemplo: cambio voluntario con efecto comparativo",
+      "objetivo": "¿Cómo se relacionan la justificación del cambio, su reflejo retroactivo y la revelación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:letra:politicas-contables:9:b",
+        "cgr-resolucion-1-2026:letra:politicas-contables:14:a",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:15",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:a",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:b",
+        "cgr-resolucion-1-2026:letra:politicas-contables:19:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Ajuste comparativo hipotético de $120.000 en 2027",
+          "supuestos": [
+            "Caso hipotético: en 2027 una entidad modifica una política en una materia no definida por la CGR y documenta que la nueva política ofrece información más fiable y relevante.",
+            "El análisis determina un ajuste de $120.000 en una línea de la información comparativa de 2026.",
+            "El ejemplo no trata de un cambio de grupos homogéneos ni de una situación impracticable."
+          ],
+          "desarrollo": [
+            "La justificación se vincula con la condición de la letra 9 b); no basta preferir una política nueva sin ese análisis.",
+            "Conforme a la letra 14 a), la información comparativa del periodo anterior se reexpresa para su presentación.",
+            "El ajuste de $120.000 no se presenta como resultado del periodo 2027, siguiendo el numeral 15.",
+            "La revelación contempla naturaleza, razones del cambio y monto por línea afectada, en la medida practicable, según las letras 19 a), b) y c)."
+          ],
+          "resultado": "Los importes son ilustrativos y no demuestran por sí solos que un cambio real sea permitido. El caso no constituye asesoría ni interpretación oficial.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:letra:politicas-contables:9:b",
+            "cgr-resolucion-1-2026:letra:politicas-contables:14:a",
+            "cgr-resolucion-1-2026:numeral:politicas-contables:15",
+            "cgr-resolucion-1-2026:letra:politicas-contables:19:a",
+            "cgr-resolucion-1-2026:letra:politicas-contables:19:b",
+            "cgr-resolucion-1-2026:letra:politicas-contables:19:c"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "comparativa-politicas-estimaciones-errores",
+      "titulo": "Comparación común: política, estimación y error",
+      "objetivo": "¿Qué rasgos permiten distinguir las tres materias antes de revisar su tratamiento específico?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:errores:2",
+        "cgr-resolucion-1-2026:numeral:errores:5",
+        "cgr-resolucion-1-2026:numeral:errores:9",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:6",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:7",
+        "cgr-resolucion-1-2026:numeral:estimaciones-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:9",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:11",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:13",
+        "cgr-resolucion-1-2026:numeral:politicas-contables:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": ["Materia", "Rasgo distintivo", "Tratamiento general destacado"],
+          "filas": [
+            ["Error", "Omisión o inexactitud respecto de información fiable disponible en el momento original.", "El del periodo corriente se corrige antes del cierre; el material de periodos anteriores se corrige retroactivamente."],
+            ["Cambio de estimación", "Surge de nueva información, nuevos acontecimientos, reevaluación de circunstancias o mayor experiencia; no es corrección de error.", "Se reconoce prospectivamente desde la fecha del cambio, en el periodo del cambio y, si corresponde, en periodos futuros."],
+            ["Cambio de política", "Modifica tratamiento contable, reconocimiento o valorización y debe cumplir las condiciones de Políticas Contables 9.", "La regla general es retroactiva; el cambio de política de contabilización de grupos homogéneos se trata excepcionalmente de forma prospectiva."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla ante dificultad de distinción",
+          "texto": "Cuando sea difícil distinguir un cambio de política de uno de estimación, Estimaciones Contables 7 dispone tratarlo como cambio de estimación. La comparación orienta, pero la base oficial de cada materia prevalece."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "Abrir Errores."
+        },
+        {
+          "tema_id": "estimaciones-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "texto": "Abrir Estimaciones Contables."
+        }
+      ]
+    }
+  ]
+}

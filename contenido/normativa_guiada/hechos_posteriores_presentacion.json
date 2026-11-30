@@ -1,0 +1,162 @@
+{
+  "tema_id": "hechos-ocurridos-despues-de-la-fecha-de-presentacion",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre los Hechos Ocurridos después de la Fecha de Presentación: su definición y las fechas que delimitan su ventana de ocurrencia, la distinción entre hechos que implican ajuste y los que no, los ejemplos normativos de cada categoría y las revelaciones exigidas para los eventos no ajustables.",
+  "secciones": [
+    {
+      "seccion_id": "hp-concepto-y-fechas",
+      "titulo": "Concepto y fechas que delimitan los hechos posteriores",
+      "objetivo": "Definir los hechos posteriores a la fecha de presentación, sus dos tipos y las fechas de presentación y de autorización de emisión que enmarcan su ocurrencia.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:1",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:1:a",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:1:b",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:2",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:3"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los hechos ocurridos después de la fecha de presentación son todos aquellos sucesos, ya sean favorables o desfavorables, que se han producido entre la fecha de presentación y la fecha de autorización de los estados financieros para su emisión. Se identifican dos tipos de eventos: aquellos que suministran evidencia de condiciones que ya existían en la fecha de presentación, que implican ajuste, y aquellos que son indicativos de condiciones que han aparecido después de la fecha de presentación, que no implican ajuste."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Fechas relevantes de la norma",
+          "items": [
+            "Fecha de presentación: el último día del período al cual se refieren los estados financieros.",
+            "Fecha de autorización de emisión: la fecha en que los estados financieros son aprobados por la autoridad competente para su emisión y posterior envío a la Contraloría General."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La ventana de ocurrencia de los hechos posteriores se abre el último día del período y se cierra cuando la autoridad competente aprueba los estados financieros para su emisión y envío a la Contraloría General. La evaluación se realiza sobre toda la información disponible hasta esa fecha."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "hp-hechos-que-implican-ajuste",
+      "titulo": "Hechos que implican ajuste de los estados financieros",
+      "objetivo": "Identificar los hechos que obligan a ajustar los importes reconocidos o a reconocer partidas no reconocidas previamente, con sus ejemplos normativos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:a",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:b",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:c",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:d",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:e",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:f"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los hechos que suministran evidencia de condiciones existentes en la fecha de presentación obligan a la entidad a ajustar los importes reconocidos en sus estados financieros, o bien a reconocer partidas no reconocidas previamente. La norma enumera los siguientes ejemplos de esta categoría."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Ejemplos normativos de hechos que implican ajuste",
+          "items": [
+            "La resolución de un litigio judicial, posterior a la fecha de presentación, que confirma que la entidad tenía una obligación presente en dicha fecha.",
+            "La recepción de información, después de la fecha de presentación, que indique el deterioro de un activo a esa fecha, o bien la necesidad de ajustar la pérdida por deterioro reconocida previamente para tal activo.",
+            "La determinación, con posterioridad a la fecha de presentación, del costo de los activos comprados o del importe de los activos vendidos antes de dicha fecha.",
+            "La determinación, con posterioridad a la fecha de presentación, del importe de ingresos cobrados durante el período sobre el que se informa a ser compartidos con otras entidades bajo un acuerdo de reparto de ingresos en vigor durante dicho período.",
+            "La determinación, con posterioridad a la fecha de presentación, de los pagos por incentivos por producción otorgados al personal, si en la fecha de presentación la entidad tiene una obligación implícita, ya sea de carácter legal o simplemente asumida por la entidad, de efectuar tales pagos como resultado de hechos anteriores a esa fecha.",
+            "El descubrimiento de fraudes o errores que demuestren que los estados financieros eran incorrectos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Resolución de litigio posterior frente a inicio de litigio posterior",
+          "supuestos": [
+            "Hechos hipotéticos: el 31 de diciembre, fecha de presentación, una entidad es demandada por 500 por un contrato en ejecución. El 20 de febrero siguiente, antes de la autorización de emisión, el tribunal confirma que la entidad tenía una obligación presente al 31 de diciembre. Las cifras son ilustrativas.",
+            "Caso B: la demanda recién se inicia el 20 de febrero, sin antecedentes anteriores a la fecha de presentación. Pregunta: ¿en qué caso se ajustan los estados financieros?"
+          ],
+          "desarrollo": [
+            "En el Caso A, la resolución judicial suministra evidencia de una condición que ya existía en la fecha de presentación: la obligación presente confirmada. Corresponde ajustar los estados financieros reconociendo o midiendo la obligación según la norma de provisiones y contingencias.",
+            "En el Caso B, el inicio del litigio es indicativo de una condición que apareció después de la fecha de presentación, por lo que no implica ajuste de las cifras reconocidas.",
+            "Aun sin ajuste, los eventos no ajustables de material relevante requieren revelación de su naturaleza y efectos estimados, conforme a la sección de revelaciones."
+          ],
+          "resultado": "La resolución de un litigio existente a la fecha de presentación implica ajuste; el inicio de un litigio nuevo no lo implica. Las cifras son ilustrativas y no establecen umbrales de materialidad ni criterios de medición.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:4:a",
+            "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5:b"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+          "texto": "La resolución de un litigio que confirma una obligación presente a la fecha de presentación se reconoce conforme a la norma de provisiones y contingencias."
+        },
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La información recibida sobre deterioro existente a la fecha de presentación obliga a ajustar la pérdida por deterioro reconocida."
+        },
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "El descubrimiento de fraudes o errores que demuestren que los estados financieros eran incorrectos implica ajuste y se trata conforme a la norma de errores."
+        }
+      ]
+    },
+    {
+      "seccion_id": "hp-hechos-sin-ajuste-y-revelaciones",
+      "titulo": "Hechos sin ajuste y revelaciones exigidas",
+      "objetivo": "Identificar los hechos que no implican ajuste, la revelación de reestructuraciones anunciadas y el conjunto de revelaciones sobre fechas, actualización de notas y eventos no ajustables.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5:a",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5:b",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5:c",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:5:d",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:6",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:7",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:8",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:9",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:9:a",
+        "cgr-resolucion-1-2026:letra:hechos-ocurridos-despues-de-la-fecha-de-presentacion:9:b",
+        "cgr-resolucion-1-2026:numeral:hechos-ocurridos-despues-de-la-fecha-de-presentacion:10"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los hechos indicativos de condiciones que han aparecido después de la fecha de presentación no implican ajuste de los importes reconocidos. La norma enumera como ejemplos: la decisión, tomada después de la fecha de presentación pero antes de la autorización para publicación, de distribuir beneficios adicionales a participantes de programas de servicios a la comunidad; el inicio de un litigio judicial posterior a la fecha de presentación; la recepción de información que indique un nuevo deterioro de un activo; y el descubrimiento de fraudes o errores que ocurren después de la fecha de presentación."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Cuando una reestructuración anunciada después de la fecha de presentación no implica ajuste, se realizará una adecuada revelación de información de acuerdo con esta norma. La falta de ajuste no elimina la obligación de informar cuando el evento es relevante."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "La fecha en que los estados financieros han sido autorizados para su emisión, así como quién ha dado esta autorización.",
+            "Si después de la fecha de presentación, pero antes de la autorización para emisión, la entidad recibe información acerca de condiciones que existían ya en dicha fecha, debe actualizar la información a revelar en notas relacionada con tales condiciones.",
+            "Para cada una de las categorías materiales de hechos que no implican ajustes: la naturaleza del evento y una estimación de sus efectos financieros, o un pronunciamiento sobre la imposibilidad de realizar tal estimación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Hechos Ocurridos después de la Fecha de Presentación se ha desarrollado fundamentalmente a partir de la NICSP 14 Hechos Ocurridos después de la Fecha de Presentación, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La información sobre un nuevo deterioro surgido después de la fecha de presentación no implica ajuste, a diferencia del deterioro existente a esa fecha."
+        },
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "Los fraudes o errores que ocurren después de la fecha de presentación no implican ajuste de los estados financieros del período."
+        }
+      ]
+    }
+  ]
+}

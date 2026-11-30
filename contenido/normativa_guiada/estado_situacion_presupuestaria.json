@@ -1,0 +1,109 @@
+{
+  "tema_id": "estado-de-situacion-presupuestaria",
+  "estado_revision_editorial": "lote_13_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el Estado de Situación Presupuestaria: su objeto de informar la ejecución del presupuesto autorizado, sus componentes de ingresos y gastos presupuestarios, la integración contable presupuestaria, el nivel agregado de presentación y el reconocimiento en instancias de devengado y efectivo.",
+  "secciones": [
+    {
+      "seccion_id": "sp-concepto-y-contenido",
+      "titulo": "Concepto y contenido del estado",
+      "objetivo": "Explicar el objeto del estado, qué mide y cuáles son sus componentes de ingresos y gastos presupuestarios.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:1",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:2",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:3",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:4",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:5"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado de Situación Presupuestaria tiene por objeto informar sobre el resultado en la ejecución del presupuesto autorizado para la entidad por las instancias administrativas pertinentes, sancionado a través de los instrumentos que correspondan en cada caso. Del análisis de este estado resulta factible medir el grado de desempeño o nivel de ejecución de los recursos que las entidades administran para satisfacer las necesidades de la comunidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los componentes del estado se sustentan en los conceptos de ingresos y gastos de las clasificaciones presupuestarias vigentes, de modo que las transacciones presupuestarias se ordenan de acuerdo con su origen en lo relativo a los ingresos, y al objeto o naturaleza de los gastos. Los Ingresos Presupuestarios corresponden a los flujos de recursos financieros destinados a financiar los gastos presupuestarios del ejercicio, que pueden originarse, entre otros, por tributos sobre el uso de bienes y la realización de actividades, transferencias corrientes y de capital, rentas de la propiedad, ingresos de la operación, ventas de activos no financieros, venta de activos financieros, recuperación de préstamos, endeudamiento y otros ingresos corrientes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los Gastos Presupuestarios representan los flujos financieros correspondientes a la aplicación de los recursos de la entidad que han sido autorizados como gastos en el presupuesto. Tienen su origen en desembolsos para el funcionamiento de la entidad, gastos en personal, bienes y servicios de consumo, prestaciones de seguridad social, transferencias corrientes y de capital, íntegros al fisco, otros gastos corrientes, adquisición de activos financieros y no financieros, iniciativas de inversión, préstamos y servicio de la deuda."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "sp-integracion-y-nivel-agregado",
+      "titulo": "Integración contable presupuestaria y nivel agregado",
+      "objetivo": "Explicar la integración con el Estado de Situación Financiera a través de deudores y acreedores presupuestarios, y el nivel de desagregación exigido.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:6",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:7",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la preparación del estado debe considerarse necesariamente el presupuesto autorizado, inicial y final, y la ejecución de éste en términos de devengado y efectivo, lo que fluye de la integración contable presupuestaria, uno de los principios asumidos por la contabilidad pública nacional. Dicha integración encuentra su reflejo contable a través de los débitos de las cuentas de Deudores Presupuestarios y los créditos de las cuentas de Acreedores Presupuestarios."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Deben indicarse los ingresos por percibir y los gastos por pagar que, al término del ejercicio, corresponden a los rubros de Deudores y Acreedores Presupuestarios registrados en el Estado de Situación Financiera."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para los efectos de la presentación del estado debe considerarse un nivel agregado, entendiendo por nivel agregado aquel que dice relación con los subtítulos del Clasificador Presupuestario. La ejecución del presupuesto se reflejará en el estado en las siguientes instancias: los ingresos se reconocerán como devengado y percibido, y los gastos se reconocerán como devengado y pagado."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-situacion-financiera",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-situacion-financiera",
+          "texto": "Los ingresos por percibir y los gastos por pagar al término del ejercicio corresponden a los Deudores y Acreedores Presupuestarios registrados en el Estado de Situación Financiera."
+        }
+      ]
+    },
+    {
+      "seccion_id": "sp-reconocimiento-devengado-y-efectivo",
+      "titulo": "Reconocimiento en instancias de devengado y efectivo",
+      "objetivo": "Precisar el reconocimiento del ingreso y el gasto según el principio de devengo y su materialización en efectivo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:9",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:10",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:11",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El ingreso se reconocerá de acuerdo con el principio de devengo y la normativa contable y presupuestaria aplicable; su reconocimiento supone el del deudor presupuestario y, simultáneamente, el de un pasivo, o de un ingreso patrimonial, o bien la disminución de otro activo. El reconocimiento de un ingreso como percibido supone la materialización de su cobro en forma de efectivo o de otros recursos disponibles, o en una disminución de una obligación presupuestaria."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El gasto se reconocerá de acuerdo con el principio de devengo y la normativa contable y presupuestaria aplicable; su reconocimiento supone el del acreedor presupuestario y, simultáneamente, el de un activo, o de un gasto patrimonial, o bien la disminución de otro pasivo. El reconocimiento de un gasto como pagado supone la materialización de su desembolso en forma de efectivo o de otros recursos disponibles, o en una disminución de un deudor presupuestario."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: ingreso devengado y percibido",
+          "supuestos": [
+            "Con cifras ilustrativas, un municipio devenga en diciembre un tributo por 50 que aún no se cobra al cierre del ejercicio.",
+            "En el mismo ejercicio percibe en efectivo otro tributo por 30 devengado previamente."
+          ],
+          "desarrollo": [
+            "Por el tributo de 50 se reconoce el ingreso devengado junto con el deudor presupuestario correspondiente, y simultáneamente un pasivo o un ingreso patrimonial.",
+            "Al cierre, ese monto figura como ingreso por percibir, vinculado al rubro de Deudores Presupuestarios del Estado de Situación Financiera.",
+            "El tributo de 30 percibido se reconoce además como ingreso percibido, por haberse materializado el cobro en efectivo."
+          ],
+          "resultado": "Hechos hipotéticos: el estado muestra el tributo de 50 en su instancia devengada y el de 30 en devengada y percibida, reflejando el presupuesto autorizado y su ejecución a nivel agregado de subtítulos.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:6",
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:9",
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-presupuestaria:10"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

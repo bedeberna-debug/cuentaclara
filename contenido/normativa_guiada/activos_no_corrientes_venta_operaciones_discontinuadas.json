@@ -1,0 +1,312 @@
+{
+  "tema_id": "activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas",
+  "estado_revision_editorial": "lote_09_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre la clasificación, medición, presentación y revelación de los activos no corrientes mantenidos para la venta y de las operaciones discontinuadas, incluidos los criterios de clasificación, la medición al menor valor entre el importe en libros y el valor razonable menos costos de venta y el tratamiento de los cambios en el plan de venta.",
+  "secciones": [
+    {
+      "seccion_id": "anc-alcance-concepto-y-exclusiones",
+      "titulo": "Alcance, conceptos y exclusiones de medición",
+      "objetivo": "Delimitar a qué entidades y activos se aplica la norma, definir costos de venta, grupo de enajenación y compromiso de compra, e identificar las exclusiones de medición.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:1",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:2",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:3",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:4",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:5",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:6",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:6:a",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:6:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Sus requisitos de clasificación y presentación se aplican a todos los activos no corrientes o grupos de enajenación de una entidad, así como a la revelación de operaciones discontinuadas. En cambio, sus requerimientos de medición se aplican a todos los activos no corrientes y grupos de enajenación reconocidos, salvo propiedades de inversión, instrumentos financieros y activos no corrientes que se miden a su valor razonable menos los costos de venta de acuerdo con la norma de Agricultura."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Conceptos de la norma",
+          "items": [
+            "Los costos de venta son los costos incrementales directamente atribuibles a la disposición de un activo o grupo de disposición, excluyendo los costos financieros y el gasto por impuesto a las ganancias.",
+            "Un grupo de enajenación es un grupo de activos que se enajenarán mediante venta, juntos como un grupo en una única transacción, junto con los pasivos directamente asociados que se transferirán en la transacción.",
+            "Un compromiso de compra es un acuerdo con una parte no relacionada, vinculante para ambas y legalmente ejecutable, que especifica todos los términos importantes, incluido el precio y el momento de las transacciones, e incluye una sanción monetaria significativa que hace altamente probable su cumplimiento."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "propiedades-de-inversion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+          "texto": "Las propiedades de inversión quedan fuera de los requerimientos de medición de esta norma, pues se rigen por su propia materia."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "Los instrumentos financieros quedan fuera de los requerimientos de medición de esta norma, pues se rigen por su propia materia."
+        },
+        {
+          "tema_id": "agricultura",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:agricultura",
+          "texto": "Los activos no corrientes medidos a valor razonable menos costos de venta según la norma de Agricultura quedan fuera de los requerimientos de medición de esta norma."
+        }
+      ]
+    },
+    {
+      "seccion_id": "anc-criterios-de-clasificacion",
+      "titulo": "Criterios para clasificar como mantenido para la venta",
+      "objetivo": "Establecer las condiciones de disponibilidad, probabilidad de venta y situaciones especiales que habilitan la clasificación como mantenido para la venta.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:7",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:8",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:9",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:10",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:11",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:12",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:13"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un activo no corriente se clasifica como mantenido para la venta si su valor en libros se recuperará fundamentalmente a través de una transacción de venta, en lugar de por su uso continuado. Para aplicar esa clasificación, el activo debe estar disponible, en sus condiciones actuales, para su venta inmediata, sujeto exclusivamente a los términos usuales y habituales para la venta de estos activos, y su venta debe ser altamente probable."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para que la venta sea altamente probable, la administración debe haber iniciado de forma activa los procesos y trámites para efectuar la venta, y debe esperarse que ésta cumpla las condiciones para su reconocimiento como venta finalizada dentro del año siguiente a la fecha de clasificación. Existen hechos y circunstancias que podrían alargar ese periodo; la ampliación no impide la clasificación si el retraso proviene de causas fuera del control de la entidad y existen evidencias suficientes de que la entidad se mantiene comprometida con su plan de venta. Las transacciones de venta incluyen las permutas de activos no corrientes por otros activos no corrientes, cuando éstas tengan carácter comercial."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Situaciones especiales de clasificación",
+          "items": [
+            "Cuando una entidad adquiere un activo no corriente exclusivamente con el propósito de su posterior venta, lo clasificará como mantenido para la venta en la fecha de adquisición solo si se cumple el requisito de un año, con sus excepciones, y es altamente probable que cualquier otro requisito que no se cumpla en esa fecha se cumpla dentro de un corto periodo tras la adquisición, por lo general en los tres meses siguientes.",
+            "Un activo no corriente, o grupo de activos para su disposición, que vaya a ser desechado o que vaya a estar temporalmente fuera de uso no se clasificará como mantenido para la venta."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "anc-valorizacion",
+      "titulo": "Valorización inicial y posterior",
+      "objetivo": "Explicar la medición inmediatamente antes y después de la clasificación, incluida la actualización de costos de venta cuando la venta se espera más allá de un año.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:14",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:15",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:16",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Inmediatamente antes de la clasificación inicial del activo, o del grupo de activos para su disposición, como mantenido para la venta, el valor en libros del activo, o de todos los activos y pasivos del grupo, se mide de acuerdo con las normas específicas que sean de aplicación. A partir de esa clasificación, los activos no corrientes, o grupos de activos para su disposición, se miden al menor entre su valor en libros y su valor razonable menos los costos de venta."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando se espere que la venta se produzca más allá del periodo de un año, los costos de venta se miden por su valor actual. Cualquier incremento en el valor actual de esos costos de venta que surja por el transcurso del tiempo se presenta en el estado de resultados como un costo financiero, y para calcular el valor actual se aplica la tasa de endeudamiento del Fisco."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Al medir con posterioridad un grupo de activos para su disposición, el valor en libros de cualquier activo y pasivo que no esté dentro del alcance de los requisitos de medición de esta norma, pero que forme parte del grupo, se determina primero de acuerdo con las normas aplicables, antes de volver a medir el valor razonable menos los costos de venta del grupo."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "anc-deterioro-ganancias-y-depreciacion",
+      "titulo": "Deterioro, ganancias posteriores y depreciación",
+      "objetivo": "Ordenar el reconocimiento de pérdidas por deterioro, su reversión limitada, el reconocimiento en la baja y la suspensión de la depreciación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:18",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:19",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:20",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:21",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:22"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad reconocerá una pérdida por deterioro debida a las reducciones iniciales o posteriores del valor del activo, o grupo de activos para su disposición, hasta el valor razonable menos los costos de venta, siempre que no se haya reconocido ya como costo financiero por la actualización de los costos de venta. Se reconocerá una ganancia por cualquier aumento posterior en el valor razonable menos los costos de venta, pero que no exceda la pérdida por deterioro acumulada reconocida conforme a esta norma o previamente conforme a la norma de Deterioro de Activos Generadores o no Generadores de Efectivo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La pérdida por deterioro de valor, o cualquier ganancia posterior, reconocida para un grupo de activos para su disposición reducirá, o incrementará, el importe en libros de los activos no corrientes del grupo de acuerdo con lo establecido en la norma de Deterioro de Activos Generadores o no Generadores de Efectivo. La pérdida o ganancia no reconocida previamente a la fecha de la venta se reconoce en la fecha en que se produce la baja en cuentas."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La entidad no depreciará ni amortizará el activo no corriente mientras esté clasificado como mantenido para la venta, o mientras forme parte de un grupo de activos con esa clasificación. No obstante, continuarán reconociéndose los intereses y otros gastos atribuibles a los pasivos de un grupo de activos para su disposición clasificado como mantenido para la venta."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La distribución de la pérdida por deterioro o ganancia posterior dentro de un grupo de activos se efectúa según la norma de Deterioro de Activos Generadores y no Generadores de Efectivo, y la reversión está limitada a pérdidas reconocidas bajo esa norma o bajo esta."
+        }
+      ]
+    },
+    {
+      "seccion_id": "anc-cambios-en-el-plan-de-venta",
+      "titulo": "Cambios en un plan de venta",
+      "objetivo": "Explicar qué ocurre cuando un activo clasificado como mantenido para la venta deja de cumplir los criterios, cómo se mide al reclasificarlo y cómo se trata la retirada de partes de un grupo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:23",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:24",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:24:a",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:24:b",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:25",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:26"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Si una entidad ha clasificado un activo, o grupo de activos para su disposición, como mantenido para la venta, pero dejan de cumplirse los criterios para ello, la entidad dejará de presentarlo y medirlo de acuerdo con esta norma. Al reclasificarlo a su categoría original, los activos se miden al menor valor entre su importe en libros antes de la clasificación como mantenido para la venta, ajustado por la depreciación, amortización o revaluación que se hubiera reconocido de no haberse clasificado como mantenido para la venta, y su importe recuperable, es decir, el mayor entre el valor razonable menos los costos de venta y el valor en uso en la fecha de la decisión posterior de no venderlo o distribuirlo. Cualquier ajuste requerido al importe en libros se incluye en el resultado del período en que se dejan de cumplir las condiciones de la clasificación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una entidad retira un activo individual o un pasivo de un grupo de activos para su disposición clasificado como mantenido para la venta, los restantes activos y pasivos del grupo continuarán midiéndose como un grupo si mantienen los criterios de clasificación en grupo. En caso contrario, los restantes activos no corrientes que individualmente cumplan los criterios se medirán individualmente por el menor valor entre sus importes en libros y su valor razonable menos los costos de venta, o costos de distribución, en esa fecha."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "anc-operaciones-discontinuadas",
+      "titulo": "Operaciones discontinuadas",
+      "objetivo": "Definir componente de una entidad y operación discontinuada y ordenar las revelaciones del estado de resultados, los flujos de efectivo y los ajustes posteriores.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:27",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:28",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:28:a",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:28:b",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29:a",
+        "cgr-resolucion-1-2026:romano:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29:a:i",
+        "cgr-resolucion-1-2026:romano:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29:a:ii",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29:b",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:29:c",
+        "cgr-resolucion-1-2026:parrafo:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:001",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:30",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:30:a",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:30:b",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:30:c",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:31"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un componente de una entidad comprende operaciones y flujos de efectivo que pueden distinguirse claramente, operativamente y a efectos de información financiera, del resto de la entidad; puede haber sido una unidad generadora de efectivo o un grupo de unidades generadoras de efectivo mientras se mantenía para su uso. Una operación discontinuada es un componente de una entidad que ha sido enajenado o está clasificado como mantenido para la venta y que, además, representa una operación importante separada o un área geográfica de operaciones, o es parte de un plan único coordinado para disponer de una operación importante separada."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones del estado de resultados y de flujos",
+          "items": [
+            "Un monto único en el estado de resultados que comprenda el resultado después de impuestos de las operaciones discontinuadas y la ganancia o pérdida después de impuestos reconocida en la medición al valor razonable menos los costos de venta o en la enajenación de los activos o grupos que constituyen la operación discontinuada.",
+            "Los flujos de efectivo netos atribuibles a las actividades de operación, inversión y financiación de las operaciones discontinuadas, que podrán presentarse en las notas o en los estados financieros; esta revelación no es requerida para los grupos de enajenación que son entidades controladas recientemente adquiridas que cumplen los criterios de clasificación en el momento de la adquisición.",
+            "El monto de los ingresos procedentes de operaciones continuadas y discontinuadas atribuible a los controladores, revelable en las notas o en el estado de resultados."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ajustes en el período actual a montos previamente presentados en operaciones discontinuadas, que estén directamente relacionados con la enajenación de una operación discontinuada en un período anterior, se clasificarán por separado en operaciones discontinuadas, divulgándose su naturaleza y monto. Ejemplos de circunstancias en que estos ajustes pueden surgir son el desenlace de incertidumbres sobre los términos de la transacción, como ajustes del precio de compra o cuestiones de indemnización con el comprador; el desenlace de incertidumbres directamente relacionadas con las operaciones del componente antes de su disposición, como obligaciones ambientales y de garantía del producto retenidas por el vendedor; y la liquidación de obligaciones del plan de beneficio a los empleados, cuando la liquidación esté directamente relacionada con la transacción de enajenación. La ganancia o pérdida en la nueva medición de un activo o grupo para su disposición clasificado como mantenido para la venta que no cumpla la definición de operación discontinuada se incluirá en el resultado de operaciones continuas."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "beneficios-a-los-empleados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:beneficios-a-los-empleados",
+          "texto": "La liquidación de obligaciones del plan de beneficio a los empleados, cuando esté directamente relacionada con la enajenación, es uno de los ajustes que se clasifican por separado en operaciones discontinuadas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "anc-presentacion",
+      "titulo": "Presentación de activos mantenidos para la venta",
+      "objetivo": "Establecer cómo se presentan separadamente activos y pasivos mantenidos para la venta y qué desagregación se exige.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:32",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:33",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:34",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:35",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:36"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una entidad presentará los activos no corrientes clasificados como mantenidos para la venta, y los activos correspondientes a un grupo de activos para su disposición con esa clasificación, de forma separada del resto de los activos en el estado de situación financiera. Los pasivos que formen parte de un grupo de activos para su disposición clasificado como mantenido para la venta se presentarán también de forma separada de los otros pasivos, y estos activos y pasivos no se compensarán ni se presentarán como un único importe."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se revelará información, por separado, de las principales clases de activos y pasivos clasificados como mantenidos para la venta, ya sea en el estado de situación financiera o en las notas. Si el grupo para su disposición es una entidad controlada recientemente adquirida que cumple los criterios para ser clasificada como mantenida para la venta en el momento de la adquisición, no se requiere esa divulgación. Además, la entidad presentará por separado en las notas explicativas cualquier ingreso o gasto acumulado reconocido en relación con un activo no corriente, o grupo para su disposición, clasificado como mantenido para la venta."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "anc-informacion-adicional-y-referencia",
+      "titulo": "Información adicional a revelar y referencia",
+      "objetivo": "Recoger las revelaciones del período de clasificación o venta, las asociadas a cambios en el plan de venta y la técnica de medición a valor razonable, junto con la fuente internacional de la norma.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:37",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:37:a",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:37:b",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:37:c",
+        "cgr-resolucion-1-2026:letra:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:37:d",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:38",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:39",
+        "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:40"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revelará en las notas, referida al período en que el activo no corriente o grupo de activos para su disposición haya sido clasificado como mantenido para la venta o vendido: una descripción del activo o grupo; una descripción de los hechos y circunstancias de la venta, o de los que hayan llevado a decidir la venta o disposición esperada, así como la forma y momento esperados de dicha disposición; la ganancia o pérdida reconocida y, si no se presenta de forma separada en el estado del resultado, la partida donde se incluye; y, si fuera aplicable, el segmento dentro del cual se presenta el activo o grupo de acuerdo con la norma de Segmentos de Operación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si se hubiesen aplicado la suspensión de la depreciación o la reclasificación por cambio en el plan de venta, la entidad revelará, en el período en que se decida cambiar el plan de venta, una descripción de los hechos y circunstancias que llevaron a la decisión, así como su efecto sobre los resultados de las operaciones, tanto del período como de cualquier período anterior sobre el que se presente información. Además, revelará información que ayude a los usuarios a evaluar, para los activos y pasivos medidos al valor razonable después del reconocimiento inicial, las técnicas de medición y los datos de entrada utilizados para desarrollar esas mediciones."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Beneficios Sociales se ha desarrollado fundamentalmente a partir de la NICSP 44 Activos No Corrientes Mantenidos para la Venta y Operaciones Discontinuadas, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: clasificación y medición de un activo mantenido para la venta",
+          "supuestos": [
+            "Con cifras ilustrativas, un servicio público decide vender un edificio cuyo valor en libros, medido previamente según la norma de Bienes de Uso, asciende a 500.",
+            "El edificio está disponible para su venta inmediata, la administración ha iniciado activamente los trámites y es altamente probable que la venta se complete dentro del año.",
+            "El valor razonable del edificio se estima en 480 y los costos de venta en 10."
+          ],
+          "desarrollo": [
+            "Inmediatamente antes de la clasificación, el valor en libros se mide según la norma específica aplicable, resultando 500.",
+            "El activo se clasifica como mantenido para la venta y se mide al menor entre el valor en libros y el valor razonable menos los costos de venta: menor entre 500 y 470.",
+            "La reducción de 30 se reconoce como pérdida por deterioro asociada a la clasificación."
+          ],
+          "resultado": "Hechos hipotéticos: el edificio se presenta separadamente en el estado de situación financiera por 470, con una pérdida por deterioro de 30 reconocida en resultados, y no se deprecia mientras mantenga la clasificación.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:8",
+            "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:14",
+            "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:15",
+            "cgr-resolucion-1-2026:numeral:activos-no-corrientes-mantenidos-para-la-venta-y-operaciones-discontinuadas:18"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Inmediatamente antes de la clasificación como mantenido para la venta, el valor en libros del activo se mide según la norma específica aplicable, como la de Bienes de Uso."
+        },
+        {
+          "tema_id": "informacion-financiera-por-segmentos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:informacion-financiera-por-segmentos",
+          "texto": "Cuando sea aplicable, la revelación incluye el segmento dentro del cual se presenta el activo o grupo para su disposición, de acuerdo con la norma de Segmentos de Operación."
+        }
+      ]
+    }
+  ]
+}

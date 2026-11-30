@@ -1,0 +1,164 @@
+{
+  "estado": "lote_16_capitulo_iv_operatoria_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "reglas-de-operatoria-contable": {
+      "archivo": "reglas_operatoria_contable.json",
+      "unidades": 42,
+      "sustantivas": 23,
+      "secciones": 6,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 43,
+    "acapites_explicacion_pendiente": 1
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_16_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-30_pre_lote_16_capitulo_iv_operatoria",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_16_capitulo_iv_operatoria_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 320
+      }
+    },
+    {
+      "id": "cuarenta_y_dos_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 42,
+        "iguales": 42
+      }
+    },
+    {
+      "id": "reglas-de-operatoria-contable_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 42,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 18,
+          "numeral": 23
+        }
+      }
+    },
+    {
+      "id": "reglas-de-operatoria-contable_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 23
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "reglas-de-operatoria-contable": 6
+        },
+        "ejemplos": {
+          "reglas-de-operatoria-contable": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_16",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 43,
+        "pendientes": 1
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "reglas-de-operatoria-contable": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_16",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 348,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_16",
+      "resultado": "superado",
+      "detalle": {
+        "reglas-de-operatoria-contable": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 20818733,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_16",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 120,
+        "ejemplos_rotulados": true
+      }
+    },
+    {
+      "id": "ui_selector_lectura_oficial_ocre",
+      "resultado": "superado",
+      "detalle": {
+        "css_ocre": true,
+        "js_botones": true
+      }
+    },
+    {
+      "id": "ui_glosario_terminos_en_negrita",
+      "resultado": "superado",
+      "detalle": {
+        "logica_marcado": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 16; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Glosario Normativo queda deliberadamente sin explicación detallada, con lectura oficial segmentada, por decisión del encargo.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

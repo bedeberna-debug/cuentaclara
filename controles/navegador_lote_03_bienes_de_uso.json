@@ -1,0 +1,489 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "base_http": "http://127.0.0.1:7319",
+  "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+  "materia": "bienes-de-uso",
+  "pruebas": [
+    {
+      "id": "mapa_bu_accesible",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "buAccesible": true,
+        "contadores": [
+          "3.005",
+          "6",
+          "38"
+        ]
+      }
+    },
+    {
+      "id": "contadores_6_detalladas_38_pendientes",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "buAccesible": true,
+        "contadores": [
+          "3.005",
+          "6",
+          "38"
+        ]
+      }
+    },
+    {
+      "id": "materia_estado_detallada_y_10_secciones",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "Explicación detallada",
+        "navLinks": 10,
+        "resumen": "Guía la lectura del acápite Bienes de Uso: alcance, concepto y condiciones de reconocimiento; valorización inicial por costo y sus formas de incorporación; valorización posterior por modelo del costo y modelo de revaluación; erogaciones capitalizables; depreciación, componentes y vida útil; disminuciones, bajas y reclasificaciones; deterioro remitido a su norma específica; las cinco categorías de bienes especiales con su ámbito de aplicación; la información a revelar organizada por asuntos, y la referencia oficial, con ejemplos hipotéticos trazados a las unidades oficiales y sin incorporar fuentes externas.",
+        "quick": true
+      }
+    },
+    {
+      "id": "captura_00_materia_editorial_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 125125
+      }
+    },
+    {
+      "id": "seccion_modelos_con_tabla_comparativa",
+      "resultado": "superado",
+      "detalle": {
+        "activa": "bu-valorizacion-posterior-y-modelos",
+        "articulo": "bu-valorizacion-posterior-y-modelos",
+        "ejemplos": 0,
+        "rotulado": 0,
+        "tablas": 1,
+        "listas": 2,
+        "alertas": 1
+      }
+    },
+    {
+      "id": "captura_01_modelos_tabla_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 127206
+      }
+    },
+    {
+      "id": "seccion_bienes_especiales_guia",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "bu-bienes-especiales-guia-de-aplicabilidad",
+        "tablas": 5,
+        "alertas": 1,
+        "totalEnlaces": 21,
+        "enlacesInternos": 21
+      }
+    },
+    {
+      "id": "captura_02_bienes_especiales_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 125964
+      }
+    },
+    {
+      "id": "seccion_revelar_trazabilidad_completa",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "bu-informacion-a-revelar",
+        "totalEnlaces": 36,
+        "enlacesInternos": 36,
+        "filasTabla": 7
+      }
+    },
+    {
+      "id": "captura_03_revelar_editorial_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 123772
+      }
+    },
+    {
+      "id": "profundo_romano_i_expande_letra_numeral_revelar",
+      "resultado": "superado",
+      "detalle": {
+        "mounted": 40,
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "romanoIVisible": true,
+        "romanoIIExists": true,
+        "romanoIIOpen": false,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "texto": "i.\t Los incrementos;"
+      }
+    },
+    {
+      "id": "profundo_romano_i_resaltado_foco_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "mounted": 40,
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "romanoIVisible": true,
+        "romanoIIExists": true,
+        "romanoIIOpen": false,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "texto": "i.\t Los incrementos;"
+      }
+    },
+    {
+      "id": "romano_ii_presente_sin_abrir",
+      "resultado": "superado",
+      "detalle": {
+        "mounted": 40,
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "romanoIVisible": true,
+        "romanoIIExists": true,
+        "romanoIIOpen": false,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "texto": "i.\t Los incrementos;"
+      }
+    },
+    {
+      "id": "carga_acotada_profundo_romano",
+      "resultado": "superado",
+      "detalle": {
+        "mounted": 40,
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "romanoIVisible": true,
+        "romanoIIExists": true,
+        "romanoIIOpen": false,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "texto": "i.\t Los incrementos;"
+      }
+    },
+    {
+      "id": "ficha_romano_jerarquia_pdf_y_profundo",
+      "resultado": "superado",
+      "detalle": {
+        "count": 1,
+        "unit": "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:i",
+        "jerarquia": "CAPÍTULO II: › Bienes de Uso › Información a Revelar › 80. › e)",
+        "pdf": [
+          "65"
+        ],
+        "deep": "#/normativa/materia/bienes-de-uso/oficial/cgr-resolucion-1-2026%3Aromano%3Abienes-de-uso%3A80%3Ae%3Ai",
+        "lateral": true
+      }
+    },
+    {
+      "id": "captura_04_romano_ficha_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 110480
+      }
+    },
+    {
+      "id": "profundo_iii_jerarquia_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "visible": true,
+        "texto": "iii.\t Adquisiciones a través de combinaciones del Sector Público;"
+      }
+    },
+    {
+      "id": "profundo_iv_jerarquia_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "visible": true,
+        "texto": "iv.\t Depreciación;"
+      }
+    },
+    {
+      "id": "profundo_v_jerarquia_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "visible": true,
+        "texto": "v.\t Monto de la pérdida reconocida por deterioro de valor, así como el monto\nde las pérdidas por deterioro de valor que se hayan revertido durante el \nperiodo;"
+      }
+    },
+    {
+      "id": "profundo_vi_jerarquia_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": true,
+        "n80Open": true,
+        "l80eOpen": true,
+        "visible": true,
+        "texto": "vi.\t Otros cambios."
+      }
+    },
+    {
+      "id": "nota_al_pie_1_asociada_al_acapite_tipo_nota_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "notaExiste": true,
+        "tipoNota": "nota_al_pie",
+        "visible": true,
+        "bajoAcapite": true,
+        "topSection": true,
+        "texto": "1\t\nEstos gastos incluyen los intereses de préstamos recibidos o asumidos, primas o descuentos, gastos de \nformalización de los préstamos y las diferencias de cambio de los préstamos en la medida que se consideren \najustes a los costos por intereses.",
+        "esperado": "1\t\nEstos gastos incluyen los intereses de préstamos recibidos o asumidos, primas o descuentos, gastos de \nformalización de los préstamos y las diferencias de cambio de los préstamos en la medida que se consideren \najustes a los costos por intereses.",
+        "sinToggle": true,
+        "sinExpandir": true,
+        "conFicha": true,
+        "meta": "Página PDF 57",
+        "duplicadas": 1
+      }
+    },
+    {
+      "id": "nota_al_pie_2_asociada_al_acapite_tipo_nota_y_literal",
+      "resultado": "superado",
+      "detalle": {
+        "notaExiste": true,
+        "tipoNota": "nota_al_pie",
+        "visible": true,
+        "bajoAcapite": true,
+        "topSection": true,
+        "texto": "2\t\nEl costo significativo será determinado por el juicio profesional de la administración de la entidad. Considerando \npor significativo aquel costo cuya omisión o presentación errónea podría influir en las decisiones económicas que \nlos usuarios tomen a partir de los estados financieros.",
+        "esperado": "2\t\nEl costo significativo será determinado por el juicio profesional de la administración de la entidad. Considerando \npor significativo aquel costo cuya omisión o presentación errónea podría influir en las decisiones económicas que \nlos usuarios tomen a partir de los estados financieros.",
+        "sinToggle": true,
+        "duplicadas": 1
+      }
+    },
+    {
+      "id": "captura_05_nota_al_pie_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 84511
+      }
+    },
+    {
+      "id": "seccion_sin_descendientes_valorizacion-posterior",
+      "resultado": "superado",
+      "detalle": {
+        "existe": true,
+        "titulo": "Valorización Posterior",
+        "sinToggle": true,
+        "sinExpandir": true,
+        "conFicha": true,
+        "meta": "Página PDF 58"
+      }
+    },
+    {
+      "id": "seccion_sin_descendientes_bienes-de-uso-especiales",
+      "resultado": "superado",
+      "detalle": {
+        "existe": true,
+        "titulo": "Bienes de Uso Especiales",
+        "sinToggle": true,
+        "sinExpandir": true,
+        "conFicha": true,
+        "meta": "Página PDF 63"
+      }
+    },
+    {
+      "id": "captura_06_seccion_sin_descendientes_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 100251
+      }
+    },
+    {
+      "id": "revelar_contraida_y_sin_montar_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": false,
+        "n80Montado": true,
+        "mounted": 22
+      }
+    },
+    {
+      "id": "revelar_primer_nivel_lazy_7_hijos",
+      "resultado": "superado",
+      "detalle": {
+        "infoOpen": true,
+        "hijosMontados": 7,
+        "n80": true,
+        "l80a": true,
+        "otrasAbiertas": 0
+      }
+    },
+    {
+      "id": "revelar_expandir_completa_monta_36_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "total": 36,
+        "romanos": 6,
+        "letras": 23,
+        "numerales": 7
+      }
+    },
+    {
+      "id": "captura_07_revelar_expandida_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 98793
+      }
+    },
+    {
+      "id": "contraer_revelar_cierra_descendientes",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "ficha_apertura_sin_salto_escritorio",
+      "resultado": "superado",
+      "detalle": {
+        "inicio": {
+          "tag": "inicio",
+          "scrollTop": 2294,
+          "panelVisible": null,
+          "panelCount": 0,
+          "unitTop": 579
+        },
+        "abierta": {
+          "tag": "abierta",
+          "scrollTop": 2294,
+          "panelVisible": true,
+          "panelCount": 1,
+          "unitTop": 579
+        }
+      }
+    },
+    {
+      "id": "movil_ficha_en_linea_sin_horizontal",
+      "resultado": "superado",
+      "detalle": {
+        "horizontal": false,
+        "count": 1,
+        "inline": true,
+        "right": 340,
+        "width": 375,
+        "menuOpen": false
+      }
+    },
+    {
+      "id": "captura_08_movil_375_ficha.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 36180
+      }
+    },
+    {
+      "id": "busqueda_oficial_bu",
+      "resultado": "superado",
+      "detalle": {
+        "count": 14,
+        "href": "#/normativa/materia/bienes-de-uso/oficial/cgr-resolucion-1-2026%3Anumeral%3Abienes-de-uso%3A28"
+      }
+    },
+    {
+      "id": "busqueda_oficial_abre_profundo",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "busqueda_editorial_bu",
+      "resultado": "superado",
+      "detalle": {
+        "count": 7,
+        "href": "#/normativa/materia/bienes-de-uso/seccion/bu-depreciacion"
+      }
+    },
+    {
+      "id": "busqueda_editorial_abre_seccion_unica",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "offline_file_profundo_romano_vi",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "offline_file_pdf_local",
+      "resultado": "superado",
+      "detalle": {
+        "href": "data_sources/NICSP%202026.pdf#page=65"
+      }
+    },
+    {
+      "id": "consola_sin_errores",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "recursos_sin_404",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    }
+  ],
+  "total": 42,
+  "superados": 42,
+  "fallidos": 0,
+  "errores_consola": [],
+  "errores_http": [],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_9/00_materia_editorial_1440.png",
+      "bytes": 125125
+    },
+    {
+      "archivo": "controles/visuales_9/01_modelos_tabla_1440.png",
+      "bytes": 127206
+    },
+    {
+      "archivo": "controles/visuales_9/02_bienes_especiales_1440.png",
+      "bytes": 125964
+    },
+    {
+      "archivo": "controles/visuales_9/03_revelar_editorial_1440.png",
+      "bytes": 123772
+    },
+    {
+      "archivo": "controles/visuales_9/04_romano_ficha_1440.png",
+      "bytes": 110480
+    },
+    {
+      "archivo": "controles/visuales_9/05_nota_al_pie_1440.png",
+      "bytes": 84511
+    },
+    {
+      "archivo": "controles/visuales_9/06_seccion_sin_descendientes_1440.png",
+      "bytes": 100251
+    },
+    {
+      "archivo": "controles/visuales_9/07_revelar_expandida_1440.png",
+      "bytes": 98793
+    },
+    {
+      "archivo": "controles/visuales_9/08_movil_375_ficha.png",
+      "bytes": 36180
+    }
+  ],
+  "recursos_ultima_pagina": 0,
+  "viewports": [
+    375,
+    1366,
+    1440
+  ]
+}

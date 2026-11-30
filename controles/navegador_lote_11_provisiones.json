@@ -1,0 +1,305 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "materia": "provisiones-activos-contingentes-y-pasivos-contingentes",
+  "base_http": "http://127.0.0.1:7319",
+  "navegador": "Microsoft Edge headless (CDP)",
+  "fecha": "2026-11-30",
+  "pruebas": [
+    {
+      "id": "portada_acceso_contadores_28_16",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "acceso": true,
+        "contadores": [
+          "3.005",
+          "28",
+          "16"
+        ]
+      }
+    },
+    {
+      "id": "captura_00_portada_28_16_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 107653
+      }
+    },
+    {
+      "id": "editorial_estado_indice_10_secciones_orden",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "Explicación detallada",
+        "enlaces": [
+          "pr-alcance-y-concepto",
+          "pr-reconocimiento",
+          "pr-valorizacion-inicial",
+          "pr-valorizacion-posterior",
+          "pr-informacion-a-revelar-provisiones",
+          "pr-contingentes-concepto",
+          "pr-activos-contingentes",
+          "pr-pasivos-contingentes",
+          "pr-informacion-a-revelar-contingentes",
+          "pr-referencia"
+        ],
+        "resumen": "Explica el reconocimiento, la valorización inicial y posterior y la información a revelar de las provisiones del sector público municipal y central, y el tratamiento y revelación de activos y pasivos contingentes, incluidos los contratos onerosos, las reestructuraciones y la conexión entre pasivos contingentes y provisiones.",
+        "oficial": true,
+        "articulos": 1
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_pr-reconocimiento",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "pr-reconocimiento",
+        "ejemplos": 2,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 7,
+        "pregunta": true,
+        "resultado": "Se reconocen una provisión por el monto estimado y su contrapartida de gasto en el ejercicio del cierre. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_pr-valorizacion-inicial",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "pr-valorizacion-inicial",
+        "ejemplos": 1,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 4,
+        "pregunta": true,
+        "resultado": "El grupo de demandas se mide por valor esperado y la demanda aislada por el desenlace más probable, ajustado si otros desenlaces difieren significativamente. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "ejemplo_hipotetico_pr-pasivos-contingentes",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "pr-pasivos-contingentes",
+        "ejemplos": 1,
+        "rotulo": "Caso hipotético e ilustrativo",
+        "fuentes": 4,
+        "pregunta": true,
+        "resultado": "La partida deja de tratarse como pasivo contingente y se reconoce como provisión, con su correspondiente gasto, en el ejercicio del cambio. Conclusión limitada a los hechos supuestos."
+      }
+    },
+    {
+      "id": "captura_01_ejemplo_reconocimiento_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 109578
+      }
+    },
+    {
+      "id": "tabla_metodos_estimacion_valor_esperado",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "pr-valorizacion-inicial",
+        "columnas": [
+          "Situación",
+          "Método de estimación",
+          "Regla de medición"
+        ],
+        "filas": 2,
+        "fuentes": 12
+      }
+    },
+    {
+      "id": "alerta_editorial_reversion_no_optativa",
+      "resultado": "superado",
+      "detalle": {
+        "articulo": "pr-valorizacion-posterior",
+        "alertas": 1
+      }
+    },
+    {
+      "id": "captura_02_valorizacion_posterior_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 127220
+      }
+    },
+    {
+      "id": "oficial_13_secciones_raiz_carga_acotada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": [
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:alcance",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:provisiones",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:concepto",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:reconocimiento",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:valorizacion-inicial",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:valorizacion-posterior",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:informacion-a-revelar",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:activos-contingentes-y-pasivos-contingentes",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:concepto-2",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:activos-contingentes",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:pasivos-contingentes",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:informacion-a-revelar-2",
+          "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:referencia"
+        ],
+        "acapites": 1,
+        "montados": 14
+      }
+    },
+    {
+      "id": "oficial_108_unidades_tipos_sin_duplicados",
+      "resultado": "superado",
+      "detalle": {
+        "total": 108,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 13,
+          "numeral": 55,
+          "letra": 31,
+          "numeral_romano": 7,
+          "parrafo": 1
+        },
+        "duplicados": 0
+      }
+    },
+    {
+      "id": "profundo_parrafo_notas_sin_comparativa_ubicacion_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "parrafo",
+        "padre": "cgr-resolucion-1-2026:seccion:provisiones-activos-contingentes-y-pasivos-contingentes:informacion-a-revelar",
+        "infoAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "No se requiere información comparativa.",
+        "ficha": 1,
+        "duplicados": 1
+      }
+    },
+    {
+      "id": "profundo_romano_24_a_v_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:provisiones-activos-contingentes-y-pasivos-contingentes:24:a",
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "v.\t Cuando el plan será implementado;",
+        "ficha": 1
+      }
+    },
+    {
+      "id": "profundo_romano_44_b_ii_jerarquia_foco_literal",
+      "resultado": "superado",
+      "detalle": {
+        "tipo": "numeral_romano",
+        "padre": "cgr-resolucion-1-2026:letra:provisiones-activos-contingentes-y-pasivos-contingentes:44:b",
+        "numeralAbierto": true,
+        "letraAbierta": true,
+        "visible": true,
+        "foco": true,
+        "destino": true,
+        "texto": "ii.\t La entidad no puede hacer una estimación fiable del monto de la obligación.",
+        "ficha": 1
+      }
+    },
+    {
+      "id": "ficha_romano_pdf_108_enlace_y_carril",
+      "resultado": "superado",
+      "detalle": {
+        "unidad": "cgr-resolucion-1-2026:romano:provisiones-activos-contingentes-y-pasivos-contingentes:24:a:v",
+        "pdf": [
+          "108"
+        ],
+        "profundo": "#/normativa/materia/provisiones-activos-contingentes-y-pasivos-contingentes/oficial/cgr-resolucion-1-2026%3Aromano%3Aprovisiones-activos-contingentes-y-pasivos-contingentes%3A24%3Aa%3Av",
+        "lateral": true
+      }
+    },
+    {
+      "id": "captura_03_ficha_romano_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 118389
+      }
+    },
+    {
+      "id": "revelar_prov_14_descendientes_con_parrafo",
+      "resultado": "superado",
+      "detalle": {
+        "total": 14,
+        "tipos": {
+          "numeral": 3,
+          "letra": 10,
+          "parrafo": 1
+        }
+      }
+    },
+    {
+      "id": "revelar_cont_11_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "total": 11,
+        "tipos": {
+          "numeral": 7,
+          "letra": 4
+        }
+      }
+    },
+    {
+      "id": "captura_04_revelar_provisiones_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 91114
+      }
+    },
+    {
+      "id": "sin_errores_consola",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "sin_errores_http",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    }
+  ],
+  "total": 22,
+  "superados": 22,
+  "fallidos": 0,
+  "errores_consola": [],
+  "errores_http": [],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_13/00_portada_28_16_1440.png",
+      "bytes": 107653
+    },
+    {
+      "archivo": "controles/visuales_13/01_ejemplo_reconocimiento_1440.png",
+      "bytes": 109578
+    },
+    {
+      "archivo": "controles/visuales_13/02_valorizacion_posterior_1440.png",
+      "bytes": 127220
+    },
+    {
+      "archivo": "controles/visuales_13/03_ficha_romano_1440.png",
+      "bytes": 118389
+    },
+    {
+      "archivo": "controles/visuales_13/04_revelar_provisiones_1440.png",
+      "bytes": 91114
+    }
+  ],
+  "viewports": [
+    {
+      "ancho": 1440,
+      "alto": 1000,
+      "dispositivo": "escritorio"
+    }
+  ]
+}

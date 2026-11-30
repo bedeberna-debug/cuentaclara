@@ -1,0 +1,3152 @@
+[
+  {
+    "Codigo_Proc": "A-01",
+    "Documento": "Cheque caducado / certificación de no cobro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-01",
+    "Documento": "Resolución de prescripción de la deuda",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Documento": "Comprobante de pago en exceso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Documento": "Oficio de ajuste a la apertura firmado por el Alcalde (solo ejercicios anteriores)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Documento": "Memorándum técnico (solo ejercicios anteriores)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Documento": "Comprobante de ingreso percibido en exceso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Documento": "Oficio de ajuste a la apertura firmado por el Alcalde (solo ejercicios anteriores)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Documento": "Documento protestado / certificación bancaria",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-05",
+    "Documento": "Resolución de organismos competentes por castigo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-05",
+    "Documento": "Acta o certificación de causa fortuita/fuerza mayor",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-06",
+    "Documento": "Sentencia que acredita responsabilidad civil",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-06",
+    "Documento": "Resolución de descuento en planilla (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Documento": "Certificación del secretario municipal de agotamiento de medios de cobro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Documento": "Decreto alcaldicio con acuerdo del concejo declarando incobrable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "A-07",
+    "Documento": "Resolución de castigo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Documento": "Resolución de multa del Juzgado de Policía Local",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Documento": "Comprobante de pago / boleta de cobro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Documento": "Resolución de multa del Juzgado de Policía Local",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Documento": "Oficio de transferencia del 80% a otra municipalidad",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Documento": "Comprobante de depósito en cuenta corriente (control interno CGR 11.629/1982)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Documento": "Resolución de multa del Juzgado de Policía Local de otra comuna",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Documento": "Comprobante de remisión al Registro de Multas de Tránsito No Pagadas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Documento": "Oficio de pago del 80% + arancel al Registro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Documento": "Resolución de multa del Juzgado de Policía Local",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Documento": "Comprobante de pago en Tesorería Municipal de la comuna de infracción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Documento": "Informe al Registro de Multas y envío de arancel (Ley 19.676)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Documento": "Resolución de multa por infracción a Ley de Alcoholes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Documento": "Comprobante de depósito del 40% en Servicio de Tesorerías (dentro de 5 días del mes siguiente)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Documento": "Registro fotográfico / certificación de equipo de detección",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Documento": "Resolución de multa",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Documento": "Comprobante de enterado al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Documento": "Resolución de multa TAG",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Documento": "Comprobante de enterado del 50% al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-07",
+    "Documento": "Oficio de envío al Registro de Multas No Pagadas (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-08",
+    "Documento": "Resolución de multa TAG aplicada por otra municipalidad",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-08",
+    "Documento": "Comprobantes de distribución: Fondo Común (50%), municipio emisor (50%), Registro (arancel)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Documento": "Resolución de multa a pasajero infractor",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "B-09",
+    "Documento": "Oficio de transferencia al municipio emisor (si cobró otra municipalidad)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Documento": "Convenio suscrito para administración de estudio/proyecto/obra",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Documento": "Comprobante de egreso de fondos (transferencia bancaria)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Documento": "Comprobante de ingreso de la entidad mandataria (recibo)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Documento": "Informe de utilización de fondos aprobado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Documento": "Tabla de tipo de cambio observado del Banco Central de Chile (último día hábil del mes)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Documento": "Listado de anticipos y depósitos en moneda extranjera sujetos a reajuste",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Documento": "Resolución o certificación de dudosa recuperación del anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Documento": "Resolución de castigo (si aplica, vinculada a D-09/D-10)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Documento": "Resolución de inversión / convenio de depósito a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Documento": "Certificación bancaria de la inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Documento": "Comprobante de rescate / liquidación del depósito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Documento": "Resolución de inversión / convenio de fondos mutuos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Documento": "Certificación de la administradora de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Documento": "Comprobante de rescate / liquidación de cuotas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Documento": "Factura / comprobante de gastos financieros (comisión)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Documento": "Resolución de inversión / convenio de depósito a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Documento": "Certificación bancaria de la inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Documento": "Cálculo de intereses devengados al 31 de diciembre",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Documento": "Comprobante de rescate / liquidación del depósito (ejercicio siguiente)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Documento": "Resolución de inversión / convenio de fondos mutuos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Documento": "Certificación de valor de cuotas al 31 de diciembre",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Documento": "Comprobante de rescate / liquidación de cuotas (ejercicio siguiente)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Contrato de aporte con financiamiento reembolsable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Resolución de autorización para aporte",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Comprobante de egreso de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Certificación de emisión de acciones / título de acciones",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Resolución de distribución de dividendos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Comprobante de percepción de dividendos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Resolución de venta de acciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Documento": "Comprobante de venta de acciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Resolución de adquisición de acciones",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Comprobante de egreso por adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Resolución de distribución de dividendos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Comprobante de percepción de dividendos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Resolución de venta de acciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Documento": "Comprobante de venta de acciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Contrato de obra / servicio con cláusula de anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Resolución de otorgamiento de anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Comprobante de transferencia del anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Tabla de reajuste / cálculo de unidades de cuenta",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Informe técnico de incorporación de anticipo a costos del proyecto",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Documento": "Resolución de recuperación del anticipo",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Documento": "Resolución de traspaso a dudosa recuperación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Documento": "Informe de agotamiento de medios de cobro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Documento": "Resolución de traspaso a cobranza judicial",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Documento": "Comprobante de recuperación de fondos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Documento": "Informe de evaluación del deterioro de bienes financieros",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Documento": "Resolución de reconocimiento / reversión del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Documento": "Certificación del secretario municipal de agotamiento de medios de cobro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Documento": "Decreto alcaldicio con acuerdo del concejo declarando incobrable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Documento": "Resolución de castigo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Documento": "Informe de diferencia entre deterioro previo y castigo (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Contrato de crédito / empréstito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Resolución de autorización del crédito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Comprobante de ingreso de fondos del crédito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Cálculo de costos de transacción",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Tabla de servicio de la deuda",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Documento": "Comprobante de pago del servicio de la deuda",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Convenio de aporte reembolsable con SUBDERE",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Resolución de asignación de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Comprobante de ingreso del aporte",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Tabla de servicio de la deuda proporcionada por SUBDERE",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Certificación del Servicio de Tesorerías del descuento del IT",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Documento": "Comprobante de percepción de la diferencia del IT",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Documento": "Convenio de anticipo con SUBDERE / MINEDUC / Servicio de Salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Documento": "Resolución de asignación de anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Documento": "Comprobante de ingreso del anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Documento": "Tabla de descuento de cuotas de devolución",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Documento": "Certificación del descuento aplicado en remesa mensual o IT",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Documento": "Convenio de administración de fondos / resolución de recepción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Documento": "Comprobante de ingreso de fondos de terceros",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Documento": "Comprobante de egreso / aplicación de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Documento": "Informe mensual de inversión / rendición de cuentas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Documento": "Comprobante de devolución de recursos no utilizados",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Resolución de asignación de subvención / transferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Comprobante de recepción de fondos en gestión municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Comprobante de traspaso a servicios incorporados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Liquidación de subvención de escolaridad / preferencial",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Comprobante de percepción de subvenciones educación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Facturación por atenciones de salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-02",
+    "Documento": "Comprobante de percepción de facturación salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Convenio suscrito con FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Comprobante de entrega de anticipo a FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Talonarios de órdenes de atención / programas médicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Comprobante de venta de órdenes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Liquidación practicada por FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Comprobante de rendición de cuentas a FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-03",
+    "Documento": "Comprobante de percepción de comisiones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Informe de bonos objetados por FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Comprobante de pago de multa a FONASA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Comprobante de devolución de fondos por bonos objetados indebidamente",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Resolución de castigo de multas sin responsables",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Sentencia / resolución que acredite responsabilidad civil",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Comprobante de restitución por el deudor",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-04",
+    "Documento": "Resolución de castigo de créditos incobrables",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-05",
+    "Documento": "Comprobante de transacción con tarjeta de crédito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-05",
+    "Documento": "Extracto bancario con abono de tarjetas de crédito",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-05",
+    "Documento": "Liquidación de fondos por enterar al Fondo Común Municipal",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Convenio suscrito con el Instituto de Previsión Social",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Comprobante de recepción de fondos del IPS",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Comprobante de traspaso a funcionarios (anticipo a rendir cuenta)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Rendición de cuentas del funcionario encargado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Comprobante de reintegro de excedentes",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Informe de rendición de cuentas al IPS",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Comprobante de devolución de excedentes al IPS",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Liquidación de comisiones por parte del IPS",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "E-06",
+    "Documento": "Comprobante de percepción de comisiones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Documento": "Resolución de cobro / liquidación del permiso de circulación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Documento": "Comprobante de percepción del permiso de circulación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Documento": "Liquidación del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Documento": "Comprobante de pago del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Resolución de cobro / liquidación del permiso de circulación en cuotas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Comprobante de percepción de primera cuota",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Comprobante de percepción de segunda cuota reajustada",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Certificación del IPC para reajuste de segunda cuota",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Liquidación del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Documento": "Comprobante de pago del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Documento": "Resolución de cobro / liquidación de permisos de circulación adeudados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Documento": "Certificación de reajustes e intereses por mora",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Documento": "Comprobante de percepción de permisos, reajustes e intereses",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Documento": "Liquidación del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Documento": "Comprobante de pago del aporte al Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Documento": "Resolución de cobro / liquidación semestral de patentes municipales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Documento": "Padrón de patentes municipales / certificación de derechos de aseo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Documento": "Comprobante de percepción de patentes municipales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Documento": "Liquidación del aporte al Fondo Común Municipal (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Documento": "Comprobante de pago del aporte al Fondo Común Municipal (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Documento": "Resolución de cobro / liquidación de patentes municipales fuera de plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Documento": "Certificación de reajustes e intereses por mora",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Documento": "Comprobante de percepción de patentes reajustadas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Documento": "Convenio suscrito con la Tesorería General de la República",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Documento": "Resolución de reconocimiento de deuda con el Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Documento": "Certificación de la participación anual del Fondo Común Municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Documento": "Liquidación de cuotas del convenio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Documento": "Comprobante de compensación y/o percepción de diferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Documento": "Documento tributario electrónico (DTE) de compras y ventas del período",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Documento": "Formulario 29 de declaración y pago simultáneo de impuestos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Documento": "Comprobante de enterado en arcas fiscales del IVA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Documento": "Certificación del remanente de IVA Crédito Fiscal",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Documento": "Resolución/Decreto que autoriza transferencia a servicios públicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Documento": "Documentación sustentatoria de la transferencia (convenio, resolución)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Documento": "Comprobante de pago de la transferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Documento": "Resolución/Decreto que autoriza transferencia recibida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Documento": "Documentación sustentatoria de la transferencia recibida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Documento": "Comprobante de percepción de la transferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Documento": "Resolución/Decreto que autoriza transferencia al sector privado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Documento": "Documentación sustentatoria de la transferencia al sector privado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Documento": "Comprobante de pago de la transferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Resolución/Decreto que autoriza transferencia con condiciones al sector privado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Convenio con condiciones de uso de recursos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Informe de rendición de cuentas aprobado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Comprobante de pago de la transferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Informe de reintegro de recursos no utilizados",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Documento": "Comprobante de percepción de reintegro",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Documento": "Facturación por atenciones de salud del Servicio de Salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Documento": "Convenio con corporación administradora de salud municipal",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Documento": "Comprobante de percepción de fondos del Servicio de Salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Documento": "Comprobante de pago a corporación de salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Resolución/Decreto de asignación de transferencias con condición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Convenio con condiciones de uso de recursos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Informe de rendición de cuentas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Comprobante de percepción de transferencias",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Informe de recursos no utilizados y reintegro",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Documento": "Comprobante de pago de reintegro a rentas generales",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Documento": "Resolución de aporte extraordinario a servicios incorporados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Documento": "Comprobante de pago del aporte extraordinario",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Documento": "Comprobante de percepción del aporte extraordinario (servicios incorporados)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Documento": "Factura / documento de adquisición del bien de uso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Documento": "Certificación de recepción y conformidad del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Documento": "Comprobante de pago de la adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Documento": "Documentación de gastos necesarios para operar",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Documento": "Estudio técnico de desmantelamiento/rehabilitación",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Resolución de autorización del Ministerio de Hacienda para adquisición a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Contrato de crédito / convenio de financiamiento",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Factura / documento de adquisición del bien de uso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Comprobante de pago de cuota del ejercicio actual",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Tabla de servicio de la deuda",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Cálculo de costos de transacción",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Cálculo de intereses devengados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Documento": "Comprobante de pago del servicio de la deuda en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Documento": "Contrato de comodato",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Documento": "Acta de recepción del bien en comodato",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Documento": "Contrato de comodato",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Documento": "Acta de entrega del bien en comodato",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Documento": "Informe técnico de estado del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Documento": "Escritura pública / resolución de donación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Documento": "Acta de recepción del bien donado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Documento": "Tasación / peritaje del bien donado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Documento": "Resolución / decreto de donación de bienes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Documento": "Acta de entrega del bien donado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Documento": "Informe técnico de estado del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Documento": "Informe técnico que acredite incremento sustancial de vida útil o capacidad",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Documento": "Factura / comprobante de erogación capitalizable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Documento": "Comprobante de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Documento": "Certificación de que el monto supera 3 UTM",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Documento": "Informe técnico de reemplazo de componente",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Documento": "Factura / comprobante del nuevo componente",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Documento": "Comprobante de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-08",
+    "Documento": "Acta de baja del repuesto reemplazado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Documento": "Tabla de depreciación mensual",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Documento": "Informe de revisión anual de vida útil",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-09",
+    "Documento": "Cálculo de recálculo de depreciación por ajustes",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-10",
+    "Documento": "Informe de evaluación del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-10",
+    "Documento": "Resolución de reconocimiento / reversión del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-11",
+    "Documento": "Resolución de reclasificación a propiedad de inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-11",
+    "Documento": "Informe técnico de estado del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-11",
+    "Documento": "Cálculo de depreciación y deterioro acumulado al momento de traspaso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Documento": "Acta / certificación de causa fortuita o fuerza mayor",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Documento": "Informe policial / peritaje de daño",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Documento": "Resolución de organismos competentes por castigo / determinación causa fortuita",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-12",
+    "Documento": "Acta de cierre de investigación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Documento": "Sentencia que acredita responsabilidad civil",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Documento": "Informe policial / peritaje de daño o sustracción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Documento": "Acta de cierre de investigación con responsabilidad comprometida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Documento": "Comprobante de recuperación monetaria o reposición de bienes",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-13",
+    "Documento": "Resolución de descuento en planilla (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-14",
+    "Documento": "Resolución de baja del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-14",
+    "Documento": "Informe técnico de término de vida útil u obsolescencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-14",
+    "Documento": "Acta de baja patrimonial",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Documento": "Resolución de venta del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Documento": "Contrato de compraventa",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Documento": "Comprobante de percepción de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-15",
+    "Documento": "Informe técnico de valor neto contable y depreciación acumulada",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Resolución de autorización legal para venta a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Contrato de compraventa a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Comprobante de percepción de cuota inicial",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Tabla de amortización del crédito otorgado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Informe técnico de valor neto contable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-16",
+    "Documento": "Comprobante de percepción de cuotas en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Documento": "Resolución de venta del bien no depreciable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Documento": "Contrato de compraventa",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Documento": "Comprobante de percepción de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-17",
+    "Documento": "Informe técnico de valor neto contable y deterioro acumulado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Resolución de autorización legal para venta a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Contrato de compraventa a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Comprobante de percepción de cuota inicial",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Tabla de amortización del crédito otorgado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Informe técnico de valor neto contable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "H-18",
+    "Documento": "Comprobante de percepción de cuotas en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Documento": "Factura / documento de adquisición de propiedad de inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Documento": "Certificación de recepción y conformidad",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Documento": "Comprobante de pago de la adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Documento": "Documentación de gastos necesarios para operar",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Resolución de autorización del Ministerio de Hacienda para adquisición a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Contrato de crédito / convenio de financiamiento",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Factura / documento de adquisición de propiedad de inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Comprobante de pago de cuota del ejercicio actual",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Tabla de servicio de la deuda",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Cálculo de costos de transacción",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Cálculo de intereses devengados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Documento": "Comprobante de pago del servicio de la deuda en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Documento": "Resolución de reclasificación a bienes de uso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Documento": "Informe técnico de cambio de destino del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Documento": "Avalúo fiscal vigente o tasación comercial",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Documento": "Resolución de reconocimiento de valor razonable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Documento": "Resolución de venta de la propiedad de inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Documento": "Contrato de compraventa",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Documento": "Comprobante de percepción de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Documento": "Certificación de valorización posterior I-04 previa a la venta",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Resolución de autorización legal para venta a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Contrato de compraventa a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Comprobante de percepción de cuota inicial",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Tabla de amortización del crédito otorgado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Certificación de valorización posterior I-04 previa a la venta",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Documento": "Comprobante de percepción de cuotas en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Documento": "Factura / documento de adquisición del activo intangible",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Documento": "Certificación de recepción y conformidad del activo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Documento": "Comprobante de pago de la adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Documento": "Documentación de gastos necesarios para operar",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Resolución de autorización del Ministerio de Hacienda para adquisición a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Contrato de crédito / convenio de financiamiento",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Factura / documento de adquisición del activo intangible",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Comprobante de pago de cuota del ejercicio actual",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Tabla de servicio de la deuda",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Cálculo de costos de transacción",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Cálculo de intereses devengados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Documento": "Comprobante de pago del servicio de la deuda en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Documento": "Informe técnico de fase de investigación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Documento": "Informe técnico de fase de desarrollo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Documento": "Comprobantes de pago de desembolsos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Documento": "Acta de aprobación del activo generado internamente",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Documento": "Documentación de gastos en personal municipal",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Documento": "Tabla de amortización mensual",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Documento": "Informe de evaluación del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Documento": "Resolución de reconocimiento / reversión del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-06",
+    "Documento": "Escritura pública / resolución de donación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-06",
+    "Documento": "Acta de recepción del activo intangible donado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-06",
+    "Documento": "Tasación / peritaje del activo intangible donado",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-07",
+    "Documento": "Resolución / decreto de donación de activos intangibles",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-07",
+    "Documento": "Acta de entrega del activo intangible donado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-07",
+    "Documento": "Informe técnico de estado del activo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Documento": "Resolución de venta del activo intangible",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Documento": "Contrato de compraventa",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Documento": "Comprobante de percepción de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-08",
+    "Documento": "Informe técnico de valor neto contable y amortización acumulada",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Resolución de autorización legal para venta a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Contrato de compraventa a plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Comprobante de percepción de cuota inicial",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Tabla de amortización del crédito otorgado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Informe técnico de valor neto contable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-09",
+    "Documento": "Comprobante de percepción de cuotas en ejercicios siguientes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Documento": "Resolución de baja del activo intangible",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Documento": "Informe técnico de término de vida útil u obsolescencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "J-10",
+    "Documento": "Acta de baja patrimonial",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Resolución de proyecto / iniciativa de inversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Contratos de obra / servicio / consultoría",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Boletas de garantía recibidas (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Comprobantes de pago de obligaciones",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Informe técnico de término de proyecto",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Acta de recepción del bien institucional o de uso público",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Documento": "Informe de restitución de boletas de garantía",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Documento": "Resolución de estudio básico",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Documento": "Contratos de consultoría / administración",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Documento": "Comprobantes de pago de prestaciones de servicios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Documento": "Informe de liquidación del estudio básico",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Documento": "Acta de cierre / término del estudio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Documento": "Informe de evaluación del deterioro de costos acumulados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Documento": "Resolución de reconocimiento del deterioro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Documento": "Informe técnico de interrupción de construcción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-04",
+    "Documento": "Resolución de permiso de edificación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "K-04",
+    "Documento": "Comprobante de pago de derechos de construcción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-04",
+    "Documento": "Documento de compensación / aplicación de derechos a obligación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "K-04",
+    "Documento": "Certificación de valor del permiso de edificación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Contrato de concesión de servicios públicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Informe técnico de recepción parcial o total de la obra",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Certificación de estado de avance de la construcción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Acta de recepción de obra concesionada",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Cálculo de intereses devengados al 31 de diciembre",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Documento": "Tabla de reclasificación largo a corto plazo",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Contrato de concesión de servicios públicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Informe técnico de mantenimiento y operación de la obra",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Comprobante de pago al concesionario",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Certificación de amortización del pasivo por concesión de derechos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Cálculo de intereses devengados al 31 de diciembre",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Documento": "Liquidación de distribución del pago en conceptos de obligaciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Documento": "Resolución / documento de adquisición de activos biológicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Documento": "Certificación de recepción de activos biológicos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Documento": "Comprobante de pago de la adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Documento": "Informe de valorización al valor razonable",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Documento": "Certificación de cosecha o recolección",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Documento": "Planilla de remuneraciones del mes",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Documento": "Comprobante de pago de remuneraciones líquidas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Documento": "Comprobante de pago de retenciones previsionales (IPS)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Documento": "Comprobante de pago de retenciones tributarias (SII)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Documento": "Comprobante de pago de retenciones voluntarias y judiciales",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Documento": "Resolución de comisión de servicios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Documento": "Informe de viáticos del funcionario",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Documento": "Comprobante de entrega de anticipo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Documento": "Comprobante de compensación / pago de diferencia",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Documento": "Comprobante de reintegro de excedente",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Documento": "Contrato / resolución de honorarios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Documento": "Boleta de servicios emitida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Documento": "Comprobante de pago de honorarios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Documento": "Comprobante de pago de retención impuesto a la renta 2ª categoría",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Documento": "Resolución de asignaciones familiares",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Documento": "Comprobante de ingreso de fondos del FUPF",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Documento": "Comprobante de pago de asignaciones familiares",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-04",
+    "Documento": "Comprobante de recuperación de valores pagados por FUPF",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Documento": "Certificación de asignaciones familiares pagadas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Documento": "Certificación de aportes previsionales IPS",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Documento": "Comprobante de compensación con IPS",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-05",
+    "Documento": "Comprobante de ingreso por diferencia no compensada",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Documento": "Resolución de pago en exceso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Documento": "Informe de cálculo del monto pagado en exceso",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Documento": "Oficio de ajuste a la apertura (solo ejercicios anteriores)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Documento": "Resolución de autorización del Contralor General para reintegro en cuotas",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-06",
+    "Documento": "Comprobante de descuento en planilla",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Documento": "Resolución de licencia médica / subsidio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Documento": "Resolución de ISAPRE o COMPIN",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Documento": "Documento de cobro emitido",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-07",
+    "Documento": "Comprobante de percepción de recuperación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Documento": "Informe actuarial / metodología de provisión de desahucio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Documento": "Resolución de creación de provisión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Documento": "Informe de ajuste de provisión por cambio estimaciones o tasa descuento",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-08",
+    "Documento": "Comprobante de pago de desahucio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Documento": "Informe actuarial / metodología de provisión por incentivo al retiro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Documento": "Resolución de creación de provisión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Documento": "Informe de ajuste de provisión por cambio estimaciones",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "N-09",
+    "Documento": "Comprobante de pago de incentivo al retiro",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Documento": "Factura / documento de adquisición de mercaderías o materiales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Documento": "Comprobante de pago de la adquisición",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Documento": "Informe de consumo de existencias / kardex",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Documento": "Factura / documento de adquisición de bienes de consumo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Documento": "Comprobante de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Documento": "Acta de control físico de especies",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Documento": "Factura / documento de adquisición con indicación de IVA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Documento": "Comprobante de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Documento": "Certificación de calidad de contribuyente con derecho a crédito fiscal",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-04",
+    "Documento": "Factura / documento de adquisición de bienes para programas sociales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-04",
+    "Documento": "Resolución de asignación a programas sociales municipales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-04",
+    "Documento": "Comprobante de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Documento": "Facturas de adquisición de materiales",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Documento": "Planilla de personal asignado a producción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Documento": "Comprobantes de pago de materiales y remuneraciones",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-05",
+    "Documento": "Informe técnico de terminación del producto",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-06",
+    "Documento": "Informe de valorización posterior de existencias",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-06",
+    "Documento": "Resolución de reconocimiento de disminución / reversión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-07",
+    "Documento": "Escritura pública / resolución de donación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-07",
+    "Documento": "Acta de recepción de existencias donadas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-07",
+    "Documento": "Tasación / peritaje de existencias donadas",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Documento": "Resolución / decreto de donación de existencias",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Documento": "Acta de entrega de existencias en donación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-08",
+    "Documento": "Informe de valor libro de existencias entregadas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Documento": "Acta / certificación de causa fortuita o fuerza mayor",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Documento": "Informe policial / peritaje de daño o sustracción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Documento": "Resolución de organismos competentes por castigo / determinación causa fortuita",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-09",
+    "Documento": "Acta de cierre de investigación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Documento": "Sentencia que acredita responsabilidad civil",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Documento": "Informe policial / peritaje de daño o sustracción",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Documento": "Acta de cierre de investigación con responsabilidad comprometida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Documento": "Comprobante de recuperación monetaria o reposición de bienes",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-10",
+    "Documento": "Resolución de descuento en planilla (si aplica)",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Documento": "Resolución de venta de existencias",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Documento": "Contrato de compraventa / factura de venta",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Documento": "Comprobante de percepción de fondos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-11",
+    "Documento": "Informe de valor libro de existencias vendidas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Convenio con Corporación / FONASA / Servicio de Salud",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Resolución de aporte municipal para adquisición de medicamentos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Facturas de compra de medicamentos",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Comprobantes de pago",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Registro de ventas de medicamentos / recetas",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Liquidación mensual de IVA",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "O-12",
+    "Documento": "Comprobante de depósito de ingresos a caja en cuenta corriente (CGR 11.629/1982)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Documento": "Contrato de arrendamiento operativo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Documento": "Comprobante de pago de arriendo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Documento": "Acta de entrega del bien arrendado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Documento": "Documento de garantía de arriendo",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Documento": "Comprobante de pago de garantía",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Contrato de arrendamiento operativo con terceros",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Comprobante de percepción de arriendo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Facturas/comprobantes de costos directos iniciales",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Comprobante de pago de costos directos iniciales",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Cálculo de traspaso proporcional de costos a gastos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Documento de garantía de arriendo",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Comprobante de percepción de garantía",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Resolución de devolución de garantía",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Documento": "Comprobante de devolución de garantía",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Contrato de leasing financiero",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Resolución de autorización del Ministerio de Hacienda para leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Tabla de servicio de la deuda (amortización + intereses)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Comprobante de adquisición del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Acta de recepción del bien en leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Tabla de depreciación mensual del bien en leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Cálculo de ajuste por variación de unidad de cuenta",
+    "Obligatoriedad": "NO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Comprobante de pago de cuota de leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Informe de evaluación de deterioro del bien en leasing",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Resolución de reconocimiento de deterioro",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Resolución de ejercicio de opción de compra",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Documento": "Acta de traspaso de bien en leasing a bienes de uso",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Contrato de leaseback financiero",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Resolución de autorización legal para venta a plazo y leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Contrato de compraventa del bien",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Informe técnico de valor libro del activo enajenado",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Comprobante de percepción de fondos por venta",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Tabla de servicio de la deuda del leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Tabla de depreciación mensual del bien en leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Cálculo de realización de utilidad diferida",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Comprobante de pago de cuotas de leasing",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Informe de evaluación de deterioro",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Resolución de ejercicio de opción de compra",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Documento": "Acta de traspaso final a bienes de uso",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Documento": "Liquidación anual de impuesto a la renta (Formulario 22)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Documento": "Resolución de reconocimiento de provisión de impuesto a la renta",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Documento": "Comprobante de pago en arcas fiscales (Formulario 29)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-01",
+    "Documento": "Informe de ajuste de provisión por cambios en estimación",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Documento": "Sentencia ejecutoriada dictada por autoridad competente",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Documento": "Resolución de creación de provisión por juicio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Documento": "Informe de ajuste de provisión por cambios en estimación o tasa de descuento",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Documento": "Comprobante de pago de sentencia ejecutoriada",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-02",
+    "Documento": "Tabla de reclasificación largo/corto plazo",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Estudio técnico de desmantelamiento y/o rehabilitación",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Contrato de adquisición del bien de uso con cláusula de desmantelamiento",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Resolución de reconocimiento inicial de provisión",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Informe de ajuste de provisión por cambios en estimaciones o tasa de descuento",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Cálculo de incremento por paso del tiempo (tasa de endeudamiento del Fisco)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "Q-03",
+    "Documento": "Tabla de reclasificación largo/corto plazo según contrato",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "R-01",
+    "Documento": "Estado de situación de deudores y acreedores presupuestarios al 31 de diciembre",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-01",
+    "Documento": "Resolución de cierre de cuentas presupuestarias",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Documento": "Estado de resultados del ejercicio (ingresos y gastos patrimoniales)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-02",
+    "Documento": "Resolución de cierre de cuentas de gestión económica",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Documento": "Estado de fluctuación de cambios al 31 de diciembre",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-03",
+    "Documento": "Resolución de reconocimiento presupuestario del resultado de fluctuación de cambios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Documento": "Estado de saldos de bienes financieros y deuda corriente del ejercicio anterior",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Documento": "Resolución de apertura de deudores y acreedores presupuestarios",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "R-04",
+    "Documento": "Certificación de documentación de respaldo de ingresos y gastos devengados (Oficio CGR N° 20.101/2016)",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Documento": "Estado de saldo de la cuenta 31103 Resultado del Ejercicio",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "ANTES"
+  },
+  {
+    "Codigo_Proc": "R-05",
+    "Documento": "Resolución de traspaso del resultado del ejercicio a resultados acumulados",
+    "Obligatoriedad": "OBLIGATORIO",
+    "Momento": "DURANTE"
+  }
+]

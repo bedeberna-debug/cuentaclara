@@ -1,0 +1,180 @@
+{
+  "tema_id": "detrimento",
+  "estado_revision_editorial": "lote_07_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el detrimento como menoscabo al patrimonio institucional por daño, perjuicio o pérdida de bienes o recursos públicos. Desarrolla el detrimento patrimonial de fondos, el detrimento de bienes según su causa, la constitución del deudor por sentencia, la reposición en dinero o especies y un caso hipotético. Remite a Deterioro de Activos y a Ajustes a Disponibilidades sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "de-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, cómo se define el detrimento y qué obligación contable y administrativa genera su ocurrencia?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:1",
+        "cgr-resolucion-1-2026:numeral:detrimento:2",
+        "cgr-resolucion-1-2026:numeral:detrimento:3"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. El detrimento constituye un menoscabo al patrimonio institucional, representado en el daño, perjuicio o pérdida de bienes o recursos públicos, presuntamente causado por funcionarios públicos, terceros ajenos a la entidad o derivados de casos fortuitos o de fuerza mayor."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El detrimento patrimonial presuntamente causado debe contabilizarse en las cuentas de detrimento que corresponda e iniciar las acciones pertinentes para determinar las eventuales responsabilidades administrativas. El reconocimiento contable y la persecución de responsabilidades avanzan en paralelo."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "de-detrimento-de-fondos",
+      "titulo": "Detrimento patrimonial de fondos",
+      "objetivo": "¿Cómo se registra el detrimento de fondos y qué caminos siguen el castigo por caso fortuito y la constitución del deudor por sentencia?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:4",
+        "cgr-resolucion-1-2026:numeral:detrimento:5",
+        "cgr-resolucion-1-2026:numeral:detrimento:6",
+        "cgr-resolucion-1-2026:numeral:detrimento:7",
+        "cgr-resolucion-1-2026:numeral:detrimento:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ocurrido el detrimento patrimonial de fondos, se carga el monto comprometido en la cuenta Detrimento en Recursos Disponibles con abono a los conceptos contables que registran la parte del activo que sufrió la pérdida o el daño."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Caminos posteriores según lo comprobado",
+          "items": [
+            "Sin mérito para perseguir responsabilidad pecuniaria, por caso fortuito o causa mayor comprobado fehacientemente: se concluye que no existe deuda ni deudor; se castiga la parte del activo perdido mediante un gasto patrimonial con abono a acreedores presupuestarios y, simultáneamente, se regulariza Detrimento en Recursos Disponibles con cargo a acreedores presupuestarios.",
+            "Responsabilidad civil acreditada por sentencia del Tribunal de Cuentas o de los Tribunales Ordinarios de Justicia: se constituye el deudor cargando Deudores Detrimento Patrimonial Fondos por el monto de la sanción pecuniaria, con abono a Detrimento en Recursos Disponibles.",
+            "Reintegro parcial o total: se cargan las cuentas de disponibilidades con abono a Deudores Detrimento Patrimonial Fondos.",
+            "Intereses y reajustes de sentencia e incrementos sobre la deuda original: se contabilizan en los subgrupos Deudores Presupuestarios y Otros Ingresos Patrimoniales."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ajustes-a-disponibilidades",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ajustes-a-disponibilidades",
+          "texto": "La cuenta Detrimento en Recursos Disponibles es uno de los ajustes a disponibilidades de esa materia, que remite a la norma de Detrimento para su aplicación. La operación conjunta se entiende leída con ambas materias."
+        }
+      ]
+    },
+    {
+      "seccion_id": "de-detrimento-de-bienes",
+      "titulo": "Detrimento patrimonial de bienes según su causa",
+      "objetivo": "¿Cómo se registra el detrimento de bienes por pérdida o sustracción y por daño físico, y qué papel cumplen las cuentas de responsabilidad o derechos eventuales?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:9",
+        "cgr-resolucion-1-2026:letra:detrimento:9:a",
+        "cgr-resolucion-1-2026:letra:detrimento:9:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Como primer paso debe considerarse la causa que origina el detrimento patrimonial de bienes. Esa causa define el registro inicial y su articulación con otras normas."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Registro según causa",
+          "items": [
+            "Detrimento por pérdida o sustracción: se da de baja el activo reconociendo un gasto patrimonial por el valor libro. Simultáneamente se reconoce en cuentas de responsabilidad o derechos eventuales dicho monto mientras dure el proceso investigativo.",
+            "Detrimento patrimonial por daño físico a bienes de uso: se reconoce la pérdida por deterioro de valor conforme a la norma de Deterioro de Activos Generadores y no Generadores de Efectivo. Simultáneamente se reconoce en cuentas de responsabilidad o derechos eventuales el monto de la pérdida por deterioro mientras dure el proceso investigativo."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La pérdida por deterioro de bienes de uso se reconoce conforme a esa norma. La presente materia aplica su resultado sin desarrollar el criterio de deterioro por sí misma."
+        }
+      ]
+    },
+    {
+      "seccion_id": "de-responsabilidad-y-reposicion",
+      "titulo": "Responsabilidad y reposición de bienes",
+      "objetivo": "¿Qué ocurre cuando no hay mérito para perseguir responsabilidad y cómo se registra la reposición una vez acreditada la responsabilidad civil?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:10",
+        "cgr-resolucion-1-2026:numeral:detrimento:11",
+        "cgr-resolucion-1-2026:numeral:detrimento:12",
+        "cgr-resolucion-1-2026:letra:detrimento:12:a",
+        "cgr-resolucion-1-2026:letra:detrimento:12:b"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Comprobado fehacientemente que no existe mérito para perseguir la responsabilidad de los presuntos inculpados por caso fortuito o de causa mayor, se concluye que no existe deuda y se saldan las cuentas de responsabilidad o derechos eventuales registradas previamente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Acreditada la responsabilidad civil de los causantes mediante sentencia del Tribunal de Cuentas o de los Tribunales Ordinarios de Justicia, se constituye el deudor cargando la cuenta Deudores por el monto de la sanción pecuniaria con efecto en una cuenta de ingreso patrimonial."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Registro del reintegro, reposición o indemnización",
+          "items": [
+            "Reposición en dinero: se reconoce un deudor presupuestario con abono a un ingreso patrimonial.",
+            "Reposición en especies: se cargan las cuentas de activo correspondientes con abono a la cuenta de deudores."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "de-referencia",
+      "titulo": "Referencia",
+      "objetivo": "¿Cuál es la procedencia normativa declarada por la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:13"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma de Detrimento se ha desarrollado fundamentalmente a partir de las resoluciones Nos. 16 y 3, de 2015 y 2020, respectivamente, y sus modificaciones, ambas del Organismo Contralor. La referencia identifica los antecedentes internos y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "de-caso-detrimento-de-fondos",
+      "titulo": "Caso hipotético: detrimento de fondos con sentencia y reintegro parcial",
+      "objetivo": "¿Cómo se registra el detrimento inicial de fondos, la constitución del deudor por sentencia y un reintegro parcial con reajustes?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:detrimento:4",
+        "cgr-resolucion-1-2026:numeral:detrimento:6",
+        "cgr-resolucion-1-2026:numeral:detrimento:7",
+        "cgr-resolucion-1-2026:numeral:detrimento:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Detrimento de fondos desde la ocurrencia hasta el reintegro",
+          "supuestos": [
+            "Hechos hipotéticos: se comprueba un detrimento patrimonial de fondos por 50. El Tribunal de Cuentas confirma responsabilidad civil y fija una sanción pecuniaria de 60, que incluye reajustes por 10. El deudor reintegra después 20 en dinero. Las cifras son ilustrativas.",
+            "La entidad mantiene abiertas las acciones para determinar eventuales responsabilidades administrativas durante todo el proceso. Pregunta: ¿qué registros se reconocen en cada etapa?"
+          ],
+          "desarrollo": [
+            "Al ocurrir el detrimento: se carga Detrimento en Recursos Disponibles por 50 con abono a los conceptos contables que registran la parte del activo que sufrió la pérdida.",
+            "Con la sentencia: se constituye el deudor cargando Deudores Detrimento Patrimonial Fondos por 60, con abono a Detrimento en Recursos Disponibles. Los reajustes de la sentencia se contabilizan en los subgrupos Deudores Presupuestarios y Otros Ingresos Patrimoniales.",
+            "Al reintegrar 20 en dinero: se cargan las cuentas de disponibilidades con abono a Deudores Detrimento Patrimonial Fondos, quedando un saldo deudor pendiente de 40 en el supuesto."
+          ],
+          "resultado": "El ejemplo hipotético muestra la secuencia completa: detrimento inicial, constitución del deudor por sentencia con reajustes en las cuentas indicadas y reintegro parcial contra disponibilidades. Las cifras son ilustrativas y no establecen montos de sanción ni procedencia de los reajustes.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:detrimento:4",
+            "cgr-resolucion-1-2026:numeral:detrimento:6",
+            "cgr-resolucion-1-2026:numeral:detrimento:7",
+            "cgr-resolucion-1-2026:numeral:detrimento:8"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

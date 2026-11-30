@@ -1,0 +1,569 @@
+{
+ "tema_id": "propiedades-de-inversion",
+ "estado_revision_editorial": "lote_04_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Guía Propiedades de Inversión desde su alcance y concepto hasta reconocimiento, valorización inicial al costo y posterior al valor razonable, baja, deterioro, reclasificación, ejemplos oficiales, revelación y referencia. Distingue estas decisiones entre sí y frente a Bienes de Uso y Existencias solo donde la Resolución lo sustenta; conserva la nota al pie 3 y separa los tres ejemplos oficiales de dos casos pedagógicos hipotéticos con trazabilidad propia.",
+ "secciones": [
+ {
+ "seccion_id": "pi-alcance",
+ "titulo": "Alcance",
+ "objetivo": "¿A qué entidades se aplica la norma de Propiedades de Inversión?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:1"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma se aplica al Gobierno Central y a las Municipalidades. Este alcance comprende las reglas de clasificación, reconocimiento, medición, baja, reclasificación y revelación desarrolladas en el acápite; no convierte cualquier inmueble de esas entidades en propiedad de inversión."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "pi-concepto",
+ "titulo": "Concepto y delimitación frente a otras clases",
+ "objetivo": "¿Qué finalidad define una propiedad de inversión y cómo se distingue de un bien de uso o de un inmueble destinado a la venta ordinaria?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:2",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:3",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:4"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Son propiedades de inversión los bienes inmuebles —terrenos o edificaciones— mantenidos total o parcialmente para obtener rentas, plusvalía o ambos, en lugar de utilizarlos como bienes de uso o destinarlos a su venta en el curso normal de las operaciones. También se incluyen los inmuebles que no tienen un destino determinado. La clasificación depende, por tanto, de la finalidad o ausencia de destino, no solamente de que el activo sea un inmueble."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Inclusión y exclusión expresas",
+ "items": [
+ "La norma incluye los inmuebles entregados en arrendamiento operativo en régimen comercial.",
+ "Las propiedades destinadas al uso habitacional de los funcionarios no son propiedades de inversión: se clasifican como bienes de uso."
+ ]
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Ayuda comparativa para clasificar con hechos suficientes",
+ "columnas": [
+ "Finalidad o hecho observado",
+ "Propiedades de Inversión",
+ "Materia relacionada"
+ ],
+ "filas": [
+ [
+ "Rentas, plusvalía o ambos; o inmueble sin destino determinado",
+ "Corresponde al concepto del numeral 2, sin perjuicio de las condiciones de reconocimiento del numeral 5.",
+ "Bienes de Uso requiere control para producción, servicios, fines administrativos o arriendo de muebles y uso por más de un periodo (su numeral 2); las finalidades no deben confundirse."
+ ],
+ [
+ "Uso habitacional de funcionarios",
+ "Queda excluido expresamente de esta categoría.",
+ "La misma unidad ordena clasificarlo como bien de uso."
+ ],
+ [
+ "Venta en el curso normal de las operaciones",
+ "El numeral 2 separa este destino de la definición de propiedad de inversión.",
+ "Existencias contempla activos conservados para venta o distribución en el curso ordinario (letra c de su numeral 2)."
+ ],
+ [
+ "Arrendamiento operativo en régimen comercial",
+ "Está incluido de forma expresa.",
+ "No se extiende esa conclusión a otros arrendamientos sin examinar el régimen y los hechos."
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:numeral:bienes-de-uso:2",
+ "texto": "El numeral 2 de esta materia diferencia la tenencia para rentas o plusvalía del uso como bien de uso, y el numeral 4 clasifica expresamente las viviendas de funcionarios como bienes de uso; la definición relacionada pertenece a Bienes de Uso."
+ },
+ {
+ "tema_id": "existencias",
+ "unidad_id": "cgr-resolucion-1-2026:letra:existencias:2:c",
+ "texto": "La exclusión de inmuebles destinados a venta en el curso normal de las operaciones se relaciona con el destino de venta ordinaria descrito para existencias; no toda propiedad vendida era necesariamente una existencia antes de su baja."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-reconocimiento",
+ "titulo": "Reconocimiento",
+ "objetivo": "¿Qué condiciones deben cumplirse para reconocer el activo y cómo se trata un inmueble con partes de distinto uso?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:5",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:5:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:5:b",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:6"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El reconocimiento como activo exige dos condiciones acumulativas: que sea probable que los beneficios económicos o el potencial de servicio futuros asociados fluyan hacia la entidad (letra a del numeral 5), y que el costo o valor razonable pueda medirse fiablemente (letra b). Cumplir el concepto de propiedad de inversión no elimina estas condiciones."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Si una propiedad tiene partes significativas utilizadas como bien de uso y como propiedad de inversión, se aplica un criterio de proporcionalidad: una parte se reconoce como propiedad de inversión y la otra como bien de uso. La unidad exige distinguir las partes, pero no fija un porcentaje general ni una fórmula particular de reparto."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Clasificación de un inmueble mixto y contraste con otras materias",
+ "supuestos": [
+ "Hechos hipotéticos: una entidad controla un edificio con dos partes significativas y separables para el análisis: 60% se destina a oficinas administrativas propias y 40% se arrienda en régimen comercial. Los porcentajes son solo ilustrativos, no umbrales oficiales.",
+ "Se supone que para ambas partes es probable el flujo de beneficios económicos o potencial de servicio y que el costo o valor razonable puede medirse fiablemente.",
+ "Pregunta: ¿todo el inmueble es propiedad de inversión, todo es bien de uso o corresponde diferenciar sus partes?"
+ ],
+ "desarrollo": [
+ "La parte arrienda en régimen comercial responde a la finalidad de obtener rentas y está incluida expresamente por el numeral 3.",
+ "La parte usada para oficinas propias no tiene esa finalidad de inversión; se distingue del concepto del numeral 2 y se relaciona con Bienes de Uso.",
+ "Como ambas partes son significativas y tienen usos distintos, el numeral 6 exige aplicar proporcionalidad: 40% como propiedad de inversión y 60% como bien de uso, según los porcentajes supuestos.",
+ "Para la porción de inversión se verifican además las dos condiciones acumulativas del numeral 5, letras a y b; no se reconoce únicamente por existir un arriendo."
+ ],
+ "resultado": "Con los hechos hipotéticos, se reconoce proporcionalmente 40% como propiedad de inversión y 60% como bien de uso, una vez cumplidas las condiciones de reconocimiento. El caso no fija una regla porcentual para otras entidades ni clasifica un inmueble destinado a venta ordinaria como propiedad de inversión; ese destino requeriría el análisis separado indicado por el numeral 2 y la relación con Existencias.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:2",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:3",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:5",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:5:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:5:b",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:6"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 6 ordena reconocer como bien de uso la parte significativa del inmueble con ese destino y como propiedad de inversión la otra; cada porción queda bajo las reglas de su propia materia."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-valorizacion-inicial",
+ "titulo": "Valorización Inicial",
+ "objetivo": "¿Cuál es el costo inicial y qué reglas específicas se aplican en adquisiciones sin contraprestación, leasing financiero o pago diferido?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:7",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:8",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:9",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:10"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Las propiedades que cumplen las condiciones de reconocimiento se valorizan inicialmente al costo, en los mismos términos mencionados en la norma de Bienes de Uso. La remisión es expresa para la valorización inicial; no significa que el modelo posterior, la baja o la reclasificación de Bienes de Uso se trasladen automáticamente a esta materia."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Formas de adquisición con regla específica",
+ "items": [
+ "Transacción sin contraprestación, donación u otra: el costo es el valor razonable en la fecha de adquisición, conforme a Transferencias.",
+ "Leasing financiero: se reconoce según Arrendamientos por el menor entre el valor razonable de la propiedad y el valor presente de los pagos acordados, y se reconoce un pasivo por el mismo valor.",
+ "Pago diferido: el costo equivale al valor contado; la diferencia entre ese valor y el total de pagos se reconoce como gastos por intereses durante el periodo del crédito."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "La fuente no fija en esta sección tasas de descuento ni procedimientos adicionales para calcular el valor presente o el valor contado. Esas cifras no deben completarse con supuestos externos; corresponde aplicar las remisiones y hechos del acuerdo que la propia norma identifica."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 7 remite a Bienes de Uso únicamente para los términos del costo inicial. La medición posterior de Propiedades de Inversión está en sus numerales 11 a 14 y es distinta."
+ },
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 8 aplica Transferencias a las adquisiciones sin contraprestación o por donación y fija como costo el valor razonable en la fecha de adquisición."
+ },
+ {
+ "tema_id": "arrendamientos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+ "texto": "El numeral 9 remite a Arrendamientos el reconocimiento de la propiedad adquirida mediante leasing financiero y del pasivo asociado; no se desarrolla aquí esa norma."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-valorizacion-posterior",
+ "titulo": "Valorización Posterior",
+ "objetivo": "¿Con qué base y fuentes de valor se mide la propiedad en cada presentación y dónde se reconocen los cambios?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:11",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:12",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:13",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:14"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Todas las propiedades de inversión de una entidad se miden al valor razonable en cada fecha de presentación. Las ganancias o pérdidas por cambios en ese valor se incluyen en el resultado del periodo en que surgen, como ingreso o gasto patrimonial según corresponda. Esta regla posterior no debe sustituirse por los modelos de costo o revaluación propios de Bienes de Uso."
+ },
+ {
+ "tipo": "pasos",
+ "titulo": "Jerarquía de determinación del valor razonable para esta norma",
+ "items": [
+ "En primera instancia, el valor asignado mediante tasación comercial, si se dispone de ella.",
+ "Una metodología aprobada por la Contraloría General de la República.",
+ "En su defecto, el avalúo fiscal vigente.",
+ "La política contable utilizada debe ser uniforme para cada clase de activo."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Cuando el valor razonable corresponde al avalúo fiscal, la propiedad se revalúa anualmente con el monto del avalúo fiscal actualizado del segundo semestre. La fuente no establece en esta sección una frecuencia distinta para tasación comercial ni autoriza a importar la frecuencia de cinco años prevista en Bienes de Uso."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Del costo inicial al valor razonable posterior",
+ "columnas": [
+ "Momento",
+ "Regla de Propiedades de Inversión",
+ "Efecto principal"
+ ],
+ "filas": [
+ [
+ "Reconocimiento inicial",
+ "Costo en los términos de Bienes de Uso, con reglas especiales de los numerales 8 a 10.",
+ "Determina el valor inicial del activo que cumple el numeral 5."
+ ],
+ [
+ "Cada fecha de presentación",
+ "Valor razonable conforme a la jerarquía del numeral 13.",
+ "El cambio se reconoce en resultados del periodo como ingreso o gasto patrimonial."
+ ],
+ [
+ "Actualización anual con avalúo fiscal",
+ "Avalúo fiscal actualizado del segundo semestre cuando esa es la base del valor razonable.",
+ "Mantiene la medición posterior conforme a la fuente de valor seleccionada."
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "politicas-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+ "texto": "El numeral 13 exige uniformidad de la política contable para cada clase de activo; esta relación no traslada la jerarquía de valor razonable de Bienes de Uso, cuyo orden es distinto."
+ },
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "La relación inicial del numeral 7 no continúa en la medición posterior: esta materia exige valor razonable en cada presentación y resultados por sus cambios (numerales 11 y 12), sin trasladar automáticamente los modelos de Bienes de Uso."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-baja",
+ "titulo": "Baja de Propiedades de Inversión",
+ "objetivo": "¿Cuándo sale la propiedad de las cuentas, a qué valor se disminuye y cómo se reconocen los resultados y cobros asociados?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:15",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:16",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:16:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:16:b",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:17",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:18",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:19",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:20"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Las disminuciones se contabilizan al valor libro existente cuando se origina la operación. La baja de las cuentas procede por venta, permuta o donación (letra a del numeral 16), o cuando no se espera obtener beneficios económicos futuros por el uso (letra b). Estas causales no incluyen un mero cambio de función, que tiene su propia sección de reclasificación."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Efectos de las distintas operaciones de baja",
+ "items": [
+ "Venta: la utilidad o pérdida es la diferencia entre ingresos netos de la transacción y valor libro; se reconoce como ingreso o gasto patrimonial del periodo.",
+ "Venta con arrendamiento posterior —leaseback—: para el resultado se aplica la norma de Arrendamientos.",
+ "Cuenta por cobrar originada por la venta: se reconoce a valor razonable. Si el pago se recibe en ejercicios futuros, la contraprestación se reconoce al equivalente de su precio contado y la diferencia con el valor de la contraprestación se reconoce como ingreso por intereses usando la tasa de interés efectiva, conforme a Instrumentos Financieros.",
+ "Baja definitiva por inutilidad y sin posibilidad de beneficio económico futuro o potencial de servicio: se contabiliza como gasto patrimonial."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Baja y reclasificación no son equivalentes. En la baja desaparece la propiedad de sus cuentas por las causales del numeral 16; en la reclasificación continúa reconocida bajo otra categoría por un cambio de función (numerales 22 y 23). Tampoco toda disminución de valor implica una baja: debe acreditarse la operación o causal correspondiente."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "arrendamientos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+ "texto": "El numeral 18 remite a Arrendamientos el resultado de una venta con arrendamiento posterior; esta guía no desarrolla ese cálculo."
+ },
+ {
+ "tema_id": "instrumentos-financieros",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+ "texto": "El numeral 19 remite a Instrumentos Financieros el uso de la tasa de interés efectiva para el ingreso por intereses de una venta con pago diferido; no se inventan tasas ni fórmulas en esta sección."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-deterioro",
+ "titulo": "Deterioro",
+ "objetivo": "¿Qué remisión contiene la norma y qué precisión introduce la nota al pie 3 para propiedades medidas al valor razonable?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:21",
+ "cgr-resolucion-1-2026:nota:3"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "El numeral 21 remite la aplicación del deterioro a la norma de Deterioro de Activos Generadores y no Generadores de Efectivo. La nota al pie 3, asociada al acápite en la página 80, precisa que las propiedades de inversión medidas al valor razonable no están sujetas a la aplicación de deterioro y remite a los numerales 12 y 13 de esa norma de Deterioro."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "La precisión de la nota 3 debe leerse junto con la medición al valor razonable en cada fecha de presentación y el reconocimiento de sus cambios en resultados. No corresponde añadir una pérdida por deterioro a una propiedad medida al valor razonable ni confundir esa medición con una baja o una reclasificación. La nota se conserva como nota al pie, no como un numeral de la sección."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "El numeral 21 y la nota al pie 3 remiten a la norma de Deterioro; la nota excluye de esa aplicación a las propiedades medidas al valor razonable y cita específicamente los numerales 12 y 13 de la norma relacionada."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-reclasificacion",
+ "titulo": "Reclasificación",
+ "objetivo": "¿Qué cambios de uso originan una reclasificación, a qué valor se reconoce y qué tratamiento se aplica hasta la fecha del cambio?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:22",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:23"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Si una propiedad de inversión cambia su función principal y pasa a ser bien de uso, debe reclasificarse en esa categoría, en el concepto que corresponda según su naturaleza y al valor libro existente al momento del cambio de uso. El activo no se da de baja por esa sola transformación: cambia la categoría bajo la cual continúa reconocido."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "En el sentido inverso, si una propiedad ocupada por el dueño se convierte en propiedad de inversión que se contabilizará al valor razonable, se aplica Bienes de Uso hasta la fecha del cambio. La diferencia entre el valor libro bajo esa norma y el valor razonable a esa fecha se trata de la misma forma que una revaluación. Esta regla pertenece al cambio de uso; no se aplica a una venta ni a una baja por ausencia de beneficios."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Tres hechos distintos: venta, cambio de uso y evaluación de deterioro",
+ "supuestos": [
+ "Hechos hipotéticos sobre tres inmuebles independientes: A se vende con ingresos netos ilustrativos de 120 y valor libro de 100; B deja de arrendarse comercialmente y pasa a cumplir función administrativa principal; C se mide al valor razonable y presenta un indicio que la entidad examina como posible deterioro.",
+ "Las cifras de A son puramente ilustrativas. En B existe un cambio efectivo de función principal. En C no se supone una venta ni un cambio de uso.",
+ "Pregunta: ¿qué hecho produce baja, cuál reclasificación y cómo opera la remisión de deterioro?"
+ ],
+ "desarrollo": [
+ "A: la venta es causal de baja (letra a del numeral 16). La disminución se contabiliza al valor libro existente y la diferencia de 20 entre ingresos netos de 120 y valor libro de 100 es una utilidad reconocida como ingreso patrimonial del periodo.",
+ "B: el cambio de función principal a bien de uso exige reclasificación al valor libro del momento del cambio y en el concepto correspondiente a su naturaleza. No hay venta, permuta, donación ni ausencia esperada de beneficios que configure la baja del numeral 16.",
+ "C: el numeral 21 remite a la norma de Deterioro, pero la nota al pie 3 establece que las propiedades medidas al valor razonable no están sujetas a deterioro. Su medición sigue los numerales 11 a 13; el indicio no se convierte en una baja ni en una reclasificación."
+ ],
+ "resultado": "Bajo estos hechos hipotéticos, A se da de baja con una utilidad ilustrativa de 20; B se reclasifica a bien de uso al valor libro sin baja por ese cambio; y C no recibe una aplicación adicional de deterioro mientras se mida al valor razonable, conforme a la nota 3. La conclusión no extiende la venta de A a los otros casos ni crea criterios de deterioro fuera de la remisión oficial.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:15",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:16",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:16:a",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:17",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:21",
+ "cgr-resolucion-1-2026:nota:3",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:22",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:11",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:12",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:13"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 22 reclasifica a Bienes de Uso al cambiar la función principal; el numeral 23 aplica esa norma hasta que una propiedad ocupada por el dueño cambia a inversión y trata la diferencia a esa fecha como una revaluación."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-ejemplos-oficiales",
+ "titulo": "Algunos ejemplos de Propiedades de Inversión —ejemplos oficiales—",
+ "objetivo": "¿Qué tres casos enumera literalmente la Resolución como ejemplos de esta categoría?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:24",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:b",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:24:c"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Los siguientes son ejemplos oficiales incluidos en el numeral 24 de la Resolución, no casos pedagógicos creados por la aplicación. Se mantienen separados de los bloques rotulados como hipotéticos y no alteran su procedencia."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Casos del numeral 24",
+ "items": [
+ "Un terreno mantenido para obtener plusvalías a largo plazo y no para venderlo dentro del curso ordinario de las operaciones (letra a).",
+ "Un inmueble o terreno sin un destino determinado (letra b).",
+ "Un inmueble propiedad de la entidad destinado a arriendo en régimen comercial (letra c)."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Estos ejemplos ilustran el concepto del numeral 2 y la inclusión del numeral 3: plusvalía sin venta ordinaria, ausencia de destino y arriendo comercial. No sustituyen las condiciones de reconocimiento del numeral 5 ni autorizan a clasificar otros inmuebles sin conocer su finalidad."
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "pi-informacion-revelar",
+ "titulo": "Información a Revelar",
+ "objetivo": "¿Qué criterios, valoraciones, resultados, obligaciones y movimientos deben revelarse, sin omitir las dieciséis unidades de esta sección?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:25",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:26",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:27",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:28",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:28:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:28:b",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:28:c",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:29",
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:30",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:a",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:b",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:c",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:d",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:e",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:f",
+ "cgr-resolucion-1-2026:letra:propiedades-de-inversion:30:g"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "lista",
+ "titulo": "Criterios de clasificación y proporcionalidad",
+ "items": [
+ "Deben revelarse los criterios para distinguir las propiedades de inversión de los bienes de uso y de las propiedades mantenidas para vender o distribuir sin contraprestación o por contraprestación insignificante en el curso normal de las actividades.",
+ "Cuando no resulte clara la distinción, deben indicarse los criterios usados para definir la proporción que diferencia los rubros, analizando en particular las propiedades mantenidas en arrendamiento operativo."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Si se efectúa una revaluación comercial, deben revelarse los métodos e hipótesis significativas usados para determinar el valor razonable; si se basó en evidencias de mercado o en otros factores significativos por la naturaleza de las propiedades y la falta de datos comparables, detallando estos últimos; y si intervino un perito independiente con capacidad profesional reconocida y experiencia reciente en la localidad y categoría. Si se utilizó otro tipo de profesional, ese hecho también se revela."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Montos reconocidos en resultados ",
+ "columnas": [
+ "Asunto",
+ "Información requerida",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Arriendos",
+ "Ingresos por arriendo provenientes de propiedades de inversión.",
+ "Letra a"
+ ],
+ [
+ "Operación de propiedades que generaron arriendos",
+ "Gastos de operación, incluidas reparaciones y mantenimientos, de propiedades que generaron ingresos por arriendo durante el periodo.",
+ "Letra b"
+ ],
+ [
+ "Operación de propiedades que no generaron arriendos",
+ "Gastos de operación, incluidas reparaciones y mantenimientos, de propiedades que no generaron ingresos por arriendo durante el periodo.",
+ "Letra c"
+ ]
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "También deben revelarse las obligaciones contractuales para adquisición o por reparaciones, mantenimiento o mejoras. Esta revelación se mantiene separada de los gastos de operación del numeral 28."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La entidad que aplique el modelo del valor razonable debe revelar una conciliación del valor en libros al inicio y al final del periodo. La conciliación comprende las siete categorías siguientes, sin sustituirlas por una variación neta única."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Componentes de la conciliación del valor en libros ",
+ "columnas": [
+ "Movimiento",
+ "Contenido requerido",
+ "Unidad"
+ ],
+ "filas": [
+ [
+ "Adquisiciones y erogaciones",
+ "Incrementos por adquisiciones y erogaciones capitalizables reconocidos en el valor en libros del activo.",
+ "Letra a"
+ ],
+ [
+ "Combinaciones",
+ "Adiciones por adquisiciones mediante combinaciones del sector público de entidades.",
+ "Letra b"
+ ],
+ [
+ "Disminuciones",
+ "Disminuciones por ventas, donaciones o castigo de bienes.",
+ "Letra c"
+ ],
+ [
+ "Valor razonable",
+ "Pérdidas o ganancias netas de los ajustes al valor razonable.",
+ "Letra d"
+ ],
+ [
+ "Reclasificaciones",
+ "Traspasos hacia y desde bienes de uso por reclasificación.",
+ "Letra e"
+ ],
+ [
+ "Correcciones y cambios",
+ "Ajustes por corrección de errores o cambio de políticas.",
+ "Letra f"
+ ],
+ [
+ "Construcción o mejora",
+ "Propiedades en construcción o mejoradas para su uso futuro como propiedades de inversión.",
+ "Letra g"
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "bienes-de-uso",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+ "texto": "El numeral 25 exige revelar los criterios que distinguen esta categoría de Bienes de Uso, y la letra e del numeral 30 exige mostrar los traspasos hacia y desde esa materia; ambas referencias son explícitas."
+ },
+ {
+ "tema_id": "existencias",
+ "unidad_id": "cgr-resolucion-1-2026:letra:existencias:2:c",
+ "texto": "El numeral 25 relaciona la distinción con propiedades mantenidas para vender o distribuir sin contraprestación o por contraprestación insignificante en el curso normal, destino descrito por la letra c del numeral 2 de Existencias."
+ }
+ ]
+ },
+ {
+ "seccion_id": "pi-referencia",
+ "titulo": "Referencia",
+ "objetivo": "¿Qué antecedente de desarrollo declara la propia norma de Propiedades de Inversión?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:propiedades-de-inversion:31"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma declara que se desarrolló fundamentalmente a partir de la NICSP 16 Propiedades de Inversión, contenida en la edición 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público. Esta guía conserva la referencia declarada, pero no utiliza ese instrumento para añadir reglas o completar vacíos."
+ }
+ ],
+ "relaciones": []
+ }
+ ]
+}

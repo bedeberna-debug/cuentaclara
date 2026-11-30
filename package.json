@@ -1,0 +1,23 @@
+{
+  "name": "aplicacion-normativa-contable-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo local de consulta normativa y planes de cuentas 2027",
+  "scripts": {
+    "dev": "node servidor.mjs",
+    "generar": "python scripts/generar_datos.py",
+    "generar:normativa": "python scripts/generar_normativa_guiada.py",
+    "controlar": "python scripts/controlar_integracion.py",
+    "controlar:normativa": "python scripts/controlar_normativa_guiada.py",
+    "probar:normativa": "python scripts/probar_normativa_guiada_5.py",
+    "controlar:lote01": "python scripts/controlar_lote_01_marco_conceptual.py",
+    "probar:lote01": "node scripts/probar_lote_01_marco_conceptual.js",
+    "controlar:7a": "python scripts/controlar_anexo_7a_mapa_lectura.py",
+    "linea-base:7a": "node scripts/medir_linea_base_7a.js",
+    "controlar:7b": "python scripts/controlar_anexo_7b_lector_secciones.py",
+    "linea-base:7b": "node scripts/medir_linea_base_7b.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

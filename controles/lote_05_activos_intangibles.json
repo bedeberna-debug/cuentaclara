@@ -1,0 +1,1292 @@
+{
+  "estado": "lote_05_activos_intangibles_operativo",
+  "resultado_general": "superado",
+  "lote": "05_activos_intangibles",
+  "alcance": "Integración editorial de Activos Intangibles: 160 unidades, 21 secciones oficiales y páginas 67–77; 12 secciones guiadas y cuatro casos hipotéticos; sin desarrollo de los otros 34 acápites pendientes.",
+  "precondicion_lote_04": {
+    "estado": "lote_04_activos_mediciones_especificas_operativo",
+    "resultado_general": "superado",
+    "metricas_finales": {
+      "paginas": 234,
+      "unidades": 3005,
+      "definiciones_glosario": 120,
+      "referencias": 186,
+      "referencias_internas": 169,
+      "referencias_externas": 17,
+      "acapites": 44,
+      "materias_piloto": 3,
+      "materias_detalladas": 9,
+      "acapites_explicacion_pendiente": 35
+    }
+  },
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_11_activos_intangibles",
+    "archivos": 210,
+    "bytes": 84111445,
+    "disponible": true
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 9,
+    "acapites_explicacion_pendiente": 35
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 10,
+    "acapites_explicacion_pendiente": 34
+  },
+  "cobertura_editorial": {
+    "secciones_guiadas": 12,
+    "ejemplos_hipoteticos": 4,
+    "unidades_disponibles": 160,
+    "unidades_sustantivas": 138,
+    "unidades_citadas": 138,
+    "unidades_faltantes": [],
+    "relaciones": 14,
+    "generacion_interna_descendientes": 31,
+    "revelar_descendientes": 23,
+    "paginas": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ]
+  },
+  "archivos_modificados": [
+    "LEEME.md",
+    "contenido/normativa_guiada/mapa_temas.json",
+    "controles/ajustes_interaccion_6.json",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/matriz_contenido_normativa_guiada.json",
+    "controles/visuales_6/02_selector_minimizado.png",
+    "controles/visuales_6/04_plan_municipal_dirigido.png",
+    "controles/visuales_6/05_procedimientos_pills.png",
+    "data/normativa_guiada.json",
+    "js/data.js",
+    "scripts/generar_normativa_guiada.py"
+  ],
+  "archivos_nuevos": [
+    "contenido/normativa_guiada/activos_intangibles.json",
+    "controles/lote_05_activos_intangibles.json",
+    "controles/navegador_lote_05_activos_intangibles.json",
+    "controles/pre_11_activos_intangibles_hashes.json",
+    "controles/regresiones_lote_05_activos_intangibles.json",
+    "controles/visuales_11/00_portada_10_34_1440.png",
+    "controles/visuales_11/01_materia_editorial_1440.png",
+    "controles/visuales_11/02_caso_sitios_web_1440.png",
+    "controles/visuales_11/03_tabla_vida_util_1440.png",
+    "controles/visuales_11/04_parrafo_valorizacion_1440.png",
+    "controles/visuales_11/05_romano_ficha_1440.png",
+    "controles/visuales_11/06_revelar_expandida_1440.png",
+    "controles/visuales_11/07_seccion_sin_descendientes_1440.png",
+    "controles/visuales_11/08_ficha_referencia_escritorio.png",
+    "controles/visuales_11/09_movil_375_ficha_inline.png",
+    "controles/visuales_11/10_offline_file_ejemplo.png",
+    "scripts/controlar_lote_05_activos_intangibles.py",
+    "scripts/probar_lote_05_activos_intangibles.js"
+  ],
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "nueve_editoriales_anteriores": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+      "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+      "bienes_de_uso.json": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b",
+      "existencias.json": "ad30060ecde86c38cb9e98a1a92ebb82895fd8dbb75d4b0c8900b0f9927a7290",
+      "propiedades_de_inversion.json": "c623fa3b6669c81a9428aa65da684d8ac5402ab72aca27843297dfea2677ce1c",
+      "costo_estudios_proyectos_programas_inversion.json": "31eb9d9d0b8181acbb7389327d96cf14a2bcf036cb231e9432ea890ce1a3e3f2"
+    }
+  },
+  "controles": [
+    {
+      "id": "precondicion_lote_04",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "lote_04_activos_mediciones_especificas_operativo",
+        "metricas": {
+          "paginas": 234,
+          "unidades": 3005,
+          "definiciones_glosario": 120,
+          "referencias": 186,
+          "referencias_internas": 169,
+          "referencias_externas": 17,
+          "acapites": 44,
+          "materias_piloto": 3,
+          "materias_detalladas": 9,
+          "acapites_explicacion_pendiente": 35
+        },
+        "hash_inicial_coincide": true
+      }
+    },
+    {
+      "id": "respaldo_previo_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_11_activos_intangibles",
+        "archivos": 210,
+        "bytes": 84111445,
+        "comparacion_inicial": true
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "nueve_editoriales_anteriores_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": {
+          "esperado": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+          "actual": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9"
+        },
+        "estimaciones_contables.json": {
+          "esperado": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+          "actual": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817"
+        },
+        "politicas_contables.json": {
+          "esperado": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+          "actual": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+        },
+        "marco_conceptual.json": {
+          "esperado": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+          "actual": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+        },
+        "instrumentos_financieros.json": {
+          "esperado": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+          "actual": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+        },
+        "bienes_de_uso.json": {
+          "esperado": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b",
+          "actual": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b"
+        },
+        "existencias.json": {
+          "esperado": "ad30060ecde86c38cb9e98a1a92ebb82895fd8dbb75d4b0c8900b0f9927a7290",
+          "actual": "ad30060ecde86c38cb9e98a1a92ebb82895fd8dbb75d4b0c8900b0f9927a7290"
+        },
+        "propiedades_de_inversion.json": {
+          "esperado": "c623fa3b6669c81a9428aa65da684d8ac5402ab72aca27843297dfea2677ce1c",
+          "actual": "c623fa3b6669c81a9428aa65da684d8ac5402ab72aca27843297dfea2677ce1c"
+        },
+        "costo_estudios_proyectos_programas_inversion.json": {
+          "esperado": "31eb9d9d0b8181acbb7389327d96cf14a2bcf036cb231e9432ea890ce1a3e3f2",
+          "actual": "31eb9d9d0b8181acbb7389327d96cf14a2bcf036cb231e9432ea890ce1a3e3f2"
+        }
+      }
+    },
+    {
+      "id": "nueve_editoriales_respaldo_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+        "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+        "bienes_de_uso.json": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b",
+        "existencias.json": "ad30060ecde86c38cb9e98a1a92ebb82895fd8dbb75d4b0c8900b0f9927a7290",
+        "propiedades_de_inversion.json": "c623fa3b6669c81a9428aa65da684d8ac5402ab72aca27843297dfea2677ce1c",
+        "costo_estudios_proyectos_programas_inversion.json": "31eb9d9d0b8181acbb7389327d96cf14a2bcf036cb231e9432ea890ce1a3e3f2"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_finales_10_34",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 10,
+        "acapites_explicacion_pendiente": 34
+      }
+    },
+    {
+      "id": "activos_intangibles_160_unidades_composicion_paginas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 160,
+        "sustantivas": 138,
+        "paginas": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "tipos": {
+          "acapite": 1,
+          "seccion": 21,
+          "numeral": 77,
+          "letra": 54,
+          "parrafo": 1,
+          "numeral_romano": 6
+        }
+      }
+    },
+    {
+      "id": "cobertura_global_una_sola_materia",
+      "resultado": "superado",
+      "detalle": {
+        "asignaciones": 3005,
+        "unicas": 3005
+      }
+    },
+    {
+      "id": "estados_editoriales_y_raices",
+      "resultado": "superado",
+      "detalle": {
+        "pilotos": [
+          "errores",
+          "estimaciones-contables",
+          "politicas-contables"
+        ],
+        "detalladas": [
+          "activos-intangibles",
+          "bienes-de-uso",
+          "costo-de-estudios-proyectos-y-programas-de-inversion",
+          "errores",
+          "estimaciones-contables",
+          "existencias",
+          "instrumentos-financieros",
+          "marco-conceptual",
+          "politicas-contables",
+          "propiedades-de-inversion"
+        ],
+        "pendientes": 34,
+        "raices_detalladas": []
+      }
+    },
+    {
+      "id": "sin_desarrollo_de_otras_materias",
+      "resultado": "superado",
+      "detalle": []
+    },
+    {
+      "id": "esquema_diez_materias",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 10,
+        "errores": []
+      }
+    },
+    {
+      "id": "fuentes_principales_relaciones_y_estados",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "cobertura_editorial_138_unidades_sustantivas",
+      "resultado": "superado",
+      "detalle": {
+        "citadas": 138,
+        "faltantes": [],
+        "externas": [],
+        "relaciones": 14
+      }
+    },
+    {
+      "id": "doce_secciones_y_cuatro_ejemplos",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": 12,
+        "ejemplos": 4,
+        "ubicaciones": [
+          "ai-adquisicion-y-generacion-interna",
+          "ai-valorizacion-inicial",
+          "ai-deterioro-y-disminuciones",
+          "ai-sitios-web"
+        ]
+      }
+    },
+    {
+      "id": "generacion_interna_31_descendientes_cubiertos",
+      "resultado": "superado",
+      "detalle": {
+        "descendientes": 31,
+        "fuentes_seccion": 32,
+        "nota": "La sección editorial combina adquisición separada (numeral 18) y los 31 descendientes de generación interna."
+      }
+    },
+    {
+      "id": "parrafo_valorizacion_conservado_y_citado",
+      "resultado": "superado",
+      "detalle": {
+        "id": "cgr-resolucion-1-2026:parrafo:activos-intangibles:001",
+        "padre": "cgr-resolucion-1-2026:seccion:activos-intangibles:valorizacion-inicial",
+        "texto": "Los desembolsos que no están directamente relacionados se consideran gastos."
+      }
+    },
+    {
+      "id": "seis_romanos_jerarquia_y_fuentes",
+      "resultado": "superado",
+      "detalle": {
+        "romanos": [
+          "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:i",
+          "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:ii",
+          "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:iii",
+          "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:iv",
+          "cgr-resolucion-1-2026:romano:activos-intangibles:75:c:i",
+          "cgr-resolucion-1-2026:romano:activos-intangibles:75:c:ii"
+        ]
+      }
+    },
+    {
+      "id": "revelar_23_unidades_agrupadas_sin_omision",
+      "resultado": "superado",
+      "detalle": {
+        "descendientes": 23,
+        "fuentes": 23
+      }
+    },
+    {
+      "id": "principales_tipos_rotulo_sin_descendientes",
+      "resultado": "superado",
+      "detalle": {
+        "id": "cgr-resolucion-1-2026:seccion:activos-intangibles:principales-tipos-de-intangibles",
+        "hijos": 0
+      }
+    },
+    {
+      "id": "tabla_vida_finita_e_indefinida",
+      "resultado": "superado",
+      "detalle": {
+        "columnas": [
+          "Aspecto",
+          "Vida útil finita",
+          "Vida útil indefinida"
+        ],
+        "filas": 6
+      }
+    },
+    {
+      "id": "REF_00054_numeral_57_a_deterioro",
+      "resultado": "superado",
+      "detalle": {
+        "id": "REF-00054",
+        "unidad_origen_id": "cgr-resolucion-1-2026:numeral:activos-intangibles:57",
+        "pagina_pdf": 74,
+        "tipo_mencion": "norma denominada",
+        "texto_mencion": "norma de \nDeterioro de Activos Generadores y no Generadores de Efectivo",
+        "numero_citado": null,
+        "ambito": "interno",
+        "unidad_destino_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+        "estado_resolucion": "resuelta",
+        "criterio": "Denominación literal del acápite de destino."
+      }
+    },
+    {
+      "id": "remisiones_literales_no_corregidas_con_fuente_externa",
+      "resultado": "superado",
+      "detalle": "Se conservan expresamente las remisiones de 26 d a 19 y de 40 a 33, con sus límites visibles"
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "superado",
+      "detalle": {
+        "entradas": 112,
+        "nuevas": 16,
+        "errores": []
+      }
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "Normativa, Normativa guiada y descargas reproducidas en js/data.js"
+    },
+    {
+      "id": "sin_fuentes_o_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": "El contenido editorial nuevo no incorpora URL ni fuentes externas"
+    },
+    {
+      "id": "preservacion_frente_respaldo",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_lote": [
+          "LEEME.md",
+          "contenido/normativa_guiada/mapa_temas.json",
+          "controles/ajustes_interaccion_6.json",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/matriz_contenido_normativa_guiada.json",
+          "controles/visuales_6/02_selector_minimizado.png",
+          "controles/visuales_6/04_plan_municipal_dirigido.png",
+          "controles/visuales_6/05_procedimientos_pills.png",
+          "data/normativa_guiada.json",
+          "js/data.js",
+          "scripts/generar_normativa_guiada.py"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_criticos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": [
+          "index.html",
+          "app.html",
+          "js/cuentas.js",
+          "js/app.js",
+          "servidor.mjs",
+          "js/modules/clasificador.js",
+          "js/modules/home.js",
+          "js/modules/normativa.js",
+          "js/modules/plan_municipal.js",
+          "js/modules/plan_publico.js",
+          "js/modules/procedimientos_municipal.js",
+          "js/modules/procedimientos_publico.js"
+        ],
+        "nota": "Entrada, shell, cuentas, servidor y módulos JS sin cambios"
+      }
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 9,
+        "errores": []
+      }
+    },
+    {
+      "id": "contadores_derivados_y_estados_compatibles",
+      "resultado": "superado",
+      "detalle": "Contadores desde mapa; estados y rótulo hipotético procesados genéricamente"
+    },
+    {
+      "id": "generacion_completa_repetible",
+      "resultado": "superado",
+      "detalle": {
+        "identica": true,
+        "error": null,
+        "primera": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "a563c3afe349b9e9bbda7686332ad12af4fb74819b251d70e288e421ac2eb206",
+          "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+          "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+          "js/data.js": "27aec5adf44abbd03fe9a39e3a12801ba6d014a8ffedd0c36c35083ad5caea3a"
+        },
+        "segunda": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "a563c3afe349b9e9bbda7686332ad12af4fb74819b251d70e288e421ac2eb206",
+          "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+          "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+          "js/data.js": "27aec5adf44abbd03fe9a39e3a12801ba6d014a8ffedd0c36c35083ad5caea3a"
+        }
+      }
+    },
+    {
+      "id": "hashes_despues_de_regenerar",
+      "resultado": "superado",
+      "detalle": "Fuentes canónicas y nueve editoriales anteriores permanecen invariables tras dos generaciones"
+    },
+    {
+      "id": "pruebas_navegador_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado",
+        "pruebas": 48
+      }
+    },
+    {
+      "id": "regresiones_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "anexos_7a_7b_conservados",
+      "resultado": "superado",
+      "detalle": {
+        "anexo_7a": "anexo_7a_mapa_y_lectura_oficial_operativo",
+        "anexo_7b": "anexo_7b_lector_y_secciones_operativo",
+        "nota": "Informes vigentes; sus scripts no se reejecutan porque hardcodean métricas 4/40 anteriores a los lotes editoriales."
+      }
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "a563c3afe349b9e9bbda7686332ad12af4fb74819b251d70e288e421ac2eb206",
+      "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+      "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+      "js/data.js": "27aec5adf44abbd03fe9a39e3a12801ba6d014a8ffedd0c36c35083ad5caea3a"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "a563c3afe349b9e9bbda7686332ad12af4fb74819b251d70e288e421ac2eb206",
+      "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+      "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+      "js/data.js": "27aec5adf44abbd03fe9a39e3a12801ba6d014a8ffedd0c36c35083ad5caea3a"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "base_http": "http://127.0.0.1:7319",
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "materia": "activos-intangibles",
+    "pruebas": [
+      {
+        "id": "portada_activos_intangibles_10_34",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "acceso": true,
+          "contadores": [
+            "3.005",
+            "10",
+            "34"
+          ]
+        }
+      },
+      {
+        "id": "captura_00_portada_10_34_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 107308
+        }
+      },
+      {
+        "id": "editorial_estado_indice_12_secciones_orden",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "enlaces": [
+            "ai-alcance-y-concepto",
+            "ai-control-y-reconocimiento",
+            "ai-adquisicion-y-generacion-interna",
+            "ai-valorizacion-inicial",
+            "ai-erogaciones-capitalizables",
+            "ai-valorizacion-posterior-y-amortizacion",
+            "ai-deterioro-y-disminuciones",
+            "ai-sistemas-y-licencias",
+            "ai-sitios-web",
+            "ai-patentes-autor-y-agua",
+            "ai-informacion-a-revelar",
+            "ai-referencia"
+          ],
+          "resumen": "Guía Activos Intangibles para Gobierno Central y Municipalidades: alcance, identificabilidad, control y reconocimiento; adquisición separada y generación interna con investigación, desarrollo y costos atribuibles; valorización inicial y posterior; erogaciones capitalizables; vida útil finita e indefinida y amortización; deterioro y bajas; particularidades de sistemas de información, licencias, sitios web, patentes, derechos de autor y aprovechamientos de agua; información a revelar y referencia oficial. Incluye cuatro casos hipotéticos trazados a las unidades de esta materia, sin importar reglas, vidas útiles ni parámetros externos.",
+          "oficial": true,
+          "articulos": 1
+        }
+      },
+      {
+        "id": "captura_01_materia_editorial_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 130373
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_ai-adquisicion-y-generacion-interna",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ai-adquisicion-y-generacion-interna",
+          "ejemplos": 1,
+          "rotulo": "Caso hipotético e ilustrativo",
+          "fuentes": 14,
+          "supuestos": "Supuestos",
+          "desarrollo": "Desarrollo",
+          "pregunta": true,
+          "resultado": "Con estos hechos hipotéticos, el gasto de investigación es 30, el costo de desarrollo directamente atribuible asciende a 65 y la capacitación de 8 es gasto. La conclusión depende de la separación documentada de fases, de la fecha supuesta de cumplimiento y de que todos los criterios y el umbral se satisfagan; si no fuera posible distinguir investigación y desarrollo o medirlas en un sistema de costos, el numeral 23 exigiría tratar los desembolsos como investigación. Las cifras son exclusivamente ilustrativas."
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_ai-valorizacion-inicial",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ai-valorizacion-inicial",
+          "ejemplos": 1,
+          "rotulo": "Caso hipotético e ilustrativo",
+          "fuentes": 13,
+          "supuestos": "Supuestos",
+          "desarrollo": "Desarrollo",
+          "pregunta": true,
+          "resultado": "Bajo los hechos hipotéticos se reconoce un intangible por 110 y un gasto por capacitación de 20; el desembolso total de la operación es 130. La conclusión se limita a esta licencia controlada, no periódica, con servicios identificados y con todos los criterios y el umbral cumplidos. No fija un valor oficial de UTM ni convierte las cifras ilustrativas en parámetros normativos."
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_ai-deterioro-y-disminuciones",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ai-deterioro-y-disminuciones",
+          "ejemplos": 1,
+          "rotulo": "Caso hipotético e ilustrativo",
+          "fuentes": 8,
+          "supuestos": "Supuestos",
+          "desarrollo": "Desarrollo",
+          "pregunta": true,
+          "resultado": "Con los hechos hipotéticos, A continúa su amortización, B se evalúa bajo la norma de Deterioro sin anticipar un resultado y C se da de baja por venta. La conclusión no transforma toda disminución de valor en baja ni toda baja en deterioro, y no proporciona importes o procedimientos que esta materia no desarrolla."
+        }
+      },
+      {
+        "id": "ejemplo_hipotetico_ai-sitios-web",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ai-sitios-web",
+          "ejemplos": 1,
+          "rotulo": "Caso hipotético e ilustrativo",
+          "fuentes": 9,
+          "supuestos": "Supuestos",
+          "desarrollo": "Desarrollo",
+          "pregunta": true,
+          "resultado": "Con los hechos hipotéticos, planificación y contenido son gastos; desarrollo de aplicación e infraestructura tecnológica y diseño gráfico integran el costo. Si el sitio hubiera sido desarrollado solo o fundamentalmente para promoción propia, el numeral 66 llevaría todos sus desembolsos de desarrollo a gasto. La conclusión se limita a las fases descritas y no añade vidas útiles ni importes."
+        }
+      },
+      {
+        "id": "captura_02_caso_sitios_web_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 121031
+        }
+      },
+      {
+        "id": "recurso_comparativo_vida_finita_indefinida",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "ai-valorizacion-posterior-y-amortizacion",
+          "columnas": [
+            "Aspecto",
+            "Vida útil finita",
+            "Vida útil indefinida"
+          ],
+          "filas": 6,
+          "fuentes": 20,
+          "texto": "Explicación pedagógicaValorización Posterior, vida útil y amortización¿Cómo evoluciona el valor libro, cómo se distingue una vida útil finita de una indefinida y qué reglas de amortización corresponden a cada una?La valorización posterior parte del valor inicial, se incrementa por todas las erogaciones capitalizables posteriores y se reduce por la amortización acumulada y las pérdidas por deterioro (numeral 43). Al activar un intangible debe evaluarse si su vida útil es finita o indefinida (numeral 44). Esa clasificación no es una elección libre ni una tabla predeterminada: depende de los hechos y factores que la propia fuente enumera.Factores para determinar la vida útil (numeral 45)Uso esperado del activo por la entidad (letra a).Información pública sobre estimaciones de vida útil de intangibles similares con utilización parecida (letra b).Periodo de control y límites legales o similares sobre el uso, como fechas de caducidad de arrendamientos relacionados (letra c).Dependencia de la vida útil del activo respecto de las vidas útiles de otros activos poseídos por la entidad (letra d).La vida útil es finita cuando pueden determinarse los periodos en que se espera que el activo genere entradas netas de efectivo, proporcione potencial de servicio o se utilice en la producción de bienes y servicios públicos (numeral 46). Es indefinida cuando, analizados todos los factores relevantes, no existe un límite previsible de ese periodo (numeral 47). Indefinida no significa que la fuente haya declarado una duración infinita: significa ausencia de un límite previsible según ese análisis.Para intangibles que surgen de acuerdos vinculantes, la vida útil no excederá el periodo del acuerdo, aunque puede ser inferior según el tiempo de uso esperado. Si el acuerdo renovable tiene plazo limitado, se incluyen renovaciones solo si existe evidencia que respalde la renovación sin costo significativo y el elemento cumple los criterios de reconocimiento (numeral 48). No corresponde asumir renovaciones automáticas.La amortización es la distribución sistemática del potencial de servicio durante la vida útil. El método debe reflejar mejor el patrón de consumo esperado de beneficios económicos o potencial de servicio; si ese patrón no puede determinarse fiablemente, se adopta el método lineal (numeral 49). Comienza cuando el activo está disponible para utilizarse, en condiciones de operar como se previó, y finaliza antes de la fecha establecida si se clasifica como mantenido para la venta o se da de baja (numeral 50). El cálculo y registro son mensuales desde el mes siguiente a su disponibilidad y hasta extinguir la vida útil estimada, con valor residual de $0 al final salvo que la entidad demuestre uno distinto (numeral 51).La vida útil y el método se revisan, como mínimo, al término del ejercicio; los cambios se contabilizan como Cambios en las Estimaciones Contables y se registran conforme a esa norma (numeral 52). La amortización no se interrumpe cuando el intangible deja de utilizarse, salvo que esté completamente amortizado (numeral 53).AspectoVida útil finitaVida útil indefinidaCriterio de clasificaciónPueden determinarse los periodos de generación de efectivo, potencial de servicio o uso en bienes y servicios públicos (numeral 46).Analizados todos los factores relevantes, no existe un límite previsible para esos periodos (numeral 47).AmortizaciónDistribución sistemática durante la vida útil; método según patrón de consumo o lineal si no puede determinarse fiablemente (numeral 49).No se amortiza (numeral 54).Inicio y registroDisponibilidad para uso; cálculo mensual desde el mes siguiente y hasta extinguir la vida útil estimada (numerales 50 y 51).No hay amortización que iniciar o registrar mientras se mantenga esta clasificación (numeral 54).Valor residual$0 al término del periodo proyectado, salvo demostración de un valor residual distinto (numeral 51).La sección de vida indefinida no establece una regla de valor residual asociada a amortización porque no se amortiza (numerales 54 y 55).RevisiónVida útil y método, como mínimo al término del ejercicio; cambios según Estimaciones Contables (numeral 52).Cada periodo sobre el que se informa para evaluar si los hechos y circunstancias aún respaldan la vida indefinida (numeral 55).Cambio de clasificación o ceseLa amortización cesa anticipadamente si se clasifica como mantenido para la venta o se da de baja; no se interrumpe por dejar de usarse, salvo amortización completa (numerales 50 y 53).Reconsiderarla como finita es un indicio de posible deterioro y exige evaluarlo (numeral 56); desde la fuente no se deduce una tasa o vida útil automática.Punto de atención · explicación pedagógicaAmortización, deterioro y disminución no son sinónimos. La amortización distribuye sistemáticamente el potencial de servicio de un intangible con vida finita (numeral 49); el deterioro se aplica según la norma específica remitida por el numeral 57; y la baja responde a las circunstancias del numeral 58. El valor libro puede reflejar amortización y pérdidas por deterioro sin que el activo se haya dado de baja (numeral 43).Texto oficialBase oficial de la sección20 conexiones43. · Páginas PDF 72, 7344. · Página PDF 7345. · Página PDF 73a) · Página PDF 73b) · Página PDF 73c) · Página PDF 73d) · Página PDF 7346. · Página PDF 7347. · Página PDF 7348. · Página PDF 7349. · Página PDF 7350. · Página PDF 73a) · Página PDF 74b) · Página PDF 7451. · Página PDF 7452. · Página PDF 7453. · Página PDF 7454. · Página PDF 7455. · Página PDF 7456. · Página PDF 74Relación con otras materiasEl numeral 52 ordena contabilizar los cambios de vida útil y método como Cambios en las Estimaciones Contables y registrarlos conforme a esa norma; la relación es expresa y no añade un procedimiento no contenido aquí.La letra a del numeral 50 prevé el término anticipado de la amortización si el activo se clasifica como mantenido para la venta; esta guía no desarrolla los criterios de esa clasificación ni anticipa otra materia.El Marco Conceptual explica que, después del reconocimiento inicial, el costo puede asignarse a periodos futuros mediante amortización, reducirse por deterioro e incrementarse por adiciones y mejoras; el numeral 43 contiene la composición específica para intangibles."
+        }
+      },
+      {
+        "id": "captura_03_tabla_vida_util_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 120848
+        }
+      },
+      {
+        "id": "oficial_21_secciones_orden_carga_acotada",
+        "resultado": "superado",
+        "detalle": {
+          "secciones": [
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:alcance",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:concepto",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:control-de-un-activo",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:reconocimiento",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:activos-intangibles-adquiridos-separadamente",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:activos-intangibles-generados-internamente",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:valorizacion-inicial",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:erogaciones-capitalizables",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:valorizacion-posterior",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:amortizacion-de-activos-intangibles-con-vida-util-finita",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:amortizacion-de-activos-intangibles-con-vida-util-indefinida",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:deterioro",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:disminuciones-de-activos-intangibles",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:principales-tipos-de-intangibles",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:sistemas-de-informacion",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:licencias-computacionales",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:sitios-web",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:patentes-y-derechos-de-autor",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:derechos-de-aprovechamientos-de-agua",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:informacion-a-revelar",
+            "cgr-resolucion-1-2026:seccion:activos-intangibles:referencia"
+          ],
+          "acapites": 1,
+          "montados": 22,
+          "infoAbierta": false
+        }
+      },
+      {
+        "id": "oficial_160_unidades_tipos_sin_duplicados",
+        "resultado": "superado",
+        "detalle": {
+          "total": 160,
+          "tipos": {
+            "acapite": 1,
+            "seccion": 21,
+            "numeral": 77,
+            "letra": 54,
+            "parrafo": 1,
+            "numeral_romano": 6
+          },
+          "duplicados": 0,
+          "generadosInternamente": 31,
+          "revelar": 23
+        }
+      },
+      {
+        "id": "generacion_interna_31_y_revelar_23_descendientes",
+        "resultado": "superado",
+        "detalle": {
+          "total": 160,
+          "tipos": {
+            "acapite": 1,
+            "seccion": 21,
+            "numeral": 77,
+            "letra": 54,
+            "parrafo": 1,
+            "numeral_romano": 6
+          },
+          "duplicados": 0,
+          "generadosInternamente": 31,
+          "revelar": 23
+        }
+      },
+      {
+        "id": "parrafo_valorizacion_ubicacion_tipo_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "parrafo",
+          "padre": "cgr-resolucion-1-2026:seccion:activos-intangibles:valorizacion-inicial",
+          "seccionAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "Los desembolsos que no están directamente relacionados se consideran gastos.",
+          "ficha": 1,
+          "duplicados": 1
+        }
+      },
+      {
+        "id": "captura_04_parrafo_valorizacion_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 90482
+        }
+      },
+      {
+        "id": "profundo_74_d_i_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:74:d",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "i.\t Los incrementos, con indicación separada de los que procedan de\ndesarrollos internos y de aquellos adquiridos por separado;",
+          "ficha": 1,
+          "montados": 34
+        }
+      },
+      {
+        "id": "profundo_74_d_ii_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:74:d",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "ii.\t El monto de la amortización reconocida durante el periodo;",
+          "ficha": 1,
+          "montados": 34
+        }
+      },
+      {
+        "id": "profundo_74_d_iii_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:74:d",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "iii.\t Monto de la pérdida reconocida por deterioro de valor, así como el monto\nde las pérdidas por deterioro de valor que se hayan reversado durante el \nperiodo;",
+          "ficha": 1,
+          "montados": 34
+        }
+      },
+      {
+        "id": "profundo_74_d_iv_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:74:d",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "iv.\t Otros cambios.",
+          "ficha": 1,
+          "montados": 34
+        }
+      },
+      {
+        "id": "profundo_75_c_i_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:75:c",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "i.\t El valor razonable por el que se han reconocido inicialmente esos activos.",
+          "ficha": 1,
+          "montados": 33
+        }
+      },
+      {
+        "id": "profundo_75_c_ii_ancestros_foco_literal",
+        "resultado": "superado",
+        "detalle": {
+          "tipo": "numeral_romano",
+          "padre": "cgr-resolucion-1-2026:letra:activos-intangibles:75:c",
+          "infoAbierta": true,
+          "numeralAbierto": true,
+          "letraAbierta": true,
+          "visible": true,
+          "foco": true,
+          "destino": true,
+          "texto": "ii.\t Su valor en libros.",
+          "ficha": 1,
+          "montados": 33
+        }
+      },
+      {
+        "id": "ficha_romano_pdf_77_enlace_y_carril",
+        "resultado": "superado",
+        "detalle": {
+          "unidad": "cgr-resolucion-1-2026:romano:activos-intangibles:74:d:i",
+          "pdf": [
+            "77"
+          ],
+          "profundo": "#/normativa/materia/activos-intangibles/oficial/cgr-resolucion-1-2026%3Aromano%3Aactivos-intangibles%3A74%3Ad%3Ai",
+          "lateral": true
+        }
+      },
+      {
+        "id": "captura_05_romano_ficha_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 111577
+        }
+      },
+      {
+        "id": "revelar_inicialmente_contraida",
+        "resultado": "superado",
+        "detalle": {
+          "abierta": false,
+          "n73Montado": false
+        }
+      },
+      {
+        "id": "revelar_primer_nivel_lazy_4_numerales",
+        "resultado": "superado",
+        "detalle": {
+          "abierta": true,
+          "hijos": 4,
+          "letrasMontadas": false
+        }
+      },
+      {
+        "id": "revelar_23_descendientes_navegables",
+        "resultado": "superado",
+        "detalle": {
+          "total": 23,
+          "tipos": {
+            "numeral": 4,
+            "letra": 13,
+            "numeral_romano": 6
+          }
+        }
+      },
+      {
+        "id": "captura_06_revelar_expandida_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 91030
+        }
+      },
+      {
+        "id": "principales_tipos_rotulo_sin_controles_vacios",
+        "resultado": "superado",
+        "detalle": {
+          "titulo": "Principales tipos de Intangibles",
+          "descendientes": 0,
+          "toggle": 0,
+          "expandir": 0,
+          "ficha": 1
+        }
+      },
+      {
+        "id": "captura_07_seccion_sin_descendientes_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 97850
+        }
+      },
+      {
+        "id": "expansion_independiente_por_id_canonico",
+        "resultado": "superado",
+        "detalle": {
+          "info": true,
+          "alcance": false
+        }
+      },
+      {
+        "id": "expansion_sin_estado_cruzado_entre_materias",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "ficha_escritorio_sin_salto",
+        "resultado": "superado",
+        "detalle": {
+          "inicio": {
+            "tag": "inicio",
+            "scrollTop": 1339,
+            "unitTop": 453,
+            "panelVisible": null,
+            "panelCount": 0
+          },
+          "abierta": {
+            "tag": "abierta",
+            "scrollTop": 1339,
+            "unitTop": 453,
+            "panelVisible": true,
+            "panelCount": 1
+          }
+        }
+      },
+      {
+        "id": "ficha_pdf_74_y_REF_00054_deterioro",
+        "resultado": "superado",
+        "detalle": {
+          "unidad": "cgr-resolucion-1-2026:numeral:activos-intangibles:57",
+          "pdf": [
+            "data_sources/NICSP%202026.pdf#page=74"
+          ],
+          "ref": "#/normativa/materia/deterioro-de-activos-generadores-y-no-generadores-de-efectivo/oficial/cgr-resolucion-1-2026%3Aacapite%3Adeterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "lateral": true
+        }
+      },
+      {
+        "id": "captura_08_ficha_referencia_escritorio.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 127410
+        }
+      },
+      {
+        "id": "movil_375_ficha_inline_sin_horizontal",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false
+        }
+      },
+      {
+        "id": "captura_09_movil_375_ficha_inline.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 36708
+        }
+      },
+      {
+        "id": "busqueda_oficial_activos_intangibles",
+        "resultado": "superado",
+        "detalle": {
+          "count": 4,
+          "href": "#/normativa/materia/activos-intangibles/oficial/cgr-resolucion-1-2026%3Anumeral%3Aactivos-intangibles%3A70"
+        }
+      },
+      {
+        "id": "busqueda_oficial_abre_unidad",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_editorial_activos_intangibles",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "destinos": [
+            "#/normativa/materia/activos-intangibles/seccion/ai-alcance-y-concepto"
+          ]
+        }
+      },
+      {
+        "id": "busqueda_editorial_abre_seccion_unica",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_cuatro_ejemplos_hipoteticos",
+        "resultado": "superado",
+        "detalle": {
+          "count": 4,
+          "destinos": [
+            "#/normativa/materia/activos-intangibles/seccion/ai-sitios-web",
+            "#/normativa/materia/activos-intangibles/seccion/ai-valorizacion-inicial",
+            "#/normativa/materia/activos-intangibles/seccion/ai-adquisicion-y-generacion-interna",
+            "#/normativa/materia/activos-intangibles/seccion/ai-deterioro-y-disminuciones"
+          ]
+        }
+      },
+      {
+        "id": "offline_file_romano_ancestros_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "visible": true,
+          "info": true,
+          "numeral": true,
+          "letra": true,
+          "texto": "iv.\t Otros cambios."
+        }
+      },
+      {
+        "id": "offline_file_pdf_local_77",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=77"
+        }
+      },
+      {
+        "id": "offline_file_ejemplo_editorial",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "captura_10_offline_file_ejemplo.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 112572
+        }
+      },
+      {
+        "id": "consola_sin_errores",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      },
+      {
+        "id": "recursos_sin_404",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      }
+    ],
+    "total": 48,
+    "superados": 48,
+    "fallidos": 0,
+    "errores_consola": [],
+    "errores_http": [],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_11/00_portada_10_34_1440.png",
+        "bytes": 107308
+      },
+      {
+        "archivo": "controles/visuales_11/01_materia_editorial_1440.png",
+        "bytes": 130373
+      },
+      {
+        "archivo": "controles/visuales_11/02_caso_sitios_web_1440.png",
+        "bytes": 121031
+      },
+      {
+        "archivo": "controles/visuales_11/03_tabla_vida_util_1440.png",
+        "bytes": 120848
+      },
+      {
+        "archivo": "controles/visuales_11/04_parrafo_valorizacion_1440.png",
+        "bytes": 90482
+      },
+      {
+        "archivo": "controles/visuales_11/05_romano_ficha_1440.png",
+        "bytes": 111577
+      },
+      {
+        "archivo": "controles/visuales_11/06_revelar_expandida_1440.png",
+        "bytes": 91030
+      },
+      {
+        "archivo": "controles/visuales_11/07_seccion_sin_descendientes_1440.png",
+        "bytes": 97850
+      },
+      {
+        "archivo": "controles/visuales_11/08_ficha_referencia_escritorio.png",
+        "bytes": 127410
+      },
+      {
+        "archivo": "controles/visuales_11/09_movil_375_ficha_inline.png",
+        "bytes": 36708
+      },
+      {
+        "archivo": "controles/visuales_11/10_offline_file_ejemplo.png",
+        "bytes": 112572
+      }
+    ],
+    "recursos_ultima_pagina": 0,
+    "viewports": [
+      375,
+      1366,
+      1440
+    ]
+  },
+  "regresiones": {
+    "resultado_general": "superado",
+    "criterio": "Siete regresiones aplicables superadas tras la integración del lote 05. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta js/data.js?v=3 es anterior a la línea base; el offline vigente se verifica con offline_4A y las rutas file:// del lote 05. Los servidores de prueba de los puertos 7319, 7316 y 7100 fueron detenidos y los tres puertos se verificaron libres antes de validar la evidencia.",
+    "fecha": "2026-11-29",
+    "ejecutados": [
+      {
+        "comando": "node scripts/probar_interaccion_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 18 comprobaciones de independencia ING/GAS, expansión, contracción y navegación dirigida."
+      },
+      {
+        "comando": "node scripts/probar_vinculos_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 públicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados.",
+        "informe": "controles/vinculos_cuentas_6.json"
+      },
+      {
+        "comando": "python scripts/controlar_integracion.py",
+        "resultado": "superado",
+        "evidencia": "19 controles superados y 0 fallidos; estado desplegado_local_prototipo_actualizado.",
+        "informe": "controles/integracion_local.json"
+      },
+      {
+        "comando": "python scripts/probar_ajustes_6.py (servidor 7316)",
+        "resultado": "superado",
+        "evidencia": "47 superados / 0 fallidos; 11 capturas visuales generadas en esta ejecución.",
+        "informe": "controles/ajustes_interaccion_6.json"
+      },
+      {
+        "comando": "python scripts/probar_http_4A.py (servidor 7100, detenido tras la prueba)",
+        "resultado": "superado",
+        "evidencia": "15 descargas con MIME, bytes y SHA-256 conformes; 21 rutas principales incluidos 404/403/400; servidor_prueba_detenido=true tras comprobar el puerto libre.",
+        "informe": "controles/http_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline_4A.py",
+        "resultado": "superado",
+        "evidencia": "7 rutas file:// operativas; perfiles temporales eliminados.",
+        "informe": "controles/offline_4A.json"
+      },
+      {
+        "comando": "python scripts/controlar_descargas_4A.py",
+        "resultado": "superado",
+        "evidencia": "16 controles superados y 0 fallidos; 15 descargas, planes y excepción documental de la cuenta 930; evidencia http_4A vigente con servidor de prueba detenido.",
+        "informe": "controles/descargas_4A.json"
+      }
+    ],
+    "no_aplicables": [
+      {
+        "comando": "python scripts/probar_offline.py",
+        "resultado": "fallido_control_legado_no_aplicable",
+        "evidencia": "Conserva la expectativa obsoleta js/data.js?v=3 anterior a la línea base (Anexo 7A); no se presenta como superado ni se utiliza para acreditar el offline vigente."
+      },
+      {
+        "comando": "Controles de los Anexos 7A y 7B",
+        "resultado": "no_reejecutados_metricas_historicas",
+        "evidencia": "Sus scripts hardcodean métricas 4/40 anteriores a los lotes editoriales; se conservan sus informes vigentes y se ejecutaron las regresiones aplicables documentadas."
+      }
+    ],
+    "servidores": {
+      "7319": "detenido_y_puerto_libre",
+      "7316": "detenido_y_puerto_libre",
+      "7100": "detenido_y_puerto_libre"
+    },
+    "notas": [
+      "Procedimientos conserva su pendiente preexistente respecto del Manual 2026.",
+      "Las regresiones acreditan preservación técnica y funcional; no constituyen validación jurídica independiente."
+    ]
+  },
+  "comandos": [
+    "python scripts/generar_datos.py",
+    "node servidor.mjs --host 127.0.0.1 --port 7319",
+    "node scripts/probar_lote_05_activos_intangibles.js",
+    "python scripts/controlar_lote_05_activos_intangibles.py",
+    "Las regresiones y sus comandos se detallan en controles/regresiones_lote_05_activos_intangibles.json"
+  ],
+  "capturas": "controles/visuales_11/",
+  "pendientes_y_limites": [
+    "La explicación detallada cubre diez materias; 34 acápites permanecen con explicación pendiente.",
+    "Los controles de los Anexos 7A y 7B no se reejecutaron porque hardcodean las métricas 4/40 anteriores a los lotes editoriales; su conservación se acredita con informes vigentes y pruebas de este lote.",
+    "El control legado scripts/probar_offline.py no se marca como superado: conserva la expectativa obsoleta js/data.js?v=3; el offline se verifica con offline_4A y las rutas file:// del lote 05.",
+    "El contenido pedagógico y los cuatro ejemplos hipotéticos no son texto oficial ni interpretación de la CGR.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica independiente ni validación por la CGR.",
+    "Las remisiones a otras normas no desarrollan sus procedimientos ni completan vacíos con fuentes externas.",
+    "Procedimientos no fue actualizado con el Manual 2026, límite preexistente y ajeno a este lote.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

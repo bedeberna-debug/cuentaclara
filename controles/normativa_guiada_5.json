@@ -1,0 +1,1001 @@
+{
+  "estado": "controles_pendientes_o_fallidos",
+  "resultado_general": "fallido",
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 10,
+    "acapites_explicacion_pendiente": 34
+  },
+  "controles": [
+    {
+      "id": "respaldo_existe",
+      "resultado": "superado",
+      "detalle": "Copia íntegra previa y manifiesto SHA-256 disponibles"
+    },
+    {
+      "id": "respaldo_inmutable",
+      "resultado": "superado",
+      "detalle": "79 archivos históricos conservan sus hashes; discrepancias: []"
+    },
+    {
+      "id": "identidad_unidades_canonicas",
+      "resultado": "superado",
+      "detalle": "Las 3.005 unidades integradas son idénticas a la base canónica"
+    },
+    {
+      "id": "identidad_referencias_canonicas",
+      "resultado": "superado",
+      "detalle": "Las 186 referencias integradas son idénticas a la base canónica"
+    },
+    {
+      "id": "conteos_canonicos",
+      "resultado": "superado",
+      "detalle": "{\"paginas\": 234, \"unidades\": 3005, \"definiciones_glosario\": 120, \"referencias\": 186, \"referencias_internas\": 169, \"referencias_externas\": 17, \"acapites\": 44, \"materias_piloto\": 3, \"materias_detalladas\": 10, \"acapites_explicacion_pendiente\": 34}"
+    },
+    {
+      "id": "cobertura_una_sola_materia",
+      "resultado": "superado",
+      "detalle": "Cada unidad aparece exactamente una vez en el mapa"
+    },
+    {
+      "id": "inventario_acapites",
+      "resultado": "superado",
+      "detalle": "44 acápites, cinco raíces de capítulo y orientación documental"
+    },
+    {
+      "id": "seis_accesos",
+      "resultado": "superado",
+      "detalle": "Seis accesos estructurales generados"
+    },
+    {
+      "id": "alcance_tres_pilotos",
+      "resultado": "fallido",
+      "detalle": "Solo Errores, Estimaciones Contables y Políticas Contables tienen contenido detallado"
+    },
+    {
+      "id": "no_relleno_no_piloto",
+      "resultado": "fallido",
+      "detalle": "Las materias no piloto no contienen secciones explicativas de relleno"
+    },
+    {
+      "id": "estado_no_piloto",
+      "resultado": "fallido",
+      "detalle": "Todas las demás materias están marcadas explicacion_pendiente"
+    },
+    {
+      "id": "trazabilidad_editorial",
+      "resultado": "superado",
+      "detalle": "90 secciones y 22 ejemplos revisados; errores: []"
+    },
+    {
+      "id": "ejemplos_minimos",
+      "resultado": "superado",
+      "detalle": "Al menos un ejemplo pedagógico por materia piloto"
+    },
+    {
+      "id": "comparativa_comun",
+      "resultado": "superado",
+      "detalle": "Sección comparativa común disponible desde las tres materias"
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "fallido",
+      "detalle": "112 entradas con destino exacto; errores: ['marco-conceptual:marco-funcion-y-alcance:explicacion', 'marco-conceptual:marco-objetivo-y-usuarios:explicacion', 'marco-conceptual:marco-informacion-estados:explicacion', 'marco-conceptual:marco-principios-devengo-presupuesto:ejemplo', 'marco-conceptual:marco-principios-devengo-presupuesto:explicacion', 'marco-conceptual:marco-relevancia-representacion:explicacion', 'marco-conceptual:marco-cualidades-apoyo:explicacion', 'marco-conceptual:marco-consideraciones-informacion:explicacion', 'marco-conceptual:marco-entidad-contable:explicacion', 'marco-conceptual:marco-elementos-patrimoniales-presupuestarios:ejemplo', 'marco-conceptual:marco-elementos-patrimoniales-presupuestarios:explicacion', 'marco-conceptual:marco-reconocimiento-elementos:explicacion', 'marco-conceptual:marco-valorizacion-y-valor-razonable:explicacion', 'marco-conceptual:marco-bases-medicion:ejemplo', 'marco-conceptual:marco-bases-medicion:explicacion', 'marco-conceptual:marco-integracion-transversal:explicacion', 'instrumentos-financieros:if-alcance-y-lenguaje-basico:explicacion', 'instrumentos-financieros:if-reconocimiento-y-clasificacion-de-activos:ejemplo', 'instrumentos-financieros:if-reconocimiento-y-clasificacion-de-activos:explicacion', 'instrumentos-financieros:if-valorizacion-inicial-de-activos:explicacion', 'instrumentos-financieros:if-valorizacion-posterior-de-activos:ejemplo', 'instrumentos-financieros:if-valorizacion-posterior-de-activos:explicacion', 'instrumentos-financieros:if-deterioro-de-activos-financieros:ejemplo', 'instrumentos-financieros:if-deterioro-de-activos-financieros:explicacion', 'instrumentos-financieros:if-baja-en-cuentas-activos-y-pasivos:ejemplo', 'instrumentos-financieros:if-baja-en-cuentas-activos-y-pasivos:explicacion', 'instrumentos-financieros:if-pasivos-financieros:explicacion', 'instrumentos-financieros:if-informacion-a-revelar:explicacion', 'instrumentos-financieros:if-referencia-e-integracion:explicacion', 'bienes-de-uso:bu-alcance-concepto-y-reconocimiento:explicacion', 'bienes-de-uso:bu-valorizacion-inicial:ejemplo', 'bienes-de-uso:bu-valorizacion-inicial:explicacion', 'bienes-de-uso:bu-valorizacion-posterior-y-modelos:explicacion', 'bienes-de-uso:bu-erogaciones-capitalizables:ejemplo', 'bienes-de-uso:bu-erogaciones-capitalizables:explicacion', 'bienes-de-uso:bu-depreciacion:ejemplo', 'bienes-de-uso:bu-depreciacion:explicacion', 'bienes-de-uso:bu-disminuciones-bajas-y-reclasificacion:ejemplo', 'bienes-de-uso:bu-disminuciones-bajas-y-reclasificacion:explicacion', 'bienes-de-uso:bu-deterioro:explicacion', 'bienes-de-uso:bu-bienes-especiales-guia-de-aplicabilidad:explicacion', 'bienes-de-uso:bu-informacion-a-revelar:explicacion', 'bienes-de-uso:bu-referencia-e-integracion:explicacion', 'activos-intangibles:ai-alcance-y-concepto:explicacion', 'activos-intangibles:ai-control-y-reconocimiento:explicacion', 'activos-intangibles:ai-adquisicion-y-generacion-interna:ejemplo', 'activos-intangibles:ai-adquisicion-y-generacion-interna:explicacion', 'activos-intangibles:ai-valorizacion-inicial:ejemplo', 'activos-intangibles:ai-valorizacion-inicial:explicacion', 'activos-intangibles:ai-erogaciones-capitalizables:explicacion', 'activos-intangibles:ai-valorizacion-posterior-y-amortizacion:explicacion', 'activos-intangibles:ai-deterioro-y-disminuciones:ejemplo', 'activos-intangibles:ai-deterioro-y-disminuciones:explicacion', 'activos-intangibles:ai-sistemas-y-licencias:explicacion', 'activos-intangibles:ai-sitios-web:ejemplo', 'activos-intangibles:ai-sitios-web:explicacion', 'activos-intangibles:ai-patentes-autor-y-agua:explicacion', 'activos-intangibles:ai-informacion-a-revelar:explicacion', 'activos-intangibles:ai-referencia:explicacion', 'existencias:ex-alcance:explicacion', 'existencias:ex-concepto:explicacion', 'existencias:ex-valorizacion-inicial:explicacion', 'existencias:ex-valorizacion-posterior:explicacion', 'existencias:ex-metodo-calculo-costo:explicacion', 'existencias:ex-reconocimiento-gasto:ejemplo', 'existencias:ex-reconocimiento-gasto:explicacion', 'existencias:ex-informacion-revelar:explicacion', 'existencias:ex-referencia:explicacion', 'propiedades-de-inversion:pi-alcance:explicacion', 'propiedades-de-inversion:pi-concepto:explicacion', 'propiedades-de-inversion:pi-reconocimiento:ejemplo', 'propiedades-de-inversion:pi-reconocimiento:explicacion', 'propiedades-de-inversion:pi-valorizacion-inicial:explicacion', 'propiedades-de-inversion:pi-valorizacion-posterior:explicacion', 'propiedades-de-inversion:pi-baja:explicacion', 'propiedades-de-inversion:pi-deterioro:explicacion', 'propiedades-de-inversion:pi-reclasificacion:ejemplo', 'propiedades-de-inversion:pi-reclasificacion:explicacion', 'propiedades-de-inversion:pi-ejemplos-oficiales:explicacion', 'propiedades-de-inversion:pi-informacion-revelar:explicacion', 'propiedades-de-inversion:pi-referencia:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-alcance:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-concepto:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-reconocimiento-valorizacion:ejemplo', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-reconocimiento-valorizacion:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-programas-gobierno-central:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-anticipos-contratistas:explicacion', 'costo-de-estudios-proyectos-y-programas-de-inversion:ce-referencia:explicacion']"
+    },
+    {
+      "id": "ref_00189",
+      "resultado": "superado",
+      "detalle": "Impuestos 10 → Estimaciones Contables"
+    },
+    {
+      "id": "ref_00190",
+      "resultado": "superado",
+      "detalle": "Autorreferencia a Políticas Contables con grafía oficial conservada"
+    },
+    {
+      "id": "sin_enlaces_espurios",
+      "resultado": "superado",
+      "detalle": "NICSP 3 no genera destinos internos a Errores o Estimaciones Contables"
+    },
+    {
+      "id": "externas_sin_destino_ficticio",
+      "resultado": "superado",
+      "detalle": "17 referencias externas sin unidad de destino interno"
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "DATA_normativa_guiada reproduce exactamente data/normativa_guiada.json"
+    },
+    {
+      "id": "descargas_embebidas",
+      "resultado": "superado",
+      "detalle": "El manifiesto del Anexo 4A permanece en el paquete offline"
+    },
+    {
+      "id": "contenido_otros_modulos_preservado",
+      "resultado": "fallido",
+      "detalle": "42 archivos comparados byte por byte; diferencias no permitidas: ['js/modules/clasificador.js', 'js/modules/plan_municipal.js', 'js/modules/plan_publico.js', 'js/modules/procedimientos_municipal.js', 'js/modules/procedimientos_publico.js']"
+    },
+    {
+      "id": "app_html_historico_preservado",
+      "resultado": "superado",
+      "detalle": "app.html recuperado no fue reescrito"
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": "8 archivos; errores: []"
+    },
+    {
+      "id": "generacion_repetible",
+      "resultado": "superado",
+      "detalle": "Dos ejecuciones completas; hashes idénticos: True; error: None"
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "1054c734038021206d7ceeb614d6e9374d1c7a4a84d162e88f55cd6e28d57993",
+      "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+      "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+      "js/data.js": "f334cd9e8b1977d454aa486fc0a4a95fb5f535fa26a0fa4e0545169f78e529da"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "1054c734038021206d7ceeb614d6e9374d1c7a4a84d162e88f55cd6e28d57993",
+      "contenido/normativa_guiada/mapa_temas.json": "823ffe1de977db3e704e6997034464123ed27046cdab1dc1e6aa00464fec8a10",
+      "controles/matriz_contenido_normativa_guiada.json": "402d6069b819356d6dcd3e54c7aec961f016f3a1172fabc9d1be0fec17839611",
+      "js/data.js": "f334cd9e8b1977d454aa486fc0a4a95fb5f535fa26a0fa4e0545169f78e529da"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "navegador": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "metodo": "Microsoft Edge headless con DOM renderizado, rutas profundas directas y captura de errores JavaScript en stderr",
+    "rutas_por_transporte": 29,
+    "resultado_general": "superado",
+    "http": [
+      {
+        "id": "portada_y_seis_accesos",
+        "url": "http://127.0.0.1:63251/#/normativa",
+        "resultado": "superado",
+        "detalle": {
+          "accesos": 6,
+          "descargas": 2,
+          "indicadores_cobertura": 3
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_orientacion",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/orientacion-documento",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "orientacion",
+          "materia": "orientacion-documento"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_marco-conceptual",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/capitulo-1",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "marco-conceptual",
+          "materia": "capitulo-1"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_normas-por-materia",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/capitulo-2",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "normas-por-materia",
+          "materia": "capitulo-2"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_estados-financieros",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/capitulo-3",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "estados-financieros",
+          "materia": "capitulo-3"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_operatoria",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/capitulo-4",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "operatoria",
+          "materia": "capitulo-4"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_glosario",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/capitulo-5",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "glosario",
+          "materia": "capitulo-5"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_errores",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/errores",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_errores",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/errores/seccion/errores-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "errores",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_estimaciones-contables",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/estimaciones-contables",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_estimaciones-contables",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/estimaciones-contables/seccion/estimaciones-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "estimaciones-contables",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_politicas-contables",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/politicas-contables",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 3
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_politicas-contables",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/politicas-contables/seccion/politicas-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "politicas-contables",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "lectura_oficial_literal",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/errores/oficial/cgr-resolucion-1-2026%3Anumeral%3Aerrores%3A2",
+        "resultado": "superado",
+        "detalle": {
+          "texto_literal_exacto": true,
+          "unidades_selector": 30,
+          "enlaces_pdf": [
+            {
+              "class": "btn btn-sm btn-secondary",
+              "href": "data_sources/NICSP%202026.pdf#page=152",
+              "target": "_blank",
+              "rel": "noopener",
+              "data-pdf-page": "152"
+            }
+          ]
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_REF-00189",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/impuestos/oficial/cgr-resolucion-1-2026%3Anumeral%3Aimpuestos%3A10",
+        "resultado": "superado",
+        "detalle": {
+          "origen": "cgr-resolucion-1-2026:numeral:impuestos:10",
+          "destino": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "enlaces": 1,
+          "href_esperado": "#/normativa/materia/estimaciones-contables/oficial/cgr-resolucion-1-2026%3Aacapite%3Aestimaciones-contables"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_REF-00190",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/politicas-contables/oficial/cgr-resolucion-1-2026%3Anumeral%3Apoliticas-contables%3A20",
+        "resultado": "superado",
+        "detalle": {
+          "origen": "cgr-resolucion-1-2026:numeral:politicas-contables:20",
+          "destino": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "enlaces": 1,
+          "href_esperado": "#/normativa/materia/politicas-contables/oficial/cgr-resolucion-1-2026%3Aacapite%3Apoliticas-contables"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_externa_sin_destino_ficticio",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/orientacion-documento/oficial/cgr-resolucion-1-2026%3Aparrafo%3Aresolucion%3A002",
+        "resultado": "superado",
+        "detalle": {
+          "referencia": "REF-00001",
+          "origen": "cgr-resolucion-1-2026:parrafo:resolucion:002",
+          "etiquetas_externas": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "glosario_120_definiciones",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/glosario-normativo",
+        "resultado": "superado",
+        "detalle": {
+          "definiciones_enlazadas": 120
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "materia_no_piloto_pendiente",
+        "url": "http://127.0.0.1:63251/#/normativa/materia/marco-conceptual",
+        "resultado": "superado",
+        "detalle": {
+          "explicaciones": 0
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_oficial",
+        "url": "http://127.0.0.1:63251/#/normativa/buscar?q=nueva+informaci%C3%B3n&materia=estimaciones-contables&tipo=oficial",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "nueva información",
+          "tipo": "oficial",
+          "materia": "estimaciones-contables",
+          "resultados": 2,
+          "distintivos_tipo": 2
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_explicacion_filtrada",
+        "url": "http://127.0.0.1:63251/#/normativa/buscar?q=nueva+informaci%C3%B3n&materia=estimaciones-contables&tipo=explicacion",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "nueva información",
+          "tipo": "explicacion",
+          "materia": "estimaciones-contables",
+          "resultados": 4,
+          "distintivos_tipo": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_ejemplo",
+        "url": "http://127.0.0.1:63251/#/normativa/buscar?q=100.000&materia=errores&tipo=ejemplo",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "100.000",
+          "tipo": "ejemplo",
+          "materia": "errores",
+          "resultados": 1,
+          "distintivos_tipo": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_glosario",
+        "url": "http://127.0.0.1:63251/#/normativa/buscar?q=activo&tipo=glosario",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "activo",
+          "tipo": "glosario",
+          "materia": "todas",
+          "resultados": 48,
+          "distintivos_tipo": 48
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_home",
+        "url": "http://127.0.0.1:63251/#/home",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "home",
+          "descargas": 0,
+          "esperadas": 0,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_clasificador",
+        "url": "http://127.0.0.1:63251/#/clasificador",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "clasificador",
+          "descargas": 3,
+          "esperadas": 3,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_plan-publico",
+        "url": "http://127.0.0.1:63251/#/plan-publico",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "plan-publico",
+          "descargas": 4,
+          "esperadas": 4,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_plan-municipal",
+        "url": "http://127.0.0.1:63251/#/plan-municipal",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "plan-municipal",
+          "descargas": 4,
+          "esperadas": 4,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_procedimientos-municipal",
+        "url": "http://127.0.0.1:63251/#/procedimientos-municipal",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "procedimientos-municipal",
+          "descargas": 1,
+          "esperadas": 1,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_procedimientos-publico",
+        "url": "http://127.0.0.1:63251/#/procedimientos-publico",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "procedimientos-publico",
+          "descargas": 1,
+          "esperadas": 1,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      }
+    ],
+    "file": [
+      {
+        "id": "portada_y_seis_accesos",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa",
+        "resultado": "superado",
+        "detalle": {
+          "accesos": 6,
+          "descargas": 2,
+          "indicadores_cobertura": 3
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_orientacion",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/orientacion-documento",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "orientacion",
+          "materia": "orientacion-documento"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_marco-conceptual",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/capitulo-1",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "marco-conceptual",
+          "materia": "capitulo-1"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_normas-por-materia",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/capitulo-2",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "normas-por-materia",
+          "materia": "capitulo-2"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_estados-financieros",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/capitulo-3",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "estados-financieros",
+          "materia": "capitulo-3"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_operatoria",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/capitulo-4",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "operatoria",
+          "materia": "capitulo-4"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "acceso_glosario",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/capitulo-5",
+        "resultado": "superado",
+        "detalle": {
+          "grupo": "glosario",
+          "materia": "capitulo-5"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_errores",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/errores",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_errores",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/errores/seccion/errores-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "errores",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_estimaciones-contables",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/estimaciones-contables",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_estimaciones-contables",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/estimaciones-contables/seccion/estimaciones-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "estimaciones-contables",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "piloto_politicas-contables",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/politicas-contables",
+        "resultado": "superado",
+        "detalle": {
+          "secciones_indice": 7,
+          "fuentes_visibles": 3
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "ejemplo_politicas-contables",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/politicas-contables/seccion/politicas-ejemplo-pedagogico",
+        "resultado": "superado",
+        "detalle": {
+          "materia": "politicas-contables",
+          "ejemplos": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "lectura_oficial_literal",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/errores/oficial/cgr-resolucion-1-2026%3Anumeral%3Aerrores%3A2",
+        "resultado": "superado",
+        "detalle": {
+          "texto_literal_exacto": true,
+          "unidades_selector": 30,
+          "enlaces_pdf": [
+            {
+              "class": "btn btn-sm btn-secondary",
+              "href": "data_sources/NICSP%202026.pdf#page=152",
+              "target": "_blank",
+              "rel": "noopener",
+              "data-pdf-page": "152"
+            }
+          ]
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_REF-00189",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/impuestos/oficial/cgr-resolucion-1-2026%3Anumeral%3Aimpuestos%3A10",
+        "resultado": "superado",
+        "detalle": {
+          "origen": "cgr-resolucion-1-2026:numeral:impuestos:10",
+          "destino": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+          "enlaces": 1,
+          "href_esperado": "#/normativa/materia/estimaciones-contables/oficial/cgr-resolucion-1-2026%3Aacapite%3Aestimaciones-contables"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_REF-00190",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/politicas-contables/oficial/cgr-resolucion-1-2026%3Anumeral%3Apoliticas-contables%3A20",
+        "resultado": "superado",
+        "detalle": {
+          "origen": "cgr-resolucion-1-2026:numeral:politicas-contables:20",
+          "destino": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "enlaces": 1,
+          "href_esperado": "#/normativa/materia/politicas-contables/oficial/cgr-resolucion-1-2026%3Aacapite%3Apoliticas-contables"
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "referencia_externa_sin_destino_ficticio",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/orientacion-documento/oficial/cgr-resolucion-1-2026%3Aparrafo%3Aresolucion%3A002",
+        "resultado": "superado",
+        "detalle": {
+          "referencia": "REF-00001",
+          "origen": "cgr-resolucion-1-2026:parrafo:resolucion:002",
+          "etiquetas_externas": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "glosario_120_definiciones",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/glosario-normativo",
+        "resultado": "superado",
+        "detalle": {
+          "definiciones_enlazadas": 120
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "materia_no_piloto_pendiente",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/materia/marco-conceptual",
+        "resultado": "superado",
+        "detalle": {
+          "explicaciones": 0
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_oficial",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/buscar?q=nueva+informaci%C3%B3n&materia=estimaciones-contables&tipo=oficial",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "nueva información",
+          "tipo": "oficial",
+          "materia": "estimaciones-contables",
+          "resultados": 2,
+          "distintivos_tipo": 2
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_explicacion_filtrada",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/buscar?q=nueva+informaci%C3%B3n&materia=estimaciones-contables&tipo=explicacion",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "nueva información",
+          "tipo": "explicacion",
+          "materia": "estimaciones-contables",
+          "resultados": 4,
+          "distintivos_tipo": 4
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_ejemplo",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/buscar?q=100.000&materia=errores&tipo=ejemplo",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "100.000",
+          "tipo": "ejemplo",
+          "materia": "errores",
+          "resultados": 1,
+          "distintivos_tipo": 1
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "busqueda_glosario",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/normativa/buscar?q=activo&tipo=glosario",
+        "resultado": "superado",
+        "detalle": {
+          "consulta": "activo",
+          "tipo": "glosario",
+          "materia": "todas",
+          "resultados": 48,
+          "distintivos_tipo": 48
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_home",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/home",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "home",
+          "descargas": 0,
+          "esperadas": 0,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_clasificador",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/clasificador",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "clasificador",
+          "descargas": 3,
+          "esperadas": 3,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_plan-publico",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/plan-publico",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "plan-publico",
+          "descargas": 4,
+          "esperadas": 4,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_plan-municipal",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/plan-municipal",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "plan-municipal",
+          "descargas": 4,
+          "esperadas": 4,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_procedimientos-municipal",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/procedimientos-municipal",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "procedimientos-municipal",
+          "descargas": 1,
+          "esperadas": 1,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      },
+      {
+        "id": "regresion_procedimientos-publico",
+        "url": "file:///C:/Users/bsilq/Documents/kimi/Workspaces/Aplicaci%C3%B3n%20Normativa%20Contable/aplicacion_local/index.html#/procedimientos-publico",
+        "resultado": "superado",
+        "detalle": {
+          "modulo": "procedimientos-publico",
+          "descargas": 1,
+          "esperadas": 1,
+          "nota_procedimientos": true
+        },
+        "errores_javascript": [],
+        "stderr": ""
+      }
+    ],
+    "servidor_prueba_detenido": true,
+    "perfiles_temporales_eliminados": true,
+    "puerto_http_temporal": 63251,
+    "servidor_returncode": 1,
+    "resumen": {
+      "http_superadas": 29,
+      "http_total": 29,
+      "file_superadas": 29,
+      "file_total": 29
+    }
+  },
+  "pruebas_visuales": {
+    "resultado_general": "superado",
+    "alcance": "Revisión visual e interactiva local; no constituye validación jurídica ni validación por la CGR.",
+    "capturas": [
+      {
+        "archivo": "visuales_5/portada_real_1440.png",
+        "vista": "Portada",
+        "viewport": "1440 x 1000",
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/seccion_1440.png",
+        "vista": "Sección Errores con tabla",
+        "viewport": "1440 x 1000",
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/unidad_1440.png",
+        "vista": "Unidad oficial Errores 2",
+        "viewport": "1440 x 1000",
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/portada_1024.png",
+        "vista": "Portada y buscador",
+        "viewport": "1024 x 900",
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/seccion_768.png",
+        "vista": "Sección con índice apilado",
+        "viewport": "768 x 900",
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/portada_emulada_375.png",
+        "vista": "Portada móvil emulada en navegador integrado",
+        "viewport_css": 375,
+        "resultado": "superado"
+      },
+      {
+        "archivo": "visuales_5/unidad_oscura_824.png",
+        "vista": "Unidad oficial en modo oscuro",
+        "viewport": "824 x 1000",
+        "resultado": "superado"
+      }
+    ],
+    "medidas_e_interacciones": [
+      {
+        "id": "movil_375_sin_overflow",
+        "resultado": "superado",
+        "viewport": 375,
+        "body_scroll_width": 375,
+        "main_client_width": 308,
+        "main_scroll_width": 308
+      },
+      {
+        "id": "objetivos_tactiles_moviles",
+        "resultado": "superado",
+        "detalle": "Selector, anterior/siguiente, PDF y enlaces de retorno miden 44 px de alto a 375 px."
+      },
+      {
+        "id": "busqueda_entrada_real",
+        "resultado": "superado",
+        "consulta": "nueva información",
+        "materia": "estimaciones-contables",
+        "tipo": "explicacion",
+        "resultados": 4,
+        "destino": "#/normativa/materia/estimaciones-contables/seccion/estimaciones-cambios-distinciones"
+      },
+      {
+        "id": "foco_tarjetas_inicio",
+        "resultado": "superado",
+        "detalle": "Contorno dorado visible con :focus y :focus-visible; tarjeta Normativa activada con Enter.",
+        "outline": "rgb(201, 162, 39) solid"
+      },
+      {
+        "id": "modo_oscuro",
+        "resultado": "superado",
+        "tema": "dark",
+        "color_texto_oficial": "rgb(232, 232, 232)",
+        "fondo_unidad": "rgb(22, 33, 62)"
+      },
+      {
+        "id": "red",
+        "resultado": "superado",
+        "solicitudes_capturadas": 22,
+        "estado_http_observado": 200,
+        "recursos_fallidos": 0
+      },
+      {
+        "id": "consola",
+        "resultado": "superado",
+        "errores": []
+      }
+    ],
+    "nota_metodologica": "Las capturas headless de 375 px se descartaron porque Edge impuso una ventana de mayor ancho y recortó la imagen. La medición móvil válida se realizó con emulación CDP real a 375 px; no se atribuyó ese recorte a la aplicación.",
+    "servidor_posterior_detenido": true
+  },
+  "limitaciones": [
+    "La explicación detallada solo cubre Errores, Estimaciones Contables y Políticas Contables.",
+    "Los otros 41 acápites y las raíces estructurales ofrecen lectura oficial segmentada y explicación pendiente.",
+    "El contenido pedagógico no es un documento oficial ni una interpretación de la CGR.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica, validación por la CGR ni revalidación independiente.",
+    "Procedimientos no fue actualizado con el Manual 2026.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

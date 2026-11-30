@@ -1,0 +1,185 @@
+{
+  "tema_id": "fondos-en-administracion",
+  "estado_revision_editorial": "lote_06_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica los Fondos en Administración como transferencias otorgadas a organismos públicos para finalidades determinadas que, por disposición legal o autorización de la Contraloría General de la República, no se incorporan al presupuesto del receptor. Desarrolla el reconocimiento inicial como pasivo del receptor y activo del otorgante, la aplicación con rendición mensual, el devengo posterior aprobado, la restitución de fondos no utilizados y el reconocimiento de bienes cuando el convenio los destina al patrimonio receptor. Incluye un caso hipotético bilateral y lo distingue de Anticipos de Fondos.",
+  "secciones": [
+    {
+      "seccion_id": "fa-alcance-y-concepto",
+      "titulo": "Alcance y concepto",
+      "objetivo": "¿Qué entidades aplica la norma, cuándo existe un fondo en administración y por qué no se incorpora al presupuesto del organismo receptor?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:1",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:2"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Regula transferencias que un organismo otorga a otro organismo público para cumplir finalidades determinadas cuando, por disposición legal o por autorización de la Contraloría General de la República, esos recursos no deben incorporarse al presupuesto del organismo receptor."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Elementos que definen el fondo",
+          "items": [
+            "Existe una transferencia entre organismos públicos.",
+            "Los recursos se destinan a finalidades determinadas.",
+            "Una disposición legal o una autorización de la Contraloría General impide su incorporación al presupuesto del receptor.",
+            "El organismo receptor administra los recursos, pero esa administración no equivale a disponer libremente de un ingreso presupuestario propio."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La expresión “en administración” no elimina la obligación de rendir. Precisamente, la norma construye un circuito de reconocimiento bilateral, aplicación, rendición con información mensual, aprobación y eventual restitución."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "anticipos-de-fondos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:anticipos-de-fondos",
+          "texto": "Ambas materias siguen fondos entregados a terceros, pero los Anticipos de Fondos nacen de adquisiciones, servicios, cometidos funcionarios o adelantos análogos no devengados. Aquí la entrega tiene forma de transferencia entre organismos públicos para finalidades determinadas y con exclusión presupuestaria legal o autorizada."
+        }
+      ]
+    },
+    {
+      "seccion_id": "fa-reconocimiento-inicial-y-uso",
+      "titulo": "Reconocimiento inicial y aplicación de recursos",
+      "objetivo": "¿Cómo reconocen el mismo fondo el organismo receptor y el organismo otorgante, y qué registra el receptor cuando utiliza los recursos?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:3",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:4",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:5"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "titulo": "Miradas inicial del otorgante y del receptor",
+          "columnas": [
+            "Organismo",
+            "Reconocimiento inicial oficial",
+            "Lectura del saldo"
+          ],
+          "filas": [
+            [
+              "Receptor",
+              "Reconoce un pasivo en la cuenta Administración de Fondos.",
+              "Ha recibido recursos para administrar y queda obligado a aplicarlos y rendirlos."
+            ],
+            [
+              "Otorgante",
+              "Reconoce un activo en la cuenta Anticipos a Rendir Cuenta.",
+              "Ha entregado recursos y mantiene una expectativa de aplicación, rendición y eventual devolución."
+            ]
+          ]
+        },
+        {
+          "tipo": "pasos",
+          "titulo": "Aplicación y rendición por el receptor",
+          "items": [
+            "Cuando utiliza los recursos, el receptor reconoce la cuenta de Aplicación de Fondos en Administración.",
+            "La aplicación se registra conjuntamente con la disminución de las disponibilidades.",
+            "La rendición de cuentas se hace con cargo a la cuenta de pasivo Administración de Fondos.",
+            "El abono correspondiente usa la cuenta de activo Aplicación de Fondos en Administración y debe acompañarse del envío del informe mensual de inversión."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El circuito separa aplicación y rendición. La primera muestra el uso de los recursos; la segunda reduce la obligación pendiente y exige el informe mensual que respalda esa reducción."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fa-cierre-restitucion-y-bienes",
+      "titulo": "Cierre, restitución y adquisición de bienes",
+      "objetivo": "¿Qué reconoce el otorgante cuando la rendición es aprobada, qué ocurre con los fondos no utilizados y cómo se tratan los bienes que pasarán al receptor?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:6",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:7",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La aprobación de la rendición del receptor habilita el reconocimiento posterior en la entidad otorgante: esta contabiliza el devengo y el pago que importa la ejecución presupuestaria de gasto. Hasta esa aprobación, el otorgante conserva la perspectiva del activo a rendir cuenta."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Cierre y salidas del fondo",
+          "items": [
+            "Rendición aprobada: el otorgante reconoce el devengo y el pago correspondientes a la ejecución presupuestaria del gasto.",
+            "Fondos no utilizados: el receptor debe restituirlos al organismo otorgante.",
+            "Bienes adquiridos con el fondo: si el convenio establece que, concluido éste, pasarán al patrimonio del receptor, se aplica la norma que corresponda para su reconocimiento."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El destino patrimonial de los bienes no se presume: depende de lo que el convenio señale. Solo cuando el convenio establece su incorporación al patrimonio del receptor corresponde buscar la norma específica de reconocimiento."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Si los bienes adquiridos con fondos en administración pasarán al patrimonio del receptor conforme al convenio, su reconocimiento se rige por la norma correspondiente. Esta guía solo señala la puerta de entrada y no decide por anticipado la clasificación del bien."
+        }
+      ]
+    },
+    {
+      "seccion_id": "fa-caso-aplicacion-y-rendicion",
+      "titulo": "Caso hipotético: aplicación, rendición y aprobación bilateral",
+      "objetivo": "¿Cómo evolucionan las cuentas del receptor y del otorgante cuando se utilizan fondos, se rinde parcialmente y luego se aprueba la rendición?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:3",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:4",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:5",
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Fondo transferido y rendido por otro organismo público",
+          "supuestos": [
+            "Hechos hipotéticos: un organismo público otorga 200 a otro organismo para una finalidad determinada autorizada como fondo en administración. Las cifras son ilustrativas.",
+            "El receptor utiliza 150 durante el mes, reconoce la aplicación y envía el informe mensual de inversión. Posteriormente la entidad otorgante aprueba la rendición por ese monto.",
+            "El saldo no utilizado de 50 aún no se restituye al cierre del ejemplo. Pregunta: ¿qué reconocen ambos organismos en las etapas descritas?"
+          ],
+          "desarrollo": [
+            "Al recibir los 200, el receptor reconoce el pasivo Administración de Fondos; el otorgante reconoce el activo Anticipos a Rendir Cuenta.",
+            "Al utilizar 150, el receptor reconoce Aplicación de Fondos en Administración junto con la disminución de disponibilidades.",
+            "La rendición se registra con cargo a Administración de Fondos y abono a Aplicación de Fondos en Administración, con envío del informe mensual de inversión.",
+            "Cuando la rendición es aprobada, el otorgante reconoce el devengo y el pago que importa la ejecución presupuestaria del gasto.",
+            "Los 50 no utilizados no se transforman en gasto por el solo transcurso del tiempo: deben restituirse al organismo otorgante cuando corresponda aplicar esa regla."
+          ],
+          "resultado": "El ejemplo muestra dos perspectivas simultáneas: pasivo y aplicación en el receptor; activo a rendir, aprobación, devengo y pago en el otorgante. La rendición parcial no justifica reconocer como gasto los 50 no aplicados. Las cifras son ilustrativas y el convenio puede introducir requisitos adicionales sin alterar esta secuencia base.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:fondos-en-administracion:3",
+            "cgr-resolucion-1-2026:numeral:fondos-en-administracion:4",
+            "cgr-resolucion-1-2026:numeral:fondos-en-administracion:5",
+            "cgr-resolucion-1-2026:numeral:fondos-en-administracion:6",
+            "cgr-resolucion-1-2026:numeral:fondos-en-administracion:7"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fa-desarrollo-normativo",
+      "titulo": "Desarrollo normativo",
+      "objetivo": "¿Qué antecedentes declara la norma y cómo se integra esa referencia sin ampliar la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondos-en-administracion:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente señala que la norma de Administración de Fondos se ha desarrollado fundamentalmente a partir de las Resoluciones N° 16 y N° 3, de 2015 y 2020, respectivamente, y sus modificaciones, ambas del Organismo Contralor. La referencia aporta contexto de elaboración y no autoriza incorporar a la explicación contenido ausente en la Resolución integrada."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "nota": "Línea base medida ANTES de editar código (Anexo 7A), con Microsoft Edge headless por CDP en http://127.0.0.1:7319, viewport 1440x1000. El contenedor de scroll real es #main-content (body tiene overflow hidden).",
+  "viewport": "1440x1000",
+  "contenedor_scroll": "#main-content",
+  "recorrido": "Deep link letra k) de Marco Conceptual; sección Alcance abierta y centrada; abrir ficha; scrollBy(500); cambiar ficha; cerrar ficha.",
+  "referenciaMedia": {"scrollTop": 255, "panelPresent": false, "panelTop": null},
+  "trasAbrirFicha": {"scrollTop": 246, "panelTop": 91, "panelBottom": 610, "panelVisible": true, "activeElement": "botón Cerrar ficha"},
+  "trasScroll500": {"scrollTop": 746, "panelTop": -409, "panelBottom": 110, "panelVisible": false, "hostTop": -409},
+  "trasCambiarFicha": {"scrollTop": 0, "panelTop": 337, "panelBottom": 923, "activeElement": "botón Cerrar ficha"},
+  "trasCerrarFicha": {"scrollTop": 612, "activeElement": "botón Ficha y fuente"},
+  "hallazgos": [
+    "Cambiar de ficha salta al inicio: scrollTop 746 -> 0 al enfocar el botón Cerrar sin preventScroll.",
+    "El panel sticky no acompaña el scroll: tras scrollBy(500) su borde superior queda en -409 (fuera de la vista) porque el host solo tenía la altura del panel.",
+    "El cierre devuelve el foco sin preventScroll y desplaza la lectura (612 frente a 746 previos al cambio de ficha).",
+    "El lector se recoloca al abrir/cerrar la ficha porque el host vacío se oculta y cambia el ancho de la columna de lectura."
+  ]
+}

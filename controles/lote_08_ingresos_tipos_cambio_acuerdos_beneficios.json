@@ -1,0 +1,246 @@
+{
+  "estado": "lote_08_ingresos_tipos_cambio_acuerdos_beneficios_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "ingresos-de-transacciones-con-contraprestacion": {
+      "archivo": "ingresos_transacciones_contraprestacion.json",
+      "unidades": 54,
+      "sustantivas": 43,
+      "secciones": 8,
+      "ejemplos": 1
+    },
+    "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera": {
+      "archivo": "efectos_variaciones_tipos_cambio.json",
+      "unidades": 47,
+      "sustantivas": 39,
+      "secciones": 7,
+      "ejemplos": 1
+    },
+    "acuerdos-conjuntos": {
+      "archivo": "acuerdos_conjuntos.json",
+      "unidades": 40,
+      "sustantivas": 32,
+      "secciones": 6,
+      "ejemplos": 1
+    },
+    "beneficios-sociales": {
+      "archivo": "beneficios_sociales.json",
+      "unidades": 47,
+      "sustantivas": 39,
+      "secciones": 6,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 23,
+    "acapites_explicacion_pendiente": 21
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_08_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_lote_08",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_08_ingresos_tipos_cambio_acuerdos_beneficios_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 244
+      }
+    },
+    {
+      "id": "diecinueve_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 19,
+        "iguales": 19
+      }
+    },
+    {
+      "id": "ingresos-de-transacciones-con-contraprestacion_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 54,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 10,
+          "numeral": 27,
+          "letra": 16
+        }
+      }
+    },
+    {
+      "id": "ingresos-de-transacciones-con-contraprestacion_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 43
+      }
+    },
+    {
+      "id": "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 47,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 23,
+          "letra": 16
+        }
+      }
+    },
+    {
+      "id": "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 39
+      }
+    },
+    {
+      "id": "acuerdos-conjuntos_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 40,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 22,
+          "letra": 10
+        }
+      }
+    },
+    {
+      "id": "acuerdos-conjuntos_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 32
+      }
+    },
+    {
+      "id": "beneficios-sociales_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 47,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 24,
+          "letra": 15
+        }
+      }
+    },
+    {
+      "id": "beneficios-sociales_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 39
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "ingresos-de-transacciones-con-contraprestacion": 8,
+          "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera": 7,
+          "acuerdos-conjuntos": 6,
+          "beneficios-sociales": 6
+        },
+        "ejemplos": {
+          "ingresos-de-transacciones-con-contraprestacion": 1,
+          "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera": 1,
+          "acuerdos-conjuntos": 1,
+          "beneficios-sociales": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_08",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 23,
+        "pendientes": 21
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "ingresos-de-transacciones-con-contraprestacion": "explicacion_detallada",
+        "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera": "explicacion_detallada",
+        "acuerdos-conjuntos": "explicacion_detallada",
+        "beneficios-sociales": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_08",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 203,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_08",
+      "resultado": "superado",
+      "detalle": {
+        "ingresos-de-transacciones-con-contraprestacion": "explicacion_detallada",
+        "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera": "explicacion_detallada",
+        "acuerdos-conjuntos": "explicacion_detallada",
+        "beneficios-sociales": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 19864979,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_08",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 573,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 08; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

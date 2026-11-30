@@ -1,0 +1,402 @@
+{
+  "estado": "anexo_7b_lector_y_secciones_operativo",
+  "resultado_general": "superado",
+  "anexo": "7B — Selector de lectura, controles compactos y navegación de secciones",
+  "fecha": "2026-11-29",
+  "alcance": "Selector «Lectura oficial segmentada» junto al título de la materia; controles del lector compactos en escritorio (30 px; 44 px en móvil); cambio de sección explicativa sin salto de scroll y con URL actualizada; conexiones al texto oficial contenidas en un desplegable cerrado por defecto. Sin cambios editoriales ni nuevas materias.",
+  "archivos_modificados": [
+    "LEEME.md",
+    "controles/anexo_7a_mapa_y_lectura_oficial.json",
+    "controles/navegador_lote_01_marco_conceptual.json",
+    "controles/visuales_7/01_profundo_ficha_1440.png",
+    "controles/visuales_7/02_ficha_1024.png",
+    "controles/visuales_7/03_movil_375_ficha.png",
+    "controles/visuales_7/04_estrecho_768_ficha.png",
+    "controles/visuales_7/05_lectura_1440.png",
+    "controles/visuales_7/06_ficha_secuencia_1440.png",
+    "css/style.css",
+    "js/modules/normativa.js",
+    "package.json",
+    "scripts/controlar_anexo_7a_mapa_lectura.py",
+    "scripts/probar_lote_01_marco_conceptual.js"
+  ],
+  "archivos_nuevos": [
+    "controles/anexo_7b_lector_y_secciones.json",
+    "controles/linea_base_7b_pre.json",
+    "controles/pre_7b_hashes.json",
+    "controles/visuales_7/07_secciones_desplegable_1440.png",
+    "scripts/controlar_anexo_7b_lector_secciones.py",
+    "scripts/medir_linea_base_7b.js"
+  ],
+  "causa_identificada": {
+    "descripcion": "El router reinicia scrollTop=0 en cada cambio de hash, así que elegir otra sección en «En esta materia» volvía de choque al inicio aunque el encabezado y el índice lateral no cambiaban. El selector de lectura oficial estaba al final del índice lateral; los controles del lector ocupaban 44 px junto a cada título; y las conexiones al texto oficial se listaban siempre visibles.",
+    "linea_base_pre_7b": {
+      "viewport": "1440x1000",
+      "contenedor_scroll": "#main-content",
+      "referenciaBaja": {
+        "scrollTop": 600,
+        "seccionActiva": "marco-funcion-y-alcance"
+      },
+      "trasCambiarSeccion": {
+        "scrollTop": 0,
+        "seccionActiva": "marco-objetivo-y-usuarios"
+      },
+      "hallazgos": [
+        "Cambiar de sección desde «En esta materia» reinicia el scroll: 600 -> 0 (router vuelve a renderizar toda la vista).",
+        "El selector «Lectura oficial segmentada» estaba al final del índice lateral, lejos del título.",
+        "Los controles del lector ocupaban 44 px y el recuadro +/− 30 px junto a cada título de unidad.",
+        "Las conexiones al texto oficial se listaban siempre visibles, sin desplegable."
+      ]
+    },
+    "correcciones": [
+      "activateSection(): el clic en «En esta materia» evita la navegación completa, intercambia solo article.ng-section, actualiza el estado activo y aria-current, y fija la URL con history.pushState (sin hashchange ni reinicio de scroll). El botón atrás sigue funcionando por hashchange.",
+      "El enlace «Lectura oficial segmentada» se construye en renderTopic y se ubica en el encabezado, al costado del título (ng-heading-side), no al final del índice lateral.",
+      "Controles del lector reducidos a 30 px (recuadro +/− a 24 px) con iconos de 15 px en escritorio; en móvil (≤768 px) se restauran 44 px.",
+      "officialSources() envuelve el listado de conexiones en <details> cerrado por defecto, con resumen que muestra el encabezado, la condición de texto oficial y el número de conexiones."
+    ]
+  },
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "editoriales": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+    }
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "controles": [
+    {
+      "id": "respaldo_pre_7b_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_7b_lector_secciones",
+        "archivos": 152,
+        "esperados": 152,
+        "bytes": 79346900
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "archivos_editoriales_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+      }
+    },
+    {
+      "id": "archivos_editoriales_respaldo_identico",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_inalteradas",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 4,
+        "acapites_explicacion_pendiente": 40
+      }
+    },
+    {
+      "id": "datos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "Paquetes de datos sin cambios respecto al respaldo"
+    },
+    {
+      "id": "contenido_editorial_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "Carpeta contenido/normativa_guiada sin cambios"
+    },
+    {
+      "id": "preservacion_frente_respaldo_7b",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_anexo": [
+          "LEEME.md",
+          "controles/anexo_7a_mapa_y_lectura_oficial.json",
+          "controles/navegador_lote_01_marco_conceptual.json",
+          "controles/visuales_7/01_profundo_ficha_1440.png",
+          "controles/visuales_7/02_ficha_1024.png",
+          "controles/visuales_7/03_movil_375_ficha.png",
+          "controles/visuales_7/04_estrecho_768_ficha.png",
+          "controles/visuales_7/05_lectura_1440.png",
+          "controles/visuales_7/06_ficha_secuencia_1440.png",
+          "css/style.css",
+          "js/modules/normativa.js",
+          "package.json",
+          "scripts/controlar_anexo_7a_mapa_lectura.py",
+          "scripts/probar_lote_01_marco_conceptual.js"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_ajenos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": "app.html, cuentas, app.js, data.js, home y módulos ajenos sin cambios"
+    },
+    {
+      "id": "descargas_y_data_sources_intactos",
+      "resultado": "superado",
+      "detalle": "Descargas y PDF oficial preservados"
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 11,
+        "errores": []
+      }
+    },
+    {
+      "id": "selector_oficial_junto_al_titulo",
+      "resultado": "superado",
+      "detalle": "Enlace «Lectura oficial segmentada» construido en renderTopic y pasado al encabezado"
+    },
+    {
+      "id": "cambio_seccion_sin_salto_aplicado",
+      "resultado": "superado",
+      "detalle": "El clic en «En esta materia» intercambia solo el panel central y actualiza la URL sin hashchange"
+    },
+    {
+      "id": "conexiones_en_desplegable_aplicado",
+      "resultado": "superado",
+      "detalle": "officialSources envuelve el listado de enlaces en <details>/<summary> con recuento"
+    },
+    {
+      "id": "controles_lector_compactos_aplicado",
+      "resultado": "superado",
+      "detalle": "Botones 30 px y recuadro +/− 24 px en escritorio; 44 px restaurados en móvil"
+    },
+    {
+      "id": "sin_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": {
+        "hallazgos": [],
+        "nota": "El único http:// presente es el namespace SVG local (no se descarga ningún recurso)"
+      }
+    },
+    {
+      "id": "pruebas_navegador_7b_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "total": 86,
+        "superados": 86,
+        "fallidos": 0,
+        "viewports": [
+          375,
+          768,
+          1024,
+          1440
+        ],
+        "errores_consola": [],
+        "errores_http": []
+      }
+    },
+    {
+      "id": "cobertura_pruebas_7b",
+      "resultado": "superado",
+      "detalle": {
+        "faltantes": []
+      }
+    },
+    {
+      "id": "linea_base_7b_registrada",
+      "resultado": "superado",
+      "detalle": {
+        "referenciaBaja": {
+          "scrollTop": 600,
+          "seccionActiva": "marco-funcion-y-alcance",
+          "hash": "#/normativa/materia/marco-conceptual",
+          "articuloId": "marco-funcion-y-alcance",
+          "enlacesNav": 13,
+          "quickHeader": false,
+          "enlacesOficial": 4,
+          "desplegables": 0
+        },
+        "trasCambiarSeccion": {
+          "scrollTop": 0,
+          "seccionActiva": "marco-objetivo-y-usuarios",
+          "hash": "#/normativa/materia/marco-conceptual/seccion/marco-objetivo-y-usuarios",
+          "articuloId": "marco-objetivo-y-usuarios",
+          "enlacesNav": 13,
+          "quickHeader": false,
+          "enlacesOficial": 28,
+          "desplegables": 0
+        }
+      }
+    },
+    {
+      "id": "regresion_integracion_superada",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "desplegado_local_prototipo_actualizado",
+        "controles": 19
+      }
+    },
+    {
+      "id": "regresion_descargas_superada",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "regresion_interaccion_6_superada",
+      "resultado": "superado",
+      "detalle": {
+        "total": 47,
+        "superados": 47
+      }
+    },
+    {
+      "id": "regresion_vinculos_6_superada",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "ajustes_interaccion_y_vinculos_operativos"
+      }
+    },
+    {
+      "id": "regresion_anexo_7a_superada",
+      "resultado": "superado",
+      "detalle": {
+        "estado": "anexo_7a_mapa_y_lectura_oficial_operativo",
+        "controles": 22
+      }
+    }
+  ],
+  "pruebas_navegador": {
+    "informe": "controles/navegador_lote_01_marco_conceptual.json",
+    "total": 86,
+    "superados": 86,
+    "fallidos": 0,
+    "viewports": [
+      375,
+      768,
+      1024,
+      1440
+    ],
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "capturas": [
+      {
+        "archivo": "controles/visuales_7/00_mapa_1440.png",
+        "bytes": 107021
+      },
+      {
+        "archivo": "controles/visuales_7/07_secciones_desplegable_1440.png",
+        "bytes": 111817
+      },
+      {
+        "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+        "bytes": 115150
+      },
+      {
+        "archivo": "controles/visuales_7/02_ficha_1024.png",
+        "bytes": 76650
+      },
+      {
+        "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+        "bytes": 33409
+      },
+      {
+        "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+        "bytes": 47734
+      },
+      {
+        "archivo": "controles/visuales_7/05_lectura_1440.png",
+        "bytes": 65388
+      },
+      {
+        "archivo": "controles/visuales_7/06_ficha_secuencia_1440.png",
+        "bytes": 97677
+      }
+    ]
+  },
+  "pruebas_7b": [
+    "mapa_selector_oficial_al_costado_del_titulo",
+    "seccion_cambio_sin_salto",
+    "seccion_hash_e_historial",
+    "seccion_navegacion_continua",
+    "seccion_conexiones_en_desplegable",
+    "seccion_desplegable_abre_conexiones",
+    "lector_controles_compactos"
+  ],
+  "regresiones": {
+    "integracion": "superado",
+    "descargas_4A": "superado",
+    "interaccion_6": "superado",
+    "vinculos_6": "superado",
+    "anexo_7a": "superado"
+  },
+  "comandos": [
+    "node servidor.mjs --host 127.0.0.1 --port 7317",
+    "node scripts/probar_lote_01_marco_conceptual.js",
+    "python scripts/controlar_anexo_7a_mapa_lectura.py",
+    "python scripts/controlar_anexo_7b_lector_secciones.py"
+  ],
+  "pendientes_y_limites": [
+    "La corrección no altera datos ni contenido editorial: 4 materias detalladas y 40 acápites pendientes se mantienen.",
+    "El cambio de sección sin salto aplica a la navegación dentro de una misma materia; entrar desde el buscador o el mapa sigue cargando la vista completa (scroll al inicio), comportamiento estándar.",
+    "El botón atrás tras un cambio de sección vuelve a renderizar la vista completa (scroll al inicio): es la conducta del router por hashchange, fuera del alcance del ajuste.",
+    "Los controles compactos (30 px) son deliberados en escritorio; en pantallas táctiles pequeñas se restauran 44 px por media query.",
+    "Los controles son técnicos y de trazabilidad; no constituyen validación jurídica ni revisión editorial nueva."
+  ]
+}

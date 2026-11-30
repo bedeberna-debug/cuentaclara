@@ -1,0 +1,60 @@
+{
+  "resultado_general": "superado",
+  "criterio": "Siete regresiones aplicables superadas tras la integración del lote 04. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta (referencia embebida js/data.js?v=3, control datos_embebidos_referenciados) es anterior a la línea base y fue documentada en el Anexo 7A; el offline se verifica con las pruebas vigentes (offline_4A y las rutas file:// del lote 04). Las regresiones HTTP y descargas se ejecutaron con un servidor de prueba en 127.0.0.1:7100 que fue detenido y verificado libre antes de validar la evidencia (servidor_prueba_detenido=true).",
+  "fecha": "2026-11-29",
+  "ejecutados": [
+    {
+      "comando": "node scripts/probar_interaccion_6.js (servidor 7319)",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansión, contracción y navegación dirigida."
+    },
+    {
+      "comando": "node scripts/probar_vinculos_6.js (servidor 7319)",
+      "resultado": "superado",
+      "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 públicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados.",
+      "informe": "controles/vinculos_cuentas_6.json"
+    },
+    {
+      "comando": "python scripts/controlar_integracion.py",
+      "resultado": "superado",
+      "evidencia": "19 controles superados y 0 fallidos; estado desplegado_local_prototipo_actualizado.",
+      "informe": "controles/integracion_local.json"
+    },
+    {
+      "comando": "python scripts/probar_ajustes_6.py (servidor 7316)",
+      "resultado": "superado",
+      "evidencia": "47 superados / 0 fallidos; 11 capturas visuales generadas en esta ejecución.",
+      "informe": "controles/ajustes_interaccion_6.json"
+    },
+    {
+      "comando": "python scripts/probar_http_4A.py (servidor 7100, detenido tras la prueba)",
+      "resultado": "superado",
+      "evidencia": "15 descargas con MIME, bytes y SHA-256 conformes; 21 rutas principales incluidos 404/403/400.",
+      "informe": "controles/http_4A.json"
+    },
+    {
+      "comando": "python scripts/probar_offline_4A.py",
+      "resultado": "superado",
+      "evidencia": "7 rutas file:// operativas; perfiles temporales eliminados.",
+      "informe": "controles/offline_4A.json"
+    },
+    {
+      "comando": "python scripts/controlar_descargas_4A.py",
+      "resultado": "superado",
+      "evidencia": "16 controles superados y 0 fallidos; 15 descargas, planes y excepción documental de la cuenta 930; evidencia http_4A vigente con servidor de prueba detenido.",
+      "informe": "controles/descargas_4A.json"
+    }
+  ],
+  "no_aplicables": [
+    {
+      "comando": "python scripts/probar_offline.py",
+      "resultado": "fallido_control_legado_no_aplicable",
+      "evidencia": "Falla solo en datos_embebidos_referenciados por la expectativa js/data.js?v=3 anterior a la línea base (Anexo 7A); no se presenta como superado ni se utiliza para acreditar el offline vigente."
+    }
+  ],
+  "notas": [
+    "Los servidores temporales de los puertos 7319, 7316 y 7100 fueron detenidos al terminar sus pruebas y cada puerto fue verificado libre.",
+    "controlar_descargas_4A.py exige la evidencia http_4A.json con servidor_prueba_detenido=true; el indicador se actualizó solo después de verificar que el puerto 7100 quedó libre.",
+    "Los controles 7A y 7B no se reejecutaron porque hardcodean métricas históricas 4/40; se conservan sus informes vigentes y se ejecutaron las regresiones aplicables documentadas para este lote."
+  ]
+}

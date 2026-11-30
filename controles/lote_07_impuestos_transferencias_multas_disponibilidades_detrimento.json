@@ -1,0 +1,278 @@
+{
+  "estado": "lote_07_impuestos_transferencias_multas_disponibilidades_detrimento_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "impuestos": {
+      "archivo": "impuestos.json",
+      "unidades": 32,
+      "sustantivas": 25,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "transferencias": {
+      "archivo": "transferencias.json",
+      "unidades": 48,
+      "sustantivas": 37,
+      "secciones": 7,
+      "ejemplos": 1
+    },
+    "multas": {
+      "archivo": "multas.json",
+      "unidades": 43,
+      "sustantivas": 35,
+      "secciones": 6,
+      "ejemplos": 1
+    },
+    "ajustes-a-disponibilidades": {
+      "archivo": "ajustes_a_disponibilidades.json",
+      "unidades": 20,
+      "sustantivas": 15,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "detrimento": {
+      "archivo": "detrimento.json",
+      "unidades": 24,
+      "sustantivas": 17,
+      "secciones": 6,
+      "ejemplos": 1
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 19,
+    "acapites_explicacion_pendiente": 25
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_07_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_07_impuestos_transferencias_multas_disponibilidades_detrimento_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 211
+      }
+    },
+    {
+      "id": "catorce_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 14,
+        "iguales": 14
+      }
+    },
+    {
+      "id": "impuestos_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 32,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 6,
+          "numeral": 13,
+          "letra": 12
+        }
+      }
+    },
+    {
+      "id": "impuestos_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 25
+      }
+    },
+    {
+      "id": "transferencias_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 48,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 10,
+          "numeral": 27,
+          "letra": 10
+        }
+      }
+    },
+    {
+      "id": "transferencias_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 37
+      }
+    },
+    {
+      "id": "multas_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 43,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 7,
+          "numeral": 14,
+          "letra": 21
+        }
+      }
+    },
+    {
+      "id": "multas_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 35
+      }
+    },
+    {
+      "id": "ajustes-a-disponibilidades_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 20,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 4,
+          "numeral": 12,
+          "letra": 3
+        }
+      }
+    },
+    {
+      "id": "ajustes-a-disponibilidades_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 15
+      }
+    },
+    {
+      "id": "detrimento_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 24,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 6,
+          "numeral": 13,
+          "letra": 4
+        }
+      }
+    },
+    {
+      "id": "detrimento_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 17
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "impuestos": 5,
+          "transferencias": 7,
+          "multas": 6,
+          "ajustes-a-disponibilidades": 5,
+          "detrimento": 6
+        },
+        "ejemplos": {
+          "impuestos": 1,
+          "transferencias": 1,
+          "multas": 1,
+          "ajustes-a-disponibilidades": 1,
+          "detrimento": 1
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_07",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 19,
+        "pendientes": 25
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "impuestos": "explicacion_detallada",
+        "transferencias": "explicacion_detallada",
+        "multas": "explicacion_detallada",
+        "ajustes-a-disponibilidades": "explicacion_detallada",
+        "detrimento": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_07",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 172,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_07",
+      "resultado": "superado",
+      "detalle": {
+        "impuestos": "explicacion_detallada",
+        "transferencias": "explicacion_detallada",
+        "multas": "explicacion_detallada",
+        "ajustes-a-disponibilidades": "explicacion_detallada",
+        "detrimento": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 19709882,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_07",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 590,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 07; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Procedimientos conserva su pendiente respecto del Manual 2026.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas."
+  ]
+}

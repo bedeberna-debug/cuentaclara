@@ -1,0 +1,261 @@
+{
+  "resultado_general": "superado",
+  "modulos": [
+    {
+      "ruta": "home",
+      "menu_abierto": false,
+      "enlaces": 0,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "normativa",
+      "menu_abierto": true,
+      "enlaces": 2,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "clasificador",
+      "menu_abierto": true,
+      "enlaces": 3,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "plan-publico",
+      "menu_abierto": true,
+      "enlaces": 4,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "plan-municipal",
+      "menu_abierto": true,
+      "enlaces": 4,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "procedimientos-municipal",
+      "menu_abierto": true,
+      "enlaces": 1,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "procedimientos-publico",
+      "menu_abierto": true,
+      "enlaces": 1,
+      "etiquetas_y_advertencias": true,
+      "resultado": "superado"
+    }
+  ],
+  "descargas_navegador": [
+    {
+      "ruta": "data_sources/NICSP 2026.pdf",
+      "modulo": "normativa",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 7881136,
+      "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/normativa/base_normativa_canonica.json",
+      "modulo": "normativa",
+      "formato": "JSON",
+      "estado_http_navegador": 200,
+      "bytes": 4756983,
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "mime_observado": "application/json",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+      "modulo": "clasificador",
+      "formato": "XLSX",
+      "estado_http_navegador": 200,
+      "bytes": 43206,
+      "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+      "mime_observado": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+      "modulo": "clasificador",
+      "formato": "CSV",
+      "estado_http_navegador": 200,
+      "bytes": 81454,
+      "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+      "mime_observado": "application/octet-stream",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "modulo": "clasificador",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 88672,
+      "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "modulo": "plan-publico",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "modulo": "plan-publico",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+      "modulo": "plan-publico",
+      "formato": "XLSX",
+      "estado_http_navegador": 200,
+      "bytes": 330642,
+      "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+      "mime_observado": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+      "modulo": "plan-publico",
+      "formato": "CSV",
+      "estado_http_navegador": 200,
+      "bytes": 1065688,
+      "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+      "mime_observado": "application/octet-stream",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "modulo": "plan-municipal",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "modulo": "plan-municipal",
+      "formato": "PDF",
+      "estado_http_navegador": 200,
+      "bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "mime_observado": "application/pdf",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+      "modulo": "plan-municipal",
+      "formato": "XLSX",
+      "estado_http_navegador": 200,
+      "bytes": 337376,
+      "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+      "mime_observado": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+      "modulo": "plan-municipal",
+      "formato": "CSV",
+      "estado_http_navegador": 200,
+      "bytes": 1052847,
+      "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+      "mime_observado": "application/octet-stream",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/procedimientos/procedimientos_municipal.json",
+      "modulo": "procedimientos-municipal",
+      "formato": "JSON",
+      "estado_http_navegador": 200,
+      "bytes": 1376473,
+      "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+      "mime_observado": "application/json",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    },
+    {
+      "ruta": "descargas/procedimientos/procedimientos_publico.json",
+      "modulo": "procedimientos-publico",
+      "formato": "JSON",
+      "estado_http_navegador": 200,
+      "bytes": 898970,
+      "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+      "mime_observado": "application/json",
+      "contenido_coincide_manifiesto": true,
+      "resultado": "superado"
+    }
+  ],
+  "nota_mime_csv": "La vista previa administrada entrega CSV como application/octet-stream; el servidor temporal actualizado y la prueba HTTP directa confirman text/csv; charset=utf-8. El contenido y hash coinciden en ambos.",
+  "click_csv_accionado": true,
+  "guardado_en_disco_confirmado": false,
+  "nota_guardado": "El visor no expone evento ni ruta de descarga guardada; no se afirma guardado. Las 15 URL se recuperaron dentro del navegador con fetch y SHA-256.",
+  "teclado": {
+    "enter_abre_summary": true,
+    "tab_primer_enlace": "data_sources/NICSP 2026.pdf",
+    "foco_visible": true,
+    "contorno": "solid, color de acento, aproximadamente 3 px"
+  },
+  "regresiones": {
+    "busqueda_normativa_resultados": 1,
+    "unidad_abierta": "cgr-resolucion-1-2026:numeral:impuestos:10",
+    "texto_literal_visible": true,
+    "planes": {
+      "publico": {
+        "arbol_930": true,
+        "indice_ruta": "9.930",
+        "sin_nodo_93": true
+      },
+      "municipal": {
+        "arbol_930": true,
+        "indice_ruta": "9.930",
+        "sin_nodo_93": true
+      }
+    },
+    "tema_claro_oscuro_claro": true,
+    "desbordamiento_horizontal": false
+  },
+  "captura_visual": {
+    "sha256": "9daf482a2c4240287d77ac7e3695d125908b1e8cdaaf50d046a588e725312cbb",
+    "revision": "Menú de Normativa abierto, dos enlaces legibles, etiquetas oficiales/copia canónica y foco visible en el primer enlace; sin recortes."
+  },
+  "red": {
+    "solicitudes_observadas": 19,
+    "solicitudes_externas": [],
+    "respuestas_404": []
+  },
+  "errores_consola_durante_recorrido": [],
+  "promesas_rechazadas": []
+}

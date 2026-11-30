@@ -1,0 +1,874 @@
+{
+  "estado": "superado",
+  "resultado_general": "superado",
+  "base_http": "http://127.0.0.1:7319",
+  "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+  "pruebas": [
+    {
+      "id": "mapa_orientacion_ausente",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "orientacionAusente": true,
+        "sinAccesoEstructural": true,
+        "sinPrimeraUnidad": true,
+        "marcoAccesible": true,
+        "contadores": [
+          "3.005",
+          "4",
+          "40"
+        ]
+      }
+    },
+    {
+      "id": "mapa_sin_accesos_estructurales",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "orientacionAusente": true,
+        "sinAccesoEstructural": true,
+        "sinPrimeraUnidad": true,
+        "marcoAccesible": true,
+        "contadores": [
+          "3.005",
+          "4",
+          "40"
+        ]
+      }
+    },
+    {
+      "id": "mapa_marco_conceptual_accesible",
+      "resultado": "superado",
+      "detalle": {
+        "grupos": 5,
+        "orientacionAusente": true,
+        "sinAccesoEstructural": true,
+        "sinPrimeraUnidad": true,
+        "marcoAccesible": true,
+        "contadores": [
+          "3.005",
+          "4",
+          "40"
+        ]
+      }
+    },
+    {
+      "id": "captura_00_mapa_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 107021
+      }
+    },
+    {
+      "id": "capitulo_indice_sin_materia_ficticia",
+      "resultado": "superado",
+      "detalle": {
+        "titulo": "Capítulo I: Marco Conceptual",
+        "indice": 1,
+        "sinFichaMateria": true,
+        "sinUnidadFicticia": true
+      }
+    },
+    {
+      "id": "capitulo_indice_navega_a_materia_real",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "ruta_antigua_primera_unidad_a_indice",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "capitulo_2_lista_materias_reales",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "orientacion_redirige_al_mapa",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "preliminar_lector_sin_materia_ficticia",
+      "resultado": "superado",
+      "detalle": {
+        "eyebrow": "Documento preliminar · lectura oficial",
+        "sinEstadoMateria": true,
+        "lector": 1,
+        "unidadMarcada": true
+      }
+    },
+    {
+      "id": "lector_sin_leyenda_repetida_texto_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 0,
+        "badgesEnUnidades": 0,
+        "badgeGeneral": 1
+      }
+    },
+    {
+      "id": "lector_sin_paginas_debajo_del_texto",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 0,
+        "badgesEnUnidades": 0,
+        "badgeGeneral": 1
+      }
+    },
+    {
+      "id": "lector_leyenda_superior_accesible",
+      "resultado": "superado",
+      "detalle": {
+        "presente": true,
+        "items": 3,
+        "visible": true
+      }
+    },
+    {
+      "id": "lector_controles_iconos_accesibles",
+      "resultado": "superado",
+      "detalle": {
+        "problemas": []
+      }
+    },
+    {
+      "id": "lector_unidades_con_carril_lateral",
+      "resultado": "superado",
+      "detalle": {
+        "fila": true,
+        "carril": true,
+        "textoPrincipal": true
+      }
+    },
+    {
+      "id": "selector_seccion_recuadro_mas",
+      "resultado": "superado",
+      "detalle": {
+        "caja": true,
+        "w": 24,
+        "h": 24,
+        "glyph": "\"+\""
+      }
+    },
+    {
+      "id": "selector_abierto_muestra_menos",
+      "resultado": "superado",
+      "detalle": {
+        "glyph": "\"−\""
+      }
+    },
+    {
+      "id": "volver_a_la_materia_en_recuadro",
+      "resultado": "superado",
+      "detalle": {
+        "presente": true,
+        "borde": "1px",
+        "ancho": 206
+      }
+    },
+    {
+      "id": "mapa_selector_oficial_al_costado_del_titulo",
+      "resultado": "superado",
+      "detalle": {
+        "presente": true,
+        "href": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Aacapite%3Amarco-conceptual",
+        "texto": "Lectura oficial segmentada",
+        "enAside": false,
+        "alCostadoTitulo": true
+      }
+    },
+    {
+      "id": "seccion_cambio_sin_salto",
+      "resultado": "superado",
+      "detalle": {
+        "antes": {
+          "scrollTop": 600,
+          "activa": "marco-funcion-y-alcance",
+          "articulo": "marco-funcion-y-alcance",
+          "secciones": 1
+        },
+        "despues": {
+          "scrollTop": 600,
+          "activa": "marco-informacion-estados",
+          "articulo": "marco-informacion-estados",
+          "secciones": 1,
+          "hash": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados",
+          "hashActualizado": true,
+          "historial": 12,
+          "ariaCurrent": "marco-informacion-estados",
+          "enlaceOpuesto": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados"
+        }
+      }
+    },
+    {
+      "id": "seccion_hash_e_historial",
+      "resultado": "superado",
+      "detalle": {
+        "scrollTop": 600,
+        "activa": "marco-informacion-estados",
+        "articulo": "marco-informacion-estados",
+        "secciones": 1,
+        "hash": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados",
+        "hashActualizado": true,
+        "historial": 12,
+        "ariaCurrent": "marco-informacion-estados",
+        "enlaceOpuesto": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados"
+      }
+    },
+    {
+      "id": "seccion_navegacion_continua",
+      "resultado": "superado",
+      "detalle": {
+        "despues": {
+          "scrollTop": 600,
+          "activa": "marco-informacion-estados",
+          "articulo": "marco-informacion-estados",
+          "secciones": 1,
+          "hash": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados",
+          "hashActualizado": true,
+          "historial": 12,
+          "ariaCurrent": "marco-informacion-estados",
+          "enlaceOpuesto": "#/normativa/materia/marco-conceptual/seccion/marco-informacion-estados"
+        },
+        "tercera": {
+          "scrollTop": 421,
+          "esperado": 421,
+          "maxScroll": 421,
+          "activa": "marco-relevancia-representacion",
+          "articulo": "marco-relevancia-representacion"
+        }
+      }
+    },
+    {
+      "id": "seccion_conexiones_en_desplegable",
+      "resultado": "superado",
+      "detalle": {
+        "total": 1,
+        "cerrados": 1,
+        "resumen": "Base oficial de la sección",
+        "cuenta": "8 conexiones",
+        "enlaces": 8,
+        "visiblesCerrado": true
+      }
+    },
+    {
+      "id": "seccion_desplegable_abre_conexiones",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "captura_07_secciones_desplegable_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 111817
+      }
+    },
+    {
+      "id": "profundo_k_abre_solo_ancestros",
+      "resultado": "superado",
+      "detalle": {
+        "totalSections": 46,
+        "openSections": [
+          "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+        ],
+        "mounted": 63,
+        "targetExists": true,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+        "numeral7Open": true,
+        "objectiveOpen": true,
+        "otherOpenNumerals": [],
+        "selector": 0,
+        "contextButtons": 0,
+        "letterCount": 11
+      }
+    },
+    {
+      "id": "profundo_k_resaltado_y_foco",
+      "resultado": "superado",
+      "detalle": {
+        "totalSections": 46,
+        "openSections": [
+          "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+        ],
+        "mounted": 63,
+        "targetExists": true,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+        "numeral7Open": true,
+        "objectiveOpen": true,
+        "otherOpenNumerals": [],
+        "selector": 0,
+        "contextButtons": 0,
+        "letterCount": 11
+      }
+    },
+    {
+      "id": "profundo_k_texto_literal",
+      "resultado": "superado",
+      "detalle": {
+        "esperado": "k)\t Los gastos y eficiencia de los servicios prestados.",
+        "visible": "k)\t Los gastos y eficiencia de los servicios prestados."
+      }
+    },
+    {
+      "id": "jerarquia_letras_a_k",
+      "resultado": "superado",
+      "detalle": {
+        "letras": 11
+      }
+    },
+    {
+      "id": "sin_selector_unitario_y_sin_raiz_desplegable",
+      "resultado": "superado",
+      "detalle": {
+        "totalSections": 46,
+        "openSections": [
+          "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+        ],
+        "mounted": 63,
+        "targetExists": true,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+        "numeral7Open": true,
+        "objectiveOpen": true,
+        "otherOpenNumerals": [],
+        "selector": 0,
+        "contextButtons": 0,
+        "letterCount": 11
+      }
+    },
+    {
+      "id": "carga_acotada_materia",
+      "resultado": "superado",
+      "detalle": {
+        "totalSections": 46,
+        "openSections": [
+          "cgr-resolucion-1-2026:seccion:marco-conceptual:objetivo-de-la-informacion-financiera"
+        ],
+        "mounted": 63,
+        "targetExists": true,
+        "targetClass": "ng-reader-unit ng-deep-target",
+        "focused": true,
+        "targetText": "k)\t Los gastos y eficiencia de los servicios prestados.",
+        "numeral7Open": true,
+        "objectiveOpen": true,
+        "otherOpenNumerals": [],
+        "selector": 0,
+        "contextButtons": 0,
+        "letterCount": 11
+      }
+    },
+    {
+      "id": "expandir_seccion_muestra_numerales",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "numeral_sin_hijos_sin_boton_vacio",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "texto_numeral_1_literal",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "abrir_alcance_no_abre_otras_secciones",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "expandir_seccion_completa",
+      "resultado": "superado",
+      "detalle": {
+        "total": 1,
+        "open": 1,
+        "letters": 11
+      }
+    },
+    {
+      "id": "contraer_seccion_cierra_descendientes",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "reapertura_estado_limpio",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "expandir_solo_letras_numeral_7",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "contraer_solo_letras_numeral_7",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "ficha_unidad_correcta_y_unica",
+      "resultado": "superado",
+      "detalle": {
+        "count": 1,
+        "unit": "cgr-resolucion-1-2026:numeral:marco-conceptual:7",
+        "pdf": [
+          {
+            "href": "data_sources/NICSP%202026.pdf#page=17",
+            "page": "17"
+          }
+        ],
+        "deep": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Anumeral%3Amarco-conceptual%3A7",
+        "refs": true,
+        "focus": true,
+        "state": {
+          "objetivo": true,
+          "n7": true,
+          "alcance": true
+        }
+      }
+    },
+    {
+      "id": "ficha_pdf_y_profundo",
+      "resultado": "superado",
+      "detalle": {
+        "count": 1,
+        "unit": "cgr-resolucion-1-2026:numeral:marco-conceptual:7",
+        "pdf": [
+          {
+            "href": "data_sources/NICSP%202026.pdf#page=17",
+            "page": "17"
+          }
+        ],
+        "deep": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Anumeral%3Amarco-conceptual%3A7",
+        "refs": true,
+        "focus": true,
+        "state": {
+          "objetivo": true,
+          "n7": true,
+          "alcance": true
+        }
+      }
+    },
+    {
+      "id": "ficha_no_altera_expansiones",
+      "resultado": "superado",
+      "detalle": {
+        "antes": {
+          "objetivo": true,
+          "n7": true,
+          "alcance": true
+        },
+        "despues": {
+          "objetivo": true,
+          "n7": true,
+          "alcance": true
+        }
+      }
+    },
+    {
+      "id": "panel_lateral_en_escritorio_1440",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "captura_01_profundo_ficha_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 115150
+      }
+    },
+    {
+      "id": "cerrar_ficha_devuelve_foco",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "expansiones_sin_historial",
+      "resultado": "superado",
+      "detalle": {
+        "antes": 15,
+        "despues": 15
+      }
+    },
+    {
+      "id": "redimension_conserva_estados_y_ficha",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "panel_en_linea_en_1024",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "captura_02_ficha_1024.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 76650
+      }
+    },
+    {
+      "id": "teclado_enter_alterna_seccion",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "foco_visible_en_control_teclado",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "objetivos_tactiles_44",
+      "resultado": "superado",
+      "detalle": {
+        "insuficientes": []
+      }
+    },
+    {
+      "id": "lector_controles_compactos",
+      "resultado": "superado",
+      "detalle": {
+        "tamanos": [
+          30,
+          24
+        ]
+      }
+    },
+    {
+      "id": "contraer_todo",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "contraer_todo_sin_historial",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "entrada_raiz_secciones_contraidas",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "busqueda_oficial_marco",
+      "resultado": "superado",
+      "detalle": {
+        "count": 5,
+        "href": "#/normativa/materia/marco-conceptual/oficial/cgr-resolucion-1-2026%3Aseccion%3Amarco-conceptual%3Adevengo"
+      }
+    },
+    {
+      "id": "busqueda_abre_destino_oficial",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "busqueda_editorial_marco",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "navegacion_secciones_explicativas",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "referencia_interna_disponible_en_ficha",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "referencia_entre_materias_destino_exacto",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "piloto_lector_errores",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "piloto_lector_estimaciones-contables",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "piloto_lector_politicas-contables",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "movil_375_sin_horizontal_ni_scroll_anidado",
+      "resultado": "superado",
+      "detalle": {
+        "horizontal": false,
+        "count": 1,
+        "inline": true,
+        "right": 340,
+        "width": 375,
+        "menuOpen": false,
+        "nested": 0
+      }
+    },
+    {
+      "id": "movil_ficha_en_linea",
+      "resultado": "superado",
+      "detalle": {
+        "horizontal": false,
+        "count": 1,
+        "inline": true,
+        "right": 340,
+        "width": 375,
+        "menuOpen": false,
+        "nested": 0
+      }
+    },
+    {
+      "id": "captura_03_movil_375_ficha.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 33409
+      }
+    },
+    {
+      "id": "estrecho_768_conserva_ficha_y_estados",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "captura_04_estrecho_768_ficha.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 47734
+      }
+    },
+    {
+      "id": "captura_05_lectura_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 65388
+      }
+    },
+    {
+      "id": "ficha_apertura_conserva_posicion",
+      "resultado": "superado",
+      "detalle": {
+        "inicio": {
+          "tag": "inicio",
+          "scrollTop": 157,
+          "panelTop": null,
+          "panelBottom": null,
+          "panelVisible": null,
+          "panelCount": 0,
+          "unitTop": 1121
+        },
+        "abierta": {
+          "tag": "abierta",
+          "scrollTop": 157,
+          "panelTop": 180,
+          "panelBottom": 714,
+          "panelVisible": true,
+          "panelCount": 1,
+          "unitTop": 1121
+        }
+      }
+    },
+    {
+      "id": "ficha_panel_visible_y_unico",
+      "resultado": "superado",
+      "detalle": {
+        "tag": "abierta",
+        "scrollTop": 157,
+        "panelTop": 180,
+        "panelBottom": 714,
+        "panelVisible": true,
+        "panelCount": 1,
+        "unitTop": 1121
+      }
+    },
+    {
+      "id": "ficha_acompana_scroll_sticky",
+      "resultado": "superado",
+      "detalle": {
+        "tag": "baja",
+        "scrollTop": 757,
+        "panelTop": 123,
+        "panelBottom": 658,
+        "panelVisible": true,
+        "panelCount": 1,
+        "unitTop": 521
+      }
+    },
+    {
+      "id": "ficha_cambio_sin_salto",
+      "resultado": "superado",
+      "detalle": {
+        "baja": {
+          "tag": "baja",
+          "scrollTop": 757,
+          "panelTop": 123,
+          "panelBottom": 658,
+          "panelVisible": true,
+          "panelCount": 1,
+          "unitTop": 521
+        },
+        "cambio": {
+          "tag": "cambio",
+          "scrollTop": 757,
+          "panelTop": 123,
+          "panelBottom": 696,
+          "panelVisible": true,
+          "panelCount": 1,
+          "unitTop": 521
+        }
+      }
+    },
+    {
+      "id": "ficha_scroll_interno_escritorio",
+      "resultado": "superado",
+      "detalle": {
+        "overflowY": "auto",
+        "scrollInterno": true,
+        "desplaza": true,
+        "altoPanel": 488,
+        "altoViewport": 520
+      }
+    },
+    {
+      "id": "ficha_cierre_conserva_posicion_aprox",
+      "resultado": "superado",
+      "detalle": {
+        "preCierre": {
+          "tag": "preCierre",
+          "scrollTop": 757,
+          "panelTop": 123,
+          "panelBottom": 725,
+          "panelVisible": true,
+          "panelCount": 1,
+          "unitTop": 521
+        },
+        "cerrada": {
+          "tag": "cerrada",
+          "scrollTop": 757,
+          "panelTop": null,
+          "panelBottom": null,
+          "panelVisible": null,
+          "panelCount": 0,
+          "unitTop": 521
+        }
+      }
+    },
+    {
+      "id": "ficha_cierre_devuelve_foco_al_opener",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "resize_a_estrecho_conserva_ficha_unica_inline",
+      "resultado": "superado",
+      "detalle": {
+        "count": 1,
+        "inline": true,
+        "position": "static",
+        "scrollTop": 757
+      }
+    },
+    {
+      "id": "resize_a_escritorio_vuelve_a_lateral",
+      "resultado": "superado",
+      "detalle": {
+        "count": 1,
+        "lateral": true,
+        "position": "sticky",
+        "scrollTop": 764
+      }
+    },
+    {
+      "id": "captura_06_ficha_secuencia_1440.png",
+      "resultado": "superado",
+      "detalle": {
+        "bytes": 97677
+      }
+    },
+    {
+      "id": "offline_file_profundo",
+      "resultado": "superado",
+      "detalle": {}
+    },
+    {
+      "id": "offline_file_pdf_local",
+      "resultado": "superado",
+      "detalle": {
+        "href": "data_sources/NICSP%202026.pdf#page=17"
+      }
+    },
+    {
+      "id": "consola_sin_errores",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "recursos_sin_404",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    }
+  ],
+  "total": 86,
+  "superados": 86,
+  "fallidos": 0,
+  "errores_consola": [],
+  "errores_http": [],
+  "capturas": [
+    {
+      "archivo": "controles/visuales_7/00_mapa_1440.png",
+      "bytes": 107021
+    },
+    {
+      "archivo": "controles/visuales_7/07_secciones_desplegable_1440.png",
+      "bytes": 111817
+    },
+    {
+      "archivo": "controles/visuales_7/01_profundo_ficha_1440.png",
+      "bytes": 115150
+    },
+    {
+      "archivo": "controles/visuales_7/02_ficha_1024.png",
+      "bytes": 76650
+    },
+    {
+      "archivo": "controles/visuales_7/03_movil_375_ficha.png",
+      "bytes": 33409
+    },
+    {
+      "archivo": "controles/visuales_7/04_estrecho_768_ficha.png",
+      "bytes": 47734
+    },
+    {
+      "archivo": "controles/visuales_7/05_lectura_1440.png",
+      "bytes": 65388
+    },
+    {
+      "archivo": "controles/visuales_7/06_ficha_secuencia_1440.png",
+      "bytes": 97677
+    }
+  ],
+  "recursos_ultima_pagina": 0,
+  "viewports": [
+    375,
+    768,
+    1024,
+    1440
+  ]
+}

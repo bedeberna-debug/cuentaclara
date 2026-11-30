@@ -1,0 +1,205 @@
+{
+  "tema_id": "informacion-financiera-por-segmentos",
+  "estado_revision_editorial": "lote_14_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre la Información Financiera por Segmentos: el concepto de segmento y sus fines, la determinación de segmentos según el tipo de entidad, las definiciones de activos, pasivos, ingresos y gastos de segmento y sus reglas de atribución, el tratamiento de políticas contables y reexpresión de comparativos, y el detalle de información a revelar por cada segmento.",
+  "secciones": [
+    {
+      "seccion_id": "seg-concepto-y-determinacion",
+      "titulo": "Concepto de segmento y su determinación según la entidad",
+      "objetivo": "Explicar qué es un segmento, para qué fines se presenta información separada y cómo se determinan los segmentos según el tipo de entidad.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:1",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:1:a",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:1:b",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:1:c",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:2",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:3",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:4",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:5",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:6",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:7",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:8"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un segmento es una actividad o grupo de actividades de la entidad que son identificables y para las cuales es apropiado presentar información financiera separada. La presentación separada persigue tres fines: evaluar la gestión pasada de la entidad en la consecución de sus objetivos, tomar decisiones respecto a la futura asignación de recursos, y reforzar la transparencia en la presentación de la información financiera cumpliendo la obligación de mejorar la rendición de cuentas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los tipos de segmentos sobre los que se presenta información al órgano de dirección y la alta administración de la entidad suelen conocerse como segmentos de servicios o segmentos geográficos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Determinación de segmentos según el tipo de entidad",
+          "items": [
+            "Para el Gobierno Central y otras entidades se deberán considerar las políticas de esta norma para determinar si deben presentar información por segmentos en las revelaciones de los estados financieros, y para ello deberán pedir autorización a la Contraloría General.",
+            "Para la municipalidad, se ha definido que los segmentos corresponden a la Gestión Municipal y a los Servicios Traspasados de Educación, Salud y Cementerios.",
+            "Para las corporaciones y fundaciones municipales, los segmentos corresponden a cada actividad o actividades efectuadas, tales como salud, deporte, cultura, entre otras.",
+            "En el caso de que en una municipalidad solamente exista gestión municipal, no se deberá presentar la información requerida por esta norma.",
+            "Si una entidad considera pertinente presentar un segmento adicional a los señalados, deberá solicitar autorización a la Contraloría General."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "En caso de que los Estados Financieros Consolidados y los Estados Financieros Separados de la controladora se presenten conjuntamente, solo será necesario presentar la información segmentada correspondiente a los Estados Financieros Consolidados."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estados-financieros-consolidados",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estados-financieros-consolidados",
+          "texto": "Cuando consolidados y separados se presentan conjuntamente, basta la información segmentada de los consolidados."
+        }
+      ]
+    },
+    {
+      "seccion_id": "seg-definiciones-y-atribucion",
+      "titulo": "Definiciones de segmento y reglas de atribución",
+      "objetivo": "Definir activos, pasivos, ingresos y gastos de segmento y explicar cómo se atribuyen los montos directamente o indirectamente atribuibles.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:9",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:9:a",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:9:b",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:9:c",
+        "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:9:d",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:10",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Términos definidos por la norma",
+          "items": [
+            "Activos del segmento: los correspondientes a la operación de la entidad que el segmento emplea para llevar a cabo su actividad.",
+            "Pasivos del segmento: los correspondientes a la operación de la entidad que el segmento emplea para llevar a cabo su actividad.",
+            "Ingresos del segmento: los correspondientes a la operación de la entidad que el segmento genera como consecuencia de su actividad.",
+            "Gastos del segmento: los gastos derivados de la operación de un segmento como consecuencia de su actividad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para atribuir activos, pasivos, ingresos y gastos a un determinado segmento se debe incluir tanto los montos que son directa como indirectamente atribuibles, utilizando para estos últimos una base razonable de reparto. Los activos que sean utilizados conjuntamente por dos o más segmentos deberán ser distribuidos entre los mismos si, y solo si, los ingresos y gastos relacionados con dichos activos son también objeto de reparto entre los segmentos."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Atribución de ingresos y gastos compartidos entre segmentos municipales",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad presenta información por segmentos con Gestión Municipal y Servicios Traspasados de Educación y Salud. Un edificio administrativo de 1.000 se usa conjuntamente por Gestión Municipal y Educación, y el gasto de mantención del edificio, 60, también se reparte entre ambos segmentos. Las cifras son ilustrativas.",
+            "El gasto de mantención se reparte en proporción al uso: 70% Gestión Municipal y 30% Educación. Pregunta: ¿cómo se atribuyen los activos y gastos compartidos?"
+          ],
+          "desarrollo": [
+            "El inmueble es un activo utilizado conjuntamente por dos segmentos; como los ingresos y gastos relacionados con el activo también se reparten, corresponde distribuir el activo entre los segmentos.",
+            "El gasto de mantención, indirectamente atribuible, se distribuye con base razonable de reparto: 42 para Gestión Municipal y 18 para Educación, según las proporciones de uso.",
+            "El gasto asignado a cada segmento forma parte de sus gastos de segmento, derivados de la operación como consecuencia de su actividad compartida."
+          ],
+          "resultado": "Los activos y gastos compartidos se distribuyen entre los segmentos solo cuando también se reparten los ingresos y gastos asociados, aplicando una base razonable para los montos indirectamente atribuibles. Las cifras son ilustrativas y no establecen porcentajes ni criterios de reparto obligatorios.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:10",
+            "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:11",
+            "cgr-resolucion-1-2026:letra:informacion-financiera-por-segmentos:9:d"
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "seg-politicas-y-reexpresion",
+      "titulo": "Políticas contables y reexpresión de datos comparativos",
+      "objetivo": "Explicar con qué políticas contables se prepara la información segmentada y cuándo se reexpresan los datos comparativos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:12",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:13",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La información segmentada debe prepararse de acuerdo con las políticas contables adoptadas para preparar y presentar los estados financieros de la entidad, de modo que las cifras por segmento sean comparables con las de los estados financieros completos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si un segmento es identificado por primera vez en el período contable por la entidad, o es instruido por la Contraloría General, los datos comparativos del período anterior deberán reexpresarse para reflejar el nuevo segmento como uno separado, salvo que ello sea impracticable. Lo mismo ocurre cuando la entidad materializa una modificación en la estructura de sus segmentos, por ejemplo una incorporación o eliminación de éstos."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La reexpresión de datos comparativos es la regla general ante segmentos nuevos o cambios de estructura; la excepción es la impracticabilidad, que debe justificarse."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "seg-informacion-a-revelar",
+      "titulo": "Información a revelar por segmento",
+      "objetivo": "Detallar las revelaciones que la entidad debe presentar para cada segmento y las conciliaciones y explicaciones exigidas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:15",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:16",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:17",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:18",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:19",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:20",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:21",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:22",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:23",
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:24"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones por cada segmento",
+          "items": [
+            "El valor en libros de los activos y pasivos que correspondan a cada segmento.",
+            "El ingreso y gasto correspondiente, presentando en forma separada el ingreso proveniente de asignaciones presupuestarias o similares, el de otras fuentes externas y el de transacciones con otros segmentos.",
+            "El costo total incurrido en el período para adquirir activos del segmento que se espera usar durante más de un período en el mismo.",
+            "El total de la participación en el resultado neto de entidades asociadas, negocios conjuntos u otras inversiones contabilizadas por el método de la participación, y el monto agregado de las inversiones en dichas asociadas y negocios conjuntos.",
+            "El tipo de bienes y servicios incluidos en cada segmento de servicios sobre el que se informa."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad deberá presentar una conciliación entre la información revelada sobre los segmentos y la información que aparece en los estados financieros de la entidad o en los consolidados, de modo que los usuarios puedan articular ambos conjuntos de cifras."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Debe revelarse los cambios en las políticas contables adoptados para la información segmentada que tengan un efecto significativo sobre ella, debiendo la información de períodos anteriores presentada con fines comparativos reexpresarse cuando haya algún cambio de este tipo, salvo cuando sea impracticable hacerlo. Esta información debe contener una descripción de la naturaleza del cambio efectuado, las razones del mismo, el hecho de que la información comparativa ha sido reexpresada o de que es impracticable hacerlo, así como el efecto financiero del cambio, si se puede determinar razonablemente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al medir e informar el ingreso del segmento procedente de transacciones con otros segmentos de la misma entidad, las transacciones entre segmentos deben medirse sobre la base en que se produjeron. Las bases de fijación de los precios de intercambio entre segmentos y cualquier cambio en los criterios utilizados deben revelarse en los estados financieros."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revelará información sobre la naturaleza e importe de cualquier partida de ingreso y gasto del segmento que sea de tal magnitud, cualidad o incidencia que revelar la información resulte relevante para explicar el logro de los objetivos de cada segmento durante el período. De existir un cambio en la naturaleza de la estructura de sus segmentos, la entidad deberá explicar las razones que originaron ello y el efecto en la reexpresión de los datos comparativos del período."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "inversiones-en-asociadas-y-negocios-conjuntos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:inversiones-en-asociadas-y-negocios-conjuntos",
+          "texto": "La participación en el resultado neto y las inversiones en asociadas y negocios conjuntos se revelan desagregadas por segmento."
+        }
+      ]
+    },
+    {
+      "seccion_id": "seg-referencia",
+      "titulo": "Referencia",
+      "objetivo": "Identificar el fundamento normativo internacional en que se apoya la materia.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:informacion-financiera-por-segmentos:25"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Información Financiera por Segmentos se ha desarrollado fundamentalmente a partir de la resolución Nº 16, de 2015, y sus modificaciones, y de la NICSP 18 Información Financiera por Segmentos, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

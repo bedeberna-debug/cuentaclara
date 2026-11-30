@@ -1,0 +1,106 @@
+{
+  "tema_id": "estado-de-situacion-financiera",
+  "estado_revision_editorial": "lote_13_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el Estado de Situación Financiera: su objeto, sus elementos constitutivos y los criterios de clasificación del Activo y el Pasivo en corriente y no corriente, junto con la definición de Patrimonio.",
+  "secciones": [
+    {
+      "seccion_id": "sf-concepto-y-estructura",
+      "titulo": "Concepto y estructura del Estado de Situación Financiera",
+      "objetivo": "Explicar el objeto del estado y su composición en Activo, Pasivo y Patrimonio, con la agrupación corriente y no corriente.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:1",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:2"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado de Situación Financiera tiene por objeto mostrar la situación económica-financiera de una entidad pública a una fecha determinada. Sus elementos constitutivos son el Activo, el Pasivo y el Patrimonio, y las cuentas que conforman tanto el Activo como el Pasivo se deben agrupar en corriente y no corriente."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "sf-activo-corriente-y-no-corriente",
+      "titulo": "Clasificación del Activo",
+      "objetivo": "Establecer los criterios para clasificar un activo como corriente y el destino de los recursos que no cumplen esas condiciones.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:3",
+        "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:3:a",
+        "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:3:b",
+        "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:3:c",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Un activo se clasifica como Activo Corriente cuando:",
+          "items": [
+            "Se espera que se realice, o se mantiene para su venta o consumo, en el curso de los doce meses posteriores a la fecha de presentación, año calendario o período contable.",
+            "Está constituido por efectivo cuya utilización no está sujeta a restricción.",
+            "Corresponde a la parte que se espera recuperar, realizar, consumir o vender en el próximo ejercicio."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el Activo No Corriente deben clasificarse todos los recursos que, por su naturaleza y características, no son factibles de ser clasificados como corrientes."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "sf-pasivo-y-patrimonio",
+      "titulo": "Clasificación del Pasivo y definición de Patrimonio",
+      "objetivo": "Establecer los criterios para clasificar un pasivo como corriente, el tratamiento de las obligaciones no exigibles a corto plazo y la definición de Patrimonio.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:5",
+        "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:5:a",
+        "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:5:b",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:6",
+        "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Un pasivo se clasifica como Pasivo Corriente cuando:",
+          "items": [
+            "Se espera liquidar en el ciclo normal de la operación de la entidad.",
+            "Se deba liquidar en un plazo no superior a los doce meses siguientes a la fecha de presentación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el Pasivo No Corriente deben clasificarse todas las obligaciones que, por su naturaleza y características, no son exigibles dentro de los doce meses siguientes a la fecha de presentación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se considera Patrimonio la parte residual de los activos de una entidad, una vez deducidas todas las obligaciones con terceros."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: clasificación corriente y no corriente",
+          "supuestos": [
+            "Con cifras ilustrativas, al 31 de diciembre un servicio público presenta, entre otras partidas, efectivo sin restricción por 100, maquinaria por 500 y un préstamo con vencimiento a 24 meses por 200.",
+            "También registra obligaciones con proveedores del ciclo normal de operación por 80."
+          ],
+          "desarrollo": [
+            "El efectivo sin restricción se clasifica como Activo Corriente, porque su utilización no está sujeta a restricción.",
+            "La maquinaria se clasifica como Activo No Corriente, pues por su naturaleza no es factible clasificarla como corriente.",
+            "Las obligaciones con proveedores son Pasivo Corriente por liquidarse en el ciclo normal de operación, y el préstamo a 24 meses es Pasivo No Corriente por no ser exigible dentro de los doce meses."
+          ],
+          "resultado": "Hechos hipotéticos: el estado separa claramente corriente y no corriente en Activo y Pasivo, y el Patrimonio resulta de deducir del total de activos todas las obligaciones con terceros.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:2",
+            "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:3:b",
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:4",
+            "cgr-resolucion-1-2026:letra:estado-de-situacion-financiera:5:a",
+            "cgr-resolucion-1-2026:numeral:estado-de-situacion-financiera:7"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

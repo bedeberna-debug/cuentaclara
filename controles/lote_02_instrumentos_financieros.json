@@ -1,0 +1,945 @@
+{
+  "estado": "lote_02_instrumentos_financieros_operativo",
+  "resultado_general": "superado",
+  "lote": "02_instrumentos_financieros",
+  "alcance": "Integración editorial de Instrumentos Financieros (páginas 35–49, 253 unidades) con lector oficial del lote 01; sin desarrollo de los otros 39 acápites pendientes.",
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_8_instrumentos_financieros",
+    "archivos": 159,
+    "bytes": 79538553,
+    "disponible": true
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 4,
+    "acapites_explicacion_pendiente": 40
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 5,
+    "acapites_explicacion_pendiente": 39
+  },
+  "cobertura_editorial": {
+    "secciones_instrumentos": 9,
+    "ejemplos_hipoteticos": 4,
+    "unidades_instrumentos_disponibles": 253,
+    "unidades_instrumentos_citadas": 227,
+    "paginas": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "archivos_modificados": [
+    "LEEME.md",
+    "contenido/normativa_guiada/mapa_temas.json",
+    "controles/ajustes_interaccion_6.json",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/matriz_contenido_normativa_guiada.json",
+    "data/normativa_guiada.json",
+    "js/data.js",
+    "scripts/generar_normativa_guiada.py"
+  ],
+  "archivos_nuevos": [
+    "contenido/normativa_guiada/instrumentos_financieros.json",
+    "controles/lote_02_instrumentos_financieros.json",
+    "controles/navegador_lote_02_instrumentos_financieros.json",
+    "controles/pre_8_hashes.json",
+    "controles/pre_8_instrumentos_financieros_hashes.json",
+    "controles/pre_9_bienes_de_uso_hashes.json",
+    "controles/regresiones_lote_02_instrumentos_financieros.json",
+    "controles/visuales_8/00_materia_editorial_1440.png",
+    "controles/visuales_8/01_revelar_editorial_1440.png",
+    "controles/visuales_8/02_romano_ficha_1440.png",
+    "controles/visuales_8/03_seccion_sin_descendientes_1440.png",
+    "controles/visuales_8/04_titulos_repetidos_1440.png",
+    "controles/visuales_8/05_revelar_expandida_1440.png",
+    "controles/visuales_8/06_movil_375_ficha.png",
+    "scripts/controlar_lote_02_instrumentos_financieros.py",
+    "scripts/probar_lote_02_instrumentos_financieros.js"
+  ],
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "editoriales_anteriores": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+    }
+  },
+  "controles": [
+    {
+      "id": "respaldo_previo_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_8_instrumentos_financieros",
+        "archivos": 159,
+        "bytes": 79538553
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "editoriales_anteriores_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": {
+          "esperado": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+          "actual": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9"
+        },
+        "estimaciones_contables.json": {
+          "esperado": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+          "actual": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817"
+        },
+        "politicas_contables.json": {
+          "esperado": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+          "actual": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+        },
+        "marco_conceptual.json": {
+          "esperado": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+          "actual": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+        },
+        "instrumentos_financieros.json": {
+          "esperado": null,
+          "actual": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+        }
+      }
+    },
+    {
+      "id": "editoriales_anteriores_respaldo_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_finales",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 5,
+        "acapites_explicacion_pendiente": 39
+      }
+    },
+    {
+      "id": "instrumentos_253_unidades_paginas_35_49",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 253,
+        "unidades_sustantivas": 227,
+        "paginas": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ]
+      }
+    },
+    {
+      "id": "cobertura_una_sola_materia",
+      "resultado": "superado",
+      "detalle": {
+        "asignaciones": 3005,
+        "unicas": 3005
+      }
+    },
+    {
+      "id": "estados_editoriales",
+      "resultado": "superado",
+      "detalle": {
+        "pilotos": [
+          "errores",
+          "estimaciones-contables",
+          "politicas-contables"
+        ],
+        "detalladas": [
+          "errores",
+          "estimaciones-contables",
+          "instrumentos-financieros",
+          "marco-conceptual",
+          "politicas-contables"
+        ],
+        "pendientes": 39,
+        "raices_detalladas": []
+      }
+    },
+    {
+      "id": "sin_desarrollo_de_otras_materias",
+      "resultado": "superado",
+      "detalle": []
+    },
+    {
+      "id": "esquema_cinco_materias",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 5,
+        "errores": []
+      }
+    },
+    {
+      "id": "fuentes_principales_y_relaciones",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "unidades_citadas": 227,
+        "relaciones": 6
+      }
+    },
+    {
+      "id": "cobertura_editorial_completa_de_unidades",
+      "resultado": "superado",
+      "detalle": {
+        "citadas": 227,
+        "sustantivas_esperadas": 227,
+        "faltantes": [],
+        "externas": []
+      }
+    },
+    {
+      "id": "cobertura_editorial_y_ejemplos",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": 9,
+        "ejemplos": 4,
+        "secciones_con_ejemplo": [
+          "if-reconocimiento-y-clasificacion-de-activos",
+          "if-valorizacion-posterior-de-activos",
+          "if-deterioro-de-activos-financieros",
+          "if-baja-en-cuentas-activos-y-pasivos"
+        ]
+      }
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "superado",
+      "detalle": {
+        "entradas": 53,
+        "errores": []
+      }
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "Normativa, Normativa guiada y descargas reproducidas en js/data.js"
+    },
+    {
+      "id": "sin_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": "El contenido editorial no incorpora URL ni fuentes externas"
+    },
+    {
+      "id": "preservacion_frente_respaldo",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_lote": [
+          "LEEME.md",
+          "contenido/normativa_guiada/mapa_temas.json",
+          "controles/ajustes_interaccion_6.json",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/matriz_contenido_normativa_guiada.json",
+          "data/normativa_guiada.json",
+          "js/data.js",
+          "scripts/generar_normativa_guiada.py"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_criticos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": [
+          "app.html",
+          "js/cuentas.js",
+          "js/app.js",
+          "js/modules/clasificador.js",
+          "js/modules/home.js",
+          "js/modules/normativa.js",
+          "js/modules/plan_municipal.js",
+          "js/modules/plan_publico.js",
+          "js/modules/procedimientos_municipal.js",
+          "js/modules/procedimientos_publico.js"
+        ],
+        "nota": "Shell, cuentas, app y todos los módulos JS sin cambios"
+      }
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 10,
+        "errores": []
+      }
+    },
+    {
+      "id": "contadores_derivados_y_estados_compatibles",
+      "resultado": "superado",
+      "detalle": "Contadores desde mapa; estados piloto_detallado/explicacion_detallada resueltos genéricamente por tema_id"
+    },
+    {
+      "id": "generacion_repetible",
+      "resultado": "superado",
+      "detalle": {
+        "identica": true,
+        "error": null,
+        "primera": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "b3d1654866f715e4643287c0ca06e8a3b46f45998746f8f5a7b3b4c749e56b82",
+          "contenido/normativa_guiada/mapa_temas.json": "a39d4ab49f1ec759e1edca84eafb75d9e600966d97a56f74544220ff2805b6d9",
+          "controles/matriz_contenido_normativa_guiada.json": "da1d6b57e584f4fbe1f10dd42825aa5278e91f7b2a2af1e53e59fa29130a5692",
+          "js/data.js": "dbed8a6146ee7bb7228e3020ba60b370fcf2b2d4cb7a2fe4cf44674a9906bd03"
+        },
+        "segunda": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "b3d1654866f715e4643287c0ca06e8a3b46f45998746f8f5a7b3b4c749e56b82",
+          "contenido/normativa_guiada/mapa_temas.json": "a39d4ab49f1ec759e1edca84eafb75d9e600966d97a56f74544220ff2805b6d9",
+          "controles/matriz_contenido_normativa_guiada.json": "da1d6b57e584f4fbe1f10dd42825aa5278e91f7b2a2af1e53e59fa29130a5692",
+          "js/data.js": "dbed8a6146ee7bb7228e3020ba60b370fcf2b2d4cb7a2fe4cf44674a9906bd03"
+        }
+      }
+    },
+    {
+      "id": "hashes_despues_de_regenerar",
+      "resultado": "superado",
+      "detalle": "Fuentes canónicas y los cinco archivos editoriales permanecen invariables tras las dos generaciones"
+    },
+    {
+      "id": "pruebas_navegador_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado",
+        "pruebas": 40
+      }
+    },
+    {
+      "id": "regresiones_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "anexos_7a_7b_conservados",
+      "resultado": "superado",
+      "detalle": {
+        "anexo_7a": "anexo_7a_mapa_y_lectura_oficial_operativo",
+        "anexo_7b": "anexo_7b_lector_y_secciones_operativo",
+        "nota": "Informes 7A/7B vigentes; sus scripts de control no se re-ejecutan porque hardcodean las métricas 4/40 previas a este lote."
+      }
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "b3d1654866f715e4643287c0ca06e8a3b46f45998746f8f5a7b3b4c749e56b82",
+      "contenido/normativa_guiada/mapa_temas.json": "a39d4ab49f1ec759e1edca84eafb75d9e600966d97a56f74544220ff2805b6d9",
+      "controles/matriz_contenido_normativa_guiada.json": "da1d6b57e584f4fbe1f10dd42825aa5278e91f7b2a2af1e53e59fa29130a5692",
+      "js/data.js": "dbed8a6146ee7bb7228e3020ba60b370fcf2b2d4cb7a2fe4cf44674a9906bd03"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "b3d1654866f715e4643287c0ca06e8a3b46f45998746f8f5a7b3b4c749e56b82",
+      "contenido/normativa_guiada/mapa_temas.json": "a39d4ab49f1ec759e1edca84eafb75d9e600966d97a56f74544220ff2805b6d9",
+      "controles/matriz_contenido_normativa_guiada.json": "da1d6b57e584f4fbe1f10dd42825aa5278e91f7b2a2af1e53e59fa29130a5692",
+      "js/data.js": "dbed8a6146ee7bb7228e3020ba60b370fcf2b2d4cb7a2fe4cf44674a9906bd03"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "base_http": "http://127.0.0.1:7319",
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "materia": "instrumentos-financieros",
+    "pruebas": [
+      {
+        "id": "mapa_if_accesible",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "ifAccesible": true,
+          "contadores": [
+            "3.005",
+            "5",
+            "39"
+          ]
+        }
+      },
+      {
+        "id": "contadores_5_detalladas_39_pendientes",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "ifAccesible": true,
+          "contadores": [
+            "3.005",
+            "5",
+            "39"
+          ]
+        }
+      },
+      {
+        "id": "materia_estado_detallada_y_9_secciones",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "navLinks": 9,
+          "resumen": "Guía la lectura del acápite Instrumentos Financieros: alcance y conceptos, reconocimiento y clasificación de activos financieros, valorización inicial y posterior por categoría, deterioro, bajas en cuentas, pasivos financieros, información a revelar y referencia oficial, con ejemplos hipotéticos trazados a sus unidades oficiales.",
+          "quick": true
+        }
+      },
+      {
+        "id": "captura_00_materia_editorial_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 126445
+        }
+      },
+      {
+        "id": "seccion_deterioro_con_ejemplo_rotulado_y_lista",
+        "resultado": "superado",
+        "detalle": {
+          "activa": "if-deterioro-de-activos-financieros",
+          "articulo": "if-deterioro-de-activos-financieros",
+          "ejemplos": 1,
+          "rotulado": 1,
+          "tablas": 0,
+          "listas": 4,
+          "alertas": 1,
+          "conexiones": "4 conexiones"
+        }
+      },
+      {
+        "id": "seccion_revelar_articulo_unico_y_conexiones",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "if-informacion-a-revelar",
+          "filasTabla": 16,
+          "conexiones": "122 conexiones",
+          "totalEnlaces": 122,
+          "enlacesInternos": 122
+        }
+      },
+      {
+        "id": "captura_01_revelar_editorial_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 126945
+        }
+      },
+      {
+        "id": "profundo_romano_i_expande_letra_numeral_y_seccion",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 39,
+          "conceptosOpen": true,
+          "n4Open": true,
+          "l4cOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t De recibir efectivo u otro activo financiero de otra entidad; o"
+        }
+      },
+      {
+        "id": "profundo_romano_i_resaltado_foco_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 39,
+          "conceptosOpen": true,
+          "n4Open": true,
+          "l4cOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t De recibir efectivo u otro activo financiero de otra entidad; o"
+        }
+      },
+      {
+        "id": "romano_ii_presente_sin_abrir",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 39,
+          "conceptosOpen": true,
+          "n4Open": true,
+          "l4cOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t De recibir efectivo u otro activo financiero de otra entidad; o"
+        }
+      },
+      {
+        "id": "carga_acotada_profundo_romano",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 39,
+          "conceptosOpen": true,
+          "n4Open": true,
+          "l4cOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t De recibir efectivo u otro activo financiero de otra entidad; o"
+        }
+      },
+      {
+        "id": "ficha_romano_jerarquia_pdf_y_profundo",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "unit": "cgr-resolucion-1-2026:romano:instrumentos-financieros:4:c:i",
+          "jerarquia": "CAPÍTULO II: › Instrumentos Financieros › Conceptos › 4. › c)",
+          "pdf": [
+            "35"
+          ],
+          "deep": "#/normativa/materia/instrumentos-financieros/oficial/cgr-resolucion-1-2026%3Aromano%3Ainstrumentos-financieros%3A4%3Ac%3Ai",
+          "lateral": true
+        }
+      },
+      {
+        "id": "captura_02_romano_ficha_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 105708
+        }
+      },
+      {
+        "id": "seccion_sin_descendientes_activos-financieros-a-costo-amortizado",
+        "resultado": "superado",
+        "detalle": {
+          "existe": true,
+          "titulo": "Activos Financieros a Costo Amortizado",
+          "tituloEsTexto": true,
+          "sinToggle": true,
+          "sinExpandir": true,
+          "conFicha": true,
+          "meta": "Página PDF 37",
+          "marcada": true
+        }
+      },
+      {
+        "id": "seccion_sin_descendientes_valorizacion-2",
+        "resultado": "superado",
+        "detalle": {
+          "existe": true,
+          "titulo": "Valorización",
+          "tituloEsTexto": true,
+          "sinToggle": true,
+          "sinExpandir": true,
+          "conFicha": true,
+          "meta": "Página PDF 41",
+          "marcada": true
+        }
+      },
+      {
+        "id": "captura_03_seccion_sin_descendientes_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 93745
+        }
+      },
+      {
+        "id": "entrada_raiz_if_secciones_contraidas",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "titulos_repetidos_mismo_rotulo_ids_distintos",
+        "resultado": "superado",
+        "detalle": {
+          "vi1": true,
+          "n17": true,
+          "vi2": false,
+          "vi3": false,
+          "n28": true,
+          "mismoRotulo": true
+        }
+      },
+      {
+        "id": "expandir_una_no_abre_la_otra",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "estados_independientes_valorizacion_inicial",
+        "resultado": "superado",
+        "detalle": {
+          "vi1": true,
+          "vi2": true,
+          "n28": true,
+          "n17": true,
+          "vi3": false,
+          "abiertas": [
+            "cgr-resolucion-1-2026:seccion:instrumentos-financieros:valorizacion-inicial",
+            "cgr-resolucion-1-2026:seccion:instrumentos-financieros:valorizacion-inicial-2"
+          ]
+        }
+      },
+      {
+        "id": "captura_04_titulos_repetidos_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 99834
+        }
+      },
+      {
+        "id": "revelar_contraida_y_sin_montar_descendientes",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": false,
+          "n69Montado": true,
+          "parrafoMontado": true,
+          "mounted": 26
+        }
+      },
+      {
+        "id": "revelar_primer_nivel_lazy_28_hijos",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "hijosMontados": 28,
+          "n69": true,
+          "l69a": true,
+          "parrafo": true,
+          "otrasAbiertas": 0
+        }
+      },
+      {
+        "id": "revelar_expandir_completa_monta_122_descendientes",
+        "resultado": "superado",
+        "detalle": {
+          "total": 122,
+          "romanos": 20,
+          "letras": 74,
+          "parrafos": 1,
+          "parrafoTexto": "En los casos (b) y (c) la entidad revelará información que ayude a los usuarios a \nrealizar sus propios juicios acerca del alcance de las posibles diferencias entre el \nvalor libro y el valor razonable."
+        }
+      },
+      {
+        "id": "parrafo_no_numerado_literal_y_unico",
+        "resultado": "superado",
+        "detalle": {
+          "texto": "En los casos (b) y (c) la entidad revelará información que ayude a los usuarios "
+        }
+      },
+      {
+        "id": "captura_05_revelar_expandida_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 99793
+        }
+      },
+      {
+        "id": "contraer_revelar_cierra_descendientes",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "profundo_romano_79_abre_letra_numeral_revelar",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n79Open": true,
+          "l79aOpen": true,
+          "romanoVisible": true,
+          "resaltado": true,
+          "mounted": 64
+        }
+      },
+      {
+        "id": "profundo_romano_79_carga_acotada",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n79Open": true,
+          "l79aOpen": true,
+          "romanoVisible": true,
+          "resaltado": true,
+          "mounted": 64
+        }
+      },
+      {
+        "id": "ficha_apertura_sin_salto_escritorio",
+        "resultado": "superado",
+        "detalle": {
+          "inicio": {
+            "tag": "inicio",
+            "scrollTop": 2389,
+            "panelVisible": null,
+            "panelCount": 0,
+            "unitTop": 551
+          },
+          "abierta": {
+            "tag": "abierta",
+            "scrollTop": 2389,
+            "panelVisible": true,
+            "panelCount": 1,
+            "unitTop": 551
+          }
+        }
+      },
+      {
+        "id": "movil_ficha_en_linea_sin_horizontal",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false
+        }
+      },
+      {
+        "id": "captura_06_movil_375_ficha.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 36252
+        }
+      },
+      {
+        "id": "busqueda_oficial_if",
+        "resultado": "superado",
+        "detalle": {
+          "count": 3,
+          "href": "#/normativa/materia/instrumentos-financieros/oficial/cgr-resolucion-1-2026%3Anumeral%3Ainstrumentos-financieros%3A16"
+        }
+      },
+      {
+        "id": "busqueda_oficial_abre_profundo",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_editorial_if",
+        "resultado": "superado",
+        "detalle": {
+          "count": 5,
+          "href": "#/normativa/materia/instrumentos-financieros/seccion/if-deterioro-de-activos-financieros"
+        }
+      },
+      {
+        "id": "busqueda_editorial_abre_seccion_unica",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_profundo_romano_ii",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=35"
+        }
+      },
+      {
+        "id": "consola_sin_errores",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      },
+      {
+        "id": "recursos_sin_404",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      }
+    ],
+    "total": 40,
+    "superados": 40,
+    "fallidos": 0,
+    "errores_consola": [],
+    "errores_http": [],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_8/00_materia_editorial_1440.png",
+        "bytes": 126445
+      },
+      {
+        "archivo": "controles/visuales_8/01_revelar_editorial_1440.png",
+        "bytes": 126945
+      },
+      {
+        "archivo": "controles/visuales_8/02_romano_ficha_1440.png",
+        "bytes": 105708
+      },
+      {
+        "archivo": "controles/visuales_8/03_seccion_sin_descendientes_1440.png",
+        "bytes": 93745
+      },
+      {
+        "archivo": "controles/visuales_8/04_titulos_repetidos_1440.png",
+        "bytes": 99834
+      },
+      {
+        "archivo": "controles/visuales_8/05_revelar_expandida_1440.png",
+        "bytes": 99793
+      },
+      {
+        "archivo": "controles/visuales_8/06_movil_375_ficha.png",
+        "bytes": 36252
+      }
+    ],
+    "recursos_ultima_pagina": 0,
+    "viewports": [
+      375,
+      1366,
+      1440
+    ]
+  },
+  "regresiones": {
+    "resultado_general": "superado",
+    "criterio": "Siete regresiones aplicables superadas. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta (js/data.js?v=3) es anterior a la linea base y fue documentada en el Anexo 7A; el offline se verifica con las pruebas vigentes (offline_4A y la ruta file:// del lector del lote 02).",
+    "fecha": "2026-11-29",
+    "ejecutados": [
+      {
+        "comando": "node scripts/probar_interaccion_6.js",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansion, contraccion y navegacion dirigida."
+      },
+      {
+        "comando": "node scripts/probar_vinculos_6.js",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 publicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados."
+      },
+      {
+        "comando": "python scripts/controlar_integracion.py",
+        "resultado": "superado",
+        "evidencia": "0 fallidos; estado desplegado_local_prototipo_actualizado.",
+        "informe": "controles/integracion_local.json"
+      },
+      {
+        "comando": "python scripts/controlar_descargas_4A.py",
+        "resultado": "superado",
+        "evidencia": "0 fallidos; 15 descargas, planes y excepcion documental de la cuenta 930.",
+        "informe": "controles/descargas_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_ajustes_6.py",
+        "resultado": "superado",
+        "evidencia": "47 controles, 0 fallidos; Clasificador, planes, procedimientos, popovers, selector lateral y capturas.",
+        "informe": "controles/ajustes_interaccion_6.json"
+      },
+      {
+        "comando": "python scripts/probar_http_4A.py",
+        "resultado": "superado",
+        "evidencia": "15 descargas y 21 rutas principales servidas con HTTP 200.",
+        "informe": "controles/http_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline_4A.py",
+        "resultado": "superado",
+        "evidencia": "7 rutas offline operativas; perfiles eliminados.",
+        "informe": "controles/offline_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline.py",
+        "resultado": "fallido_control_legado_no_aplicable",
+        "evidencia": "Expectativa obsoleta preexistente (js/data.js?v=3); documentada en Anexo 7A y no contabilizada como regresion del lote.",
+        "informe": "controles/offline.json"
+      }
+    ],
+    "nota": "Requiere servidores temporales: node servidor.mjs --host 127.0.0.1 --port 7100 (http_4A; en esta maquina el puerto 7100 IPv4 debe levantarse aparte porque el cliente Kimi ocupa ::1:7100) y --port 7316 (ajustes_6). Las cuatro materias anteriores navegables sin cambios de contenido; mapa y lector oficial conservan las correcciones del Anexo 7A y 7B."
+  },
+  "comandos": [
+    "python scripts/generar_datos.py",
+    "node servidor.mjs --host 127.0.0.1 --port 7319",
+    "node scripts/probar_lote_02_instrumentos_financieros.js",
+    "python scripts/controlar_lote_02_instrumentos_financieros.py",
+    "Las regresiones y sus comandos se detallan en controles/regresiones_lote_02_instrumentos_financieros.json"
+  ],
+  "capturas": "controles/visuales_8/",
+  "pendientes_y_limites": [
+    "La explicación detallada cubre cinco materias; 39 acápites permanecen con explicación pendiente.",
+    "Los controles de los Anexos 7A y 7B no se re-ejecutaron: sus scripts hardcodean las métricas 4/40 anteriores a este lote; su conservación se acredita con los informes vigentes y las pruebas del lote 02.",
+    "El contenido pedagógico y los ejemplos hipotéticos no son texto oficial ni interpretación de la CGR.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica independiente ni validación por la CGR.",
+    "Procedimientos no fue actualizado con el Manual 2026, límite preexistente y ajeno a este lote.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

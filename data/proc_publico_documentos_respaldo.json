@@ -1,0 +1,20 @@
+[
+  {
+    "Codigo_Proc": "F-07",
+    "Documento": "Informes financieros, de inversión y utilización de los fondos transferidos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Documento": "Informes financieros, de inversión y utilización de los fondos transferidos emitidos por la entidad beneficiaria",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Documento": "Informes financieros de inversión y utilización de los fondos transferidos",
+    "Obligatoriedad": "SI_CORRESPONDE",
+    "Momento": "DURANTE"
+  }
+]

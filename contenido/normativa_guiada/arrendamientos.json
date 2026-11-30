@@ -1,0 +1,647 @@
+{
+  "tema_id": "arrendamientos",
+  "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica cómo identificar un arrendamiento, reconocer y medir el activo por derecho de uso y el pasivo por arrendamiento, clasificar arrendamientos financieros y operativos, aplicar exenciones y modificaciones, medir ambos elementos posteriormente, tratar la venta con arrendamiento posterior y revelar la información exigida.",
+  "secciones": [
+    {
+      "seccion_id": "arr-alcance-y-conceptos",
+      "titulo": "Alcance y conceptos esenciales",
+      "objetivo": "Delimitar la aplicación de la norma y construir el vocabulario mínimo para distinguir contrato, arrendamiento, partes, activo subyacente, derecho de uso, clasificación y tasa de interés implícita.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:acapite:arrendamientos",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:alcance",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:1",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:2",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:concepto",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:3",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:c",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:d",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:e",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:f",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:g",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:h",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:i",
+        "cgr-resolucion-1-2026:letra:arrendamientos:3:j"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades. Al utilizarla no basta con leer la definición general: la entidad debe considerar los términos y condiciones del contrato y todos los hechos y circunstancias relevantes. Ese juicio inicial evita clasificar la operación solo por su denominación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un contrato es un acuerdo entre dos o más partes que crea derechos y obligaciones exigibles. Dentro de ese marco, un arrendamiento es un contrato, o parte de un contrato, que transmite el derecho a utilizar un activo identificado durante un periodo a cambio de una contraprestación. El activo sobre el que recae ese derecho es el activo subyacente."
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "El arrendatario obtiene el derecho de uso del activo subyacente durante el periodo convenido.",
+            "El arrendador proporciona ese derecho de uso a cambio de la contraprestación.",
+            "El activo por derecho de uso representa el derecho del arrendatario a usar el activo subyacente durante el plazo del arrendamiento."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Concepto", "Definición operativa"],
+          "filas": [
+            ["Arrendamiento financiero", "Transfiere sustancialmente todos los riesgos y ventajas inherentes a la propiedad del activo subyacente."],
+            ["Arrendamiento operativo", "Es el arrendamiento que no realiza esa transferencia sustancial."],
+            ["Arrendamiento a corto plazo", "En la fecha de comienzo tiene un plazo de doce meses o menos; no pertenece a esta categoría si contiene una opción de compra."],
+            ["Tasa de interés implícita", "Es la tasa que, al inicio, iguala el valor actual de los pagos acordados —incluida la opción de compra— con el valor razonable del activo arrendado más los costos directos iniciales del arrendador."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La expresión «corto plazo» no depende solo de la duración calendarizada: si el contrato contiene una opción de compra, no es un arrendamiento a corto plazo, aunque su duración inicial sea breve."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-identificacion-y-reconocimiento",
+      "titulo": "Identificación del arrendamiento y reconocimiento inicial",
+      "objetivo": "Establecer cuándo un contrato es, o contiene, un arrendamiento y qué elementos reconoce el arrendatario en la fecha de inicio.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:reconocimiento",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:4",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendatario",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:5",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendador"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al inicio de un contrato la entidad evalúa si este es, o contiene, un arrendamiento. La condición central es que transmita el derecho a controlar el uso de un activo identificado durante un periodo a cambio de una contraprestación."
+        },
+        {
+          "tipo": "pasos",
+          "items": [
+            "Identificar el contrato y sus partes.",
+            "Comprobar que existe un activo identificado cuyo uso se transmite.",
+            "Verificar que el derecho a controlar ese uso se extiende durante un periodo determinado.",
+            "Confirmar que el derecho se otorga a cambio de una contraprestación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la fecha de inicio, el arrendatario reconoce simultáneamente un activo por derecho de uso y un pasivo por arrendamiento. La norma desarrolla por separado el tratamiento del arrendatario y el del arrendador; la clasificación del arrendador no se anticipa al reconocimiento inicial del arrendatario."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-situacion-financiera",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-situacion-financiera",
+          "texto": "El activo por derecho de uso y el pasivo por arrendamiento reconocidos por el arrendatario se presentan conforme a las reglas de los estados financieros; esta materia no sustituye su presentación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-clasificacion-indicadores",
+      "titulo": "Clasificación financiero u operativo",
+      "objetivo": "Explicar el criterio de transferencia sustancial de riesgos y ventajas y organizar los indicadores oficiales para evaluar un arrendamiento.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:clasificacion-de-los-arrendamientos",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:6",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:7",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:8",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:9",
+        "cgr-resolucion-1-2026:letra:arrendamientos:9:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:9:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:9:c",
+        "cgr-resolucion-1-2026:letra:arrendamientos:9:d",
+        "cgr-resolucion-1-2026:letra:arrendamientos:9:e",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:10",
+        "cgr-resolucion-1-2026:letra:arrendamientos:10:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:10:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:10:c"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El arrendador clasifica cada arrendamiento como financiero u operativo. La frontera no es la forma del contrato, sino su esencia: un arrendamiento financiero transfiere sustancialmente todos los riesgos y ventajas inherentes a la propiedad del activo subyacente; si no los transfiere, es operativo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Indicadores que normalmente orientan hacia un arrendamiento financiero", "Lectura del indicador"],
+          "filas": [
+            ["Transferencia de propiedad al finalizar el plazo", "La propiedad del activo subyacente pasa al arrendatario al término del arrendamiento."],
+            ["Opción de compra a precio esperado suficientemente inferior al valor razonable", "En la fecha de inicio resulta razonablemente seguro que la opción será ejercida."],
+            ["Plazo que cubre la mayor parte de la vida económica", "La cobertura se mantiene aunque la propiedad no se transfiera."],
+            ["Valor presente de los pagos equivalente a prácticamente todo el valor razonable", "Los pagos comprometidos concentran la recuperación del valor del activo en la fecha de inicio."],
+            ["Activo altamente especializado", "Solo el arrendatario puede usarlo sin realizar modificaciones importantes."]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "El arrendatario asume las pérdidas del arrendador cuando cancela el contrato.",
+            "Las fluctuaciones del valor razonable del importe residual recaen sobre el arrendatario.",
+            "El arrendatario puede prorrogar el arrendamiento por un segundo periodo con pagos sustancialmente inferiores a los habituales del mercado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Los indicadores pueden actuar individualmente o combinados. La norma exige evaluar la esencia de la operación y no aplicar una prueba meramente nominal."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Caso hipotético e ilustrativo: clasificación por conjunto de indicios",
+          "supuestos": [
+            "Una municipalidad arrienda, como arrendadora, un equipo especializado para su uso por treinta y seis meses.",
+            "El contrato permite al arrendatario comprar el equipo al finalizar a un precio previsto claramente inferior al valor razonable esperado.",
+            "El arrendatario usará el equipo sin modificaciones importantes y asumirá las pérdidas si cancela anticipadamente."
+          ],
+          "desarrollo": [
+            "La opción de compra con precio suficientemente bajo sugiere que será ejercida. El activo especializado y la asunción de pérdidas ante cancelación refuerzan la transferencia de riesgos y ventajas.",
+            "Aunque ningún dato debe analizarse aislado de los demás, el conjunto de indicios apunta a un arrendamiento financiero. La denominación comercial del contrato no altera esa evaluación."
+          ],
+          "resultado": "El arrendamiento se clasifica como financiero y la entrega del activo requiere solicitar instrucciones a la Contraloría General para su contabilización. El caso es hipotético y solo ilustra el análisis de clasificación.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:arrendamientos:9",
+            "cgr-resolucion-1-2026:letra:arrendamientos:9:b",
+            "cgr-resolucion-1-2026:letra:arrendamientos:9:e",
+            "cgr-resolucion-1-2026:letra:arrendamientos:10:a"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-arrendador-financiero-y-operativo",
+      "titulo": "Reconocimiento del arrendador",
+      "objetivo": "Distinguir la exigencia de instrucción para arrendamientos financieros y las reglas de ingresos, gastos y costos directos del arrendamiento operativo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendamientos-financieros",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:11",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendamientos-operativos",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:12",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:13",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:14"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para el arrendamiento financiero, la norma fija una regla previa: se debe solicitar instrucciones a la Contraloría General para contabilizar la entrega del activo. Esta exigencia se mantiene separada de la clasificación y no autoriza a inferir un asiento modelo no contenido en la materia."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el arrendamiento operativo, el arrendador reconoce como ingresos de actividades ordinarias los pagos del arrendamiento, de forma lineal o sobre otra base sistemática. Esa otra base solo resulta procedente cuando representa mejor el patrón en que se reduce el beneficio del uso del activo subyacente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los costos incurridos para obtener los ingresos por arrendamiento se reconocen como gasto, incluida la depreciación. Los costos directos iniciales de obtener el contrato se añaden al importe en libros del activo subyacente y se reconocen como gasto a lo largo del plazo, con la misma base usada para los ingresos."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "No se trata de cargar todos los costos iniciales al primer periodo: su reconocimiento sigue la base de distribución de los ingresos del arrendamiento operativo."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-exenciones-y-plazo",
+      "titulo": "Exenciones de reconocimiento y plazo del arrendamiento",
+      "objetivo": "Explicar las opciones para arrendamientos a corto plazo o de poco valor, la contabilización de sus pagos y la determinación del plazo con opciones de ampliación o rescisión.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:exenciones-de-reconocimiento",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:15",
+        "cgr-resolucion-1-2026:letra:arrendamientos:15:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:15:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:16",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:17",
+        "cgr-resolucion-1-2026:letra:arrendamientos:17:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:17:b",
+        "cgr-resolucion-1-2026:parrafo:arrendamientos:001",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:plazo-del-arrendamiento",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:18",
+        "cgr-resolucion-1-2026:letra:arrendamientos:18:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:18:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:19"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El arrendatario puede optar por no aplicar los requerimientos de reconocimiento, medición y presentación en dos supuestos: arrendamientos a corto plazo y arrendamientos cuyo activo subyacente sea de poco valor. En ambos casos reconoce los pagos asociados como gasto, de forma lineal durante el plazo o sobre otra base sistemática que represente mejor el patrón de beneficios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La elección para arrendamientos a corto plazo se realiza por clase de activo subyacente relacionado con el derecho de uso. Una modificación del contrato o cualquier cambio en el plazo hace que la operación se considere un arrendamiento nuevo a efectos de esta norma."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El plazo del arrendamiento se determina como el periodo no cancelable, más los periodos cubiertos por una opción de ampliación cuando el arrendatario esté razonablemente seguro de ejercerla, y los periodos cubiertos por una opción de terminación cuando esté razonablemente seguro de no ejercerla."
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "Se consideran todos los hechos y circunstancias que crean un incentivo económico para prorrogar el arrendamiento.",
+            "También se consideran los hechos y circunstancias que crean un incentivo para no rescindirlo.",
+            "El plazo no se limita a la duración expresamente no cancelable si las opciones son razonablemente ciertas en la dirección indicada."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La existencia de una opción no prolonga automáticamente el plazo. Debe evaluarse con razonable certeza el ejercicio o no ejercicio, según corresponda."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-valorizacion-inicial",
+      "titulo": "Valorización inicial del activo y del pasivo",
+      "objetivo": "Integrar los componentes del costo del activo por derecho de uso, la medición del pasivo por arrendamiento y los pagos que deben descontarse.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:valorizacion-inicial",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendatario-2",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:activo-por-derecho-de-uso",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:20",
+        "cgr-resolucion-1-2026:letra:arrendamientos:20:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:20:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:20:c",
+        "cgr-resolucion-1-2026:letra:arrendamientos:20:d",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:pasivo-por-derecho-de-uso",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:21",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:22",
+        "cgr-resolucion-1-2026:letra:arrendamientos:22:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:22:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:22:c",
+        "cgr-resolucion-1-2026:letra:arrendamientos:22:d"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al inicio del contrato, el activo por derecho de uso se mide a su costo. El punto de partida es el importe de la medición inicial del pasivo por arrendamiento, al que se añaden pagos realizados —netos de incentivos recibidos antes de la fecha de inicio—, costos directos iniciales del arrendatario y los costos estimados de desmantelamiento, retiro o restauración exigidos por el contrato."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El pasivo por arrendamiento se mide al valor presente de los pagos por arrendamiento no pagados a la fecha de inicio. La norma ordena utilizar la tasa de interés implícita cuando sea aplicable determinarla; en caso contrario, se usa la tasa incremental de préstamo del arrendatario."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Pago incluido en la medición inicial", "Tratamiento"],
+          "filas": [
+            ["Pagos fijos", "Se incluyen menos cualquier incentivo de arrendamiento por cobrar."],
+            ["Pagos variables vinculados a una tasa de interés o a cambios en precios de arrendamiento", "Se incluyen en la medición del pasivo."],
+            ["Precio de ejercicio de una opción de compra", "Se incluye cuando es razonable que la opción se ejercerá."],
+            ["Penalizaciones por terminar el arrendamiento", "Se incluyen cuando se determina que el arrendatario ejercerá la opción de terminación."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "No todos los pagos variables entran en el pasivo inicial: la regla general descrita en esta sección se refiere a los pagos variables vinculados a una tasa de interés o a cambios en precios de arrendamiento; los demás pagos variables se tratan en la medición posterior."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Caso hipotético e ilustrativo: construcción del costo inicial",
+          "supuestos": [
+            "Una entidad inicia un arrendamiento de un activo mueble por tres años y mide el pasivo inicial en 900 unidades monetarias hipotéticas.",
+            "Antes de la fecha de inicio paga 100 unidades y recibe un incentivo de 20; además incurre en 30 de costos directos iniciales.",
+            "El contrato exige restaurar el lugar al finalizar y esa obligación forma parte del costo del activo por derecho de uso."
+          ],
+          "desarrollo": [
+            "El costo del activo parte de los 900 del pasivo inicial. Se añade el pago realizado neto del incentivo, es decir 80, y los costos directos iniciales de 30.",
+            "Los costos estimados de desmantelamiento, retiro o restauración también se incorporan al costo porque el contrato exige esa obligación. El ejemplo no fija una cuantía oficial para ellos."
+          ],
+          "resultado": "El activo inicial se compone del pasivo, el pago neto, los costos directos y los costos estimados de restauración. Es un ejemplo hipotético e ilustrativo que no representa cifras oficiales.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:arrendamientos:20",
+            "cgr-resolucion-1-2026:letra:arrendamientos:20:a",
+            "cgr-resolucion-1-2026:letra:arrendamientos:20:b",
+            "cgr-resolucion-1-2026:letra:arrendamientos:20:c",
+            "cgr-resolucion-1-2026:letra:arrendamientos:20:d"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-activo-derecho-uso-posterior",
+      "titulo": "Valorización posterior del activo por derecho de uso",
+      "objetivo": "Explicar el modelo del costo, la vida útil de depreciación, la revisión de deterioro y la conexión con modelos específicos de otras materias.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:valorizacion-posterior",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:activo-por-derecho-de-uso-2",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:23",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:24",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:25",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:26",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:27",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:28"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para un activo mueble por derecho de uso, la medición posterior aplica el modelo del costo: se reconoce menos la depreciación acumulada, menos cualquier pérdida por deterioro acumulada, y ajustado por las nuevas mediciones del pasivo por arrendamiento."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Situación", "Base de depreciación"],
+          "filas": [
+            ["Se transferirá la propiedad al final del plazo o el costo refleja que se ejercerá la opción de compra", "Vida útil determinada según la norma de Bienes de Uso."],
+            ["No se transferirá la propiedad y el costo no refleja el ejercicio de la opción de compra", "El menor entre esa vida útil y el plazo del arrendamiento."]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad también evalúa los indicios de deterioro establecidos en la materia específica de Deterioro de Activos Generadores y No Generadores de Efectivo. Si el arrendatario aplica el modelo de valor razonable a Propiedades de Inversión, ese modelo se extiende a los activos por derecho de uso. Si aplica el modelo de revaluación de Bienes de Uso a una clase de activos, también lo aplica a los activos por derecho de uso relacionados con esa clase."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La elección de vida útil no se resuelve con el plazo contractual cuando el costo refleja la transferencia futura de la propiedad o el ejercicio razonable de la opción de compra."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "La vida útil y el modelo de revaluación del activo por derecho de uso se conectan con las reglas específicas de Bienes de Uso cuando corresponde aplicarlas."
+        },
+        {
+          "tema_id": "propiedades-de-inversion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+          "texto": "Si el arrendatario aplica el modelo de valor razonable a Propiedades de Inversión, esa elección se extiende a los activos por derecho de uso."
+        },
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La revisión de indicios y pérdida por deterioro del activo por derecho de uso sigue la materia específica de deterioro; esta guía no desarrolla esas reglas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-pasivo-posterior",
+      "titulo": "Valorización posterior del pasivo por arrendamiento",
+      "objetivo": "Explicar el interés constante, el efecto de los pagos, los costos reconocidos en resultados y las nuevas mediciones del pasivo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:pasivo-por-derecho-de-uso-2",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:29",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:30",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:31",
+        "cgr-resolucion-1-2026:letra:arrendamientos:31:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:31:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:32"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El pasivo por arrendamiento se mide posteriormente tomando su valor en libros, aumentándolo por los intereses del pasivo, disminuyéndolo por los pagos realizados y midiéndolo nuevamente cuando exista una reevaluación o modificación del arrendamiento."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El interés de cada periodo es el importe que produce una tasa periódica constante sobre el saldo restante del pasivo. Después de la fecha de inicio, el arrendatario reconoce en resultados los intereses del pasivo y los pagos variables por arrendamiento que no se incluyeron en la medición del pasivo, salvo que esos costos se encuentren incluidos en el importe en libros."
+        },
+        {
+          "tipo": "pasos",
+          "items": [
+            "Determinar el saldo del pasivo y calcular el interés del periodo con una tasa periódica constante.",
+            "Reconocer los pagos realizados como reducción del pasivo.",
+            "Rever el pasivo cuando cambien los pagos por reevaluación o modificación.",
+            "Ajustar el activo por derecho de uso por la nueva medición; si su valor en libros es cero, reconocer el cambio en resultados."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Caso hipotético e ilustrativo: pasivo durante el primer periodo",
+          "supuestos": [
+            "Un arrendatario mantiene un pasivo inicial hipotético de 1.000 unidades monetarias.",
+            "Durante el periodo se calcula interés con una tasa periódica constante y se paga una cuota que incluye interés y reducción del pasivo.",
+            "No existe modificación contractual ni cambio de plazo durante el periodo."
+          ],
+          "desarrollo": [
+            "El interés se calcula sobre el saldo restante y se reconoce en resultados. La parte de la cuota que corresponde al pago del arrendamiento reduce el pasivo.",
+            "Al cierre, el valor en libros resulta del saldo anterior más el interés calculado menos los pagos realizados. Este ejemplo ilustra la secuencia, sin fijar una tasa oficial ni una cuota oficial."
+          ],
+          "resultado": "El pasivo evoluciona por interés y pagos, no por una mera distribución lineal de la cuota. El caso es hipotético e ilustrativo.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:arrendamientos:29",
+            "cgr-resolucion-1-2026:numeral:arrendamientos:30",
+            "cgr-resolucion-1-2026:numeral:arrendamientos:31"
+          ]
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-clasificacion-arrendador",
+      "titulo": "Clasificación desde la perspectiva del arrendador",
+      "objetivo": "Desarrollar los riesgos y beneficios transferidos, el momento de clasificación y el tratamiento de componentes de terreno y edificación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendador-2",
+        "cgr-resolucion-1-2026:seccion:arrendamientos:clasificacion-de-arrendamientos",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:33",
+        "cgr-resolucion-1-2026:letra:arrendamientos:33:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:33:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:34",
+        "cgr-resolucion-1-2026:letra:arrendamientos:34:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:34:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:35",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:36",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:37",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:38"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Para el arrendador, la clasificación se basa en la medida en que el arrendamiento transfiere los riesgos y beneficios inherentes a la propiedad del activo subyacente. Los riesgos incluyen capacidad ociosa, obsolescencia tecnológica y variaciones de valor por cambios en las condiciones económicas. Los beneficios incluyen el potencial de servicio u operación rentable durante la vida económica, una ganancia por revaluación y la realización del valor residual."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un arrendamiento financiero existe cuando se transfieren sustancialmente todos esos riesgos y ventajas; si no se transfieren, el arrendamiento es operativo. La decisión se adopta al celebrar el contrato y solo se vuelve a evaluar si el arrendamiento se modifica."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si el arrendamiento incluye terrenos y edificaciones conjuntamente, cada componente se evalúa por separado. En el terreno resulta relevante que normalmente tiene vida económica indefinida. Los pagos deben distribuirse entre ambos elementos; si no pueden repartirse con fiabilidad y está claro que el conjunto no es operativo, todo el arrendamiento se clasifica como financiero."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La separación terreno-edificación no es opcional cuando los componentes están conjuntamente en un contrato: corresponde evaluarlos por separado y distribuir los pagos con fiabilidad."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-arrendamiento-operativo-arrendador",
+      "titulo": "Arrendamiento operativo: ingresos, costos, depreciación y deterioro",
+      "objetivo": "Consolidar las reglas posteriores del arrendador para arrendamientos operativos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:arrendamiento-operativo",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:39",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:40",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:41",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:42"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El arrendador reconoce los pagos de arrendamientos operativos como ingresos de forma lineal durante el plazo, salvo que exista otra modalidad. Esta regla general conecta con la obligación de usar una base sistemática más representativa cuando corresponda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los costos directos iniciales —por ejemplo, gastos notariales, comisiones u otros costos directamente atribuibles a negociar y contratar— se agregan al valor en libros del activo arrendado. Se reconocen como gastos durante el plazo con la misma base de distribución de los ingresos, incluida la depreciación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La depreciación del activo arrendado sigue las políticas normales que el arrendador utiliza para activos similares y se calcula según la norma de Bienes de Uso. La revisión de deterioro, a su vez, aplica los mismos principios de la materia específica de deterioro."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "La depreciación del activo arrendado se calcula conforme a la materia de Bienes de Uso y las políticas del arrendador para activos similares."
+        },
+        {
+          "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+          "texto": "La evaluación de deterioro del activo arrendado remite a la materia específica de deterioro, sin desarrollar aquí sus reglas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-leaseback",
+      "titulo": "Venta con arrendamiento posterior o leaseback",
+      "objetivo": "Definir la operación, exponer el supuesto municipal autorizado y explicar el tratamiento del exceso del valor de venta sobre el valor en libros.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:venta-con-arrendamiento-posterior-leaseback",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:43",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:44",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:45"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La venta con arrendamiento posterior es una transacción que combina la enajenación de un activo con su posterior arrendamiento financiero al vendedor, que actúa como arrendatario. En el caso municipal, la norma la describe como un mecanismo para obtener liquidez mediante la venta de un inmueble a una institución financiera y su recompra a plazo determinado a través de un contrato de leasing."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La operación municipal requiere autorización del Ministerio de Hacienda y solo se autoriza para enfrentar situaciones nuevas que hayan provocado impacto financiero, que no sean responsabilidad directa de los municipios y que no se originen por acumulación de déficit de gastos operacionales."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cualquier exceso del valor de venta sobre el valor en libros del activo enajenado no se reconoce como ingreso inmediato. Constituye un ingreso diferido que se extinguirá a lo largo del plazo del arrendamiento."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Caso hipotético e ilustrativo: exceso diferido en una venta con arrendamiento posterior",
+          "supuestos": [
+            "Una municipalidad realiza una operación hipotética autorizada, vende un inmueble y lo retoma mediante un contrato de leasing.",
+            "El valor de venta supera en 120 unidades monetarias hipotéticas al valor en libros del inmueble.",
+            "El arrendamiento posterior se extiende durante cinco años."
+          ],
+          "desarrollo": [
+            "Las 120 unidades de exceso no se reconocen de inmediato como ingreso del periodo de venta.",
+            "El exceso se registra como ingreso diferido y se extinguirá gradualmente durante el plazo del arrendamiento posterior."
+          ],
+          "resultado": "La operación no convierte todo el exceso en ingreso inicial; su reconocimiento se distribuye durante el plazo. El caso es hipotético e ilustrativo y no reproduce una autorización ni cifras oficiales.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:arrendamientos:43",
+            "cgr-resolucion-1-2026:numeral:arrendamientos:44",
+            "cgr-resolucion-1-2026:numeral:arrendamientos:45"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "ingresos-de-transacciones-con-contraprestacion",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:ingresos-de-transacciones-con-contraprestacion",
+          "texto": "El exceso de una venta con arrendamiento posterior se diferido durante el plazo; su tratamiento se conecta con la materia de ingresos sin reemplazar sus reglas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-informacion-revelar",
+      "titulo": "Información a revelar",
+      "objetivo": "Organizar las políticas, revelaciones de arrendatarios y arrendadores, vencimientos y descripciones de acuerdos significativos.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:informacion-a-revelar",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:46",
+        "cgr-resolucion-1-2026:letra:arrendamientos:46:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:46:b",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:47",
+        "cgr-resolucion-1-2026:letra:arrendamientos:47:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:47:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:47:c",
+        "cgr-resolucion-1-2026:letra:arrendamientos:47:d",
+        "cgr-resolucion-1-2026:romano:arrendamientos:47:d:i",
+        "cgr-resolucion-1-2026:romano:arrendamientos:47:d:ii",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:48",
+        "cgr-resolucion-1-2026:letra:arrendamientos:48:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:48:b",
+        "cgr-resolucion-1-2026:letra:arrendamientos:48:c",
+        "cgr-resolucion-1-2026:romano:arrendamientos:48:c:i",
+        "cgr-resolucion-1-2026:romano:arrendamientos:48:c:ii",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:49",
+        "cgr-resolucion-1-2026:letra:arrendamientos:49:a",
+        "cgr-resolucion-1-2026:letra:arrendamientos:49:b"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad revela las políticas contables utilizadas para reconocer arrendamientos financieros y operativos. Cuando actúa como arrendador, también revela las políticas utilizadas para reconocer los ingresos asociados a arrendamientos operativos."
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "Arrendatario en arrendamientos financieros: monto en libros neto por clase de activos, con ventas con arrendamiento posterior identificadas por separado.",
+            "Arrendatario financiero: conciliación entre pagos futuros totales y su valor presente, más pagos mínimos futuros distribuidos hasta un año, más de uno y no más de cinco, y más de cinco.",
+            "Arrendatario financiero: descripción general de acuerdos significativos, incluidas renovaciones, opciones de compra, cláusulas de actualización y restricciones contractuales.",
+            "Arrendatario en arrendamientos operativos: pagos futuros no pagados distribuidos por los mismos tramos de vencimiento, cuotas reconocidas como gasto separadas de otros pagos por arrendamiento, y descripción de acuerdos significativos.",
+            "Arrendador en arrendamientos operativos: monto acumulado de pagos futuros no pagados, distribuido por vencimiento, y descripción general de los acuerdos de arrendamiento."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Tramo de revelación", "Cobertura"],
+          "filas": [
+            ["Hasta un año", "Pagos futuros cuyo vencimiento se concentra en este plazo."],
+            ["Más de un año y no más de cinco años", "Pagos futuros con vencimiento en el tramo medio."],
+            ["Más de cinco años", "Pagos futuros con vencimiento más allá de cinco años."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La descripción general no se limita a los datos enumerados: la fórmula «incluirán, sin limitarse a ellos» indica que los acuerdos significativos pueden requerir otros antecedentes relevantes."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "Las políticas contables de reconocimiento de arrendamientos e ingresos por arrendamiento operativo forman parte de las políticas que la entidad revela."
+        },
+        {
+          "tema_id": "notas-a-los-estados-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:notas-a-los-estados-financieros",
+          "texto": "Las revelaciones de arrendamientos se presentan como información complementaria de los estados financieros, sin desarrollar aquí las reglas de las notas."
+        }
+      ]
+    },
+    {
+      "seccion_id": "arr-referencia-desarrollo",
+      "titulo": "Referencia de desarrollo normativo",
+      "objetivo": "Registrar la referencia oficial de desarrollo de la materia y delimitar su uso dentro de esta aplicación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:seccion:arrendamientos:referencia",
+        "cgr-resolucion-1-2026:numeral:arrendamientos:50"
+      ],
+      "estado_revision_editorial": "lote_12_editorial_completo_sin_validacion_juridica",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma de Arrendamientos se ha desarrollado fundamentalmente a partir de la NICSP 43 Arrendamientos, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La referencia identifica la base de desarrollo declarada por la norma chilena. Esta aplicación mantiene como fuente de consulta la Resolución integrada y no sustituye su texto por el manual internacional."
+        }
+      ]
+    }
+  ]
+}

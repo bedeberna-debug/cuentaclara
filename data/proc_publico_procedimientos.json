@@ -1,0 +1,983 @@
+[
+  {
+    "Codigo_Proc": "A-01",
+    "Area_Tematica": "Moneda Extranjera",
+    "Materia": "Compra de monedas extranjeras en entidades que aprueban presupuesto en moneda nacional y en moneda extranjera convertida a dólares",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Norma de Moneda Extranjera",
+    "Nota_General": "Compra en MN como gasto presupuestario (21530) y en ME convertida a USD como ingreso presupuestario (11511)."
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Area_Tematica": "Moneda Extranjera",
+    "Materia": "Venta de monedas extranjeras en entidades que aprueban presupuesto en moneda nacional y en moneda extranjera convertida a dólares",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Norma de Moneda Extranjera",
+    "Nota_General": "Venta en MN como ingreso presupuestario (11511) y en ME convertida a USD como gasto presupuestario (21530)."
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Area_Tematica": "Moneda Extranjera",
+    "Materia": "Adquisición y venta de monedas extranjeras en entidades que aprueban solo presupuesto en moneda nacional",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Norma de Moneda Extranjera",
+    "Nota_General": "Operaciones convertidas a moneda nacional para su registro. Sin afectación presupuestaria de deudores/acreedores nivel 1."
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Area_Tematica": "Moneda Extranjera",
+    "Materia": "Regularización mensual de disponibilidades, anticipos de fondos y depósitos de terceros reconocidos en moneda nacional y representativos de derechos y obligaciones en monedas extranjeras",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Norma de Moneda Extranjera",
+    "Nota_General": "Reajuste mensual según tipo de cambio observado del Banco Central de Chile al último día hábil bancario del mes."
+  },
+  {
+    "Codigo_Proc": "B-01",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Ajustes cheques caducados por vencimiento del plazo legal de cobro",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Regularización de cheques girados no cobrados dentro de plazos legales. Incluye constitución de acreedor, pago, prescripción y compensación."
+  },
+  {
+    "Codigo_Proc": "B-02",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Ajustes por cheques protestados",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ajuste de disponibilidades como consecuencia de cheques recibidos en parte de pago que no se han hecho efectivos por falta de fondos u otra causal."
+  },
+  {
+    "Codigo_Proc": "B-03",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Detrimento de recursos disponibles ocasionado por causa fortuita o fuerza mayor",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Menoscabo de fondos por caso fortuito o fuerza mayor. Comprobada la ausencia de responsabilidad, se castiga el activo vía ejecución presupuestaria de gastos."
+  },
+  {
+    "Codigo_Proc": "B-04",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Detrimento de recursos disponibles con responsabilidad comprometida de funcionarios o terceros ajenos a la entidad",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pérdida de fondos con responsabilidad civil acreditada por sentencia. Incluye constitución de deudor, reajustes por UTM y recuperación de recursos."
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Ajuste por recursos monetarios pagados en exceso",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Gastos pagados en exceso. Diferencia tratamiento si recuperación es en ejercicio vigente (financiero/presupuestario) o en ejercicios anteriores (económico)."
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Area_Tematica": "Ajustes a Disponibilidad y Detrimento",
+    "Materia": "Ajuste por recursos monetarios percibidos en exceso",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ingresos percibidos en exceso. Diferencia tratamiento si restitución es en ejercicio vigente (financiero/presupuestario) o en ejercicios anteriores (económico)."
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Area_Tematica": "Anticipos de Fondos",
+    "Materia": "Anticipos de fondos por transferencias otorgadas a servicios y entidades públicas, que no se incorporan al presupuesto del organismo receptor",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Entrega de recursos a servicios/entidades públicas para finalidades específicas que por disposición legal o instrucciones de la CGR no se incorporan al presupuesto del receptor. Incluye entrega, rendición, compensación y reintegro."
+  },
+  {
+    "Codigo_Proc": "C-02",
+    "Area_Tematica": "Anticipos de Fondos",
+    "Materia": "Anticipos de fondos para gastos administrativos, artículo 16 de la Ley N° 18.091, inciso sexto",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Ley N° 18.091, art. 16 inc. 6°",
+    "Nota_General": "Recursos para gastos administrativos de entidad contratada para administración de estudios, proyectos u obras. Incluye egreso, devengamiento, compensación y reconocimiento económico de fondos utilizados."
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Area_Tematica": "Anticipos de Fondos",
+    "Materia": "Fondos en administración recibidos por entidades públicas que no los incorporan a su presupuesto",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Entidades receptoras de recursos de organismos públicos para cumplir finalidades específicas que por disposición legal o autorización de la CGR no se incorporan a su presupuesto. Incluye recepción, aplicación, rendición y devolución."
+  },
+  {
+    "Codigo_Proc": "D-01",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Inversiones financieras cuyo rescate se realiza en el mismo ejercicio contable de su adquisición (inversiones temporales)",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Inversión en instrumentos financieros de corto plazo con intención de rescate en el mismo ejercicio. Incluye egreso inicial, devengamiento de rentas, capitalización y percepción del rescate."
+  },
+  {
+    "Codigo_Proc": "D-02",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Regularización de inversiones temporales cuyo rescate se realiza en ejercicios futuros",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Traspaso de inversiones temporales a corto plazo al cierre del ejercicio cuando no se rescatan, reconociendo obligaciones presupuestarias e intereses devengados no percibidos."
+  },
+  {
+    "Codigo_Proc": "D-03",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Rescate depósitos a plazo",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Devengamiento y percepción de rentas por rescate de depósitos a plazo, reconociendo derechos financieros e ingresos por intereses."
+  },
+  {
+    "Codigo_Proc": "D-04",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Inversiones financieras a largo plazo",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Adquisición, pago, reconocimiento de intereses, reclasificación a corto plazo, rescate y costo de venta de inversiones financieras distintas de depósitos a plazo y acciones."
+  },
+  {
+    "Codigo_Proc": "D-05",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Adquisición y renta de acciones",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Compra de acciones y participaciones de capital con devengamiento y pago de obligaciones, más reconocimiento y percepción de dividendos."
+  },
+  {
+    "Codigo_Proc": "D-06",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Venta de acciones",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Devengamiento y percepción del derecho por venta de acciones, más reconocimiento económico del costo de venta."
+  },
+  {
+    "Codigo_Proc": "D-07",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Préstamos otorgados sin condiciones favorables",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Otorgamiento, pago, reconocimiento de intereses, reclasificación por vigencia y recuperación de préstamos a condiciones de mercado."
+  },
+  {
+    "Codigo_Proc": "D-08",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Préstamos otorgados en condiciones favorables",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Otorgamiento de préstamos subvencionados, reconocimiento del subsidio, reclasificación, intereses por tasa efectiva, recuperación y ajuste final del capital."
+  },
+  {
+    "Codigo_Proc": "D-09",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Anticipos a contratistas incorporados al presupuesto",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Anticipos a contratistas para estudios, proyectos u obras que se incorporan al presupuesto, con reajustes, reclasificación y recuperación por compensación."
+  },
+  {
+    "Codigo_Proc": "D-10",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Préstamos por ventas a plazo",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Otorgamiento de préstamos por ventas de activos no financieros a plazo, con compensación inicial, reclasificación y recuperación en ejercicios siguientes."
+  },
+  {
+    "Codigo_Proc": "D-11",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Traspaso de cuentas por cobrar a deudores de incierta recuperación y a cobranza judicial",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Reclasificación de cuentas por cobrar incobrables a deudores de dudosa recuperación y posterior traspaso a cobranza judicial."
+  },
+  {
+    "Codigo_Proc": "D-12",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Recursos provenientes de deudores en cobranza judicial",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Devengamiento y percepción de recursos una vez ejecutada la sentencia judicial sobre deudores en cobranza judicial."
+  },
+  {
+    "Codigo_Proc": "D-13",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Deterioro de bienes financieros y su reversión",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Reconocimiento del deterioro de activos financieros por pérdida en potencial de servicio futuro y su posterior reversión si disminuye o desaparece."
+  },
+  {
+    "Codigo_Proc": "D-14",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Castigo de deudores de incierta recuperación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Castigo contable de deudores de dudosa recuperación y en cobranza judicial una vez agotadas todas las instancias legales y administrativas."
+  },
+  {
+    "Codigo_Proc": "D-15",
+    "Area_Tematica": "Bienes Financieros",
+    "Materia": "Castigo de cuentas por cobrar",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Castigo contable de cuentas por cobrar una vez agotadas todas las instancias legales y administrativas de cobro."
+  },
+  {
+    "Codigo_Proc": "E-01",
+    "Area_Tematica": "Impuestos",
+    "Materia": "Liquidación mensual del impuesto al valor agregado",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Liquidación mensual del IVA mediante compensación de crédito y débito fiscal, traspaso de obligación al Fisco y pago en arcas fiscales. Aplicable a instituciones públicas contribuyentes de la Ley de Impuesto a las Ventas y Servicios con derecho a crédito fiscal."
+  },
+  {
+    "Codigo_Proc": "F-01",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Aporte fiscal otorgado por el Tesoro Público",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Aporte fiscal libre otorgado por el Tesoro Público a organismos del Sector Público mediante depósitos directos en cuentas bancarias. Incluye devengamiento y pago de la obligación."
+  },
+  {
+    "Codigo_Proc": "F-02",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Aporte fiscal libre recibido por los servicios públicos",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Aporte fiscal libre recibido por servicios públicos desde el Tesoro Público. Incluye devengamiento del derecho y percepción de fondos."
+  },
+  {
+    "Codigo_Proc": "F-03",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Aporte fiscal libre otorgado por el Tesoro Público para el servicio de la deuda",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Aporte fiscal para servicio de deuda interna y externa otorgado por el Tesoro Público. Incluye devengamiento de obligaciones y pago, con posibilidad de pagos directos por Tesorerías."
+  },
+  {
+    "Codigo_Proc": "F-04",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias sin condiciones otorgadas a servicios públicos",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias corrientes y de capital sin condiciones otorgadas a servicios públicos (Gobierno Central y otras entidades públicas). No reintegrables, con restricciones específicas de uso."
+  },
+  {
+    "Codigo_Proc": "F-05",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias sin condiciones recibidas de servicios públicos",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias corrientes y de capital sin condiciones recibidas de servicios públicos (Gobierno Central y otras entidades públicas). No reintegrables, con restricciones específicas de uso."
+  },
+  {
+    "Codigo_Proc": "F-06",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias sin condiciones otorgadas al sector privado",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias corrientes y de capital sin condiciones otorgadas al sector privado y organismos internacionales. No reintegrables, con restricciones específicas de uso."
+  },
+  {
+    "Codigo_Proc": "F-07",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias con condiciones otorgadas al sector privado que deben rendir cuenta de su ejecución al servicio otorgante",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias con condiciones al sector privado e internacional sujetas a rendición de cuentas. Incluye devengamiento, pago, reconocimiento económico tras aprobación de rendición, y reintegro de recursos no utilizados."
+  },
+  {
+    "Codigo_Proc": "F-08",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias con condiciones otorgadas a los servicios públicos que deben rendir cuenta de su ejecución al servicio otorgante",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias con condiones a servicios públicos sujetas a rendición de cuentas. Incluye devengamiento, pago, reconocimiento económico tras aprobación de rendición, y reintegro de recursos no utilizados."
+  },
+  {
+    "Codigo_Proc": "F-09",
+    "Area_Tematica": "Transferencias",
+    "Materia": "Transferencias con condiciones recibidas de servicios públicos con rendición de cuentas",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Transferencias con condiones recibidas de servicios públicos sujetas a rendición de cuentas. Incluye devengamiento, percepción, reconocimiento económico tras entrega de informe, y reintegro de recursos no utilizados."
+  },
+  {
+    "Codigo_Proc": "G-01",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Adquisición de bienes de uso con pago en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye devengamiento de obligaciones financieras, pago, gastos necesarios para operar y reconocimiento económico de costos directos y provisión por desmantelamiento."
+  },
+  {
+    "Codigo_Proc": "G-02",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Adquisición de bienes de uso con pago en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye adquisición al crédito, reconocimiento de endeudamiento, compensación con financiamiento, gastos necesarios y reconocimiento económico de costos. Considerar procedimientos K-01 y K-02."
+  },
+  {
+    "Codigo_Proc": "G-03",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Bienes de uso entregados e incorporados por destinación o reasignación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Requiere resolución de la Subsecretaría de Bienes Nacionales. Registro desde la óptica de la entidad que recibe y la que entrega."
+  },
+  {
+    "Codigo_Proc": "G-04",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Bienes de uso recibidos en comodato",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Los bienes no se incorporan a cuentas de bienes de uso; se registran en cuentas de responsabilidad o derechos eventuales al valor libro de la entidad otorgante."
+  },
+  {
+    "Codigo_Proc": "G-05",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Bienes de uso entregados en comodato",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Registro del traspaso del bien al comodato, reconociendo deterioro y depreciación acumulada cuando corresponda."
+  },
+  {
+    "Codigo_Proc": "G-06",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Bienes de uso recibidos en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "El costo se mide por valor razonable a la fecha de adquisición (avalúo fiscal o tasación determinada por autoridad competente)."
+  },
+  {
+    "Codigo_Proc": "G-07",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Bienes de uso entregados en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Los activos entregados se registran a su valor libro, reconociendo deterioro y depreciación acumulada."
+  },
+  {
+    "Codigo_Proc": "G-08",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Reparaciones, mejoras y adiciones (erogaciones capitalizables)",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Desembolsos posteriores que incrementen sustancialmente la vida útil o capacidad productiva, siempre que superen 3 UTM. Reparaciones menores se contabilizan como gastos patrimoniales."
+  },
+  {
+    "Codigo_Proc": "G-09",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Reemplazo de un elemento de un bien de uso",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "El costo del reemplazo se trata como adquisición de un activo incorporado y baja del valor contable del activo sustituido. Si no es posible determinar el valor contable de la parte reemplazada, utilizar precio actual de mercado depreciado."
+  },
+  {
+    "Codigo_Proc": "G-10",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Depreciación de bienes de uso",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Método lineal constante salvo autorización de CGR para otro método. Valor residual $1. La depreciación no cesa ante comodato o desuso. Vida útil revisable al término de cada ejercicio."
+  },
+  {
+    "Codigo_Proc": "G-11",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Deterioro de bienes de uso y su reversión",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pérdida adicional a la depreciación. Reconocer cuando valor libro exceda monto recuperable. Si diferencia > 15 UTM, solicitar autorización CGR. Reversión si valor recuperable supera valor contable."
+  },
+  {
+    "Codigo_Proc": "G-12",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Baja de bienes de uso depreciables por extinción de su vida útil o potencial de servicio",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Baja por inutilidad del bien y no se esperen beneficios económicos futuros o potencial de servicio."
+  },
+  {
+    "Codigo_Proc": "G-13",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Detrimento de bienes por causa fortuita o fuerza mayor",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Menoscabo patrimonial comprobado fehacientemente por órganos competentes. Si no existe mérito para perseguir responsabilidad, se castiga el activo."
+  },
+  {
+    "Codigo_Proc": "G-14",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Detrimento de bienes con responsabilidad comprometida de funcionarios o terceros ajenos a la entidad",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Acreditada responsabilidad por sentencia de Tribunal de Cuentas o Tribunales Ordinarios. Incluye constitución de deudor, devengamiento de derechos por cuotas/UTM, percepción y reposición de bienes."
+  },
+  {
+    "Codigo_Proc": "G-15",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Venta de bienes de uso depreciables con cobro en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ingresos reconocibles cuando se cumplan condiciones de medición fiable, probabilidad de beneficios, transferencia de riesgos/ventajas, cesión de control y costos medibles."
+  },
+  {
+    "Codigo_Proc": "G-16",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Venta de bienes de uso depreciables con cobro en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Para instituciones autorizadas a ventas a plazo. Reconocer cuenta 21532 Cuentas por Pagar – Préstamos por financiamiento otorgado (requiere autorización presupuestaria). Considerar procedimiento D-10."
+  },
+  {
+    "Codigo_Proc": "G-17",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Venta de bienes de uso no depreciables con cobro en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ingresos reconocibles cuando se cumplan las cinco condiciones de venta establecidas en la normativa."
+  },
+  {
+    "Codigo_Proc": "G-18",
+    "Area_Tematica": "Bienes de Uso",
+    "Materia": "Venta de bienes de uso no depreciables con cobro en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Para instituciones autorizadas a ventas a plazo. Reconocer cuenta 21532 por financiamiento. La venta se considera cobrada y aplicada al préstamo. Considerar procedimiento D-10."
+  },
+  {
+    "Codigo_Proc": "H-01",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Adquisición de propiedades de inversión con pago en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye devengamiento de obligaciones por adquisición, pago efectivo, gastos necesarios para operar y reconocimiento económico de costos directamente atribuibles."
+  },
+  {
+    "Codigo_Proc": "H-02",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Adquisición de propiedades de inversión con pagos en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye adquisición al crédito, reconocimiento de endeudamiento, compensación con financiamiento, gastos necesarios y reconocimiento económico de costos. Considerar procedimientos K-01 y K-02."
+  },
+  {
+    "Codigo_Proc": "H-03",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Depreciación de propiedades de inversión",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Método lineal constante. Valor residual $1. La depreciación no cesa ante desuso o comodato. Vida útil revisable al término de cada ejercicio."
+  },
+  {
+    "Codigo_Proc": "H-04",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Deterioro de propiedades de inversión y su reversión",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pérdida adicional a la depreciación. Reconocer cuando valor libro exceda monto recuperable. Si diferencia > 15 UTM, solicitar autorización CGR. Reversión si valor recuperable supera valor contable."
+  },
+  {
+    "Codigo_Proc": "H-05",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Reclasificación de propiedades de inversión a bienes de uso",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Traspaso cuando la propiedad cambie su función principal de generar renta. El bien de uso se reconoce al valor libro existente al momento del cambio."
+  },
+  {
+    "Codigo_Proc": "H-06",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Venta de propiedades de inversión con cobro en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ingresos reconocibles cuando se cumplan condiciones de medición fiable, probabilidad de beneficios, transferencia de riesgos/ventajas, cesión de control y costos medibles."
+  },
+  {
+    "Codigo_Proc": "H-07",
+    "Area_Tematica": "Propiedades de Inversión",
+    "Materia": "Venta de propiedades de inversión con cobro en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Para instituciones autorizadas a ventas a plazo. Reconocer cuenta 21532 por financiamiento otorgado (requiere autorización presupuestaria). Considerar procedimiento D-10."
+  },
+  {
+    "Codigo_Proc": "I-01",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Adquisición de bienes intangibles con pago en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye devengamiento de obligaciones por adquisición, pago efectivo, gastos necesarios para operar y reconocimiento económico de costos directamente atribuibles. Reconocimiento cuando costo ≥ 30 UTM."
+  },
+  {
+    "Codigo_Proc": "I-02",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Adquisición de bienes intangibles con pago en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Incluye adquisición al crédito, reconocimiento de endeudamiento, compensación con financiamiento, gastos necesarios y reconocimiento económico de costos. Considerar procedimientos K-01 y K-02."
+  },
+  {
+    "Codigo_Proc": "I-03",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Bienes intangibles generados internamente",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Diferencia fase de investigación (gasto) y fase de desarrollo (activo). Reconocimiento del activo cuando se demuestren 6 condiciones específicas. No se reconocen marcas, nombres de revistas, sellos editoriales."
+  },
+  {
+    "Codigo_Proc": "I-04",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Amortización de bienes intangibles con vida útil finita",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Método lineal. Valor residual $0. Amortización desde disponibilidad hasta clasificación como mantenido para venta o baja. Vida útil de acuerdos vinculantes no excede período del contrato."
+  },
+  {
+    "Codigo_Proc": "I-05",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Deterioro de bienes intangibles y su reversión",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pérdida adicional a la amortización. Vida útil finita: evaluar solo si hay indicios. Vida útil infinita: evaluar al cierre de cada ejercicio. Si diferencia > 15 UTM, solicitar autorización CGR."
+  },
+  {
+    "Codigo_Proc": "I-06",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Venta de bienes intangibles con cobro en el ejercicio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ingresos reconocibles cuando se cumplan 5 condiciones de medición fiable, probabilidad de beneficios, transferencia de riesgos/ventajas, cesión de control y costos determinables."
+  },
+  {
+    "Codigo_Proc": "I-07",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Venta de bienes intangibles con cobro en ejercicios futuros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Para instituciones autorizadas a ventas a plazo. Reconocer cuenta 21532 por financiamiento otorgado (requiere autorización presupuestaria). Considerar procedimiento D-10."
+  },
+  {
+    "Codigo_Proc": "I-08",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Bienes intangibles recibidos en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Costo medido por valor razonable a la fecha de adquisición. Si no existe mercado de referencia fiable, utilizar valor de tasación determinado por organismo o profesional competente."
+  },
+  {
+    "Codigo_Proc": "I-09",
+    "Area_Tematica": "Bienes Intangibles",
+    "Materia": "Bienes intangibles entregados en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Activos entregados se registran a su valor libro, reconociendo amortización acumulada y deterioro acumulado."
+  },
+  {
+    "Codigo_Proc": "J-01",
+    "Area_Tematica": "Costos de Estudios",
+    "Materia": "Inversiones destinadas a la formación de activos institucionales",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Costos incurridos en estudios básicos y proyectos de inversión destinados a la actividad institucional, identificados según artículo 19 bis del D.L. N° 1.263 de 1975. Los costos se contabilizan en cuentas especiales de activo de forma transitoria hasta la incorporación del activo como bienes de uso."
+  },
+  {
+    "Codigo_Proc": "J-02",
+    "Area_Tematica": "Costos de Estudios",
+    "Materia": "Construcción o mejoramiento de infraestructura pública",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Costos incurridos en estudios básicos y proyectos de inversión destinados a bienes nacionales de uso público que constituyen infraestructura pública, según artículo 19 bis del D.L. N° 1.263 de 1975. Incluye recepción y devolución de boletas de garantía."
+  },
+  {
+    "Codigo_Proc": "J-03",
+    "Area_Tematica": "Costos de Estudios",
+    "Materia": "Inversiones asociadas a estudios y programas destinados a bienestar social",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Costos incurridos en estudios básicos y programas de inversión destinados a bienestar social, identificados según artículo 19 bis del D.L. N° 1.263 de 1975. Los costos se contabilizan en cuentas especiales de activo de forma transitoria hasta su liquidación. Se reconoce gasto patrimonial simultáneamente al devengamiento de la obligación."
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Area_Tematica": "Costos de Estudios",
+    "Materia": "Adquisición de bienes de uso con recursos del Fondo Nacional de Desarrollo Regional y su transferencia de dominio, incluidos en conceptos presupuestarios, según su naturaleza",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Bienes muebles e inmuebles adquiridos con recursos del Fondo Nacional de Desarrollo Regional (Ley N° 19.175) para ser transferidos a entidades públicas o privadas sin fines de lucro que realicen servicios de utilidad pública. Incluye transferencia de dominio, enajenación, cesión en comodato y donación."
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Area_Tematica": "Costos de Estudios",
+    "Materia": "Inversión asociada a la adquisición o construcción de bienes de uso con recursos del Fondo Nacional de Desarrollo Regional y su transferencia de dominio",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Bienes muebles e inmuebles adquiridos o construidos con recursos del Fondo Nacional de Desarrollo Regional (Ley N° 19.175) mediante proyectos de inversión, para ser transferidos a entidades públicas o privadas sin fines de lucro. Incluye anticipos a contratistas, recepción/devolución de boletas de garantía, costos acumulados, reconocimiento de bienes de uso y transferencia de dominio por diversas vías."
+  },
+  {
+    "Codigo_Proc": "K-01",
+    "Area_Tematica": "Pasivos Financieros",
+    "Materia": "Obtención y servicio de créditos internos",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pasivos financieros correspondientes a instrumentos de deuda interna cuyos pagos son fijos o determinables, que no se negocian en un mercado activo. Incluye obtención de recursos, reconocimiento de costos de transacción, reclasificación por vigencia de largo a corto plazo, reconocimiento de intereses devengados y servicio de la deuda (amortización de capital, intereses y otros gastos financieros)."
+  },
+  {
+    "Codigo_Proc": "K-02",
+    "Area_Tematica": "Pasivos Financieros",
+    "Materia": "Obtención y servicio de créditos externos",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pasivos financieros correspondientes a instrumentos de deuda externa cuyos pagos son fijos o determinables, que no se negocian en un mercado activo. Incluye obtención de recursos en moneda extranjera, reconocimiento de costos de transacción, ajuste por fluctuación de cambio, reclasificación por vigencia de largo a corto plazo, reconocimiento de intereses devengados y servicio de la deuda (amortización de capital, intereses y otros gastos financieros)."
+  },
+  {
+    "Codigo_Proc": "K-03",
+    "Area_Tematica": "Pasivos Financieros",
+    "Materia": "Garantías del Estado - Fisco por operaciones de deuda pública",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": "Resolución CGR N° 16 de 2015",
+    "Nota_General": "Registro de la deuda pública indirecta del Fisco u otro Organismo del sector Público al caucionar obligaciones asumidas por entidades del sector privado. Incluye reconocimiento inicial de la responsabilidad indirecta y su cese al recibir la comunicación del pago de cada cuota del crédito avalado, con reajustes por variación de la moneda de origen respecto de la moneda de registro."
+  },
+  {
+    "Codigo_Proc": "L-01",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Remuneraciones del personal de la entidad",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Liquidación mensual de remuneraciones del personal de planta y contrata. Los gastos en personal son pasivos financieros con obligación de entregar efectivo, reconocidos cuando la entidad se convierte en parte obligada según el contrato, valorizados por el valor contractual."
+  },
+  {
+    "Codigo_Proc": "L-02",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Honorarios",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Liquidación de honorarios de suma alzada y asimilados a grado. Incluye retención del 10% de impuesto a la renta de segunda categoría. Los honorarios son pasivos financieros reconocidos cuando la entidad se convierte en parte obligada, valorizados por el valor contractual."
+  },
+  {
+    "Codigo_Proc": "L-03",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Anticipos de fondos para gastos en viáticos",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Anticipos de fondos entregados a funcionarios para cometidos de comisiones de servicios. Incluye entrega del anticipo, devengamiento de viáticos, aplicación mediante compensación, pago de diferencia a favor del funcionario o reintegro del saldo a favor de la institución. Se reconocen a su valor nominal."
+  },
+  {
+    "Codigo_Proc": "L-04",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Asignaciones familiares",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Pago de asignaciones familiares con recursos del Fondo Único de Prestaciones Familiares (FUPF) o con recursos propios de la entidad. Incluye depósitos previsionales, pago de obligaciones, pago con recursos propios mediante anticipos previsionales y recuperación de valores pagados."
+  },
+  {
+    "Codigo_Proc": "L-05",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Recuperación por devoluciones de pagos de licencias médicas por enfermedad o subsidios por reposos maternos y permisos del hijo menor",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Recuperación de subsidios pagados por licencias médicas, reposos maternos y permisos del hijo menor. Las recuperaciones constituyen ingresos propios desde el año 2001 según Ley N° 19.702. Plazo para requerir devoluciones: 6 meses desde la finalización del período de licencia médica. Plazo de prescripción: 5 años."
+  },
+  {
+    "Codigo_Proc": "L-06",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Recuperación de asignaciones familiares pagadas al personal que se rige por el Código del Trabajo",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Las asignaciones familiares pagadas con recursos de la entidad dan origen a constituir al FUPF como deudor. La recuperación se efectúa mediante compensación con los valores a enterar en el Instituto de Previsión Social por concepto de imposiciones y aporte patronal."
+  },
+  {
+    "Codigo_Proc": "L-07",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Ajuste por remuneraciones líquidas, imposiciones previsionales, fondos de salud, impuestos y otros descuentos pagados en exceso",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Ajuste por pagos en exceso de gastos en personal. Si la recuperación es en el ejercicio vigente: ajuste negativo a acreedores presupuestarios y constitución de deudor 11498. Si es en ejercicios anteriores: constitución de deudor económico 12101 y reconocimiento vía 11508 Otros Ingresos Corrientes."
+  },
+  {
+    "Codigo_Proc": "L-08",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Préstamos al personal por cambio de residencia",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Otorgamiento de préstamos al personal por cambio de residencia con recuperación mediante descuento por planilla de remuneraciones. Incluye devengamiento del préstamo, pago, devengamiento del derecho de recuperación y percepción mediante descuento por planilla."
+  },
+  {
+    "Codigo_Proc": "L-09",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Rentas por arrendamiento de casa fiscal",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Rentas por arrendamiento de viviendas o casas habitacionales proporcionadas por el Estado a sus funcionarios. Constituyen ingresos propios de las entidades públicas. Participa en el procedimiento L-01 Remuneraciones del personal de la entidad mediante descuento por planilla."
+  },
+  {
+    "Codigo_Proc": "L-10",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Provisión y pago por cumplimiento de metas",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Provisión por pago de incentivo al cumplimiento de metas institucionales. Se reconoce la provisión al término del ejercicio por la mejor estimación del desembolso necesario. Incluye ajustes en ejercicios siguientes, devengamiento de la obligación financiera y pago efectivo."
+  },
+  {
+    "Codigo_Proc": "L-11",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Provisión y pago de desahucio",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Provisión por pago de desahucios e indemnizaciones. Reconocida cuando existe obligación presente, probabilidad mayor o igual al 50% y estimación fiable. Reconocida cuando monto mayor o igual a 1.000 UTM. Para provisiones de más de 3 años se aplica tasa de endeudamiento del Fisco como descuento. Incluye ajustes por cambios en estimaciones, reasignación de largo a corto plazo, devengamiento y pago."
+  },
+  {
+    "Codigo_Proc": "L-12",
+    "Area_Tematica": "Beneficios a Empleados",
+    "Materia": "Provisión y pago por incentivo al retiro",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Bonificación para funcionarios de carrera y contrata mayores de 65 años (hombres) o 60 años (mujeres) que presenten renuncia voluntaria. Provisión reconocida cuando monto mayor o igual a 1.000 UTM, con obligación presente, probabilidad mayor o igual al 50% y estimación fiable. Incluye traspaso de provisión a obligación financiera según estimación y pago efectivo."
+  },
+  {
+    "Codigo_Proc": "M-01",
+    "Area_Tematica": "Existencias",
+    "Materia": "Adquisición y utilización de existencias para stock",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Procedimiento para entidades que deciden llevar control contable de existencias para stock, asegurando reconocer como gastos las existencias consumidas al final del ejercicio. De lo contrario, se aplicaría el procedimiento M-02. El costo comprende precio de compra, impuestos de importación, aranceles, transportes, almacenamiento y otros costos directamente atribuibles."
+  },
+  {
+    "Codigo_Proc": "M-02",
+    "Area_Tematica": "Existencias",
+    "Materia": "Adquisición de bienes de consumo",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Adquisición de bienes de consumo valorizados a su costo en el momento del reconocimiento. El costo comprende precio de compra, impuestos de importación, aranceles, transportes, almacenamiento y otros costos directamente atribuibles. Los descuentos comerciales y rebajas se deducen para determinar el costo de adquisición. La entidad debe mantener control administrativo incluyendo control físico de las especies."
+  },
+  {
+    "Codigo_Proc": "M-03",
+    "Area_Tematica": "Existencias",
+    "Materia": "Adquisición de existencias para la prestación de servicios o distribución a terceros",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Existencias significativas y directamente relacionadas con la prestación de servicios o distribución a terceros. Incluye IVA crédito fiscal para entidades con derecho a crédito fiscal según DL N° 825. Las existencias se miden al menor valor entre costo y valor realizable neto (o costo corriente de reposición para distribución sin contraprestación)."
+  },
+  {
+    "Codigo_Proc": "M-04",
+    "Area_Tematica": "Existencias",
+    "Materia": "Existencias producidas para la venta",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Existencias producidas para la venta incluyendo materiales, mano de obra directa y costos indirectos variables o fijos. El costo de conversión se activa mediante movimiento económico ya que no existe asociación presupuestaria con el subtítulo 21. Las existencias se miden al menor valor entre costo y valor realizable neto (o costo corriente de reposición para distribución sin contraprestación)."
+  },
+  {
+    "Codigo_Proc": "M-05",
+    "Area_Tematica": "Existencias",
+    "Materia": "Venta de existencias",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Venta de existencias con devengamiento de derechos financieros, percepción efectiva y reconocimiento del costo de venta correspondiente."
+  },
+  {
+    "Codigo_Proc": "M-06",
+    "Area_Tematica": "Existencias",
+    "Materia": "Existencias recibidas en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Existencias adquiridas sin contraprestación medidas por su valor razonable a la fecha de adquisición. El valor razonable será el valor de mercado o, si no existe, el valor de tasación determinado por organismo o profesional competente."
+  },
+  {
+    "Codigo_Proc": "M-07",
+    "Area_Tematica": "Existencias",
+    "Materia": "Existencias entregadas en donación",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Existencias entregadas como donación medidas al valor libro en que estén registradas en la entidad otorgante."
+  },
+  {
+    "Codigo_Proc": "N-01",
+    "Area_Tematica": "Arrendamientos",
+    "Materia": "Arrendamiento operativo",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Procedimiento para arrendamiento operativo cuando el arrendador no transfiere al arrendatario sustancialmente todos los riesgos y ventajas inherentes a la propiedad. Las cuotas se reconocen como gastos de forma lineal durante el plazo del arrendamiento."
+  },
+  {
+    "Codigo_Proc": "N-02",
+    "Area_Tematica": "Arrendamientos",
+    "Materia": "Arrendamiento financiero de bienes de uso (leasing financiero)",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Arrendamiento financiero con opción de compra cuando el arrendador transfiere al arrendatario todos los riesgos y ventajas inherentes a la propiedad del activo. Activos y pasivos reconocidos por montos iguales dados por el menor valor entre el valor razonable de la propiedad arrendada y el valor presente del precio mínimo de los pagos por arrendamiento. Incluye reconocimiento de intereses diferidos, reclasificación por vigencia, amortización de capital, intereses devengados y servicio de la deuda."
+  },
+  {
+    "Codigo_Proc": "N-03",
+    "Area_Tematica": "Arrendamientos",
+    "Materia": "Arrendamiento operativo de inmuebles a terceros",
+    "Afecta_Presupuesto": "MIXTO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Arrendamiento operativo desde la óptica del arrendador de inmuebles. Incluye costos directos iniciales incurridos en la negociación y contratación (que se agregan al valor libro del activo arrendado y se reconocen como gastos a lo largo del plazo sobre la misma base que los ingresos), devengamiento de rentas y percepción efectiva."
+  },
+  {
+    "Codigo_Proc": "O-01",
+    "Area_Tematica": "Provisiones",
+    "Materia": "Provisión y pago de impuesto a la renta",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Provisión por impuesto a la renta para entidades que generan ingresos afectos a la Ley de Impuestos a la Renta. Los impuestos son pasivos financieros con obligación de entregar efectivo. Se reconoce cualquiera sea su monto, sin umbral de 1.000 UTM. La provisión anterior se rebaja al momento de registrar la obligación de pagar los impuestos."
+  },
+  {
+    "Codigo_Proc": "O-02",
+    "Area_Tematica": "Provisiones",
+    "Materia": "Provisión y pago de sentencias ejecutoriadas",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Provisión por sentencias ejecutoriadas dictadas por tribunal correspondiente. Las sentencias ejecutoriadas son pasivos financieros con obligación de entregar efectivo determinado por el tribunal. Para provisiones de más de tres años se aplica valor actual con tasa de endeudamiento del Fisco; no se aplica descuento para vencimiento igual o inferior a tres años. Las provisiones a valor actual aumentan en cada período para reflejar el paso del tiempo."
+  },
+  {
+    "Codigo_Proc": "O-03",
+    "Area_Tematica": "Provisiones",
+    "Materia": "Provisión por desmantelamiento y/o rehabilitación de un bien de uso",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Provisión por costos de desmantelamiento y/o rehabilitación del bien de uso cuando existe obligación legal o contractual de devolver el bien en las mismas condiciones en que fue recibido. Se reconoce por el valor actual de los costos, cualquiera sea su monto, sin umbral de 1.000 UTM. Se revisa al final de cada ejercicio y se ajusta por cambios en estimaciones o tasa de descuento. El incremento por paso del tiempo se reconoce como gasto patrimonial usando la tasa de endeudamiento del Fisco."
+  },
+  {
+    "Codigo_Proc": "P-01",
+    "Area_Tematica": "Operaciones de Cierre y Apertura de cuentas",
+    "Materia": "Cierre de las cuentas de deudores y acreedores presupuestarios",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Al término del ejercicio contable los saldos de las cuentas de Deudores Presupuestarios deben traspasarse a la cuenta 12192 Cuentas por Cobrar de Ingresos Presupuestarios, y los saldos de Acreedores Presupuestarios a la cuenta 22192 Cuentas por Pagar de Gastos Presupuestarios."
+  },
+  {
+    "Codigo_Proc": "P-02",
+    "Area_Tematica": "Operaciones de Cierre y Apertura de cuentas",
+    "Materia": "Cierre de las cuentas de ingresos y gastos patrimoniales",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Al término de cada ejercicio contable los saldos de las cuentas Ingresos Patrimoniales y Gastos Patrimoniales deben traspasarse a la cuenta 31103 Resultado del Ejercicio, distinguiendo si el resultado incrementa o disminuye el patrimonio neto."
+  },
+  {
+    "Codigo_Proc": "P-03",
+    "Area_Tematica": "Operaciones de Cierre y Apertura de cuentas",
+    "Materia": "Cierre de las cuentas fluctuación de cambio y reconocimiento presupuestario del resultado",
+    "Afecta_Presupuesto": "SI",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Al 31 de diciembre la diferencia de cambio resultante se debe contabilizar con afectación al presupuesto de ingresos o de gastos, según corresponda, en moneda nacional. Incluye compensación entre fluctuación de cambio deudor y acreedor, reconocimiento presupuestario del resultado positivo o negativo y cierre de las cuentas de fluctuación."
+  },
+  {
+    "Codigo_Proc": "P-04",
+    "Area_Tematica": "Operaciones de Cierre y Apertura de cuentas",
+    "Materia": "Apertura de deudores y acreedores presupuestarios",
+    "Afecta_Presupuesto": "NO",
+    "Requiere_Autorizacion_CGR": "NO",
+    "Instrucciones_Anuales_Relacionadas": null,
+    "Nota_General": "Al inicio de cada ejercicio contable los saldos del año anterior de Deudores y Acreedores Presupuestarios deben traspasarse a las cuentas de Ingresos por Percibir y Deuda Flotante respectivamente, conforme lo determinado por el Clasificador Presupuestario vigente."
+  }
+]

@@ -1,0 +1,1024 @@
+{
+  "estado": "lote_03_bienes_de_uso_operativo",
+  "resultado_general": "superado",
+  "lote": "03_bienes_de_uso",
+  "alcance": "Integración editorial de Bienes de Uso (páginas 55–66, 160 unidades: 1 acápite, 19 secciones, 87 numerales, 45 letras, 2 notas al pie y 6 numerales romanos) sobre los lotes 01 y 02 y los tres pilotos; sin desarrollo de los otros 38 acápites pendientes.",
+  "respaldo": {
+    "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_9_bienes_de_uso",
+    "archivos": 174,
+    "bytes": 80782346,
+    "disponible": true
+  },
+  "metricas_iniciales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 5,
+    "acapites_explicacion_pendiente": 39
+  },
+  "metricas_finales": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 6,
+    "acapites_explicacion_pendiente": 38
+  },
+  "cobertura_editorial": {
+    "secciones_bienes_de_uso": 10,
+    "ejemplos_hipoteticos": 4,
+    "unidades_bienes_de_uso_disponibles": 160,
+    "unidades_sustantivas": 138,
+    "unidades_citadas": 138,
+    "relaciones": 28,
+    "paginas": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ]
+  },
+  "archivos_modificados": [
+    "LEEME.md",
+    "contenido/normativa_guiada/mapa_temas.json",
+    "controles/ajustes_interaccion_6.json",
+    "controles/http_4A.json",
+    "controles/integracion_local.json",
+    "controles/lote_02_instrumentos_financieros.json",
+    "controles/matriz_contenido_normativa_guiada.json",
+    "controles/visuales_6/04_plan_municipal_dirigido.png",
+    "data/normativa_guiada.json",
+    "js/data.js",
+    "scripts/generar_normativa_guiada.py"
+  ],
+  "archivos_nuevos": [
+    "contenido/normativa_guiada/bienes_de_uso.json",
+    "controles/lote_03_bienes_de_uso.json",
+    "controles/navegador_lote_03_bienes_de_uso.json",
+    "controles/pre_10_activos_mediciones_hashes.json",
+    "controles/pre_9_bienes_de_uso_hashes.json",
+    "controles/pre_9_hashes.json",
+    "controles/regresiones_lote_03_bienes_de_uso.json",
+    "controles/visuales_9/00_materia_editorial_1440.png",
+    "controles/visuales_9/01_modelos_tabla_1440.png",
+    "controles/visuales_9/02_bienes_especiales_1440.png",
+    "controles/visuales_9/03_revelar_editorial_1440.png",
+    "controles/visuales_9/04_romano_ficha_1440.png",
+    "controles/visuales_9/05_nota_al_pie_1440.png",
+    "controles/visuales_9/06_seccion_sin_descendientes_1440.png",
+    "controles/visuales_9/07_revelar_expandida_1440.png",
+    "controles/visuales_9/08_movil_375_ficha.png",
+    "scripts/controlar_lote_03_bienes_de_uso.py",
+    "scripts/probar_lote_03_bienes_de_uso.js"
+  ],
+  "hashes_preservacion": {
+    "fuentes_canonicas": {
+      "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+      "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+    },
+    "editoriales_anteriores": {
+      "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+      "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+      "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+      "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+      "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+    }
+  },
+  "controles": [
+    {
+      "id": "respaldo_previo_utilizable",
+      "resultado": "superado",
+      "detalle": {
+        "ruta": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-29_pre_9_bienes_de_uso",
+        "archivos": 174,
+        "bytes": 80782346
+      }
+    },
+    {
+      "id": "fuentes_canonicas_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "base_estructurada.json": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+        "marcadores_pdf.json": "87c74adfe17a3b6e3cc849ef871ed1d7bc03337192e8ff7845a77ab9ccec1c5e",
+        "referencias_internas.jsonl": "03eda4bc67c86f09af211ef55cd2bf83b9fb856e4ebe36693abe075d669edd50"
+      }
+    },
+    {
+      "id": "editoriales_anteriores_hashes",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": {
+          "esperado": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+          "actual": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9"
+        },
+        "estimaciones_contables.json": {
+          "esperado": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+          "actual": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817"
+        },
+        "politicas_contables.json": {
+          "esperado": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+          "actual": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4"
+        },
+        "marco_conceptual.json": {
+          "esperado": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+          "actual": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d"
+        },
+        "instrumentos_financieros.json": {
+          "esperado": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7",
+          "actual": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+        },
+        "bienes_de_uso.json": {
+          "esperado": null,
+          "actual": "f38203a65dc374b4d3ff2132feb9f0bba18ce85d730070f99a63010681f4567b"
+        }
+      }
+    },
+    {
+      "id": "editoriales_anteriores_respaldo_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "errores.json": "69cd1933eb3bfb2e6be5d6d780279c8a0f57745f5ee46c5a20ef4e75ce4d12a9",
+        "estimaciones_contables.json": "d9b973c1f8912f746f8f9c0377f643d1f91186736a1e956ace51dfa0d5e3e817",
+        "politicas_contables.json": "ce7c775203c8ad0df9ada0aa9b5b8001df7caba885c6306138f79dfc50340ea4",
+        "marco_conceptual.json": "a86df267d7c520f308f40fceeb5463236517ee241cd6f6a7503183c252d56e7d",
+        "instrumentos_financieros.json": "0baaa7b644febc18075774156341b0b9fa7676a014653f1314068137b13a92b7"
+      }
+    },
+    {
+      "id": "identidad_base_integrada",
+      "resultado": "superado",
+      "detalle": "Unidades y referencias integradas idénticas a la base canónica"
+    },
+    {
+      "id": "metricas_finales",
+      "resultado": "superado",
+      "detalle": {
+        "paginas": 234,
+        "unidades": 3005,
+        "definiciones_glosario": 120,
+        "referencias": 186,
+        "referencias_internas": 169,
+        "referencias_externas": 17,
+        "acapites": 44,
+        "materias_piloto": 3,
+        "materias_detalladas": 6,
+        "acapites_explicacion_pendiente": 38
+      }
+    },
+    {
+      "id": "bienes_de_uso_160_unidades_composicion_y_paginas_55_66",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 160,
+        "unidades_sustantivas": 138,
+        "paginas": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "tipos": {
+          "acapite": 1,
+          "seccion": 19,
+          "numeral": 87,
+          "letra": 45,
+          "nota_al_pie": 2,
+          "numeral_romano": 6
+        }
+      }
+    },
+    {
+      "id": "cobertura_una_sola_materia",
+      "resultado": "superado",
+      "detalle": {
+        "asignaciones": 3005,
+        "unicas": 3005
+      }
+    },
+    {
+      "id": "estados_editoriales",
+      "resultado": "superado",
+      "detalle": {
+        "pilotos": [
+          "errores",
+          "estimaciones-contables",
+          "politicas-contables"
+        ],
+        "detalladas": [
+          "bienes-de-uso",
+          "errores",
+          "estimaciones-contables",
+          "instrumentos-financieros",
+          "marco-conceptual",
+          "politicas-contables"
+        ],
+        "pendientes": 38,
+        "raices_detalladas": []
+      }
+    },
+    {
+      "id": "sin_desarrollo_de_otras_materias",
+      "resultado": "superado",
+      "detalle": []
+    },
+    {
+      "id": "esquema_seis_materias",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 6,
+        "errores": []
+      }
+    },
+    {
+      "id": "fuentes_principales_y_relaciones",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "unidades_citadas": 138,
+        "relaciones": 28
+      }
+    },
+    {
+      "id": "cobertura_editorial_completa_de_unidades",
+      "resultado": "superado",
+      "detalle": {
+        "citadas": 138,
+        "sustantivas_esperadas": 138,
+        "faltantes": [],
+        "externas": []
+      }
+    },
+    {
+      "id": "cobertura_editorial_y_ejemplos",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": 10,
+        "ejemplos": 4,
+        "secciones_con_ejemplo": [
+          "bu-valorizacion-inicial",
+          "bu-erogaciones-capitalizables",
+          "bu-depreciacion",
+          "bu-disminuciones-bajas-y-reclasificacion"
+        ]
+      }
+    },
+    {
+      "id": "notas_al_pie_no_convertidas_en_numerales",
+      "resultado": "superado",
+      "detalle": "Las dos notas al pie se mencionan como notas del texto oficial sin convertirse en fuentes ni numerales"
+    },
+    {
+      "id": "indice_editorial_destinos",
+      "resultado": "superado",
+      "detalle": {
+        "entradas": 67,
+        "errores": []
+      }
+    },
+    {
+      "id": "empaquetado_offline",
+      "resultado": "superado",
+      "detalle": "Normativa, Normativa guiada y descargas reproducidas en js/data.js"
+    },
+    {
+      "id": "sin_recursos_remotos_nuevos",
+      "resultado": "superado",
+      "detalle": "El contenido editorial no incorpora URL ni fuentes externas"
+    },
+    {
+      "id": "preservacion_frente_respaldo",
+      "resultado": "superado",
+      "detalle": {
+        "modificados_del_lote": [
+          "LEEME.md",
+          "contenido/normativa_guiada/mapa_temas.json",
+          "controles/ajustes_interaccion_6.json",
+          "controles/http_4A.json",
+          "controles/integracion_local.json",
+          "controles/lote_02_instrumentos_financieros.json",
+          "controles/matriz_contenido_normativa_guiada.json",
+          "controles/visuales_6/04_plan_municipal_dirigido.png",
+          "data/normativa_guiada.json",
+          "js/data.js",
+          "scripts/generar_normativa_guiada.py"
+        ],
+        "cambios_no_permitidos": [],
+        "eliminados": [],
+        "nuevos_no_permitidos": []
+      }
+    },
+    {
+      "id": "modulos_criticos_byte_por_byte",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": [
+          "app.html",
+          "js/cuentas.js",
+          "js/app.js",
+          "js/modules/clasificador.js",
+          "js/modules/home.js",
+          "js/modules/normativa.js",
+          "js/modules/plan_municipal.js",
+          "js/modules/plan_publico.js",
+          "js/modules/procedimientos_municipal.js",
+          "js/modules/procedimientos_publico.js"
+        ],
+        "nota": "Shell, cuentas, app y todos los módulos JS sin cambios"
+      }
+    },
+    {
+      "id": "sintaxis_javascript",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 11,
+        "errores": []
+      }
+    },
+    {
+      "id": "contadores_derivados_y_estados_compatibles",
+      "resultado": "superado",
+      "detalle": "Contadores desde mapa; estados piloto_detallado/explicacion_detallada resueltos genéricamente por tema_id"
+    },
+    {
+      "id": "generacion_repetible",
+      "resultado": "superado",
+      "detalle": {
+        "identica": true,
+        "error": null,
+        "primera": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "548d0be61bc36b77bf6a42060418489fab55908f48124a4c1f70bfb9bfda94ef",
+          "contenido/normativa_guiada/mapa_temas.json": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+          "controles/matriz_contenido_normativa_guiada.json": "646986d57ec6ae7daa97488c91f5a1ebbd4e3fb56e19798313903d539c163532",
+          "js/data.js": "dbeb6e3449f3018be5f7641fe8ed6bdbc80ddaf704208de09d001c7d2f54f4a2"
+        },
+        "segunda": {
+          "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+          "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+          "data/normativa_guiada.json": "548d0be61bc36b77bf6a42060418489fab55908f48124a4c1f70bfb9bfda94ef",
+          "contenido/normativa_guiada/mapa_temas.json": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+          "controles/matriz_contenido_normativa_guiada.json": "646986d57ec6ae7daa97488c91f5a1ebbd4e3fb56e19798313903d539c163532",
+          "js/data.js": "dbeb6e3449f3018be5f7641fe8ed6bdbc80ddaf704208de09d001c7d2f54f4a2"
+        }
+      }
+    },
+    {
+      "id": "hashes_despues_de_regenerar",
+      "resultado": "superado",
+      "detalle": "Fuentes canónicas y los seis archivos editoriales permanecen invariables tras las dos generaciones"
+    },
+    {
+      "id": "pruebas_navegador_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado",
+        "pruebas": 42
+      }
+    },
+    {
+      "id": "regresiones_superadas",
+      "resultado": "superado",
+      "detalle": {
+        "resultado": "superado"
+      }
+    },
+    {
+      "id": "anexos_7a_7b_conservados",
+      "resultado": "superado",
+      "detalle": {
+        "anexo_7a": "anexo_7a_mapa_y_lectura_oficial_operativo",
+        "anexo_7b": "anexo_7b_lector_y_secciones_operativo",
+        "nota": "Informes 7A/7B vigentes; sus scripts de control no se re-ejecutan porque hardcodean las métricas 4/40 previas a los lotes editoriales."
+      }
+    },
+    {
+      "id": "precondicion_lote_02_verificada",
+      "resultado": "superado",
+      "detalle": {
+        "estado_lote_02": "lote_02_instrumentos_financieros_operativo",
+        "metricas_finales_lote_02": {
+          "paginas": 234,
+          "unidades": 3005,
+          "definiciones_glosario": 120,
+          "referencias": 186,
+          "referencias_internas": 169,
+          "referencias_externas": 17,
+          "acapites": 44,
+          "materias_piloto": 3,
+          "materias_detalladas": 5,
+          "acapites_explicacion_pendiente": 39
+        }
+      }
+    }
+  ],
+  "repetibilidad": {
+    "primera_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "548d0be61bc36b77bf6a42060418489fab55908f48124a4c1f70bfb9bfda94ef",
+      "contenido/normativa_guiada/mapa_temas.json": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+      "controles/matriz_contenido_normativa_guiada.json": "646986d57ec6ae7daa97488c91f5a1ebbd4e3fb56e19798313903d539c163532",
+      "js/data.js": "dbeb6e3449f3018be5f7641fe8ed6bdbc80ddaf704208de09d001c7d2f54f4a2"
+    },
+    "segunda_generacion": {
+      "data/normativa.json": "312ade5dcc3542cf3dcb2a8fa608d32636595c167b95984796bb0801614e213d",
+      "data/normativa_search_index.json": "6adb1ec1712db8074cac864571ffc2bc25c5bc323136228703e80f991ca7a6fc",
+      "data/normativa_guiada.json": "548d0be61bc36b77bf6a42060418489fab55908f48124a4c1f70bfb9bfda94ef",
+      "contenido/normativa_guiada/mapa_temas.json": "2ee6d9f742ff0035569817fdd0b269c2aee9545cc5c64c506d07f84f2788d035",
+      "controles/matriz_contenido_normativa_guiada.json": "646986d57ec6ae7daa97488c91f5a1ebbd4e3fb56e19798313903d539c163532",
+      "js/data.js": "dbeb6e3449f3018be5f7641fe8ed6bdbc80ddaf704208de09d001c7d2f54f4a2"
+    },
+    "identica": true
+  },
+  "pruebas_navegador": {
+    "estado": "superado",
+    "resultado_general": "superado",
+    "base_http": "http://127.0.0.1:7319",
+    "navegador": "Microsoft Edge headless mediante Chrome DevTools Protocol",
+    "materia": "bienes-de-uso",
+    "pruebas": [
+      {
+        "id": "mapa_bu_accesible",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "buAccesible": true,
+          "contadores": [
+            "3.005",
+            "6",
+            "38"
+          ]
+        }
+      },
+      {
+        "id": "contadores_6_detalladas_38_pendientes",
+        "resultado": "superado",
+        "detalle": {
+          "grupos": 5,
+          "buAccesible": true,
+          "contadores": [
+            "3.005",
+            "6",
+            "38"
+          ]
+        }
+      },
+      {
+        "id": "materia_estado_detallada_y_10_secciones",
+        "resultado": "superado",
+        "detalle": {
+          "estado": "Explicación detallada",
+          "navLinks": 10,
+          "resumen": "Guía la lectura del acápite Bienes de Uso: alcance, concepto y condiciones de reconocimiento; valorización inicial por costo y sus formas de incorporación; valorización posterior por modelo del costo y modelo de revaluación; erogaciones capitalizables; depreciación, componentes y vida útil; disminuciones, bajas y reclasificaciones; deterioro remitido a su norma específica; las cinco categorías de bienes especiales con su ámbito de aplicación; la información a revelar organizada por asuntos, y la referencia oficial, con ejemplos hipotéticos trazados a las unidades oficiales y sin incorporar fuentes externas.",
+          "quick": true
+        }
+      },
+      {
+        "id": "captura_00_materia_editorial_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 125125
+        }
+      },
+      {
+        "id": "seccion_modelos_con_tabla_comparativa",
+        "resultado": "superado",
+        "detalle": {
+          "activa": "bu-valorizacion-posterior-y-modelos",
+          "articulo": "bu-valorizacion-posterior-y-modelos",
+          "ejemplos": 0,
+          "rotulado": 0,
+          "tablas": 1,
+          "listas": 2,
+          "alertas": 1
+        }
+      },
+      {
+        "id": "captura_01_modelos_tabla_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 127206
+        }
+      },
+      {
+        "id": "seccion_bienes_especiales_guia",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "bu-bienes-especiales-guia-de-aplicabilidad",
+          "tablas": 5,
+          "alertas": 1,
+          "totalEnlaces": 21,
+          "enlacesInternos": 21
+        }
+      },
+      {
+        "id": "captura_02_bienes_especiales_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 125964
+        }
+      },
+      {
+        "id": "seccion_revelar_trazabilidad_completa",
+        "resultado": "superado",
+        "detalle": {
+          "articulo": "bu-informacion-a-revelar",
+          "totalEnlaces": 36,
+          "enlacesInternos": 36,
+          "filasTabla": 7
+        }
+      },
+      {
+        "id": "captura_03_revelar_editorial_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 123772
+        }
+      },
+      {
+        "id": "profundo_romano_i_expande_letra_numeral_revelar",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 40,
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t Los incrementos;"
+        }
+      },
+      {
+        "id": "profundo_romano_i_resaltado_foco_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 40,
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t Los incrementos;"
+        }
+      },
+      {
+        "id": "romano_ii_presente_sin_abrir",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 40,
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t Los incrementos;"
+        }
+      },
+      {
+        "id": "carga_acotada_profundo_romano",
+        "resultado": "superado",
+        "detalle": {
+          "mounted": 40,
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "romanoIVisible": true,
+          "romanoIIExists": true,
+          "romanoIIOpen": false,
+          "targetClass": "ng-reader-unit ng-deep-target",
+          "focused": true,
+          "texto": "i.\t Los incrementos;"
+        }
+      },
+      {
+        "id": "ficha_romano_jerarquia_pdf_y_profundo",
+        "resultado": "superado",
+        "detalle": {
+          "count": 1,
+          "unit": "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:i",
+          "jerarquia": "CAPÍTULO II: › Bienes de Uso › Información a Revelar › 80. › e)",
+          "pdf": [
+            "65"
+          ],
+          "deep": "#/normativa/materia/bienes-de-uso/oficial/cgr-resolucion-1-2026%3Aromano%3Abienes-de-uso%3A80%3Ae%3Ai",
+          "lateral": true
+        }
+      },
+      {
+        "id": "captura_04_romano_ficha_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 110480
+        }
+      },
+      {
+        "id": "profundo_iii_jerarquia_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "visible": true,
+          "texto": "iii.\t Adquisiciones a través de combinaciones del Sector Público;"
+        }
+      },
+      {
+        "id": "profundo_iv_jerarquia_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "visible": true,
+          "texto": "iv.\t Depreciación;"
+        }
+      },
+      {
+        "id": "profundo_v_jerarquia_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "visible": true,
+          "texto": "v.\t Monto de la pérdida reconocida por deterioro de valor, así como el monto\nde las pérdidas por deterioro de valor que se hayan revertido durante el \nperiodo;"
+        }
+      },
+      {
+        "id": "profundo_vi_jerarquia_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "n80Open": true,
+          "l80eOpen": true,
+          "visible": true,
+          "texto": "vi.\t Otros cambios."
+        }
+      },
+      {
+        "id": "nota_al_pie_1_asociada_al_acapite_tipo_nota_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "notaExiste": true,
+          "tipoNota": "nota_al_pie",
+          "visible": true,
+          "bajoAcapite": true,
+          "topSection": true,
+          "texto": "1\t\nEstos gastos incluyen los intereses de préstamos recibidos o asumidos, primas o descuentos, gastos de \nformalización de los préstamos y las diferencias de cambio de los préstamos en la medida que se consideren \najustes a los costos por intereses.",
+          "esperado": "1\t\nEstos gastos incluyen los intereses de préstamos recibidos o asumidos, primas o descuentos, gastos de \nformalización de los préstamos y las diferencias de cambio de los préstamos en la medida que se consideren \najustes a los costos por intereses.",
+          "sinToggle": true,
+          "sinExpandir": true,
+          "conFicha": true,
+          "meta": "Página PDF 57",
+          "duplicadas": 1
+        }
+      },
+      {
+        "id": "nota_al_pie_2_asociada_al_acapite_tipo_nota_y_literal",
+        "resultado": "superado",
+        "detalle": {
+          "notaExiste": true,
+          "tipoNota": "nota_al_pie",
+          "visible": true,
+          "bajoAcapite": true,
+          "topSection": true,
+          "texto": "2\t\nEl costo significativo será determinado por el juicio profesional de la administración de la entidad. Considerando \npor significativo aquel costo cuya omisión o presentación errónea podría influir en las decisiones económicas que \nlos usuarios tomen a partir de los estados financieros.",
+          "esperado": "2\t\nEl costo significativo será determinado por el juicio profesional de la administración de la entidad. Considerando \npor significativo aquel costo cuya omisión o presentación errónea podría influir en las decisiones económicas que \nlos usuarios tomen a partir de los estados financieros.",
+          "sinToggle": true,
+          "duplicadas": 1
+        }
+      },
+      {
+        "id": "captura_05_nota_al_pie_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 84511
+        }
+      },
+      {
+        "id": "seccion_sin_descendientes_valorizacion-posterior",
+        "resultado": "superado",
+        "detalle": {
+          "existe": true,
+          "titulo": "Valorización Posterior",
+          "sinToggle": true,
+          "sinExpandir": true,
+          "conFicha": true,
+          "meta": "Página PDF 58"
+        }
+      },
+      {
+        "id": "seccion_sin_descendientes_bienes-de-uso-especiales",
+        "resultado": "superado",
+        "detalle": {
+          "existe": true,
+          "titulo": "Bienes de Uso Especiales",
+          "sinToggle": true,
+          "sinExpandir": true,
+          "conFicha": true,
+          "meta": "Página PDF 63"
+        }
+      },
+      {
+        "id": "captura_06_seccion_sin_descendientes_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 100251
+        }
+      },
+      {
+        "id": "revelar_contraida_y_sin_montar_descendientes",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": false,
+          "n80Montado": true,
+          "mounted": 22
+        }
+      },
+      {
+        "id": "revelar_primer_nivel_lazy_7_hijos",
+        "resultado": "superado",
+        "detalle": {
+          "infoOpen": true,
+          "hijosMontados": 7,
+          "n80": true,
+          "l80a": true,
+          "otrasAbiertas": 0
+        }
+      },
+      {
+        "id": "revelar_expandir_completa_monta_36_descendientes",
+        "resultado": "superado",
+        "detalle": {
+          "total": 36,
+          "romanos": 6,
+          "letras": 23,
+          "numerales": 7
+        }
+      },
+      {
+        "id": "captura_07_revelar_expandida_1440.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 98793
+        }
+      },
+      {
+        "id": "contraer_revelar_cierra_descendientes",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "ficha_apertura_sin_salto_escritorio",
+        "resultado": "superado",
+        "detalle": {
+          "inicio": {
+            "tag": "inicio",
+            "scrollTop": 2294,
+            "panelVisible": null,
+            "panelCount": 0,
+            "unitTop": 579
+          },
+          "abierta": {
+            "tag": "abierta",
+            "scrollTop": 2294,
+            "panelVisible": true,
+            "panelCount": 1,
+            "unitTop": 579
+          }
+        }
+      },
+      {
+        "id": "movil_ficha_en_linea_sin_horizontal",
+        "resultado": "superado",
+        "detalle": {
+          "horizontal": false,
+          "count": 1,
+          "inline": true,
+          "right": 340,
+          "width": 375,
+          "menuOpen": false
+        }
+      },
+      {
+        "id": "captura_08_movil_375_ficha.png",
+        "resultado": "superado",
+        "detalle": {
+          "bytes": 36180
+        }
+      },
+      {
+        "id": "busqueda_oficial_bu",
+        "resultado": "superado",
+        "detalle": {
+          "count": 14,
+          "href": "#/normativa/materia/bienes-de-uso/oficial/cgr-resolucion-1-2026%3Anumeral%3Abienes-de-uso%3A28"
+        }
+      },
+      {
+        "id": "busqueda_oficial_abre_profundo",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "busqueda_editorial_bu",
+        "resultado": "superado",
+        "detalle": {
+          "count": 7,
+          "href": "#/normativa/materia/bienes-de-uso/seccion/bu-depreciacion"
+        }
+      },
+      {
+        "id": "busqueda_editorial_abre_seccion_unica",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_profundo_romano_vi",
+        "resultado": "superado",
+        "detalle": {}
+      },
+      {
+        "id": "offline_file_pdf_local",
+        "resultado": "superado",
+        "detalle": {
+          "href": "data_sources/NICSP%202026.pdf#page=65"
+        }
+      },
+      {
+        "id": "consola_sin_errores",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      },
+      {
+        "id": "recursos_sin_404",
+        "resultado": "superado",
+        "detalle": {
+          "errores": []
+        }
+      }
+    ],
+    "total": 42,
+    "superados": 42,
+    "fallidos": 0,
+    "errores_consola": [],
+    "errores_http": [],
+    "capturas": [
+      {
+        "archivo": "controles/visuales_9/00_materia_editorial_1440.png",
+        "bytes": 125125
+      },
+      {
+        "archivo": "controles/visuales_9/01_modelos_tabla_1440.png",
+        "bytes": 127206
+      },
+      {
+        "archivo": "controles/visuales_9/02_bienes_especiales_1440.png",
+        "bytes": 125964
+      },
+      {
+        "archivo": "controles/visuales_9/03_revelar_editorial_1440.png",
+        "bytes": 123772
+      },
+      {
+        "archivo": "controles/visuales_9/04_romano_ficha_1440.png",
+        "bytes": 110480
+      },
+      {
+        "archivo": "controles/visuales_9/05_nota_al_pie_1440.png",
+        "bytes": 84511
+      },
+      {
+        "archivo": "controles/visuales_9/06_seccion_sin_descendientes_1440.png",
+        "bytes": 100251
+      },
+      {
+        "archivo": "controles/visuales_9/07_revelar_expandida_1440.png",
+        "bytes": 98793
+      },
+      {
+        "archivo": "controles/visuales_9/08_movil_375_ficha.png",
+        "bytes": 36180
+      }
+    ],
+    "recursos_ultima_pagina": 0,
+    "viewports": [
+      375,
+      1366,
+      1440
+    ]
+  },
+  "regresiones": {
+    "resultado_general": "superado",
+    "criterio": "Siete regresiones aplicables superadas tras la integración del lote 03. El control legado scripts/probar_offline.py se conserva como fallido_control_legado_no_aplicable: su expectativa obsoleta (referencia embebida js/data.js?v=3, control datos_embebidos_referenciados) es anterior a la línea base y fue documentada en el Anexo 7A; el offline se verifica con las pruebas vigentes (offline_4A y la ruta file:// del lector del lote 03). Las regresiones http/descargas se ejecutaron con un servidor de prueba en 127.0.0.1:7100 que fue detenido y verificado libre antes de validar la evidencia (flag servidor_prueba_detenido).",
+    "fecha": "2026-11-29",
+    "ejecutados": [
+      {
+        "comando": "node scripts/probar_interaccion_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; independencia ING/GAS, expansion, contraccion y navegacion dirigida."
+      },
+      {
+        "comando": "node scripts/probar_vinculos_6.js (servidor 7319)",
+        "resultado": "superado",
+        "evidencia": "TODAS_LAS_PRUEBAS_PASARON; 2.116 citas municipales y 1.710 publicas; 0 ambiguas; pendientes preexistentes 10 y 30 conservados."
+      },
+      {
+        "comando": "python scripts/controlar_integracion.py",
+        "resultado": "superado",
+        "evidencia": "0 fallidos; estado desplegado_local_prototipo_actualizado.",
+        "informe": "controles/integracion_local.json"
+      },
+      {
+        "comando": "python scripts/controlar_descargas_4A.py",
+        "resultado": "superado",
+        "evidencia": "0 fallidos; 15 descargas, planes y excepcion documental de la cuenta 930; evidencia http_4A vigente con servidor de prueba detenido.",
+        "informe": "controles/descargas_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_ajustes_6.py (servidor 7316)",
+        "resultado": "superado",
+        "evidencia": "47 superados / 0 fallidos; 11 capturas visuales.",
+        "informe": "controles/ajustes_interaccion_6.json"
+      },
+      {
+        "comando": "python scripts/probar_http_4A.py (servidor 7100, detenido tras la prueba)",
+        "resultado": "superado",
+        "evidencia": "15 descargas con MIME, bytes y sha256 conformes; 21 rutas principales incluidos 404/403/400.",
+        "informe": "controles/http_4A.json"
+      },
+      {
+        "comando": "python scripts/probar_offline_4A.py",
+        "resultado": "superado",
+        "evidencia": "7 rutas file:// operativas; perfiles temporales eliminados.",
+        "informe": "controles/offline_4A.json"
+      }
+    ],
+    "no_aplicables": [
+      {
+        "comando": "python scripts/probar_offline.py",
+        "resultado": "fallido_control_legado_no_aplicable",
+        "evidencia": "Falla solo en datos_embebidos_referenciados por expectativa js/data.js?v=3 anterior a la linea base (Anexo 7A); los demas 5 controles del script pasan."
+      }
+    ],
+    "notas": [
+      "Los scripts legados esperan servidores de prueba en puertos fijos (7316 para ajustes_6, 7100 para http_4A); cada servidor fue detenido al terminar su prueba y el puerto verificado libre.",
+      "controlar_descargas_4A.py exige la evidencia http_4A.json con servidor_prueba_detenido=true; el flag se actualizo solo tras verificar que el puerto 7100 quedo libre."
+    ]
+  },
+  "comandos": [
+    "python scripts/generar_datos.py",
+    "node servidor.mjs --host 127.0.0.1 --port 7319",
+    "node scripts/probar_lote_03_bienes_de_uso.js",
+    "python scripts/controlar_lote_03_bienes_de_uso.py",
+    "Las regresiones y sus comandos se detallan en controles/regresiones_lote_03_bienes_de_uso.json"
+  ],
+  "capturas": "controles/visuales_9/",
+  "pendientes_y_limites": [
+    "La explicación detallada cubre seis materias; 38 acápites permanecen con explicación pendiente.",
+    "Los controles de los Anexos 7A y 7B no se re-ejecutaron: sus scripts hardcodean las métricas 4/40 anteriores a los lotes editoriales; su conservación se acredita con los informes vigentes y las pruebas de este lote.",
+    "El contenido pedagógico y los ejemplos hipotéticos no son texto oficial ni interpretación de la CGR.",
+    "Los controles son técnicos y de trazabilidad editorial; no constituyen validación jurídica independiente ni validación por la CGR.",
+    "La fuente no desarrolla fórmulas de cálculo del deterioro ni del ingreso financiero de ventas a plazo en esta materia; esos asuntos quedan en su norma remitida.",
+    "Procedimientos no fue actualizado con el Manual 2026, límite preexistente y ajeno a este lote.",
+    "No se realizó publicación ni despliegue productivo."
+  ]
+}

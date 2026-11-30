@@ -1,0 +1,923 @@
+{
+ "tema_id": "bienes-de-uso",
+ "estado_revision_editorial": "lote_03_editorial_completo_sin_validacion_juridica",
+ "resumen_orientacion": "Guía la lectura del acápite Bienes de Uso: alcance, concepto y condiciones de reconocimiento; valorización inicial por costo y sus formas de incorporación; valorización posterior por modelo del costo y modelo de revaluación; erogaciones capitalizables; depreciación, componentes y vida útil; disminuciones, bajas y reclasificaciones; deterioro remitido a su norma específica; las cinco categorías de bienes especiales con su ámbito de aplicación; la información a revelar organizada por asuntos, y la referencia oficial, con ejemplos hipotéticos trazados a las unidades oficiales y sin incorporar fuentes externas.",
+ "secciones": [
+ {
+ "seccion_id": "bu-alcance-concepto-y-reconocimiento",
+ "titulo": "Alcance, concepto y reconocimiento",
+ "objetivo": "¿A quiénes se aplica la norma, qué es un bien de uso según el texto oficial, cuándo se reconoce como activo y qué reglas especiales conviven con la regla general?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:1",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:2",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:2:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:2:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:3",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:4",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:5",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:6",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:6:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:6:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:7",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:8",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:9",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:10",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:11",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:12",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:13",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:14",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:15"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La norma se aplica al Gobierno Central y a las Municipalidades. Todo el recorrido del acápite —reconocimiento, valorización, depreciación, bajas y revelación— opera sobre esos dos ámbitos institucionales, y cuando una sección posterior reserva un tratamiento para Gobiernos Regionales o para el Gobierno Central, lo dice de manera expresa."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Bienes de uso son activos tangibles, muebles e inmuebles, que cumplen conjuntamente dos condiciones: las entidades los controlan para usarlos en la producción o suministro de bienes y servicios, para propósitos administrativos o para arrendarlos a terceros en el caso de los bienes muebles (letra a del numeral 2), y se espera que sean utilizados durante más de un periodo contable (letra b del numeral 2). Ambas condiciones se exigen a la vez: control para fines propios o de arriendo, y permanencia esperada por más de un periodo."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Inclusiones particulares que enumera la propia norma",
+ "items": [
+ "Equipamiento militar especializado, desarrollado en la sección de bienes especiales con ámbito exclusivo para el Gobierno Central.",
+ "Infraestructura, cuya definición y tratamiento se desarrollan en la sección Infraestructuras.",
+ "Activos concesionados y activos adquiridos mediante contratos de arrendamiento financiero, que se rigen por las normas de Concesiones y de Arrendamientos, respectivamente.",
+ "Inmuebles entregados en arriendo bajo un régimen no comercial.",
+ "Bienes del patrimonio histórico, artístico y/o cultural, con reglas especiales de valorización y sin depreciación.",
+ "Activos biológicos no relacionados con la actividad agrícola.",
+ "Bienes nacionales de uso público, reconocibles cuando el control corresponde a la entidad y su costo es fiablemente determinable."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Independiente del valor de los bienes muebles, individual o por grupo homogéneo, debe mantenerse un control administrativo que incluya el control físico de las especies: el umbral de reconocimiento contable que se verá enseguida no elimina la obligación de controlar. Por su parte, los terrenos y los edificios se contabilizan por separado aunque se adquieran en forma conjunta; si no existe información fiable para identificar el costo individual, se utiliza la proporcionalidad calculada a partir del avalúo fiscal para distribuir el valor total, regla que importa porque los terrenos no son depreciables."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El reconocimiento exige dos condiciones acumulativas: es probable que la entidad reciba beneficios económicos o potencial de servicio futuros asociados con el bien (letra a) y su valor razonable o su costo puede medirse de forma fiable (letra b). Esta fórmula conecta con la definición de activo y con las características cualitativas del Marco Conceptual, pero su aplicación concreta aquí incluye umbrales y reglas especiales que conviene no saltar."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "El umbral de tres UTM solo aplica a bienes muebles: los bienes de uso muebles se reconocen cuando su costo unitario de adquisición es mayor o igual a tres Unidades Tributarias Mensuales; los de costo inferior se consideran gastos del ejercicio. La norma no fija un umbral equivalente para inmuebles: no lo extienda por analogía. La excepción de grupos homogéneos solo procede para entidades que adopten una política contable al respecto y evalúen las características cualitativas de la información y los criterios adicionales del Marco Conceptual; grupo homogéneo es el conjunto de bienes muebles de igual naturaleza y vida útil que aportan un potencial de servicio significativo a la función de la entidad."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Reglas de reconocimiento para supuestos especiales",
+ "items": [
+ "Bienes adquiridos mediante arrendamiento financiero, leasing o leaseback, o mediante contratos de concesión: se aplican las normas de Arrendamientos y de Concesiones, no esta materia.",
+ "Bienes construidos o adquiridos mediante iniciativas de inversión destinados a activos institucionales o a bienes nacionales de uso público: se contabilizan según la norma de Costo de Estudios, Proyectos y Programas de Inversión y, finalizado el proyecto, se registra el activo institucional según esta norma; construidos sobre bienes nacionales de uso público con control de la entidad, también se registran aquí.",
+ "Bienes construidos en terrenos de terceros en el marco de un contrato de arrendamiento o de un convenio de comodato que cumplan esta norma: se reconocen como bienes de uso.",
+ "Mejoras realizadas a bienes de uso en el marco de un contrato de arrendamiento o convenio de comodato que cumplan esta norma: se contabilizan como bienes de uso.",
+ "Bienes adquiridos o construidos con recursos del Fondo Nacional de Desarrollo Regional: se contabilizan según esta norma una vez que están en condiciones de ser usados y explotados y han sido asignados por el Gobierno Regional.",
+ "Bienes adquiridos con fondos recibidos en administración: se contabilizan según esta norma desde su adquisición si la entidad mantiene el control y el traspaso está establecido en el convenio o, en su defecto, en lo que señale la entidad otorgante.",
+ "Piezas de repuesto, equipo de reserva y equipo auxiliar adquiridos para mantener como stock: se reconocen según esta norma cuando cumplen la definición de bien de uso.",
+ "Para el Gobierno Central, los traspasos de bienes de uso entre áreas transaccionales del mismo patrimonio institucional: rebaja en las cuentas del otorgante y aumento en las de la receptora, considerando la depreciación acumulada y el posible deterioro."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Conviene separar cuatro preguntas que el texto responde en secciones distintas: ¿cuándo se reconocen? (numerales 6 a 15, esta sección); ¿por cuánto se registran inicialmente? (numerales 16 a 25, valorización inicial); ¿qué desembolsos posteriores aumentan ese valor? (numerales 36 a 40, erogaciones capitalizables); y ¿cuándo sale el bien de las cuentas? (numerales 58 a 65, disminuciones y bajas). Mezclarlas lleva a capitalizar gastos, depreciar lo que ya se dio de baja o dar de baja lo que solo sufre una disminución de valor."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+ "texto": "Las condiciones de reconocimiento y la excepción de grupos homogéneos remiten a las características cualitativas de la información y a criterios del Marco Conceptual; la conexión es conceptual y no repite su contenido."
+ },
+ {
+ "tema_id": "arrendamientos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+ "texto": "El numeral 8 remite los bienes adquiridos mediante arrendamiento financiero, leasing o leaseback a la norma de Arrendamientos; el desarrollo de esa materia pertenece a su acápite y no se anticipa aquí."
+ },
+ {
+ "tema_id": "concesiones",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:concesiones",
+ "texto": "El numeral 8 remite los activos adquiridos mediante contratos de concesión a la norma de Concesiones; es una relación explícita del texto oficial, sin contenido incorporado."
+ },
+ {
+ "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:costo-de-estudios-proyectos-y-programas-de-inversion",
+ "texto": "El numeral 9 encarga a la norma de Costo de Estudios, Proyectos y Programas de Inversión la contabilización de bienes construidos o adquiridos mediante iniciativas de inversión hasta su finalización; esta materia recibe el activo una vez finalizado el proyecto."
+ },
+ {
+ "tema_id": "fondos-en-administracion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:fondos-en-administracion",
+ "texto": "El numeral 13 regula bienes adquiridos con fondos recibidos en administración cuando la entidad mantiene el control; la norma específica de Fondos en Administración es la relación explícita del texto oficial."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-valorizacion-inicial",
+ "titulo": "Valorización inicial: costo y formas de incorporación",
+ "objetivo": "¿Por cuánto se registra un bien de uso al incorporarse, qué componentes forman su costo y cómo se valora cuando entra por permuta, expropiación, donación o concesión gratuita?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:16",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:17",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:17:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:17:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:17:c",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:18",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:19",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:20",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:21",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:22",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:23",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:24",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:25"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La regla general es clara: los bienes de uso que cumplen las condiciones de reconocimiento se registran por su costo, con una sola excepción interna relevante que veremos enseguida: los intereses y desembolsos de financiación no forman parte del costo. El costo se descompone en tres elementos, que conviene leer como un todo: lo que se pagó por adquirir, lo que costó ponerlo a operar y, cuando existe obligación legal o contractual, el valor actual de los costos de salida."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Los tres elementos del costo ",
+ "items": [
+ "Precio de adquisición, incluidos los aranceles de importación y los impuestos indirectos no recuperables que recaigan sobre la adquisición, después de deducir cualquier descuento o rebaja del precio (letra a).",
+ "Todos los costos directamente relacionados con ubicar el activo en el lugar y en las condiciones necesarias para que opere de la forma prevista por la entidad, tales como costos de traslado e instalación; los desembolsos que no están directamente relacionados se consideran gastos (letra b).",
+ "El valor actual de los costos de desmantelamiento, retiro del bien y rehabilitación del lugar, siempre que la obligación se haya establecido mediante norma legal o contractual, reconociéndose una provisión conforme a la norma de Provisiones (letra c)."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "El costo no incluye los intereses ni otros desembolsos en que se incurra para financiar la adquisición del activo, porque se tratan como gastos. La nota al pie 1 del texto oficial precisa que esos gastos comprenden los intereses de préstamos recibidos o asumidos, primas o descuentos, gastos de formalización de los préstamos y las diferencias de cambio de los préstamos en la medida que se consideren ajustes a los costos por intereses. No hay tasa de capitalización que aplicar: la regla de esta norma es de gasto, no de capitalización."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Dos supuestos de control y de tenencia conviene fijar antes de las formas de incorporación. Los bienes recibidos en comodato no se incorporan a las cuentas de bienes de uso: se registran en cuentas de Responsabilidades o Derechos Eventuales. Y para los municipios que reciben inmuebles en concesión de uso a título gratuito desde el Ministerio de Bienes Nacionales, la regla depende del plazo: si la concesión abarca el 50% o más de la vida útil restante del inmueble, la municipalidad reconoce el activo desde que está disponible para su uso, al valor libro proporcionado por el Ministerio más los desembolsos inherentes hasta que el bien queda en condiciones de ser usado, y simultáneamente el Ministerio lo da de baja; si el criterio no se cumple, el bien se registra por la municipalidad en Responsabilidades o Derechos Eventuales y el Ministerio lo mantiene en su contabilidad."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Formas de incorporación desarrolladas por la fuente",
+ "items": [
+ "Permuta: se contabiliza por el valor de la transacción acordado, libre e independiente, por cada una de las partes, más los gastos inherentes a la operación hasta que los bienes estén en condiciones de ser usados, considerándose la transacción como de compraventa.",
+ "Expropiación: se contabiliza por el valor de la indemnización que se pague al expropiado, más los desembolsos inherentes a la operación hasta que los bienes estén en condiciones de ser usados.",
+ "Transacción sin contraprestación o donación: se aplica lo señalado en los numerales 24 y 25 y en la norma de Transferencias.",
+ "Donación de bienes muebles: si se desconoce el valor asignado por el donante, el costo será el valor de reposición o de reposición depreciado según el tipo de bien, considerando su antigüedad, o si no existiera ese dato, el valor de tasación que determine el organismo o profesional competente; para vehículos se utiliza el valor que determine el Servicio de Impuestos Internos como tasación fiscal.",
+ "Donación de bienes inmuebles: en primera instancia el avalúo fiscal vigente a la fecha de incorporación, o en su defecto el valor de tasación que determine el organismo o profesional competente, más los desembolsos inherentes a la operación hasta que los bienes estén en condiciones de ser usados."
+ ]
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Reconocimiento y valorización inicial de un bien mueble con hechos explícitos",
+ "supuestos": [
+ "Hipótesis: una municipalidad adquiere un equipo cuyo costo unitario es superior a tres UTM (cifra ilustrativa: 100, sin corresponder a un valor oficial ni a una UTM determinada).",
+ "Hipótesis: el precio listado es de 100, con un descuento acordado de 10; se pagan 4 por traslado e instalación y 3 de intereses de un préstamo que financió la compra (todas cifras puramente ilustrativas).",
+ "Pregunta que ayuda a resolver: ¿qué monto se reconoce como bien de uso y qué parte va a gasto?"
+ ],
+ "desarrollo": [
+ "Cumple las condiciones de reconocimiento: es probable que aporte potencial de servicio futuro (letra a del numeral 6) y su costo puede medirse fiablemente (letra b del numeral 6).",
+ "Supera el umbral de reconocimiento para bienes muebles porque su costo unitario es mayor o igual a tres UTM.",
+ "El costo se compone del precio de adquisición después de deducir el descuento —90— más los costos directamente relacionados con ponerlo en condiciones de operar —4 por traslado e instalación, según la letra b del numeral 17—; el precio de adquisición se toma neto de descuentos según la letra a del numeral 17.",
+ "Los intereses del préstamo —3— no forman parte del costo: se tratan como gasto según el numeral 20."
+ ],
+ "resultado": "Con los hechos supuestos, el bien de uso se reconoce por 94 (90 netos más 4 de traslado e instalación) y los 3 de intereses se registran como gasto del ejercicio. La conclusión se limita a estos hechos: cambiar el supuesto —por ejemplo, que los 3 fueran costos directos de instalación— cambiaría el análisis según la letra b del numeral 17. Las cifras son ilustrativas y no parámetros oficiales.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:6",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:6:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:6:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:7",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:16",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:17:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:17:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:20"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 23 remite a la norma de Transferencias las donaciones y transacciones sin contraprestación, y el numeral 61 repite esa remisión para bajas por donación en especie; el desarrollo pertenece a esa materia."
+ },
+ {
+ "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+ "texto": "La letra c del numeral 17 exige reconocer una provisión según la norma de Provisiones para los costos de desmantelamiento, retiro y rehabilitación cuando la obligación es legal o contractual; la relación es explícita en el texto oficial."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-valorizacion-posterior-y-modelos",
+ "titulo": "Valorización posterior: Modelo del Costo y Modelo de Revaluación",
+ "objetivo": "¿Qué modelos de valorización posterior contempla la norma, para qué bienes aplica cada uno, con qué frecuencia se actualizan y dónde se reconocen sus efectos?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:26",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:27",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:28",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:29",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:30",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:31",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:32",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:33",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:34",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:35"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La valorización posterior se bifurca por tipo de bien, sin opción abierta para la entidad: los bienes de uso muebles, la infraestructura pública y los bienes nacionales de uso público se valorizan posteriormente por el modelo del costo, mientras que los bienes de uso inmuebles se valorizan por el modelo de revaluación. La frontera entre ambos modelos es la naturaleza mueble o inmueble del bien."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Bajo el modelo del costo, el valor libro se compone del valor inicial incrementado por todas las erogaciones capitalizables en que se incurra, menos la depreciación acumulada y el monto acumulado de las pérdidas por deterioro del valor a lo largo de la vida útil. La fuente añade una regla de gasto específica: los desembolsos posteriores por reinstalación y traslado de bienes de uso muebles constituyen gastos, aunque otras erogaciones posteriores sí puedan capitalizarse si cumplen los criterios de la sección de erogaciones capitalizables."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Bajo el modelo de revaluación, la valorización posterior de los bienes inmuebles corresponde al valor razonable, que para efectos de esta norma se determina en primera instancia a través del avalúo fiscal vigente o, en su defecto, del valor asignado mediante una tasación comercial si se dispone de ella. El uso de la política contable debe ser uniforme para cada clase de activo, y la secuencia tiene un sentido: si la entidad utilizó el avalúo fiscal, podrá posteriormente utilizar la tasación comercial, pero no en caso contrario."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Frecuencia de revaluación según la fuente de valor razonable",
+ "items": [
+ "Bienes inmuebles cuyo valor razonable corresponde al avalúo fiscal: se revalúan anualmente, con el monto del avalúo fiscal actualizado del segundo semestre.",
+ "Bienes inmuebles cuyo valor razonable corresponde a la tasación comercial: se revalúan como máximo cada 5 años; si entre revaluaciones se produce un cambio significativo que impacta el valor comercial, se debe revisar la tasación y actualizar si corresponde."
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "El tratamiento contable posterior difere según la fuente de revaluación y conviene no confundirlo: para los bienes revaluados por tasación comercial, el valor libro se incrementa por las erogaciones capitalizables y se reduce por la depreciación acumulada y las pérdidas por deterioro ocurridas entre revaluaciones, y se deprecian en el período que media entre revaluaciones; para los bienes revaluados por avalúo fiscal, no aplican la depreciación ni la incorporación de erogaciones capitalizables, pero sí se registra el deterioro acumulado y no se deprecian."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Dónde se reconocen los efectos de la revaluación",
+ "items": [
+ "Incremento del valor libro por revaluación: se registra como reserva de revaluación; no obstante, se reconoce en el resultado en la medida que suponga la reversión de una disminución por devaluación del activo que fue reconocida previamente en resultados.",
+ "Disminución del valor libro por revaluación: se reconoce en el resultado; no obstante, se carga directamente contra la reserva de revaluación en la medida que la disminución no exceda el saldo de la reserva de ese activo.",
+ "Baja del bien: el saldo de la reserva de revaluación de la propiedad que se da de baja se traspasa a cuentas de resultados."
+ ]
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Comparación trazable entre los dos modelos de valorización posterior",
+ "columnas": [
+ "Aspecto",
+ "Modelo del Costo (numerales 26 y 27)",
+ "Modelo de Revaluación (numerales 28 a 35)"
+ ],
+ "filas": [
+ [
+ "Bienes a los que aplica",
+ "Bienes de uso muebles, infraestructura pública y bienes nacionales de uso público.",
+ "Bienes de uso inmuebles."
+ ],
+ [
+ "Base de valorización posterior",
+ "Valor inicial más erogaciones capitalizables, menos depreciación acumulada y pérdidas por deterioro acumuladas.",
+ "Valor razonable: avalúo fiscal vigente en primera instancia o, en su defecto, tasación comercial."
+ ],
+ [
+ "Frecuencia de actualización",
+ "Sin revaluación periódica; el valor libro evoluciona por erogaciones capitalizables, depreciación y deterioro.",
+ "Avalúo fiscal: anualmente, con el avalúo del segundo semestre. Tasación comercial: como máximo cada 5 años, con revisión ante cambios significativos."
+ ],
+ [
+ "Depreciación posterior",
+ "Depreciación según las reglas generales de la sección Depreciación.",
+ "Tasación comercial: se deprecia entre revaluaciones. Avalúo fiscal: no se deprecia (numerales 32 y 53)."
+ ],
+ [
+ "Erogaciones capitalizables posteriores",
+ "Se incorporan al valor libro si cumplen los criterios de la sección de erogaciones capitalizables.",
+ "Tasación comercial: se incorporan entre revaluaciones. Avalúo fiscal: no se incorporan."
+ ],
+ [
+ "Incremento por revaluación",
+ "No aplica.",
+ "A reserva de revaluación; en resultados solo en la medida que revierta una devaluación previamente reconocida en resultados."
+ ],
+ [
+ "Disminución por revaluación",
+ "No aplica como revaluación; las pérdidas por deterioro siguen su propia norma.",
+ "A resultados; contra la reserva de revaluación solo hasta el saldo de esa reserva para el activo."
+ ],
+ [
+ "Baja del bien",
+ "Se aplica la sección Disminuciones y Baja de Bienes.",
+ "Además, el saldo de la reserva de revaluación se traspasa a resultados."
+ ]
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "politicas-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+ "texto": "El numeral 29 exige que el uso de la política contable de valor razonable sea uniforme para cada clase de activo y fija la secuencia avalúo fiscal hacia tasación comercial, no viceversa; los fundamentos de política contable se desarrollan en la materia piloto correspondiente."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-erogaciones-capitalizables",
+ "titulo": "Erogaciones capitalizables: qué desembolsos posteriores aumentan el valor",
+ "objetivo": "¿Qué desembolsos posteriores al registro inicial se incorporan al valor del bien, cuáles son gasto y con qué umbral se decide?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:36",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:37",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:38",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:39",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:40"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Los desembolsos posteriores al registro inicial se clasifican con un criterio doble, sustancia y monto. Sustancia: solo las reparaciones mayores, mejoras y adiciones que aumenten en forma sustancial la vida útil del bien o incrementen su capacidad productiva o eficiencia original pueden constituir incrementos del bien de uso. Monto: esa capitalización procede siempre que el monto sea superior a tres UTM; en caso contrario, se registran como gastos (numerales 36 y 37). El umbral es el mismo del reconocimiento inicial de bienes muebles, pero la pregunta aquí es distinta: no es si el bien se reconoce, sino si el desembolso posterior aumenta su valor."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El reemplazo de elementos sigue la misma lógica con un paso adicional: el costo que involucre se trata como adquisición de un activo incorporado y como baja del valor contable del elemento sustituido, siempre que el monto sea superior a tres UTM; en caso contrario, se registran como gastos. Cuando no es posible determinar el valor contable de la parte reemplazada, podrá utilizarse su valor de mercado depreciado. Las adiciones que cumplan el criterio de erogación capitalizable se registran como componente del bien de uso principal."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Las inspecciones periódicas, reparaciones o mantenciones mayores que cumplan con el criterio del numeral 36 se capitalizan y se deprecian hasta la próxima inspección, reparación o mantención, debiendo la erogación capitalizable asociada ser considerada como un componente. Esto conecta con la depreciación por componentes de la sección Depreciación: el componente capitalizado tiene su propio ciclo de depreciación hasta la próxima intervención."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "No todo desembolso posterior se capitaliza. Las reparaciones o mantenciones menores deben contabilizarse como gastos patrimoniales: son todas las acciones destinadas a conservar los bienes en condiciones normales de funcionamiento, es decir, con la finalidad de restaurar o mantener los rendimientos económicos futuros o potenciales de servicio estimados originalmente para el bien. Tampoco se capitalizan, por regla expresa, la reinstalación y el traslado de bienes muebles. Y en los bienes inmuebles revaluados por avalúo fiscal ni siquiera procede incorporar erogaciones capitalizables. Capitalizar por defecto todo desembolso contradice tres reglas distintas de la propia fuente."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Distinción entre una erogación capitalizable y una que no lo es",
+ "supuestos": [
+ "Hipótesis: una entidad posee un vehículo en uso y, durante el ejercicio, ocurren dos hechos separados: un motor de repuesto se instala ampliando la capacidad original del vehículo por un monto superior a tres UTM, y una mantención menor rutinaria cuyo monto no supera tres UTM (cifras ilustrativas).",
+ "Pregunta que ayuda a resolver: ¿qué desembolso incrementa el valor del bien y cuál es gasto?"
+ ],
+ "desarrollo": [
+ "La instalación del motor aumenta la capacidad productiva o eficiencia original del vehículo y su monto supera tres UTM: cumple ambas condiciones del numeral 36 y constituye incremento del bien de uso.",
+ "Al tratarse de un reemplazo de un elemento, el costo se procesa como adquisición de un activo incorporado y baja del valor contable del elemento sustituido; si no fuera posible determinar el valor contable de la parte reemplazada, podría usarse su valor de mercado depreciado.",
+ "La mantención menor tiene por objeto conservar el bien en condiciones normales de funcionamiento, restaurando o manteniendo los rendimientos estimados originalmente: es un gasto patrimonial según el numeral 40, y además su monto no supera tres UTM, criterio que por sí solo ya la llevaría a gasto (numerales 36 y 37)."
+ ],
+ "resultado": "Con los hechos supuestos, solo el reemplazo del motor se capitaliza como componente del vehículo y se deprecia hasta su próxima sustitución o intervención (numerales 38 y 39), mientras la mantención menor se registra como gasto. Si el monto del motor no superara tres UTM, ambos desembolsos serían gastos. Las cifras son ilustrativas y las tres UTM son el umbral oficial expresado en la fuente.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:36",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:37",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:38",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:39",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:40"
+ ]
+ }
+ ],
+ "relaciones": []
+ },
+ {
+ "seccion_id": "bu-depreciacion",
+ "titulo": "Depreciación: concepto, métodos, componentes y vida útil",
+ "objetivo": "¿Qué es la depreciación según la norma, cuándo comienza y termina, con qué métodos se calcula, cómo se tratan los componentes y cómo se determina y revisa la vida útil?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:41",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:42",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:43",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:44",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:45",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:46",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:47",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:47:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:47:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:47:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:47:d",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:47:e",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:48",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:49",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:50",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:51",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:52",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:53",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:54",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:55",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:56",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:57"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La depreciación es la disminución regular del potencial de servicio de un bien de uso, originada por su utilización, obsolescencia regular o antigüedad. Regular es la palabra que la distingue de otros fenómenos: la depreciación distribuye el costo en función de la vida útil, mientras que el deterioro responde a la norma específica que esta materia remite y la baja es la salida del bien de las cuentas. Para distribuir el costo, cada entidad debe establecer formalmente su propia tabla de vida útil con base en una metodología apropiada; el numeral 41 permite considerar la tabla referencial del Servicio de Impuestos Internos u otras fuentes de información que sean apropiadas, como referencia para ese trabajo propio."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Inicio, término, métodos y registro",
+ "items": [
+ "Inicio: la depreciación comienza cuando el bien está disponible para su uso, es decir, en la ubicación y condiciones necesarias para operar de la forma prevista por la Administración; para simplificar el cálculo se deprecia en forma mensual y a contar del mes siguiente en que los bienes quedan disponibles, salvo que se opte por el método de depreciación por unidades de producción.",
+ "Término: la depreciación finaliza cuando el bien se da de baja; no cesa cuando el bien está sin utilizar, entregado en comodato o retirado del uso, salvo con el método de unidades de producción, que cesa cuando el bien está inactivo.",
+ "Métodos: para los bienes sujetos a desgaste cuyo costo se distribuye en relación con los años de utilización, se aplica el método que mejor refleje su desgaste, entre los que la fuente enumera el método constante o lineal, el de unidades de producción y el método decreciente. La fuente no asigna métodos a bienes específicos: la elección recae en cuál mejor refleja el desgaste del bien.",
+ "Registro: el monto de la depreciación mensual se contabiliza como gasto patrimonial mediante el método de registro indirecto o de acumulación, registrando la depreciación acumulada en la cuenta de valuación de activo que corresponda durante la vida útil del bien.",
+ "Valor residual: el cálculo y registro se efectúan hasta que la vida útil estimada se extingue, considerando como valor residual el monto estimado que el activo aportará a la entidad en beneficio económico o potencial de servicio al término de su vida útil; excepcionalmente, si el valor residual se considera poco significativo, se debe utilizar $ 1."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Depreciación por componentes: condiciones acumulativas",
+ "items": [
+ "Ámbito: los bienes de uso de mayor magnitud —la fuente ejemplifica con edificaciones, buques, aeronaves, embarcaciones y equipos de mayor complejidad, entre otros— cuyos componentes tengan costos significativos se deprecian separadamente si fuera practicable.",
+ "Condición a: el componente y el bien de uso principal sean identificables y medibles separadamente (letra a).",
+ "Condición b: la separación del componente del bien de uso principal sea factible (letra b).",
+ "Condición c: la vida útil del componente sea claramente diferente de la del bien de uso principal (letra c).",
+ "Condición d: la sustitución del componente sea a través de intervalos regulares (letra d).",
+ "Condición e: el componente tenga un costo significativo en relación con el bien de uso principal (letra e). La nota al pie 2 del texto oficial aclara que el costo significativo se determina por el juicio profesional de la administración, considerando significativo aquel costo cuya omisión o presentación errónea podría influir en las decisiones económicas que los usuarios tomen a partir de los estados financieros."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Vida útil: determinación, revisión y reglas especiales",
+ "items": [
+ "La vida útil es la mejor estimación del tiempo en que el bien se encontrará disponible para su uso previsto por la entidad; los intervalos de tiempo sin uso o el momento previo a la baja no afectan ni interrumpen el cálculo, salvo con el método de unidades de producción.",
+ "Para determinarla se consideran factores como la capacidad del bien, sus condiciones físicas para entregar beneficios económicos o potencial de servicio futuro, el posible desgaste y la fecha de caducidad señalada por el fabricante, entre otros.",
+ "Para la tabla de vida útil, cada concepto establecido en el plan de cuentas como bien de uso se divide en clases si corresponde, pudiendo reconocerse diferentes vidas útiles por cada clase de activos; y podrá establecerse una vida útil distinta para bienes que, por su uso o ubicación geográfica, se identifiquen con operaciones específicas de la entidad, diferentes de las de bienes de similar naturaleza.",
+ "La vida útil se revisa al término de cada ejercicio: si las expectativas difieren significativamente de las estimaciones previas, se modifica la vida útil para distribuir el valor libro restante en los años de vida útil actualizados.",
+ "Inmuebles revaluados por tasación comercial se deprecian en el período entre revaluaciones; los registrados por avalúo fiscal no se deprecian.",
+ "Los bienes construidos en terrenos de terceros se deprecian en el período menor entre el plazo del arrendamiento y la vida útil del bien.",
+ "Los bienes de proyectos de inversión disponibles para el uso antes de su recepción definitiva se deprecian según el numeral 42, reconocida inmediatamente después de que la entidad traspasa los costos acumulados de proyectos a cuentas de bienes de uso; los efectos de años anteriores van a la cuenta de Resultados Acumulados como movimiento económico del período.",
+ "Las cuentas de bienes de uso depreciables y las cuentas de valuación —incluida la de deterioro— se ajustan al mes siguiente de extinguida la vida útil estimada.",
+ "Los terrenos no son bienes depreciables, coherente con su registro separado del numeral 5."
+ ]
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Depreciación frente a deterioro y a baja: tres fenómenos distintos",
+ "supuestos": [
+ "Hipótesis: una entidad usa un edificio disponible para su uso desde hace años, que se deprecia mensualmente; durante el ejercicio ocurre un evento que daña parcialmente el edificio y la entidad estima que ya no podrá obtener de esa parte los beneficios originalmente previstos.",
+ "Pregunta que ayuda a resolver: ¿qué corresponde registrar como depreciación, qué como deterioro y qué, si acaso, como baja?"
+ ],
+ "desarrollo": [
+ "La depreciación mensual continúa: es la disminución regular del potencial de servicio por utilización, obsolescencia regular o antigüedad, calculada según la tabla de vida útil de la entidad (numerales 41, 42 y 44).",
+ "El daño parcial no es regular: corresponde evaluarlo bajo la norma de Deterioro de Activos Generadores y No Generadores de Efectivo, a la que esta materia remite expresamente; el monto acumulado de pérdidas por deterioro reduce el valor libro del bien (numerales 26 y 32).",
+ "La baja solo procede si se configura alguna de las causales: venta, permuta, traspaso o donación (letra a del numeral 59), o cuando no se espere obtener beneficios económicos futuros o potencial de servicio por su uso o disposición por otra vía (letra b del numeral 59); el evento de daño, por sí solo, no es una causal de baja.",
+ "Mientras el bien no se da de baja, la depreciación no cesa por el retiro del uso."
+ ],
+ "resultado": "Con los hechos supuestos, la entidad registra la depreciación regular del periodo, evalúa y reconoce el deterioro conforme a la norma remitida y no da de baja el edificio mientras espere beneficios económicos o potencial de servicio por su uso o disposición. Si con el tiempo se concluye que ya no se obtendrán esos beneficios, recién entonces procede la baja por la letra b del numeral 59. El ejemplo es conceptual: la fuente no fórmula de cálculo del deterioro en esta materia.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:41",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:42",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:43",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:44",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:59",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:59:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:66"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "estimaciones-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+ "texto": "La revisión anual de la vida útil y su modificación cuando las expectativas difieren significativamente opera como una estimación que se actualiza prospectivamente distribuyendo el valor libro restante; la materia piloto de Estimaciones Contables desarrolla ese marco conceptual."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-disminuciones-bajas-y-reclasificacion",
+ "titulo": "Disminuciones, bajas y reclasificaciones",
+ "objetivo": "¿Cómo se contabilizan las disminuciones de bienes, en qué casos procede la baja, con qué efectos en resultados y cuándo un bien cambia de naturaleza?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:58",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:59",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:59:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:59:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:60",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:61",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:62",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:63",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:64",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:65"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "Las disminuciones de bienes de uso se contabilizan al valor libro existente al momento de originarse la operación. Una disminución no es una baja: puede afectar una parte del valor del bien —por ejemplo, el retiro de un componente— sin que el bien salga de las cuentas. La baja, en cambio, es la salida del bien de sus respectivas cuentas y solo procede en los casos del numeral 59."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Cuándo se da de baja un bien de uso ",
+ "items": [
+ "En caso de venta, permuta, traspaso o donación (letra a).",
+ "Cuando no se espere obtener beneficios económicos futuros o potencial de servicio por su uso o disposición por otra vía (letra b)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Efectos reconocidos según la causa de la salida",
+ "items": [
+ "Ventas: se reconocen como un ingreso patrimonial y los costos asociados a las ventas como un gasto patrimonial.",
+ "Bajas originadas por donación en especie: se rigen por la norma de Transferencias.",
+ "Ventas a plazo de entidades autorizadas: cuando la entrada de efectivo u otros medios equivalentes se difiera en el tiempo, el valor razonable de la contrapartida puede ser menor que la cantidad de efectivo cobrada o por cobrar; el diferencial se reconoce como ingreso financiero —rentas de la propiedad por intereses— según lo estipulado en la norma de Instrumentos Financieros.",
+ "Baja definitiva por inutilidad del bien, sin posibilidad de obtener beneficio económico futuro o potencial de servicio: se contabiliza como un gasto patrimonial."
+ ]
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Cuando un bien de uso cambia su naturaleza, se reclasifica: la fuente ejemplifica con los destinados al arrendamiento, que pasan a Propiedades de Inversión, y con los entregados en comodato, que pasan a bienes de uso en comodato, entre otros. Si una parte de un inmueble se entrega en comodato y la otra se mantiene como bien de uso institucional, se calcula la proporción de uso del comodato para reclasificarla en las cuentas de bienes en comodato que correspondan. Y si el bien revaluado se da de baja, el saldo de su reserva de revaluación se traspasa a resultados."
+ },
+ {
+ "tipo": "ejemplo",
+ "titulo": "Aplicación de las condiciones oficiales de baja en una venta a plazo",
+ "supuestos": [
+ "Hipótesis: una entidad autorizada para vender bienes de uso a plazo vende un vehículo y el precio se paga en cuotas diferidas en el tiempo; el valor razonable de la contrapartida es menor que el efectivo total cobrado o por cobrar (relación ilustrativa entre ambos montos, sin cifras oficiales).",
+ "Pregunta que ayuda a resolver: ¿cómo se reconoce la operación y dónde va el diferencial entre el efectivo total y el valor razonable?"
+ ],
+ "desarrollo": [
+ "Hay una causal de baja: la venta, letra a del numeral 59.",
+ "La venta se reconoce como un ingreso patrimonial y los costos asociados como un gasto patrimonial.",
+ "Como el pago se difiere en el tiempo, el valor razonable de la contrapartida puede ser menor que la cantidad de efectivo cobrada o por cobrar: ese diferencial se reconoce como ingreso financiero, rentas de la propiedad por intereses, según lo estipulado en la norma de Instrumentos Financieros.",
+ "Si en lugar de una venta el vehículo quedara inutilizable y sin posibilidad de obtener beneficio económico futuro o potencial de servicio, no habría ingreso: la baja definitiva por inutilidad se contabiliza como un gasto patrimonial."
+ ],
+ "resultado": "Con los hechos supuestos, la entidad da de baja el vehículo, reconoce el ingreso patrimonial de la venta con sus costos asociados, y diferencia el ingreso financiero por intereses conforme a la remisión de la norma de Instrumentos Financieros. La conclusión se limita a estos hechos y no fija tasas ni fórmulas de descuento: la fuente no las desarrolla en esta materia.",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:58",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:59",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:59:a",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:60",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:62",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:63"
+ ]
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 61 somete las bajas por donación en especie a la norma de Transferencias, y el numeral 23 hace lo propio con las donaciones recibidas; son remisiones explícitas del texto oficial."
+ },
+ {
+ "tema_id": "instrumentos-financieros",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+ "texto": "El numeral 62 remite a la norma de Instrumentos Financieros el reconocimiento del ingreso financiero por intereses cuando la venta a plazo difiere el cobro; esa materia detallada ya está integrada en la aplicación."
+ },
+ {
+ "tema_id": "propiedades-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+ "texto": "El numeral 64 menciona el cambio de naturaleza de bienes destinados al arrendamiento hacia Propiedades de Inversión como ejemplo de reclasificación; el tratamiento de esa materia no se desarrolla aquí."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-deterioro",
+ "titulo": "Deterioro: remisión a la norma específica",
+ "objetivo": "¿Qué establece esta materia sobre el deterioro de los bienes de uso y cómo se distingue de la depreciación y de la baja?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:66"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Deterioro es una sola regla de remisión: para la aplicación del deterioro se debe considerar lo establecido en la norma de Deterioro de Activos Generadores y No Generadores de Efectivo. El acápite no reproduce los procedimientos de esa norma ni fija umbrales, indicadores ni fórmulas propios de deterioro; su contenido sustantivo sobre el tema es la remisión misma."
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Tres fenómenos que reducen el valor libro se confunden con facilidad y la fuente los mantiene separados: la depreciación es la disminución regular del potencial de servicio por utilización, obsolescencia regular o antigüedad, distribuida según la vida útil; el deterioro se rige por la norma específica a la que remite el numeral 66 y su monto acumulado reduce el valor libro en ambos modelos de valorización posterior (numerales 26 y 32); y la baja es la salida del bien de sus cuentas por las causales del numeral 59. Una disminución de valor no es automáticamente una baja, y una baja no es deterioro."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "En la revelación, la conciliación del valor libro debe mostrar el monto de la pérdida reconocida por deterioro de valor y el monto de las pérdidas por deterioro revertidas durante el período, lo que confirma que el deterioro es un fenómeno reversible con seguimiento propio, distinto de la depreciación del periodo."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "El numeral 66 remite íntegramente la aplicación del deterioro a la norma de Deterioro de Activos Generadores y No Generadores de Efectivo; su desarrollo pertenece a esa materia y no se anticipa en este lote."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-bienes-especiales-guia-de-aplicabilidad",
+ "titulo": "Bienes de uso especiales: guía de aplicabilidad por categoría",
+ "objetivo": "¿Qué particularidades establece la fuente para infraestructuras, bienes FNDR, bienes militares especializados, patrimonio histórico artístico y cultural, y bienes nacionales de uso público, y a qué entidades aplica cada regla?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:67",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:67:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:67:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:67:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:67:d",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:68",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:69",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:70",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:71",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:72",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:73",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:73:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:73:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:73:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:73:d",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:74",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:75",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:76",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:77",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:78",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:79"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Bienes de Uso Especiales reúne cinco categorías con particularidades propias. La regla de fondo es la del numeral 69: salvo que la fuente disponga otra cosa para una categoría —como ocurre con el patrimonio histórico, que no se deprecia—, el reconocimiento y la valorización de estos bienes se rigen por las disposiciones generales del acápite. Esta guía distingue cada categoría, su ámbito y solo las particularidades que el texto contiene; no es un selector jurídico automático y no sustituye la lectura de las unidades."
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Guía de aplicabilidad de las categorías especiales",
+ "columnas": [
+ "Categoría",
+ "Ámbito según la fuente",
+ "Particularidades establecidas por el texto"
+ ],
+ "filas": [
+ [
+ "Infraestructuras",
+ "General, dentro de Gobierno Central y Municipalidades.",
+ "Activos materializados en obras de ingeniería civil o inmuebles, destinados al uso público o a la prestación de servicios públicos, adquiridos a título oneroso o gratuito, construidos por la entidad o un tercero, que cumplen algunos de los requisitos: ser parte de un sistema o red; ser de naturaleza especializada sin usos alternativos habituales; no poder ser trasladados; o estar sujetos a limitaciones de disposición. Incluyen generalmente inversiones viales, aeroportuarias, portuarias e hidráulicas, entre otras. Su reconocimiento y valorización se rigen por las reglas generales y su valorización posterior es por modelo del costo."
+ ],
+ [
+ "Bienes del Fondo Nacional de Desarrollo Regional",
+ "La sección oficial está rotulada «Aplica a Gobiernos Regionales»; no es una regla municipal general.",
+ "Mientras se encuentran en etapa de construcción o adquisición se registran como iniciativas de inversión en las cuentas del Gobierno Regional; reconocidos como bienes de uso una vez en condiciones de ser usados y explotados y asignados por el Gobierno Regional. Si se transfieren a título gratuito a una entidad pública o privada, se registran según la norma de Transferencias, señalando el detalle de los activos —naturaleza, valor y entidad destinataria— para que la destinataria pueda reconocerlos."
+ ],
+ [
+ "Bienes Militares Especializados",
+ "Exclusivo para el Gobierno Central, según el rótulo oficial de la sección.",
+ "Activos tangibles adquiridos o construidos por la entidad que se utilizan para la Defensa Nacional. Su reconocimiento y valorización se efectúa de acuerdo con los párrafos generales de la norma; la fuente no establece para ellos métodos, vidas útiles ni umbrales distintos."
+ ],
+ [
+ "Bienes del Patrimonio Histórico, Artístico y/o Cultural",
+ "General, dentro de Gobierno Central y Municipalidades.",
+ "Bienes muebles e inmuebles de interés artístico, histórico, científico, etc., declarados tales por la entidad competente o la legislación. Características frecuentes, no exclusivas: su valor cultural o histórico difícilmente se refleja en un precio de mercado; prohibiciones o severas restricciones legales a su venta; son a menudo irreemplazables y su valor puede incrementarse con el tiempo; y puede ser difícil estimar su vida útil (letras a a d del numeral 73). Valorización: en función de su materialidad y potencial de servicio, y en caso de no disponer del costo, se valorizan siempre que sea practicable; agotadas las posibilidades y sin valor fiable, los bienes muebles se registran a $ 1 como valor simbólico en Responsabilidades o Derechos Eventuales, con inventario actualizado. Las restauraciones u otras erogaciones capitalizables incrementan su valor aplicando la regla general. Los requerimientos de depreciación no aplican."
+ ],
+ [
+ "Bienes Nacionales de Uso Público",
+ "General, dentro de Gobierno Central y Municipalidades, cuando el control corresponde a la entidad.",
+ "Bienes cuyo dominio pertenece a toda la Nación y su uso a todos los habitantes, tales como calles, plazas, puentes, caminos, el mar adyacente y sus playas. Solo se reconocen en las cuentas de bienes de uso los que se destinan primordialmente al uso de la comunidad, cuyo control corresponda a la entidad y cuyo costo sea fiablemente determinable. Su valorización posterior es por modelo del costo."
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Dos advertencias de ámbito que derivan del propio texto. Primera: los bienes del Fondo Nacional de Desarrollo Regional tienen una sección rotulada como aplicable a Gobiernos Regionales: las municipalidades y el Gobierno Central no deben aplicar automáticamente sus reglas de registro como iniciativas de inversión o de transferencia FNDR. Segunda: los bienes militares especializados son exclusivos del Gobierno Central. Recíprocamente, las reglas especiales de estas categorías no se extienden fuera de su ámbito: la particularidad de no depreciar es del patrimonio histórico, artístico y/o cultural, no una opción general."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "El patrimonio histórico concentra la mayoría de las particularidades sustantivas de esta sección: la jerarquía de fuentes de valor —costo disponible, valorización practicable según materialidad y potencial de servicio, y $ 1 simbólico con inventario actualizado como último recorrido para bienes muebles— (numerales 74 y 75), la capitalización de restauraciones y la no aplicación de la depreciación. Para las demás categorías, la fuente define el perímetro o remite a las reglas generales, sin tablas ni parámetros propios."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "El numeral 70 remite a la norma de Transferencias las transferencias a título gratuito de bienes FNDR, con el detalle de activos que la destinataria necesita para reconocerlos; es la relación explícita del texto oficial."
+ },
+ {
+ "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:costo-de-estudios-proyectos-y-programas-de-inversion",
+ "texto": "El numeral 70 registra los bienes FNDR en construcción o adquisición como iniciativas de inversión, categoría que se contabiliza según la norma de Costo de Estudios, Proyectos y Programas de Inversión; la conexión es de proceso, no de contenido desarrollado."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-informacion-a-revelar",
+ "titulo": "Información a revelar: asuntos, categorías y finalidades",
+ "objetivo": "¿Qué información exige la norma revelar sobre los bienes de uso, organizada por asuntos y con trazabilidad a sus unidades oficiales?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:80",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:80:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:80:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:80:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:80:d",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:80:e",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:i",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:ii",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:iii",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:iv",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:v",
+ "cgr-resolucion-1-2026:romano:bienes-de-uso:80:e:vi",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:81",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:81:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:81:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:81:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:81:d",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:82",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:82:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:82:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:83",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:83:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:83:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:83:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:83:d",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:83:e",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:84",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:84:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:84:b",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:84:c",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:84:d",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:84:e",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:85",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:85:a",
+ "cgr-resolucion-1-2026:letra:bienes-de-uso:85:b",
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:86"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La revelación se organiza por clases de bienes de uso y se concentra en los numerales 80 a 86. La estructura oficial es un requisito: cada numeral indica qué se revela y dónde —estados financieros o notas—, y la presentación concreta es de la entidad. Esta sección agrupa los requisitos por asuntos para facilitar la lectura, sin convertir la agrupación editorial en una lista oficial ni omitir bloques sustantivos."
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Bases de medición y políticas: qué se aplicó ",
+ "items": [
+ "Para cada clase de bienes de uso reconocidos en los estados financieros: las bases de medición utilizadas para determinar el valor libro bruto (letra a).",
+ "Los métodos de depreciación utilizados (letra b).",
+ "Las vidas útiles o los porcentajes de depreciación determinados (letra c)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Conciliación del valor libro ",
+ "items": [
+ "El valor bruto en libros y la depreciación acumulada, junto con el valor acumulado de las pérdidas por deterioro que le correspondan, tanto al principio como al final de cada período (letra d).",
+ "La conciliación entre el valor libro al principio y al final del período, mostrando los incrementos (romano i); las disminuciones (romano ii); las adquisiciones a través de combinaciones del Sector Público (romano iii); la depreciación (romano iv); el monto de la pérdida reconocida por deterioro de valor junto con el monto de las pérdidas por deterioro revertidas durante el período (romano v); y otros cambios (romano vi) (letra e)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Notas: restricciones, construcción, compromisos y compensaciones ",
+ "items": [
+ "La existencia y los montos de las restricciones de titularidad, así como los bienes de uso afectos a garantía en el marco del cumplimiento de obligaciones (letra a).",
+ "Los montos de los desembolsos reconocidos en el valor libro de un elemento de bienes de uso en curso de construcción (letra b).",
+ "El monto de los compromisos de adquisición de bienes de uso (letra c).",
+ "El valor de las compensaciones recibidas de terceros, tales como seguros, que se incluyen en el Estado de Resultados por elementos de bienes de uso cuyo valor se hubiera deteriorado, perdido o retirado (letra d)."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Clases registradas por importes revaluados (numerales 82 y 83)",
+ "items": [
+ "Para toda clase registrada por importes revaluados: la fecha efectiva de la revaluación y si se utilizó avalúo fiscal o tasación comercial.",
+ "Además, para cada clase revaluada según tasación comercial: los métodos e hipótesis significativas empleadas en la estimación de los valores razonables (letra a); la medida en que los valores razonables fueron determinados directamente por referencia a precios observables en un mercado activo o transacciones recientes entre sujetos debidamente informados en condiciones de independencia, o estimados con otras técnicas de valoración (letra b); el resultado de revaluación indicando los movimientos del período (letra c); y las sumas de todas las ganancias (letra d) y de todas las pérdidas (letra e) por revaluación para los bienes de uso dentro de cada clase."
+ ]
+ },
+ {
+ "tipo": "lista",
+ "titulo": "Otros datos relevantes y supuestos específicos (numerales 84 a 86)",
+ "items": [
+ "El valor libro de los bienes de uso totalmente depreciados que se encuentran todavía en uso (letra a del numeral 84).",
+ "El valor libro de los bienes de uso retirados de su uso activo que se mantienen solo para disponer de ellos (letra b del numeral 84).",
+ "El valor libro de los bienes temporalmente ociosos (letra c del numeral 84).",
+ "La descripción y el valor razonable de los bienes de uso cuyo valor razonable, disponible por otras fuentes de información, difiere significativamente del valor libro (letra d del numeral 84).",
+ "Los bienes para los que se aplica una política de grupo homogéneo (letra e del numeral 84), la misma excepción del numeral 7.",
+ "Si la entidad opta por cambiar el valor residual de los activos: el valor libro de los bienes y el monto de su valor residual, y las justificaciones por las que se asigna un valor residual diferente al inicial.",
+ "Si la entidad ha cedido bienes en comodato: su valor libro, el número de bienes entregados y la entidad que los recibió."
+ ]
+ },
+ {
+ "tipo": "tabla",
+ "titulo": "Resumen de asuntos de revelación y sus unidades oficiales",
+ "columnas": [
+ "Asunto",
+ "Finalidad informativa",
+ "Unidades oficiales"
+ ],
+ "filas": [
+ [
+ "Bases, métodos y vidas útiles",
+ "Explicitar qué bases de medición, métodos de depreciación y vidas útiles o porcentajes se aplicaron a cada clase.",
+ "Numeral 80, letras a), b) y c)"
+ ],
+ [
+ "Valor bruto, depreciación acumulada y deterioro",
+ "Mostrar el valor bruto en libros con depreciación acumulada y pérdidas por deterioro acumuladas al inicio y al cierre.",
+ "Numeral 80, letra d)"
+ ],
+ [
+ "Conciliación del valor libro",
+ "Explicar los movimientos del período: incrementos, disminuciones, combinaciones del Sector Público, depreciación, deterioro y reversiones, otros cambios.",
+ "Numeral 80, letra e), numerales romanos i) a vi)"
+ ],
+ [
+ "Restricciones, construcción, compromisos y compensaciones",
+ "Informar restricciones de titularidad y garantías, desembolsos en construcción, compromisos de adquisición y compensaciones de terceros.",
+ "Numeral 81, letras a) a d)"
+ ],
+ [
+ "Revaluación",
+ "Identificar la fecha y la fuente de revaluación, y para tasaciones comerciales los métodos, hipótesis, observabilidad de precios y movimientos de ganancias y pérdidas por clase.",
+ "Numerales 82 y 83"
+ ],
+ [
+ "Situaciones especiales del uso",
+ "Revelar bienes totalmente depreciados en uso, retirados para disposición, temporalmente ociosos, con valor razonable divergente, y política de grupos homogéneos.",
+ "Numeral 84, letras a) a e)"
+ ],
+ [
+ "Cambio de valor residual y bienes en comodato",
+ "Justificar el cambio de valor residual y revelar los bienes cedidos en comodato con su valor libro, número y destinatario.",
+ "Numerales 85 y 86"
+ ]
+ ]
+ },
+ {
+ "tipo": "alerta",
+ "texto": "Lo anterior enumera requisitos oficiales de revelación, no ejemplos de presentación. Un ejemplo de cómo presentar una conciliación requeriría inventar cifras y formatos que la fuente no contiene; por eso esta sección se limita a los asuntos, sus finalidades y la trazabilidad a las unidades. La entidad define la forma de presentación conforme a estos requisitos."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "politicas-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+ "texto": "La revelación de las bases de medición, métodos de depreciación y vidas útiles determinadas es la contraparte informativa de las políticas contables de la entidad, materia piloto de este módulo."
+ }
+ ]
+ },
+ {
+ "seccion_id": "bu-referencia-e-integracion",
+ "titulo": "Referencia oficial e integración con el resto de la norma",
+ "objetivo": "¿Cuál es la referencia documental que declara el texto oficial y cómo se articula esta materia con las demás sin importar contenido externo?",
+ "unidades_fuente": [
+ "cgr-resolucion-1-2026:numeral:bienes-de-uso:87"
+ ],
+ "estado_revision_editorial": "revisado_contra_unidades_fuente",
+ "bloques": [
+ {
+ "tipo": "parrafo",
+ "texto": "La sección Referencia es informativa: el texto oficial declara que la norma de Bienes de Uso se ha desarrollado fundamentalmente a partir de la NICSP 5 Costos por Préstamos y la NICSP 17 Propiedades, Planta y Equipo, contenidas en la edición del 2022 del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público. Esta explicación guiada no importa el contenido de esas normas ni las usa para completar vacíos: toda afirmación normativa de las secciones anteriores se sostiene exclusivamente en las unidades de la Resolución integrada."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "La articulación con el resto de la norma ocurre por remisiones expresas que esta explicación mantiene como relaciones: Arrendamientos y Concesiones para bienes incorporados por esas vías; Costo de Estudios, Proyectos y Programas de Inversión para los bienes construidos o adquiridos mediante iniciativas de inversión (numerales 9 y 55); Provisiones para los costos de desmantelamiento (letra c del numeral 17); Transferencias para donaciones recibidas y bajas por donación en especie (numerales 23, 61 y 70); Fondos en Administración para bienes adquiridos con recursos administrados; Instrumentos Financieros para el ingreso por intereses de ventas a plazo; Deterioro de Activos Generadores y No Generadores de Efectivo para la aplicación del deterioro; y Propiedades de Inversión como destino de reclasificación de bienes destinados al arrendamiento."
+ },
+ {
+ "tipo": "parrafo",
+ "texto": "Con el Marco Conceptual y las materias piloto la conexión es conceptual: las condiciones de reconocimiento y la excepción de grupos homogéneos remiten a sus características cualitativas y criterios (numerales 6 y 7); la revisión de la vida útil opera como actualización de una estimación; y la uniformidad de la política de valor razonable por clase y las revelaciones de políticas dialogan con Políticas Contables. Ninguna de estas conexiones sustituye las reglas específicas de Bienes de Uso, que prevalecen para esta materia."
+ }
+ ],
+ "relaciones": [
+ {
+ "tema_id": "marco-conceptual",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:marco-conceptual",
+ "texto": "Los elementos del estado financiero, las características cualitativas y las bases de medición que esta materia aplica se desarrollan en el Marco Conceptual; la conexión es de lectura complementaria y no repite su contenido."
+ },
+ {
+ "tema_id": "estimaciones-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:estimaciones-contables",
+ "texto": "La vida útil, el valor residual y su revisión periódica (numerales 46, 48 a 52 y 85) son estimaciones que la entidad actualiza conforme a esta materia; el marco de las estimaciones contables es el de la materia piloto homónima."
+ },
+ {
+ "tema_id": "politicas-contables",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+ "texto": "La uniformidad de la política de valor razonable por clase, la excepción de grupos homogéneos (numerales 7 y 84 e) y las revelaciones de métodos y bases se conectan con la materia piloto de Políticas Contables."
+ },
+ {
+ "tema_id": "arrendamientos",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+ "texto": "Los numerales 8, 10 y 11 remiten a Arrendamientos los bienes por arrendamiento financiero y regulan construcciones y mejoras en terrenos de terceros; el numeral 54 fija la depreciación de los construidos en terrenos de terceros según el plazo del arrendamiento."
+ },
+ {
+ "tema_id": "concesiones",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:concesiones",
+ "texto": "El numeral 8 remite los activos concesionados a la norma de Concesiones; la concesión de uso a título gratuito del Ministerio de Bienes Nacionales tiene regla propia de reconocimiento en el numeral 19."
+ },
+ {
+ "tema_id": "transferencias",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+ "texto": "Los numerales 23, 61 y 70 remiten a Transferencias las donaciones recibidas, las bajas por donación en especie y las transferencias a título gratuito de bienes FNDR; la materia no se desarrolla aquí."
+ },
+ {
+ "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+ "texto": "La letra c del numeral 17 reconoce una provisión según la norma de Provisiones para costos de desmantelamiento, retiro y rehabilitación con obligación legal o contractual."
+ },
+ {
+ "tema_id": "instrumentos-financieros",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+ "texto": "El numeral 62 remite a la norma de Instrumentos Financieros el ingreso financiero por intereses de ventas a plazo; la materia ya integrada en la aplicación contiene su desarrollo."
+ },
+ {
+ "tema_id": "costo-de-estudios-proyectos-y-programas-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:costo-de-estudios-proyectos-y-programas-de-inversion",
+ "texto": "Los numerales 9 y 55 regulan el paso de iniciativas de inversión a bienes de uso y la depreciación de bienes disponibles antes de la recepción definitiva; el costeo del proyecto pertenece a su norma específica."
+ },
+ {
+ "tema_id": "fondos-en-administracion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:fondos-en-administracion",
+ "texto": "El numeral 13 regula el reconocimiento de bienes adquiridos con fondos recibidos en administración cuando la entidad mantiene el control; la materia específica es la relación explícita."
+ },
+ {
+ "tema_id": "propiedades-de-inversion",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:propiedades-de-inversion",
+ "texto": "El numeral 64 usa Propiedades de Inversión como ejemplo de reclasificación de bienes destinados al arrendamiento cuando cambian de naturaleza."
+ },
+ {
+ "tema_id": "deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "unidad_id": "cgr-resolucion-1-2026:acapite:deterioro-de-activos-generadores-y-no-generadores-de-efectivo",
+ "texto": "El numeral 66 remite la aplicación del deterioro a la norma de Deterioro de Activos Generadores y No Generadores de Efectivo, cuyo desarrollo corresponde a su propio lote."
+ }
+ ]
+ }
+ ]
+}

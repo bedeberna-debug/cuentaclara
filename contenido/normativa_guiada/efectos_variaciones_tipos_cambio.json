@@ -1,0 +1,246 @@
+{
+  "tema_id": "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera",
+  "estado_revision_editorial": "lote_08_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el tratamiento contable de las transacciones en moneda extranjera en una moneda funcional y de presentación que es el peso chileno. Desarrolla el reconocimiento inicial al tipo de cambio observado, la contabilidad múltiple del Gobierno Central, la valorización posterior de partidas monetarias y no monetarias, los efectos en el Estado de Flujos de Efectivo y las revelaciones. Incluye un caso hipotético y remite a Instrumentos Financieros sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "ev-alcance-moneda-y-objetivo",
+      "titulo": "Alcance, objetivo y moneda",
+      "objetivo": "¿Qué entidades aplica la norma, cuál es su objetivo y cómo define moneda extranjera, funcional y de presentación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:1",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:2",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:3",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:3:a",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:3:b",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:4",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:5",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades y tiene por objetivo establecer el tratamiento contable de las transacciones en moneda extranjera. En ella se señalan los tipos de cambio a utilizar y la manera de informar sobre los efectos de las variaciones en los tipos de cambio dentro de los estados financieros."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Definiciones monetarias",
+          "items": [
+            "Moneda extranjera: cualquier divisa diferente a la moneda funcional de la entidad.",
+            "Moneda funcional: la moneda del entorno económico principal en el que opera la entidad, que corresponde al peso chileno.",
+            "Moneda de presentación en los estados financieros: el peso chileno."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ev-reconocimiento-inicial",
+      "titulo": "Reconocimiento de las transacciones en moneda extranjera",
+      "objetivo": "¿Qué opera como transacción en moneda extranjera, cómo se registra inicialmente y qué tipo de cambio y fecha de transacción se usan?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:7",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:7:a",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:7:b",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:7:c",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:8",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:9",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:10",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:11"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Una transacción en moneda extranjera es toda operación cuyo monto se denomina o se exige su liquidación en una moneda distinta a la funcional. Comprende las compras o ventas de bienes o servicios con precio en moneda extranjera, los préstamos o empréstitos de fondos establecidos a cobrar o pagar en moneda extranjera, y la adquisición o disposición de activos o la incurra o liquidación de pasivos denominados en moneda extranjera."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las entidades que solo reciben presupuesto en moneda nacional registran toda transacción en moneda extranjera, al momento de su reconocimiento inicial, en moneda funcional aplicando al monto extranjero el tipo de cambio de contado observado a la fecha de la transacción. Para operaciones con movimientos financieros no presupuestarios, la fecha de transacción es aquella en que se produce el flujo de efectivo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Referencias de medición",
+          "items": [
+            "Tipo de cambio observado: promedio ponderado de los montos transados de las operaciones spot de compra y de venta entre dos monedas efectuadas en el mercado cambiario formal durante el día hábil bancario inmediatamente anterior, informado por el Banco Central para las respectivas monedas a la fecha de la transacción.",
+            "Fecha de la transacción: aquella en que se cumplen las condiciones para el reconocimiento."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ev-gobierno-central-registros-multiples",
+      "titulo": "Gobierno Central: registros contables múltiples",
+      "objetivo": "¿Qué conjuntos de registros exige la fuente al Gobierno Central y cómo se actualizan devengos y rendiciones en moneda extranjera?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:12",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:12:a",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:12:b",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:12:c",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:13",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:14",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:15"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las entidades contables que reciben presupuesto en pesos y en moneda extranjera convertida en dólares deben mantener tres conjuntos de registros contables."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Conjuntos de registros",
+          "items": [
+            "Contabilidad en pesos: registro de las transacciones y otros hechos económicos denominados en pesos.",
+            "Contabilidad en dólares: registro de las transacciones y otros hechos económicos denominados en dólares y en monedas extranjeras convertidas a dólares.",
+            "Contabilidad en moneda extranjera convertida a pesos: registro de las transacciones y otros hechos económicos denominados en dólares y en monedas extranjeras convertidas a pesos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la contabilidad en moneda extranjera convertida a pesos se registra la conversión a moneda funcional de toda transacción y hecho económico efectuado en moneda extranjera, al momento de su reconocimiento inicial, aplicando el tipo de cambio observado en la fecha de la transacción. Asimismo, se actualiza el devengo registrado durante la ejecución presupuestaria según el tipo de cambio vigente en la fecha de realización del pago o percepción, y las cuentas representativas de rendiciones de cuentas se actualizan previamente al registro de la rendición. Los estados financieros se preparan mediante la agregación de la contabilidad en pesos y la contabilidad en moneda extranjera convertida a pesos."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ev-valorizacion-posterior",
+      "titulo": "Valorización posterior y clasificación de partidas",
+      "objetivo": "¿Cómo se actualizan las partidas monetarias y no monetarias y dónde se reconocen las diferencias de cambio?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:16",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:a",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:b",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:c",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:d",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:18",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al término de cada mes se actualizan las partidas monetarias en moneda extranjera con el tipo de cambio observado del último día del mes, registrando la variación en la cuenta de fluctuación de cambios que corresponda."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas en cada fecha de presentación",
+          "items": [
+            "Partidas monetarias en moneda extranjera: se convierten con el tipo de cambio al cierre del ejercicio informado por el Banco Central, utilizando las cuentas de fluctuación de cambios.",
+            "Partidas no monetarias medidas a valor razonable en moneda extranjera: excepcionalmente se convierten con el tipo de cambio a la fecha en que fue determinada su valuación.",
+            "Diferencias de cambio al liquidar partidas monetarias o al convertirlas a tipos distintos de los usados en el reconocimiento inicial: se reconocen en el resultado del periodo en que surjan, sea éste actual o previo.",
+            "Diferencias de cambio de partidas no monetarias medidas a valor razonable, tales como existencias: se reconocen como pérdida o ganancia y se presentan en el Estado de Resultados del periodo en que se producen."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Clasificación de partidas",
+          "items": [
+            "Partida monetaria: unidades monetarias mantenidas en efectivo y activos o pasivos que constituyen un derecho a recibir u obligación de entregar una cantidad fija o determinable de unidades monetarias.",
+            "Partida no monetaria: activos y pasivos que no constituyen ese derecho u obligación, tales como bienes de uso, existencias y activos intangibles, entre otros."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ev-efectos-en-flujos-de-efectivo",
+      "titulo": "Efectos en el Estado de Flujos de Efectivo",
+      "objetivo": "¿Cómo se convierten los flujos de efectivo en moneda extranjera y cómo se presenta el efecto de la variación de tipos de cambio?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:20",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:21"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los flujos de efectivo procedentes de transacciones en moneda extranjera se convierten a moneda nacional aplicando el tipo de cambio a la fecha en que se produjo el hecho económico."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las pérdidas o ganancias no realizadas surgidas de diferencias de cambio no son flujos de efectivo. Sin embargo, el efecto que la variación de los tipos de cambio tiene sobre el efectivo y sus equivalentes se presenta en el Estado de Flujos de Efectivo para permitir la conciliación del efectivo al inicio y al final del periodo, por separado de los flujos de operación, inversión y financiación."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ev-informacion-y-referencia",
+      "titulo": "Información a revelar y referencia",
+      "objetivo": "¿Qué moneda, políticas y diferencias de cambio exige revelar la norma y cuál es la procedencia internacional declarada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:22",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:22:a",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:22:b",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:22:c",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:22:d",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:23"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Revelaciones exigidas",
+          "items": [
+            "La moneda funcional, correspondiente al peso.",
+            "Las políticas contables utilizadas para las transacciones en moneda extranjera.",
+            "El monto de las diferencias de cambio reconocidas en el resultado, con excepción de las procedentes de instrumentos financieros medidos al valor razonable con cambios en resultados.",
+            "Las diferencias de cambio netas clasificadas como componente separado del patrimonio, con conciliación entre los montos al principio y al final del periodo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma se ha desarrollado fundamentalmente a partir de la NICSP 4 Efectos de las Variaciones en las Tasas de Cambio de la Moneda Extranjera, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La revelación de diferencias de cambio excluye las de instrumentos financieros medidos al valor razonable con cambios en resultados, cuyo tratamiento sigue la norma de Instrumentos Financieros. Esta materia no desarrolla ese caso."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ev-caso-partida-monetaria",
+      "titulo": "Caso hipotético: partida monetaria desde la transacción hasta el cierre",
+      "objetivo": "¿Cómo se registra inicialmente una transacción en moneda extranjera y cómo se actualiza una partida monetaria al cierre?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:8",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:16",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17",
+        "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:c",
+        "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:18"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Cuenta por pagar en moneda extranjera",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad que solo recibe presupuesto en moneda nacional compra un servicio por 1.000 dólares. Al reconocimiento inicial el tipo de cambio observado es 800 pesos por dólar. Al último día del mes el tipo de cambio observado es 820. Las cifras son ilustrativas.",
+            "La obligación constituye un derecho fijo de la contraparte y una partida monetaria para la municipalidad. Pregunta: ¿qué se registra en el reconocimiento inicial y al cierre del mes?"
+          ],
+          "desarrollo": [
+            "En el reconocimiento inicial la transacción se registra en moneda funcional aplicando el tipo de cambio observado a la fecha: 1.000 por 800, es decir, 800.000 pesos.",
+            "Al término del mes la partida monetaria se actualiza con el tipo de cambio observado del último día: 1.000 por 820, es decir, 820.000 pesos.",
+            "La diferencia de cambio de 20.000 pesos se registra en la cuenta de fluctuación de cambios que corresponda en el periodo en que surge.",
+            "Si la obligación se liquida después, las diferencias que surjan al liquidar se reconocen en el resultado del periodo correspondiente."
+          ],
+          "resultado": "El ejemplo hipotético muestra la conversión inicial al tipo de cambio observado, la actualización mensual de la partida monetaria y el reconocimiento de la fluctuación. Las cifras son ilustrativas y no establecen tipos de cambio reales ni revalorizaciones del peso.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:8",
+            "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:16",
+            "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17",
+            "cgr-resolucion-1-2026:letra:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:17:c",
+            "cgr-resolucion-1-2026:numeral:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera:18"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

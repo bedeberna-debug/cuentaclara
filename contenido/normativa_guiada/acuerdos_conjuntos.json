@@ -1,0 +1,224 @@
+{
+  "tema_id": "acuerdos-conjuntos",
+  "estado_revision_editorial": "lote_08_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica los principios de presentación de información financiera para entidades con participación en acuerdos controlados conjuntamente. Desarrolla el control conjunto, el acuerdo contractual, la clasificación entre operación conjunta y negocio conjunto, el reconocimiento por partes en operaciones conjuntas, los estados financieros separados y la remisión a Inversiones en Asociadas y Negocios Conjuntos. Incluye un caso hipotético sin incorporar reglas externas.",
+  "secciones": [
+    {
+      "seccion_id": "ac-alcance-y-control-conjunto",
+      "titulo": "Alcance, objetivo y control conjunto",
+      "objetivo": "¿Qué entidades aplica la norma, cuál es su objetivo y cómo define el acuerdo conjunto, el control conjunto y la operación conjunta?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:1",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:2",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:3",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:4",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:5",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:6"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica al Gobierno Central y a las Municipalidades y tiene por objetivo establecer los principios para la presentación de información financiera por las entidades que tengan una participación en acuerdos controlados conjuntamente. Define el control conjunto y requiere que una entidad parte de un acuerdo determine su tipo mediante la evaluación de sus derechos y obligaciones, y lo contabilice en conformidad con ese tipo."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Conceptos centrales",
+          "items": [
+            "Acuerdo conjunto: acuerdo de carácter contractual mediante el cual dos o más partes mantienen control conjunto; puede ser operación conjunta o negocio conjunto.",
+            "Control conjunto: control compartido de un acuerdo por medio de un acuerdo vinculante, que existe solo cuando las decisiones sobre las actividades relevantes requieren el consentimiento unánime de las partes que comparten el control.",
+            "Operación conjunta: acuerdo conjunto en el cual las partes con control conjunto tienen derecho a los activos y obligaciones con respecto a los pasivos relacionados con el acuerdo; las partes se denominan operadores conjuntos."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ac-acuerdo-contractual",
+      "titulo": "Acuerdo contractual y reevaluación del control conjunto",
+      "objetivo": "¿Qué aspectos regula el acuerdo contractual, qué facultades tiene cada parte y cuándo se reevalúa el control conjunto?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:7",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:7:a",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:7:b",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:7:c",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:7:d",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:7:e",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:8",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:9",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:10"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el marco de un acuerdo conjunto, el acuerdo contractual generalmente trata los siguientes aspectos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Aspectos del acuerdo contractual",
+          "items": [
+            "El propósito, actividad y duración del acuerdo conjunto.",
+            "La forma en que se nombran los miembros del consejo de administración u órgano de gobierno equivalente.",
+            "Los temas que requieren decisiones de las partes, los derechos de voto y el nivel requerido de apoyo.",
+            "El capital u otras aportaciones requeridas a las partes.",
+            "La forma en que las partes comparten los activos, pasivos, ingresos de actividades ordinarias, gastos o resultado del periodo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una parte con control conjunto puede impedir que cualquiera de las otras partes, o grupo de ellas, controle el acuerdo. Las disposiciones que permitan tomar decisiones por sobre el consentimiento unánime no provocan que el acuerdo deje de estar controlado conjuntamente. Si cambian los hechos y circunstancias, la entidad evaluará nuevamente si todavía tiene control conjunto del acuerdo."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ac-tipos-y-entidad-separada",
+      "titulo": "Tipos de acuerdo conjunto y entidad separada",
+      "objetivo": "¿Cómo se clasifica un acuerdo conjunto y qué papel cumple la forma legal de la entidad separada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:11",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:12",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:13",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:14",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:15",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:16",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:17"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La entidad determina el tipo de acuerdo conjunto en que participa. La clasificación entre operación conjunta y negocio conjunto depende de los derechos y obligaciones de las partes con respecto al acuerdo, no de su sola forma legal."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los acuerdos conjuntos se establecen para propósitos variados con estructuras y formas legales distintas: algunos no requieren que la actividad se lleve a cabo en una entidad separada y otros involucran su creación. Un acuerdo conjunto que no está estructurado a través de una entidad separada es una operación conjunta."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un acuerdo conjunto estructurado a través de una entidad separada puede ser operación conjunta o negocio conjunto. Para clasificarlo deben evaluarse la forma legal de la entidad separada, los términos del acuerdo vinculante y, cuando proceda, otros hechos y circunstancias. La forma legal es relevante: si tiene como consecuencia que los activos y pasivos mantenidos en la entidad separada son de la entidad separada y no de las partes, la evaluación indica que el acuerdo es un negocio conjunto."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reglas de clasificación",
+          "items": [
+            "Si el acuerdo contractual especifica que las partes tienen derecho a los activos y obligaciones con respecto a los pasivos relacionados con el acuerdo, son partes de una operación conjunta y no necesitan considerar otros factores y circunstancias.",
+            "Si del análisis resulta un negocio conjunto, se aplican los requerimientos de la norma Inversiones en Asociadas y Negocios Conjuntos."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "inversiones-en-asociadas-y-negocios-conjuntos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:inversiones-en-asociadas-y-negocios-conjuntos",
+          "texto": "La fuente remite los negocios conjuntos a esa norma para su contabilización. La presente materia define el tipo de acuerdo y la otra desarrolla el tratamiento del negocio conjunto."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ac-operaciones-conjuntas",
+      "titulo": "Operaciones conjuntas",
+      "objetivo": "¿Qué reconoce un operador conjunto por su participación y con qué normas contabiliza esos elementos?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:18",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:18:a",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:18:b",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:18:c",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:18:d",
+        "cgr-resolucion-1-2026:letra:acuerdos-conjuntos:18:e",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:19"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un operador conjunto reconocerá, en relación con su participación en una operación conjunta, los siguientes elementos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Elementos reconocidos por el operador conjunto",
+          "items": [
+            "Sus activos, incluyendo su participación en los activos mantenidos conjuntamente.",
+            "Sus pasivos, incluyendo su participación en los pasivos incurridos conjuntamente.",
+            "Sus ingresos de actividades ordinarias procedentes de la venta de su participación en el producto que surge de la operación conjunta.",
+            "Su participación en los ingresos de actividades ordinarias procedentes de la venta del producto que realiza la operación conjunta.",
+            "Sus gastos, incluyendo su participación en los gastos incurridos conjuntamente."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El operador conjunto contabiliza esos activos, pasivos, ingresos y gastos de acuerdo con las normas aplicables a cada elemento correspondiente."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "ac-estados-financieros-separados-y-referencia",
+      "titulo": "Estados financieros separados y referencia",
+      "objetivo": "¿Cómo se contabilizan las participaciones en estados financieros separados y cuál es la procedencia internacional declarada?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:20",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:21",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:22"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En sus estados financieros separados, un operador conjunto o un partícipe en un negocio conjunto contabiliza su participación de acuerdo con esta norma o con la norma de Inversiones en Asociadas y Negocios Conjuntos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En sus estados financieros separados, una parte que participa en un acuerdo conjunto sin tener control conjunto sobre él contabiliza su participación de acuerdo con esta norma o con la norma de Instrumentos Financieros, según corresponda."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente declara que la norma de Acuerdos Conjuntos se ha desarrollado fundamentalmente a partir de la NICSP 37 Acuerdos Conjuntos, contenida en la edición del Manual de Pronunciamientos Internacionales de Contabilidad del Sector Público año 2022. La referencia identifica el antecedente internacional y no agrega contenido al paquete canónico."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "La parte sin control conjunto contabiliza su participación según esta norma o la de Instrumentos Financieros. La elección depende de la naturaleza de la participación y no se desarrolla aquí."
+        }
+      ]
+    },
+    {
+      "seccion_id": "ac-caso-operacion-conjunta",
+      "titulo": "Caso hipotético: operación conjunta sin entidad separada",
+      "objetivo": "¿Cómo reconoce sus elementos una parte de un acuerdo conjunto sin entidad separada con derechos sobre activos y obligaciones sobre pasivos?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:5",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:13",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:16",
+        "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:18"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Acuerdo sin entidad separada con partes iguales",
+          "supuestos": [
+            "Hechos hipotéticos: dos municipalidades acuerdan ejecutar conjuntamente un programa de mantención vial, sin crear una entidad separada. El acuerdo vinculante establece consentimiento unánime para las decisiones relevantes, y especifica que cada parte tiene derecho a los activos y obligaciones sobre los pasivos del programa. En el periodo, la operación conjunta incurre 200 de gastos conjuntos, mantiene activos conjuntos por 150 y vende producto del acuerdo por 80, todo por partes iguales. Las cifras son ilustrativas.",
+            "Pregunta: ¿qué tipo de acuerdo es y qué reconoce cada parte?"
+          ],
+          "desarrollo": [
+            "Las decisiones relevantes requieren consentimiento unánime: existe control conjunto.",
+            "El acuerdo no está estructurado a través de una entidad separada y el contrato especifica derechos sobre activos y obligaciones sobre pasivos: es una operación conjunta; no se requiere considerar otros factores y circunstancias.",
+            "Cada parte reconoce su participación: 75 en activos mantenidos conjuntamente, 100 en gastos incurridos conjuntamente y 40 en ingresos de actividades ordinarias por su participación en la venta del producto."
+          ],
+          "resultado": "El ejemplo hipotético clasifica el acuerdo como operación conjunta y reconoce por participación activos, gastos e ingresos. Las cifras son ilustrativas y no establecen porcentajes de reparto ni tratamiento fiscal.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:5",
+            "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:13",
+            "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:16",
+            "cgr-resolucion-1-2026:numeral:acuerdos-conjuntos:18"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

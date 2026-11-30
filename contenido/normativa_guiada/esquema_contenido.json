@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "esquema_contenido.json",
+  "title": "Contenido editorial de una materia de Normativa guiada",
+  "type": "object",
+  "required": ["tema_id", "estado_revision_editorial", "resumen_orientacion", "secciones"],
+  "additionalProperties": false,
+  "properties": {
+    "tema_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "estado_revision_editorial": {"type": "string", "minLength": 1},
+    "resumen_orientacion": {"type": "string", "minLength": 1},
+    "secciones": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/seccion"}
+    }
+  },
+  "$defs": {
+    "seccion": {
+      "type": "object",
+      "required": ["seccion_id", "titulo", "objetivo", "unidades_fuente", "estado_revision_editorial", "bloques"],
+      "additionalProperties": false,
+      "properties": {
+        "seccion_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "titulo": {"type": "string", "minLength": 1},
+        "objetivo": {"type": "string", "minLength": 1},
+        "unidades_fuente": {"$ref": "#/$defs/fuentes"},
+        "estado_revision_editorial": {"type": "string", "minLength": 1},
+        "bloques": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/bloque"}},
+        "relaciones": {"type": "array", "items": {"$ref": "#/$defs/relacion"}}
+      }
+    },
+    "fuentes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^cgr-resolucion-1-2026:"}
+    },
+    "relacion": {
+      "type": "object",
+      "required": ["tema_id", "unidad_id", "texto"],
+      "additionalProperties": false,
+      "properties": {
+        "tema_id": {"type": "string"},
+        "unidad_id": {"type": "string"},
+        "texto": {"type": "string"}
+      }
+    },
+    "bloque": {
+      "type": "object",
+      "required": ["tipo"],
+      "properties": {
+        "tipo": {"enum": ["parrafo", "lista", "pasos", "tabla", "ejemplo", "alerta"]},
+        "titulo": {"type": "string"},
+        "texto": {"type": "string"},
+        "items": {"type": "array", "items": {"type": "string"}},
+        "columnas": {"type": "array", "items": {"type": "string"}},
+        "filas": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
+        "supuestos": {"type": "array", "items": {"type": "string"}},
+        "desarrollo": {"type": "array", "items": {"type": "string"}},
+        "resultado": {"type": "string"},
+        "unidades_fuente": {"$ref": "#/$defs/fuentes"}
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "resultado_general": "superado",
+  "alcance": "Revisión visual e interactiva local; no constituye validación jurídica ni validación por la CGR.",
+  "capturas": [
+    {"archivo": "visuales_5/portada_real_1440.png", "vista": "Portada", "viewport": "1440 x 1000", "resultado": "superado"},
+    {"archivo": "visuales_5/seccion_1440.png", "vista": "Sección Errores con tabla", "viewport": "1440 x 1000", "resultado": "superado"},
+    {"archivo": "visuales_5/unidad_1440.png", "vista": "Unidad oficial Errores 2", "viewport": "1440 x 1000", "resultado": "superado"},
+    {"archivo": "visuales_5/portada_1024.png", "vista": "Portada y buscador", "viewport": "1024 x 900", "resultado": "superado"},
+    {"archivo": "visuales_5/seccion_768.png", "vista": "Sección con índice apilado", "viewport": "768 x 900", "resultado": "superado"},
+    {"archivo": "visuales_5/portada_emulada_375.png", "vista": "Portada móvil emulada en navegador integrado", "viewport_css": 375, "resultado": "superado"},
+    {"archivo": "visuales_5/unidad_oscura_824.png", "vista": "Unidad oficial en modo oscuro", "viewport": "824 x 1000", "resultado": "superado"}
+  ],
+  "medidas_e_interacciones": [
+    {"id": "movil_375_sin_overflow", "resultado": "superado", "viewport": 375, "body_scroll_width": 375, "main_client_width": 308, "main_scroll_width": 308},
+    {"id": "objetivos_tactiles_moviles", "resultado": "superado", "detalle": "Selector, anterior/siguiente, PDF y enlaces de retorno miden 44 px de alto a 375 px."},
+    {"id": "busqueda_entrada_real", "resultado": "superado", "consulta": "nueva información", "materia": "estimaciones-contables", "tipo": "explicacion", "resultados": 4, "destino": "#/normativa/materia/estimaciones-contables/seccion/estimaciones-cambios-distinciones"},
+    {"id": "foco_tarjetas_inicio", "resultado": "superado", "detalle": "Contorno dorado visible con :focus y :focus-visible; tarjeta Normativa activada con Enter.", "outline": "rgb(201, 162, 39) solid"},
+    {"id": "modo_oscuro", "resultado": "superado", "tema": "dark", "color_texto_oficial": "rgb(232, 232, 232)", "fondo_unidad": "rgb(22, 33, 62)"},
+    {"id": "red", "resultado": "superado", "solicitudes_capturadas": 22, "estado_http_observado": 200, "recursos_fallidos": 0},
+    {"id": "consola", "resultado": "superado", "errores": []}
+  ],
+  "nota_metodologica": "Las capturas headless de 375 px se descartaron porque Edge impuso una ventana de mayor ancho y recortó la imagen. La medición móvil válida se realizó con emulación CDP real a 375 px; no se atribuyó ese recorte a la aplicación.",
+  "servidor_posterior_detenido": true
+}

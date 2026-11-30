@@ -1,0 +1,228 @@
+{
+  "tema_id": "reglas-de-operatoria-contable",
+  "estado_revision_editorial": "lote_15_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre las Reglas de Operatoria Contable del capítulo IV: su alcance en el Gobierno Central y las Municipalidades, la integración contable presupuestaria que reconoce derechos y obligaciones al devengar, la clasificación de movimientos financieros presupuestarios, no presupuestarios y económicos, los ajustes a saldos iniciales y registros eventuales, el cierre y la apertura del período contable con las cuentas puente, la ejecución del presupuesto en moneda extranjera y los traspasos entre unidades operativas con cierre de remesas e intermediación de fondos.",
+  "secciones": [
+    {
+      "seccion_id": "op-alcance-y-integracion-presupuestaria",
+      "titulo": "Alcance e integración contable presupuestaria",
+      "objetivo": "Explicar a quiénes aplica el capítulo y cómo la integración contable presupuestaria reconoce derechos y obligaciones en el devengo de la ejecución presupuestaria.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:1",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:2",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:3"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Este capítulo aplica al Gobierno Central y a las Municipalidades. En el sistema de contabilidad general de la Nación se asume que todas las operaciones financieras que se originan de la ejecución del presupuesto de ingresos y gastos constituyen, al momento de generarse, un derecho a percibir o una obligación de pagar, aun cuando ellas se efectúen en base al efectivo, posibilitando de este modo la obtención de informes relativos al comportamiento presupuestario, salvo que una disposición expresa excluya determinados movimientos de esta operatoria."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la contabilidad, la ejecución presupuestaria comprende el registro del devengo de ingresos y gastos presupuestarios, y posteriormente el registro de la percepción o pago, respectivamente. Así, el devengo antecede a la materialización en efectivo, y ambas instancias quedan reflejadas en el registro contable."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La regla general es de integración presupuestaria: toda operación financiera originada en la ejecución del presupuesto genera al momento de producirse un derecho u obligación, con independencia del cobro o pago. Solo una disposición expresa puede excluir movimientos de esta operatoria."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-situacion-presupuestaria",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-situacion-presupuestaria",
+          "texto": "La integración contable presupuestaria se refleja en el Estado de Situación Presupuestaria a través de Deudores y Acreedores Presupuestarios."
+        }
+      ]
+    },
+    {
+      "seccion_id": "op-clasificacion-de-movimientos",
+      "titulo": "Clasificación de los movimientos",
+      "objetivo": "Distinguir los movimientos financieros presupuestarios, los financieros no presupuestarios y los movimientos económicos, con su registro contable.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:4",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:5",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:6",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "lista",
+          "titulo": "Tipos de movimientos",
+          "items": [
+            "Movimientos financieros presupuestarios de ingreso: los originados por ingresos presupuestarios devengados deben contabilizarse como Deudores Presupuestarios en el momento en que se materialicen las transacciones que los generen, independientemente de que éstos hayan sido o no percibidos.",
+            "Movimientos financieros presupuestarios de gasto: los originados por gastos presupuestarios devengados deben contabilizarse como Acreedores Presupuestarios en el momento en que se materialicen las transacciones que los generen, independientemente de que éstos hayan sido o no pagados.",
+            "Movimientos financieros no presupuestarios: las operaciones que impliquen aumentos o disminuciones de fondos que no afecten la ejecución del presupuesto en el momento de su ocurrencia deben registrarse en las cuentas de Activo y Pasivo habilitadas para estos efectos.",
+            "Movimientos económicos: comprenden todos aquellos eventos que no constituyen movimientos financieros presupuestarios o no presupuestarios, tales como la depreciación, el deterioro, el costo de venta, la amortización y otros de igual naturaleza."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La clave de clasificación es doble: si el movimiento afecta la ejecución presupuestaria se registra como Deudor o Acreedor Presupuestario al devengar; si implica fondos pero no afecta el presupuesto va a Activo y Pasivo; y si no constituye movimiento financiero, es un movimiento económico."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "op-ajustes-eventuales-y-signo-negativo",
+      "titulo": "Ajustes a saldos iniciales, registros eventuales y signo negativo",
+      "objetivo": "Explicar los movimientos de ajuste a saldos iniciales, el registro de responsabilidades o derechos eventuales y las reglas para contabilizar con signo negativo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:8",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:9",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:10"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los movimientos de ajustes a los saldos iniciales comprenden todos aquellos movimientos por corrección de errores de años anteriores y cambio de políticas contables, cuyo efecto se reflejará en los saldos iniciales de activos, pasivos o patrimonio del período contable en curso. Excepcionalmente, se registrarán aquellos ajustes instruidos por la Contraloría General."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las operaciones que constituyan eventuales responsabilidades o derechos por compromisos y garantías que no afectan la estructura patrimonial deben reflejarse en las cuentas o registros especiales habilitados para estos efectos, una vez que se perfeccione la operación que da origen al registro."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Las contabilizaciones con signo negativo deberán efectuarse únicamente cuando se regulariza la ejecución presupuestaria de ingresos y gastos o cuando lo determine alguna norma legal o contable. El signo negativo no es un mecanismo de uso general."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "errores",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:errores",
+          "texto": "La corrección de errores de años anteriores se registra como movimiento de ajuste a los saldos iniciales."
+        },
+        {
+          "tema_id": "politicas-contables",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:politicas-contables",
+          "texto": "El cambio de políticas contables se refleja en los saldos iniciales del período en curso conforme a la norma de políticas contables."
+        },
+        {
+          "tema_id": "provisiones-activos-contingentes-y-pasivos-contingentes",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:provisiones-activos-contingentes-y-pasivos-contingentes",
+          "texto": "Las eventuales responsabilidades por compromisos y garantías que no afectan la estructura patrimonial se registran en cuentas o registros especiales."
+        }
+      ]
+    },
+    {
+      "seccion_id": "op-cierre-y-apertura-del-periodo",
+      "titulo": "Cierre y apertura del período contable",
+      "objetivo": "Explicar el cierre anual de Deudores y Acreedores Presupuestarios y de las cuentas de gestión económica, y la reapertura de enero con las cuentas puente y el traspaso del resultado del ejercicio.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:11",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:12",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:13",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:14"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las cuentas de Deudores y Acreedores Presupuestarios que muestran la ejecución del presupuesto de un año deben quedar saldadas al término de cada ejercicio contable. Para tal efecto, los saldos de las cuentas de Deudores Presupuestarios deben traspasarse a la cuenta de Activo 12192 Cuentas por Cobrar de Ingresos Presupuestarios, y los saldos de las cuentas de Acreedores Presupuestarios deben traspasarse a la cuenta de Pasivo 22192 Cuentas por Pagar de Gastos Presupuestarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las cuentas de Ingresos y Gastos Patrimoniales deben quedar cerradas al término de cada ejercicio contable, saldándose contra la cuenta Resultado del Ejercicio, que reconoce la pérdida o ganancia del período contable."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al inicio de cada ejercicio contable, los saldos de las cuentas 12192 Cuentas por Cobrar de Ingresos Presupuestarios y 22192 Cuentas por Pagar de Gastos Presupuestarios deben traspasarse a las cuentas de Ingresos por Percibir y Deuda Flotante respectivamente, como un movimiento de variaciones del mes de enero. Por su parte, el saldo de la cuenta 31103 Resultado del Ejercicio, originado por el cierre de las cuentas de Ingresos y Gastos Patrimoniales, debe ser traspasado a la cuenta 31102 Resultados Acumulados, como un movimiento de variaciones del mes de enero."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Cierre anual y reapertura de deudores y acreedores presupuestarios",
+          "supuestos": [
+            "Hechos hipotéticos: al 31 de diciembre una municipalidad registra saldos deudores presupuestarios por 400 de ingresos devengados no percibidos y saldos acreedores presupuestarios por 250 de gastos devengados no pagados. Las cifras son ilustrativas.",
+            "En diciembre las cuentas de gestión económica arrojan ingresos patrimoniales por 900 y gastos patrimoniales por 700. Pregunta: ¿cómo se cierra el ejercicio y qué se registra en enero?"
+          ],
+          "desarrollo": [
+            "En el cierre, los 400 de Deudores Presupuestarios se traspasan a la cuenta de Activo 12192 Cuentas por Cobrar de Ingresos Presupuestarios, y los 250 de Acreedores Presupuestarios a la cuenta de Pasivo 22192 Cuentas por Pagar de Gastos Presupuestarios, saldando las cuentas de ejecución del año.",
+            "Las cuentas de Ingresos y Gastos Patrimoniales se saldan contra la cuenta Resultado del Ejercicio, que reconoce una ganancia del período de 200 con las cifras ilustrativas.",
+            "En enero, como movimiento de variaciones, los saldos de 12192 y 22192 se traspasan a Ingresos por Percibir y Deuda Flotante, y el saldo de 31103 Resultado del Ejercicio pasa a 31102 Resultados Acumulados, dejando el nuevo ejercicio en condiciones de apertura."
+          ],
+          "resultado": "El cierre salda las cuentas presupuestarias y de gestión económica mediante cuentas puente —12192, 22192 y Resultado del Ejercicio—, y la apertura de enero traslada esos saldos a Ingresos por Percibir, Deuda Flotante y Resultados Acumulados. Las cifras son ilustrativas y no corresponden a un plan de cuentas completo.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:11",
+            "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:12",
+            "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:13",
+            "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:14"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "estado-de-cambios-en-el-patrimonio-neto",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:estado-de-cambios-en-el-patrimonio-neto",
+          "texto": "El traspaso del Resultado del Ejercicio a Resultados Acumulados alimenta los movimientos de resultados acumulados que revela ese estado."
+        }
+      ]
+    },
+    {
+      "seccion_id": "op-presupuesto-en-moneda-extranjera",
+      "titulo": "Presupuesto en moneda extranjera",
+      "objetivo": "Explicar los procedimientos contables para ejecutar presupuestos aprobados en dólares y el tratamiento de las diferencias de cambio.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:15",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:16"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las entidades que aprueban su presupuesto en la Ley de Presupuestos del sector público o en sus modificaciones, presupuesto en moneda extranjera convertido a dólares, deben incorporar en la contabilidad procedimientos que permitan su ejecución en dicha moneda y su conversión simultánea a la moneda de curso legal en el país, pesos chilenos, teniendo como referencia el tipo de cambio pactado para la transacción, el valor de mercado u observado determinado por el Banco Central de Chile, según corresponda."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Las diferencias de cambio que se produzcan al momento del pago o cobro de una transacción, con respecto al valor devengado, deben ajustarse al último valor."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera",
+          "texto": "Las diferencias de cambio en la ejecución del presupuesto en moneda extranjera se reconocen conforme a la norma de efectos de las variaciones en los tipos de cambio."
+        }
+      ]
+    },
+    {
+      "seccion_id": "op-traspasos-interdependencias-y-cierre-de-remesas",
+      "titulo": "Traspasos entre unidades operativas, intermediación de fondos y su cierre",
+      "objetivo": "Explicar el registro de remesas entre unidades operativas, la intermediación de fondos para operaciones sin traslado de recursos y el cierre anual de estas cuentas.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:17",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:18",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:19",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:20",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:21",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:22",
+        "cgr-resolucion-1-2026:numeral:reglas-de-operatoria-contable:23"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los traspasos corresponden a las entradas y salidas de disponibilidades como consecuencia de la entrega o recepción de recursos entre unidades operativas. Se debe entender como unidad operativa aquellas dependencias formalmente autorizadas para actuar como unidades contables independientes, delegándoles las atribuciones suficientes para que puedan ejercer derechos y contraer obligaciones y, al mismo tiempo, gestionar los recursos financieros asignados."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los traslados de fondos o disponibilidades que realice una institución entre sus unidades operativas deben registrarse como Remesas Otorgadas en la unidad operativa que entrega los fondos y Remesas Recibidas en la unidad que recibe los fondos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las operaciones de carácter ficticio que no importan un traslado de recursos se reconocerán en la cuenta Intermediación de Fondos. Tratándose de obligaciones originadas en un gasto presupuestario devengado, la unidad operativa requirente da por pagado el gasto efectuando un abono en la cuenta indicada y, a su vez, la unidad operativa ejecutora cargará la aludida cuenta de intermediación con abono a la cuenta de fondos respectiva. En el caso de derechos originados en un ingreso presupuestario devengado, la unidad operativa requirente da por percibido el ingreso efectuando un cargo a la cuenta Intermediación de Fondos y, por su parte, la unidad operativa ejecutora deberá abonar la aludida cuenta cargando al mismo tiempo la cuenta representativa de las disponibilidades."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Las cuentas Remesas Otorgadas y Remesas Recibidas deben quedar cerradas al término de cada ejercicio contable, tanto en las unidades operativas remisoras como en las receptoras, saldándose contra la cuenta Patrimonio Institucional. De igual forma se debe proceder con la cuenta Intermediación de Fondos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con respecto a la cuenta 11903 Percepciones y Pagos en el Proceso de Pago Centralizado, debe ser utilizada en el proceso dispuesto por la Dirección de Presupuestos en los oficios circulares Nº 8 y 9, ambos de 2020, y sus eventuales modificaciones, que encomiendan a la Tesorería General de la República el pago de las facturas electrónicas de las instituciones públicas que indican."
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

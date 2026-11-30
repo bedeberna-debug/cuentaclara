@@ -1,0 +1,249 @@
+{
+  "tema_id": "fondo-comun-municipal",
+  "estado_revision_editorial": "lote_06_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Explica el Fondo Común Municipal como mecanismo constitucional de redistribución solidaria de ingresos propios entre municipalidades. Desarrolla su conformación por ocho clases de aportes, la contabilización de la recaudación y del aporte municipal, los reajustes de permisos de circulación y patentes, la distribución por grupos de comunas, anticipos y remesas mensuales, y el registro de la participación en deudores presupuestarios. Incluye un caso hipotético sin fijar porcentajes oficiales y preserva la nota sobre multas TAG.",
+  "secciones": [
+    {
+      "seccion_id": "fcm-alcance-y-naturaleza",
+      "titulo": "Alcance y naturaleza del FCM",
+      "objetivo": "¿A quiénes aplica la norma y qué tipo de mecanismo regula el Fondo Común Municipal?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:1",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:2"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La norma aplica a las Municipalidades y regula el Fondo Común Municipal, FCM, establecido en la Constitución Política de Chile como un mecanismo de redistribución solidaria de los ingresos propios entre las municipalidades del país."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El FCM no se explica como un ingreso municipal discrecional. La fuente lo construye como un ciclo de conformación, recaudación, aporte por parte del municipio y distribución posterior hacia las municipalidades, con reglas específicas según el origen del aporte y el grupo de comunas beneficiario."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fcm-conformacion-por-aportes",
+      "titulo": "Conformación del FCM por aportes",
+      "objetivo": "¿Qué recursos integran el Fondo Común Municipal y qué alcance tiene cada aporte señalado por la fuente?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:3",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:a",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:b",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:c",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:d",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:e",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:f",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:g",
+        "cgr-resolucion-1-2026:letra:fondo-comun-municipal:3:h",
+        "cgr-resolucion-1-2026:parrafo:fondo-comun-municipal:001"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El FCM se conforma por aportes provenientes de distintos ingresos municipales y de aportes fiscales adicionales. La enumeración oficial tiene alcance material: identifica qué recursos alimentan el fondo y permite distinguir reglas generales de distribución de reglas especiales destinadas a comunas mineras o de menor ingreso propio."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Aportes que conforman el FCM",
+          "columnas": [
+            "Aporte",
+            "Tratamiento señalado por la fuente"
+          ],
+          "filas": [
+            [
+              "Impuesto territorial",
+              "Integra el FCM como aporte ordinario."
+            ],
+            [
+              "Permisos de circulación",
+              "Integra el FCM y posee reglas específicas para reajustes y pago en dos cuotas."
+            ],
+            [
+              "Patentes comerciales, si corresponde",
+              "Integra el FCM y posee una regla específica para reajustes recibidos."
+            ],
+            [
+              "Transferencia de vehículos",
+              "Integra el FCM como aporte ordinario."
+            ],
+            [
+              "Impuesto territorial de inmuebles fiscales",
+              "Integra el FCM como aporte ordinario."
+            ],
+            [
+              "Multas TAG y multas detectadas por equipos de registros",
+              "Integran el FCM. La nota oficial precisa que las multas TAG remiten a infracciones al artículo 118 bis de la Ley N° 18.290."
+            ],
+            [
+              "Aporte fiscal adicional a comunas de regiones mineras sujetas a Royalty Minero",
+              "Aporte especial consultado a la Ley de Presupuestos del Sector Público, vinculado a actividades asociadas a explotadores mineros sujetos al Royalty Minero."
+            ],
+            [
+              "Aporte fiscal a comunas con mayor dependencia del FCM o menos ingresos propios",
+              "Aporte especial destinado al grupo definido por esos indicadores."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La fuente anuncia expresamente que la norma abordará la contabilización de tres momentos: la recaudación, el aporte del municipio y la posterior distribución hacia el municipio. Ese recorrido evita tratar como equivalentes el devengo del ingreso afecto, la tenencia de recursos por enterar y la recepción final de la participación."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fcm-recaudacion-y-aporte-municipal",
+      "titulo": "Recaudación y aporte del municipio al FCM",
+      "objetivo": "¿Cómo se reconocen el devengo, la percepción, el devengo del aporte, su pago y los reajustes según el tipo de ingreso?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:nota:4",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:4",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:5",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:6",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:7",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:8",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:9"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "pasos",
+          "titulo": "Recorrido de recaudación y aporte",
+          "items": [
+            "Al devengar el ingreso afecto al FCM, la municipalidad reconoce el derecho en las cuentas de deudores presupuestarios correspondientes.",
+            "En la misma fecha se reconoce una obligación por aportes al Fondo Común Municipal según el porcentaje establecido en el ordenamiento jurídico y un ingreso patrimonial por la parte que corresponde al beneficio municipal.",
+            "La percepción de recursos destinados al FCM se carga a la disponibilidad “Fondos por Enterar al Fondo Común Municipal”.",
+            "Al devengar el aporte, el municipio abona la cuenta de acreedores presupuestarios Al Fondo Común Municipal relativa a permisos de circulación, patentes municipales y multas, según corresponda, cargando la obligación por aportes.",
+            "El pago del aporte se contabiliza con abono a la cuenta de activo “Fondos por Enterar al Fondo Común Municipal”."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Reajustes recibidos",
+          "items": [
+            "Permisos de circulación pagaderos en dos cuotas: los reajustes se distribuyen en el mismo porcentaje legal en las cuentas de deudores presupuestarios correspondientes y luego se transfiere el aporte con la cuenta C x P Transferencias Corrientes Al Fondo Común Municipal - Permisos de Circulación - Intereses y Reajustes Pagados.",
+            "Patentes comerciales: los reajustes se reconocen en las cuentas de deudores presupuestarios correspondientes y, si corresponde, se transfiere el aporte con la cuenta C x P Transferencias Corrientes Al Fondo Común Municipal - Patentes Municipales - Intereses y Reajustes Pagados."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "La fuente distingue obligación por aporte, acreedor presupuestario y fondos por enterar. No son sinónimos: cada cuenta responde a un momento distinto del ciclo y su uso mezclado puede ocultar el saldo realmente pendiente."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fcm-distribucion-y-participacion",
+      "titulo": "Distribución del FCM y participación municipal",
+      "objetivo": "¿Quiénes distribuyen los recursos, qué grupos de comunas reciben cada parte y cómo se registran anticipos, remesas y participación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:10",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:11",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:12",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:13",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:14",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:15",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:16"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los recursos del FCM recaudados por el Servicio de Tesorerías son entregados a las municipalidades por la Tesorería Regional o Provincial, según corresponda. La distribución no es un acto único ni automáticamente igual para todos los aportes: las letras a) a f) se sujetan a indicadores de la Ley de Rentas Municipales, mientras los aportes especiales siguen reglas propias."
+        },
+        {
+          "tipo": "tabla",
+          "titulo": "Grupos y calendario de distribución",
+          "columnas": [
+            "Elemento",
+            "Regla oficial"
+          ],
+          "filas": [
+            [
+              "Aportes ordinarios de las letras a) a f)",
+              "Su distribución se sujeta a los indicadores señalados en la Ley de Rentas Municipales."
+            ],
+            [
+              "Aporte del literal g)",
+              "Se destina exclusivamente a comunas de regiones mineras asociadas a explotadores sujetos al Royalty Minero y a comunas con relaves abandonados prioritarios, cercanos a la población y con potencial de impacto significativo en la salud, según el reglamento del FCM."
+            ],
+            [
+              "Aporte del literal h)",
+              "Se destina exclusivamente a comunas con mayor dependencia del FCM o pertenecientes al grupo con menos ingresos propios a nivel nacional, conforme a los indicadores de la Ley de Rentas Municipales."
+            ],
+            [
+              "Anticipos",
+              "La Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior y el Servicio de Tesorerías precisan en diciembre las fechas y montos a distribuir en calidad de anticipo."
+            ],
+            [
+              "Remesas mensuales",
+              "La primera remesa se entrega dentro de los primeros quince días del mes como anticipo; la segunda se entrega dentro de los últimos quince días y corresponde a la recaudación efectiva del mes anterior, descontando el anticipo distribuido."
+            ],
+            [
+              "Registro de la participación",
+              "Se reconoce en la cuenta de deudores presupuestarios denominada Participación del Fondo Común Municipal - artículo 38 D.L. N° 3.063, de 1979."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "El anticipo mensual y la segunda remesa no deben sumarse como si fueran dos coberturas completas. La fuente ordena que la segunda remesa considere la recaudación efectiva del mes anterior y descuente el monto ya distribuido como anticipo."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "transferencias",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:transferencias",
+          "texto": "Las cuentas de transferencias corrientes al FCM y la entrega de recursos entre entidades relacionan esta materia con Transferencias. La presente guía conserva el circuito específico del FCM y no traslada reglas generales que la fuente no incorpore."
+        }
+      ]
+    },
+    {
+      "seccion_id": "fcm-caso-recaudacion-aporte-y-distribucion",
+      "titulo": "Caso hipotético: devengo, aporte y participación del FCM",
+      "objetivo": "¿Cómo se separan la parte afecta al FCM, el ingreso de beneficio municipal y la recepción posterior de la participación?",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:4",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:5",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:6",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:7",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:15",
+        "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:16"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "titulo": "Separación del aporte municipal y recepción de la participación",
+          "supuestos": [
+            "Hechos hipotéticos: una municipalidad devenga 100 de un ingreso afecto al FCM. Para el ejemplo se usa un porcentaje de 40% a favor del fondo, solo con fines ilustrativos; el porcentaje real depende del ordenamiento jurídico.",
+            "El municipio percibe los 100, devenga y paga el aporte conforme a ese supuesto, y posteriormente recibe una remesa del FCM registrada como participación.",
+            "Pregunta: ¿qué reconocimientos iniciales exige la fuente y qué diferencia existe entre aporte y participación?"
+          ],
+          "desarrollo": [
+            "Al devengar los 100, la municipalidad reconoce deudores presupuestarios por ese derecho.",
+            "Con el supuesto ilustrativo, reconoce 40 en la obligación por aportes al FCM y 60 como ingreso patrimonial por la parte de beneficio municipal.",
+            "Al percibir los 100, carga la disponibilidad “Fondos por Enterar al Fondo Común Municipal” por los recursos destinados al FCM.",
+            "Al devengar el aporte, abona la cuenta de acreedores presupuestarios Al Fondo Común Municipal correspondiente y disminuye la obligación por aportes.",
+            "El pago del aporte se registra con abono a “Fondos por Enterar al Fondo Común Municipal”, cerrando el ciclo municipal de entrega.",
+            "Cuando corresponde recibir la distribución, la participación se reconoce en la cuenta de deudores presupuestarios Participación del Fondo Común Municipal; ese saldo no es el aporte que el municipio entregó, sino su recepción como beneficiario del mecanismo."
+          ],
+          "resultado": "El caso distingue tres planos: devengo y obligación por aporte, tenencia y pago de fondos por enterar, y recepción de la participación. El porcentaje 40% es exclusivamente ilustrativo y no fija un parámetro oficial. La distribución final también depende de los grupos, indicadores, anticipos y remesas previstos por la fuente.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:4",
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:5",
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:6",
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:7",
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:15",
+            "cgr-resolucion-1-2026:numeral:fondo-comun-municipal:16"
+          ]
+        }
+      ],
+      "relaciones": []
+    }
+  ]
+}

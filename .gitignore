@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+
+# Archivo historico no utilizado (ver LEEME.md)
+app.html

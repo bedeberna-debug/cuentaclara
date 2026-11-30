@@ -1,0 +1,191 @@
+[
+  {
+    "Codigo_Proc": "A-01",
+    "Variable": "Moneda_operacion",
+    "Condicion": "Moneda nacional",
+    "Asiento_Aplica": "A-01-01 a A-01-02",
+    "Diferencia_vs_Alternativa": "Gasto presupuestario en MN vía 21530; egreso desde bancos MN"
+  },
+  {
+    "Codigo_Proc": "A-01",
+    "Variable": "Moneda_operacion",
+    "Condicion": "Moneda extranjera convertida a dólares",
+    "Asiento_Aplica": "A-01-03 a A-01-04",
+    "Diferencia_vs_Alternativa": "Ingreso presupuestario en ME vía 11511; ingreso a bancos ME"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Variable": "Moneda_operacion",
+    "Condicion": "Moneda nacional",
+    "Asiento_Aplica": "A-02-01 a A-02-02",
+    "Diferencia_vs_Alternativa": "Ingreso presupuestario en MN vía 11511; ingreso a bancos MN"
+  },
+  {
+    "Codigo_Proc": "A-02",
+    "Variable": "Moneda_operacion",
+    "Condicion": "Moneda extranjera convertida a dólares",
+    "Asiento_Aplica": "A-02-03 a A-02-04",
+    "Diferencia_vs_Alternativa": "Gasto presupuestario en ME vía 21530; egreso desde bancos ME"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Variable": "Tipo_operacion",
+    "Condicion": "Adquisición",
+    "Asiento_Aplica": "A-03-01",
+    "Diferencia_vs_Alternativa": "Compra ME con cargo a bancos MN y abono a bancos ME"
+  },
+  {
+    "Codigo_Proc": "A-03",
+    "Variable": "Tipo_operacion",
+    "Condicion": "Venta",
+    "Asiento_Aplica": "A-03-02",
+    "Diferencia_vs_Alternativa": "Venta ME con cargo a bancos ME y abono a bancos MN"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Variable": "Tipo_activo",
+    "Condicion": "Disponibilidades",
+    "Asiento_Aplica": "A-04-01 a A-04-02",
+    "Diferencia_vs_Alternativa": "Afecta cuentas 11201-11203 vs 11604/21604"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Variable": "Tipo_activo",
+    "Condicion": "Anticipos de fondos",
+    "Asiento_Aplica": "A-04-03 a A-04-04",
+    "Diferencia_vs_Alternativa": "Afecta cuentas 11401-11409 vs 11604/21604"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Variable": "Tipo_activo",
+    "Condicion": "Depósitos de terceros",
+    "Asiento_Aplica": "A-04-05 a A-04-06",
+    "Diferencia_vs_Alternativa": "Afecta cuentas 21401-21414 vs 11604/21604"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Variable": "Direccion_variacion",
+    "Condicion": "Aumento del tipo de cambio",
+    "Asiento_Aplica": "A-04-01,A-04-03,A-04-05",
+    "Diferencia_vs_Alternativa": "Deudor: activos / Acreedor: 21604 (o inverso para depósitos)"
+  },
+  {
+    "Codigo_Proc": "A-04",
+    "Variable": "Direccion_variacion",
+    "Condicion": "Disminución del tipo de cambio",
+    "Asiento_Aplica": "A-04-02,A-04-04,A-04-06",
+    "Diferencia_vs_Alternativa": "Deudor: 11604 / Acreedor: activos (o inverso para depósitos)"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Variable": "Periodo_recuperacion",
+    "Condicion": "Ejercicio vigente",
+    "Asiento_Aplica": "B-05-01 a B-05-03",
+    "Diferencia_vs_Alternativa": "Tratamiento financiero-presupuestario: deudor 11498 vs acreedor 215; ajuste negativo a gastos patrimoniales y acreedores; recuperación vía caja"
+  },
+  {
+    "Codigo_Proc": "B-05",
+    "Variable": "Periodo_recuperacion",
+    "Condicion": "Ejercicios anteriores",
+    "Asiento_Aplica": "B-05-04 a B-05-06",
+    "Diferencia_vs_Alternativa": "Tratamiento económico-financiero: deudor económico 12101 vs ajuste 46331; devengamiento vía 11508 Otros Ingresos Corrientes; recuperación vía caja"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Variable": "Periodo_restitucion",
+    "Condicion": "Ejercicio vigente",
+    "Asiento_Aplica": "B-06-01 a B-06-03",
+    "Diferencia_vs_Alternativa": "Tratamiento financiero-presupuestario: acreedor 21498 vs deudor 115; ajuste negativo a ingresos patrimoniales y deudores; pago vía bancos"
+  },
+  {
+    "Codigo_Proc": "B-06",
+    "Variable": "Periodo_restitucion",
+    "Condicion": "Ejercicios anteriores",
+    "Asiento_Aplica": "B-06-04 a B-06-06",
+    "Diferencia_vs_Alternativa": "Tratamiento económico-financiero: ajuste económico 56371 vs acreedor 22101; devengamiento vía 21526 Otros Gastos Corrientes; pago vía bancos"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Transferencias corrientes",
+    "Asiento_Aplica": "C-01-02",
+    "Diferencia_vs_Alternativa": "Devengamiento vía cuenta 54103 Transferencias Corrientes a Otras Entidades Públicas y acreedor 21524 Cuentas por Pagar – Transferencias Corrientes"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Transferencias de capital",
+    "Asiento_Aplica": "C-01-02",
+    "Diferencia_vs_Alternativa": "Devengamiento vía cuenta 54203 Transferencias de Capital a Otras Entidades Públicas y acreedor 21533 Cuentas por Pagar – Transferencias de Capital"
+  },
+  {
+    "Codigo_Proc": "C-01",
+    "Variable": "Resultado_rendicion",
+    "Condicion": "Diferencia a favor de la entidad otorgante",
+    "Asiento_Aplica": "C-01-04",
+    "Diferencia_vs_Alternativa": "Reintegro de saldo no aplicado: ingreso a disponibilidades con abono al anticipo a rendir cuenta 11403"
+  },
+  {
+    "Codigo_Proc": "C-03",
+    "Variable": "Saldo_fondos",
+    "Condicion": "Recursos no utilizados",
+    "Asiento_Aplica": "C-03-04",
+    "Diferencia_vs_Alternativa": "Devolución de saldo remanente: disminución de la deuda 21405 con egreso desde bancos"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Transferencia de dominio conforme artículo 70 letras f) y g) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-04-03",
+    "Diferencia_vs_Alternativa": "Asignación de bienes a entidad respectiva mediante resolución del Intendente Regional o convenios directos; traspaso a Resultados Acumulados"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Enajenación conforme artículo 70 letra c) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-04-04 a J-04-06",
+    "Diferencia_vs_Alternativa": "Venta de bienes con devengamiento de derechos (11510 vs 453), percepción efectiva y reconocimiento de costo de venta (553 vs activos)"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Cesión conforme artículo 70 letra d) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-04-07",
+    "Diferencia_vs_Alternativa": "Entrega de bienes muebles en comodato con traspaso a cuenta 14113 Bienes de Uso Depreciables en Comodato"
+  },
+  {
+    "Codigo_Proc": "J-04",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Donación conforme artículo 70 letra d) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-04-08",
+    "Diferencia_vs_Alternativa": "Donación de bienes muebles registrada a valor libro con cargo a 54501 Donaciones Efectuadas en Bienes"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Transferencia de dominio conforme artículo 70 letras f) y g) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-05-11",
+    "Diferencia_vs_Alternativa": "Asignación de bienes a entidad respectiva mediante resolución del Intendente Regional o convenios directos; traspaso a Resultados Acumulados"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Enajenación conforme artículo 70 letra c) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-05-12 a J-05-14",
+    "Diferencia_vs_Alternativa": "Venta de bienes con devengamiento de derechos (11510 vs 453), percepción efectiva y reconocimiento de costo de venta (553 vs activos)"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Cesión conforme artículo 70 letra d) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-05-15",
+    "Diferencia_vs_Alternativa": "Entrega de bienes muebles en comodato con traspaso a cuenta 14113 Bienes de Uso Depreciables en Comodato"
+  },
+  {
+    "Codigo_Proc": "J-05",
+    "Variable": "Tipo_transferencia",
+    "Condicion": "Donación conforme artículo 70 letra d) de la Ley N° 19.175",
+    "Asiento_Aplica": "J-05-16",
+    "Diferencia_vs_Alternativa": "Donación de bienes muebles registrada a valor libro con cargo a 54501 Donaciones Efectuadas en Bienes"
+  }
+]

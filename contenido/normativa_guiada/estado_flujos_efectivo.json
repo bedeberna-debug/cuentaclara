@@ -1,0 +1,231 @@
+{
+  "tema_id": "estado-de-flujos-de-efectivo",
+  "estado_revision_editorial": "lote_13_editorial_completo_sin_validacion_juridica",
+  "resumen_orientacion": "Guía orientativa sobre el Estado de Flujos de Efectivo: su objeto, el método directo, la clasificación de los flujos en actividades de operación, inversión y financiación, el tratamiento de flujos en moneda extranjera y los ajustes de presentación.",
+  "secciones": [
+    {
+      "seccion_id": "fe-concepto-metodo-e-identificacion",
+      "titulo": "Concepto, método directo e identificación del estado",
+      "objetivo": "Explicar el objeto del estado, la utilidad de su información, los elementos que identifica y la obligación de usar el método directo.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:1",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:2",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:3",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:3:a",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:3:b",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:3:c",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:4"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado de Flujos de Efectivo tiene como objeto presentar las entradas y salidas de efectivo durante el período, clasificadas por actividades de operación, de inversión y de financiación. La información sobre los flujos de efectivo proporciona a la entidad y a los usuarios de los estados financieros las bases para evaluar la capacidad que tiene la entidad para generar efectivo, así como la necesidad de utilización de esos flujos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "El estado identifica:",
+          "items": [
+            "Las fuentes de entrada de efectivo.",
+            "Las partidas en que se ha gastado el efectivo durante el período sobre el que se informa.",
+            "El saldo de efectivo a la fecha de presentación."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Se deberá utilizar el método directo para la preparación del Estado de Flujos de Efectivo, es decir, se obtendrá el estado a partir de las cuentas que miden la variación de fondos presupuestarios y no presupuestarios."
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fe-actividades-de-operacion",
+      "titulo": "Actividades de operación",
+      "objetivo": "Enumerar los flujos de efectivo que se clasifican como actividades de operación y sus reglas especiales.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:5",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:a",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:b",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:c",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:d",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:e",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:f",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:g",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:h",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:i",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:j",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:k",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:l",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:5:m",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:6",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:7"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los flujos de efectivo procedentes de las actividades de operación se derivan de las transacciones que constituyen la principal fuente de generación de recursos de la entidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Flujos de las actividades de operación",
+          "items": [
+            "Recaudación de impuestos, contribuciones, multas e intereses.",
+            "Intereses y otras rentas obtenidas por la adquisición de instrumentos financieros.",
+            "Cobros por venta de bienes y prestación de servicios.",
+            "Percepción de subvenciones, transferencias, donaciones y otras asignaciones presupuestarias provenientes de otras entidades públicas o privadas.",
+            "Cobros procedentes de cuotas, comisiones y otros ingresos análogos.",
+            "Otorgamiento de transferencias.",
+            "Pagos a proveedores públicos y privados por el suministro de bienes y servicios.",
+            "Pagos al personal, de prestaciones previsionales, de asistencia social y otras.",
+            "Cobros y pagos de las entidades de seguros por primas y prestaciones, anualidades y otras obligaciones derivadas de pólizas suscritas.",
+            "Pagos de impuestos a la propiedad, a la renta y de tasas y derechos en relación con las actividades de operación.",
+            "Cobros y pagos por operaciones de intermediación financiera.",
+            "Pagos por concepto de intereses de la deuda pública.",
+            "Cobros y pagos derivados del cumplimiento de sentencias ejecutoriadas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Los flujos derivados de la venta de Bienes de Uso integrarán las actividades de inversión. La entidad puede tener títulos o conceder préstamos por razones de inversión o intermediación financiera, en cuyo caso estas operaciones se tratarán de forma similar a los bienes adquiridos específicamente para revender, clasificándose como actividades de operación."
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "bienes-de-uso",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:bienes-de-uso",
+          "texto": "Los flujos derivados de la venta de Bienes de Uso se clasifican como actividades de inversión."
+        },
+        {
+          "tema_id": "instrumentos-financieros",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:instrumentos-financieros",
+          "texto": "Los títulos y préstamos por razones de inversión o intermediación financiera se clasifican como actividades de operación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "fe-actividades-de-inversion",
+      "titulo": "Actividades de inversión",
+      "objetivo": "Enumerar los flujos de efectivo que se clasifican como actividades de inversión.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:8",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:a",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:b",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:c",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:d",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:e",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:f",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:g",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:h",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:8:i"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los flujos de efectivo derivados de las actividades de inversión representan los desembolsos orientados a la formación de capital bruto y financiero de la entidad."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Flujos de las actividades de inversión",
+          "items": [
+            "Pagos por adquisiciones o erogaciones capitalizables de bienes de uso, activos intangibles u otros a largo plazo.",
+            "Cobros por enajenación o disposición de bienes de uso, activos intangibles u otros a largo plazo.",
+            "Pagos derivados de la iniciación o avance de iniciativas de inversión.",
+            "Pagos por la adquisición de acciones o participaciones de capital emitidos por otras entidades públicas o privadas, nacionales e internacionales, distintos de los pagos por esos títulos e instrumentos que sean considerados efectivo y de los que se posean para intermediación.",
+            "Cobros en efectivo por la venta de acciones o participaciones de capital emitidos por otras entidades públicas o privadas, nacionales o extranjeras, distintos de los cobros por esos títulos e instrumentos considerados efectivo y de los que se posean para intermediación.",
+            "Anticipos y préstamos a terceros, distintos de anticipos y préstamos hechos por instituciones financieras públicas.",
+            "Cobros en efectivo derivados de la recuperación o reembolso de anticipos y préstamos, distintos de anticipos y préstamos hechos por instituciones financieras públicas.",
+            "Pagos de contratos de futuros, de opciones y de permuta financiera, excepto cuando dichos contratos se mantengan por motivos de intermediación, o cuando los pagos se clasifiquen como actividades de financiación.",
+            "Cobros en efectivo procedentes de contratos de futuros, de opciones y de permuta financiera, excepto cuando dichos contratos se mantengan por motivos de intermediación, o cuando los cobros se clasifiquen como actividades de financiación."
+          ]
+        }
+      ],
+      "relaciones": []
+    },
+    {
+      "seccion_id": "fe-actividades-de-financiacion",
+      "titulo": "Actividades de financiación",
+      "objetivo": "Enumerar los flujos de efectivo que se clasifican como actividades de financiación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:9",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:9:a",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:9:b",
+        "cgr-resolucion-1-2026:letra:estado-de-flujos-de-efectivo:9:c"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los flujos de efectivo originados en las actividades de financiación tienen por objeto representar la variación neta de fondos presupuestarios como consecuencia de la gestión de los recursos financieros."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Flujos de las actividades de financiación",
+          "items": [
+            "Cobros por endeudamiento.",
+            "Pagos por amortización de la deuda pública.",
+            "Pagos para reducir la deuda pendiente de un arrendamiento financiero."
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "arrendamientos",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:arrendamientos",
+          "texto": "Los pagos para reducir la deuda pendiente de un arrendamiento financiero se clasifican como actividades de financiación."
+        }
+      ]
+    },
+    {
+      "seccion_id": "fe-moneda-extranjera-y-ajustes",
+      "titulo": "Flujos en moneda extranjera y ajustes de presentación",
+      "objetivo": "Explicar la conversión de flujos en moneda extranjera, la presentación del efecto de las diferencias de cambio y los reclasificaciones de presentación.",
+      "unidades_fuente": [
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:10",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:11",
+        "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:12"
+      ],
+      "estado_revision_editorial": "revisado_contra_unidades_fuente",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los flujos de efectivo procedentes de transacciones en moneda extranjera se convertirán a la moneda funcional de la entidad aplicando el valor en moneda extranjera al tipo de cambio entre ambas monedas en la fecha en que se produjo cada flujo."
+        },
+        {
+          "tipo": "alerta",
+          "texto": "Las pérdidas o ganancias no realizadas que surjan de diferencias de cambio en moneda extranjera no son flujo de efectivo. Sin embargo, el efecto que la variación en los tipos de cambio tiene sobre el efectivo será objeto de presentación en el Estado de Flujo de Efectivo para permitir la conciliación entre el efectivo al inicio y al final del período contable, y se presentará por separado de los flujos procedentes de las actividades de operación, de inversión y de financiación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el evento de que la naturaleza de un flujo sea distinta a su clasificación según el formato establecido, dicho efecto debe ser reclasificado en el concepto de flujo de efectivo que corresponda, como ocurre con las erogaciones capitalizables."
+        },
+        {
+          "tipo": "ejemplo",
+          "titulo": "Hechos hipotéticos: clasificación de flujos y conciliación",
+          "supuestos": [
+            "Con cifras ilustrativas, durante el ejercicio una entidad percibe 120 por tributos, paga 200 por la adquisición de maquinaria y obtiene un crédito por 80.",
+            "Además, registra un efecto de variación de tipos de cambio sobre el efectivo de 5."
+          ],
+          "desarrollo": [
+            "Los 120 percibidos por tributos se clasifican como actividad de operación.",
+            "Los 200 pagados por maquinaria se clasifican como actividad de inversión y los 80 del crédito como actividad de financiación.",
+            "El efecto de 5 por diferencias de cambio no es flujo de efectivo, pero se presenta por separado para conciliar el efectivo al inicio y al final del período."
+          ],
+          "resultado": "Hechos hipotéticos: el estado, preparado por el método directo, clasifica cada flujo en operación, inversión o financiación, y presenta el efecto cambiario en una partida separada que permite conciliar el efectivo del período.",
+          "unidades_fuente": [
+            "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:4",
+            "cgr-resolucion-1-2026:numeral:estado-de-flujos-de-efectivo:11"
+          ]
+        }
+      ],
+      "relaciones": [
+        {
+          "tema_id": "efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera",
+          "unidad_id": "cgr-resolucion-1-2026:acapite:efectos-de-las-variaciones-en-lostipos-de-cambio-de-la-moneda-extranjera",
+          "texto": "Los flujos en moneda extranjera se convierten al tipo de cambio de la fecha de cada flujo, y el efecto de la variación cambiaria se presenta por separado para conciliar el efectivo."
+        }
+      ]
+    }
+  ]
+}

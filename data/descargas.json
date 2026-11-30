@@ -1,0 +1,215 @@
+{
+  "anexo": "4A",
+  "estado": "descargas_generadas",
+  "manual_2026_disponible": false,
+  "advertencias_generales": [
+    "Las exportaciones XLSX, CSV, JSON y PDF de consulta no son documentos oficiales.",
+    "No se identificó un PDF oficial del Clasificador en las fuentes aportadas.",
+    "El contenido interactivo de Procedimientos no ha sido actualizado con el Manual 2026."
+  ],
+  "descargas": [
+    {
+      "modulo": "normativa",
+      "etiqueta": "Documento oficial NICSP 2026",
+      "ruta": "data_sources/NICSP 2026.pdf",
+      "formato": "PDF",
+      "procedencia": "oficial",
+      "conjunto": "Resolución N° 1 de 2026",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 7881136,
+      "sha256": "5af7c2b71e68105245e470166964865befe0ba9b0aa8eb0b7036c97f0a5a273e",
+      "advertencias": []
+    },
+    {
+      "modulo": "normativa",
+      "etiqueta": "Base canónica completa",
+      "ruta": "descargas/normativa/base_normativa_canonica.json",
+      "formato": "JSON",
+      "procedencia": "copia_canonica",
+      "conjunto": "3.005 unidades, 186 referencias y temporalidad",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 4756983,
+      "sha256": "84852d16ebb7b2344352f1e7e9413dcad6b280b700dd2f246f807ad3d8c33a77",
+      "advertencias": [
+        "Conserva el estado corregido_acotado_sin_revalidacion_adicional"
+      ]
+    },
+    {
+      "modulo": "clasificador",
+      "etiqueta": "Clasificador — datos estructurados",
+      "ruta": "descargas/clasificador/clasificador_presupuestario.xlsx",
+      "formato": "XLSX",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "451 registros de Clasificador",
+      "temporalidad": "Datos no actualizados por el Encargo 4",
+      "tamano_bytes": 43206,
+      "sha256": "81489e8cf5f2eb512bd9e5a7becee3879fa498cbc7827cdaafac3cfa669a5919",
+      "advertencias": [
+        "Exportación generada desde data/clasificador.json; no es un documento oficial."
+      ]
+    },
+    {
+      "modulo": "clasificador",
+      "etiqueta": "Clasificador — CSV UTF-8",
+      "ruta": "descargas/clasificador/clasificador_presupuestario.csv",
+      "formato": "CSV",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "451 registros de Clasificador",
+      "temporalidad": "Datos no actualizados por el Encargo 4",
+      "tamano_bytes": 81454,
+      "sha256": "b2e3a2c9114e716b5386c1078e70d6c6cb5d893551f54eb11b8a21c4fb8780ef",
+      "advertencias": [
+        "Exportación generada desde data/clasificador.json; no es un documento oficial."
+      ]
+    },
+    {
+      "modulo": "clasificador",
+      "etiqueta": "Clasificador — PDF de consulta (no oficial)",
+      "ruta": "descargas/clasificador/clasificador_presupuestario_consulta.pdf",
+      "formato": "PDF",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "451 registros de Clasificador",
+      "temporalidad": "Datos no actualizados por el Encargo 4",
+      "tamano_bytes": 88672,
+      "sha256": "40123776e6a50938b244e4179a0fe42d9023694be7f4c27fa911bad0ef70970a",
+      "advertencias": [
+        "Exportación de consulta — no sustituye el documento oficial",
+        "No se identificó un PDF oficial del Clasificador en las fuentes aportadas"
+      ]
+    },
+    {
+      "modulo": "plan-publico",
+      "etiqueta": "Oficio N° 17.461 — documento oficial base",
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "formato": "PDF",
+      "procedencia": "oficial",
+      "conjunto": "Fuente base de planes",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "advertencias": []
+    },
+    {
+      "modulo": "plan-publico",
+      "etiqueta": "Oficio CGR N° OF213259 — modificaciones oficiales",
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "formato": "PDF",
+      "procedencia": "oficial",
+      "conjunto": "Modificaciones de planes",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "advertencias": []
+    },
+    {
+      "modulo": "plan-publico",
+      "etiqueta": "Plan publico activo 2027 — XLSX",
+      "ruta": "descargas/planes/plan_publico_activo_2027.xlsx",
+      "formato": "XLSX",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "1354 cuentas activas; no incluye resultado total",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 330642,
+      "sha256": "087801ef254eb7f3270895c6a35b32b117fe89da79730bc0927e7dcf453218c9",
+      "advertencias": [
+        "Exportación estructurada; no es un documento oficial"
+      ]
+    },
+    {
+      "modulo": "plan-publico",
+      "etiqueta": "Plan publico activo 2027 — CSV UTF-8",
+      "ruta": "descargas/planes/plan_publico_activo_2027.csv",
+      "formato": "CSV",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "1354 cuentas activas; no incluye resultado total",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 1065688,
+      "sha256": "aa6ce69cf9179b4a8979510ce4b1741befee9fff78d2f907cda128091864bb60",
+      "advertencias": [
+        "Exportación estructurada; no es un documento oficial"
+      ]
+    },
+    {
+      "modulo": "plan-municipal",
+      "etiqueta": "Oficio N° 17.461 — documento oficial base",
+      "ruta": "data_sources/Oficio N° 17.461.pdf",
+      "formato": "PDF",
+      "procedencia": "oficial",
+      "conjunto": "Fuente base de planes",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 1363556,
+      "sha256": "a8999116c66848a2c879941411b32288bc7240767a3da6dd37004b522d2f25e6",
+      "advertencias": []
+    },
+    {
+      "modulo": "plan-municipal",
+      "etiqueta": "Oficio CGR N° OF213259 — modificaciones oficiales",
+      "ruta": "data_sources/Oficio CGR N° OF213259.pdf",
+      "formato": "PDF",
+      "procedencia": "oficial",
+      "conjunto": "Modificaciones de planes",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 376870,
+      "sha256": "9fbb578b4c37cdeff97571b626df2ab9f390d8b3f9545871c4fd756208eaa270",
+      "advertencias": []
+    },
+    {
+      "modulo": "plan-municipal",
+      "etiqueta": "Plan municipal activo 2027 — XLSX",
+      "ruta": "descargas/planes/plan_municipal_activo_2027.xlsx",
+      "formato": "XLSX",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "1294 cuentas activas; no incluye resultado total",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 337376,
+      "sha256": "1e7d9e9d3fa08c96f950bc78ad619a5ea05da9359209c3add27af53403df856e",
+      "advertencias": [
+        "Exportación estructurada; no es un documento oficial"
+      ]
+    },
+    {
+      "modulo": "plan-municipal",
+      "etiqueta": "Plan municipal activo 2027 — CSV UTF-8",
+      "ruta": "descargas/planes/plan_municipal_activo_2027.csv",
+      "formato": "CSV",
+      "procedencia": "exportacion_consulta",
+      "conjunto": "1294 cuentas activas; no incluye resultado total",
+      "temporalidad": "Aplicación obligatoria desde 2027-01-01",
+      "tamano_bytes": 1052847,
+      "sha256": "7e859ece096ab4923812d4f2f5e49733084629ae6596b468a401373cf9a6e6e6",
+      "advertencias": [
+        "Exportación estructurada; no es un documento oficial"
+      ]
+    },
+    {
+      "modulo": "procedimientos-municipal",
+      "etiqueta": "Procedimientos municipal — paquete JSON de cinco colecciones",
+      "ruta": "descargas/procedimientos/procedimientos_municipal.json",
+      "formato": "JSON",
+      "procedencia": "copia_canonica",
+      "conjunto": "procedimientos: 126, asientos_modelo: 624, notas_explicativas: 346, documentos_respaldo: 525, variantes_condicionales: 245",
+      "temporalidad": "Contenido interactivo no actualizado con el Manual 2026",
+      "tamano_bytes": 1376473,
+      "sha256": "298625cce133be3bac2e278d866ff45a226796059951000ad34ee80656c8fe4b",
+      "advertencias": [
+        "El contenido interactivo de Procedimientos todavía no ha sido actualizado con el Manual de Procedimientos Contables Para el Sector Público 2026.",
+        "No se generó XLSX: las fichas principales contienen colecciones relacionales anidadas; el JSON evita aplanarlas o perder estructura"
+      ]
+    },
+    {
+      "modulo": "procedimientos-publico",
+      "etiqueta": "Procedimientos publico — paquete JSON de cinco colecciones",
+      "ruta": "descargas/procedimientos/procedimientos_publico.json",
+      "formato": "JSON",
+      "procedencia": "copia_canonica",
+      "conjunto": "procedimientos: 109, asientos_modelo: 429, notas_explicativas: 421, documentos_respaldo: 3, variantes_condicionales: 27",
+      "temporalidad": "Contenido interactivo no actualizado con el Manual 2026",
+      "tamano_bytes": 898970,
+      "sha256": "c6cd2e726998dcb0792aabdc630ffe14346242c2d3a22656fd1b82dc4ad778b9",
+      "advertencias": [
+        "El contenido interactivo de Procedimientos todavía no ha sido actualizado con el Manual de Procedimientos Contables Para el Sector Público 2026.",
+        "No se generó XLSX: las fichas principales contienen colecciones relacionales anidadas; el JSON evita aplanarlas o perder estructura"
+      ]
+    }
+  ]
+}

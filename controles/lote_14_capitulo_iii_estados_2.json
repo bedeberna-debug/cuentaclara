@@ -1,0 +1,311 @@
+{
+  "estado": "lote_14_capitulo_iii_estados_2_operativo",
+  "resultado_general": "superado",
+  "materias": {
+    "estado-de-cambios-en-el-patrimonio-neto": {
+      "archivo": "estado_cambios_patrimonio_neto.json",
+      "unidades": 11,
+      "sustantivas": 9,
+      "secciones": 2,
+      "ejemplos": 0
+    },
+    "notas-a-los-estados-financieros": {
+      "archivo": "notas_estados_financieros.json",
+      "unidades": 15,
+      "sustantivas": 12,
+      "secciones": 2,
+      "ejemplos": 0
+    },
+    "informacion-financiera-por-segmentos": {
+      "archivo": "informacion_financiera_segmentos.json",
+      "unidades": 37,
+      "sustantivas": 32,
+      "secciones": 5,
+      "ejemplos": 1
+    },
+    "hechos-ocurridos-despues-de-la-fecha-de-presentacion": {
+      "archivo": "hechos_posteriores_presentacion.json",
+      "unidades": 31,
+      "sustantivas": 24,
+      "secciones": 3,
+      "ejemplos": 1
+    },
+    "estados-financieros-consolidados": {
+      "archivo": "estados_financieros_consolidados.json",
+      "unidades": 52,
+      "sustantivas": 41,
+      "secciones": 7,
+      "ejemplos": 1
+    },
+    "estados-financieros-separados": {
+      "archivo": "estados_financieros_separados.json",
+      "unidades": 21,
+      "sustantivas": 15,
+      "secciones": 4,
+      "ejemplos": 0
+    }
+  },
+  "cobertura": {
+    "paginas": 234,
+    "unidades": 3005,
+    "definiciones_glosario": 120,
+    "referencias": 186,
+    "referencias_internas": 169,
+    "referencias_externas": 17,
+    "acapites": 44,
+    "materias_piloto": 3,
+    "materias_detalladas": 41,
+    "acapites_explicacion_pendiente": 3
+  },
+  "controles": [
+    {
+      "id": "fuentes_canonicas_intactas",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 3005,
+        "referencias_internas": 186
+      }
+    },
+    {
+      "id": "respaldo_lote_14_disponible",
+      "resultado": "superado",
+      "detalle": {
+        "respaldo": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\trabajo_reconstruccion\\_historico\\aplicacion_local_2026-11-30_pre_lote_14_capitulo_iii_estados_2",
+        "manifiesto": "C:\\Users\\bsilq\\Documents\\kimi\\Workspaces\\Aplicación Normativa Contable\\aplicacion_local\\controles\\pre_lote_14_capitulo_iii_estados_2_hashes.json"
+      }
+    },
+    {
+      "id": "manifiesto_respaldo_coherente",
+      "resultado": "superado",
+      "detalle": {
+        "archivos_manifestados": 298
+      }
+    },
+    {
+      "id": "treinta_y_cinco_contenidos_anteriores_preservados",
+      "resultado": "superado",
+      "detalle": {
+        "archivos": 35,
+        "iguales": 35
+      }
+    },
+    {
+      "id": "estado-de-cambios-en-el-patrimonio-neto_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 11,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 1,
+          "numeral": 2,
+          "letra": 7
+        }
+      }
+    },
+    {
+      "id": "estado-de-cambios-en-el-patrimonio-neto_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 9
+      }
+    },
+    {
+      "id": "notas-a-los-estados-financieros_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 15,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 2,
+          "numeral": 9,
+          "letra": 3
+        }
+      }
+    },
+    {
+      "id": "notas-a-los-estados-financieros_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 12
+      }
+    },
+    {
+      "id": "informacion-financiera-por-segmentos_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 37,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 4,
+          "numeral": 25,
+          "letra": 7
+        }
+      }
+    },
+    {
+      "id": "informacion-financiera-por-segmentos_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 32
+      }
+    },
+    {
+      "id": "hechos-ocurridos-despues-de-la-fecha-de-presentacion_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 31,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 6,
+          "numeral": 10,
+          "letra": 14
+        }
+      }
+    },
+    {
+      "id": "hechos-ocurridos-despues-de-la-fecha-de-presentacion_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 24
+      }
+    },
+    {
+      "id": "estados-financieros-consolidados_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 52,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 10,
+          "numeral": 30,
+          "letra": 11
+        }
+      }
+    },
+    {
+      "id": "estados-financieros-consolidados_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 41
+      }
+    },
+    {
+      "id": "estados-financieros-separados_inventario_oficial",
+      "resultado": "superado",
+      "detalle": {
+        "unidades": 21,
+        "tipos": {
+          "acapite": 1,
+          "seccion": 5,
+          "numeral": 10,
+          "letra": 2,
+          "numeral_romano": 3
+        }
+      }
+    },
+    {
+      "id": "estados-financieros-separados_estructura_y_trazabilidad",
+      "resultado": "superado",
+      "detalle": {
+        "errores": [],
+        "fuentes": 15
+      }
+    },
+    {
+      "id": "estructura_editorial_esperada",
+      "resultado": "superado",
+      "detalle": {
+        "secciones": {
+          "estado-de-cambios-en-el-patrimonio-neto": 2,
+          "notas-a-los-estados-financieros": 2,
+          "informacion-financiera-por-segmentos": 5,
+          "hechos-ocurridos-despues-de-la-fecha-de-presentacion": 3,
+          "estados-financieros-consolidados": 7,
+          "estados-financieros-separados": 4
+        },
+        "ejemplos": {
+          "estado-de-cambios-en-el-patrimonio-neto": 0,
+          "notas-a-los-estados-financieros": 0,
+          "informacion-financiera-por-segmentos": 1,
+          "hechos-ocurridos-despues-de-la-fecha-de-presentacion": 1,
+          "estados-financieros-consolidados": 1,
+          "estados-financieros-separados": 0
+        }
+      }
+    },
+    {
+      "id": "mapa_lote_14",
+      "resultado": "superado",
+      "detalle": {
+        "materias_detalladas": 41,
+        "pendientes": 3
+      }
+    },
+    {
+      "id": "estados_nuevos_en_mapa",
+      "resultado": "superado",
+      "detalle": {
+        "estado-de-cambios-en-el-patrimonio-neto": "explicacion_detallada",
+        "notas-a-los-estados-financieros": "explicacion_detallada",
+        "informacion-financiera-por-segmentos": "explicacion_detallada",
+        "hechos-ocurridos-despues-de-la-fecha-de-presentacion": "explicacion_detallada",
+        "estados-financieros-consolidados": "explicacion_detallada",
+        "estados-financieros-separados": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paginas_derivadas_en_paquete",
+      "resultado": "superado",
+      "detalle": {
+        "errores": []
+      }
+    },
+    {
+      "id": "indice_editorial_lote_14",
+      "resultado": "superado",
+      "detalle": {
+        "entradas_busqueda": 330,
+        "faltantes": []
+      }
+    },
+    {
+      "id": "matriz_lote_14",
+      "resultado": "superado",
+      "detalle": {
+        "estado-de-cambios-en-el-patrimonio-neto": "explicacion_detallada",
+        "notas-a-los-estados-financieros": "explicacion_detallada",
+        "informacion-financiera-por-segmentos": "explicacion_detallada",
+        "hechos-ocurridos-despues-de-la-fecha-de-presentacion": "explicacion_detallada",
+        "estados-financieros-consolidados": "explicacion_detallada",
+        "estados-financieros-separados": "explicacion_detallada"
+      }
+    },
+    {
+      "id": "paquete_offline_actualizado",
+      "resultado": "superado",
+      "detalle": {
+        "data_js_bytes": 20685651,
+        "identico": true
+      }
+    },
+    {
+      "id": "convencion_editorial_lote_14",
+      "resultado": "superado",
+      "detalle": {
+        "textos": 494,
+        "ejemplos_rotulados": true
+      }
+    }
+  ],
+  "limitaciones": [
+    "Control dirigido del lote 14; no repite la batería completa de navegador ya superada para el lector.",
+    "Las explicaciones son materiales editoriales trazados a la Resolución integrada; no constituyen validación jurídica independiente.",
+    "Las materias del lote usan exclusivamente unidades canónicas propias como fuente principal; las relaciones externas quedan separadas.",
+    "Combinación de Entidades, Reglas de Operatoria Contable y Glosario Normativo permanecen como acápites pendientes de explicación detallada."
+  ]
+}
