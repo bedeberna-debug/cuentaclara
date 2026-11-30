@@ -60,6 +60,12 @@ async function init() {
   document.getElementById('sidebar-toggle').addEventListener('click', () => {
     setSidebarCollapsed(!sidebarCollapsed);
   });
+  const mobileSidebarToggle = document.getElementById('mobile-sidebar-toggle');
+  if (mobileSidebarToggle) {
+    mobileSidebarToggle.addEventListener('click', () => {
+      setSidebarCollapsed(!sidebarCollapsed, { focusBack: true });
+    });
+  }
   document.getElementById('sidebar-backdrop').addEventListener('click', () => {
     if (isMobilePanelOpen()) setSidebarCollapsed(true, { focusBack: true });
   });
@@ -205,6 +211,8 @@ function applySidebarState(options = {}) {
   sidebar.classList.toggle('panel-open', panelOpen);
   if (backdrop) backdrop.classList.toggle('visible', panelOpen);
   toggle.setAttribute('aria-expanded', String(!sidebarCollapsed));
+  const mobileToggle = document.getElementById('mobile-sidebar-toggle');
+  if (mobileToggle) mobileToggle.setAttribute('aria-expanded', String(!sidebarCollapsed));
   const label = sidebarCollapsed ? 'Expandir selector de módulos' : 'Minimizar selector de módulos';
   toggle.setAttribute('aria-label', label);
   toggle.title = label;
