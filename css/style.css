@@ -233,6 +233,14 @@ body {
 .mobile-sidebar-toggle {
   display: none;
   flex-shrink: 0;
+  background: var(--accent-primary) !important;
+  border: none;
+  color: #fff !important;
+}
+.mobile-sidebar-toggle:hover {
+  background: var(--accent-primary) !important;
+  filter: brightness(1.15);
+  color: #fff !important;
 }
 .btn-icon {
   width: 34px;
@@ -1618,16 +1626,16 @@ body[data-module="normativa"] .content-scroll { scroll-padding-top: 24px; }
 @media (max-width: 1100px) {
   .ng-reader-workspace { display: block; }
   .ng-unit-panel-host:empty { display: none; }
-  .ng-reader-section-header { flex-direction: column; gap: 2px; }
-  .ng-reader-section-header > .ng-reader-actions { justify-content: flex-start; }
+  .ng-reader-section-header { flex-direction: row; flex-wrap: nowrap; gap: 8px; }
+  .ng-reader-section-header > .ng-reader-actions { flex-wrap: nowrap; justify-content: flex-end; }
   .ng-unit-panel { position: static; max-height: none; overflow-y: visible; margin: 10px 0 16px; }
 }
 
 @media (max-width: 768px) {
-  .ng-reader-action { width: 44px; height: 44px; }
-  .ng-reader-action .ng-icon { width: 20px; height: 20px; }
-  .ng-toggle-box { width: 30px; height: 30px; margin-top: 1px; }
-  .ng-toggle-box::after { font-size: 20px; }
+  .ng-reader-action { width: 28px; height: 28px; }
+  .ng-reader-action .ng-icon { width: 15px; height: 15px; }
+  .ng-toggle-box { width: 24px; height: 24px; margin-top: 1px; }
+  .ng-toggle-box::after { font-size: 16px; }
   .ng-heading-side { align-items: stretch; }
   .ng-reader-workspace { display: block; }
   .ng-reader-header { flex-direction: column; padding: 15px; }
@@ -1792,4 +1800,106 @@ body[data-module="normativa"] .content-scroll { scroll-padding-top: 24px; }
   .module-icon svg { width: 18px; height: 18px; }
   .module-title { font-size: 12px; }
   .module-desc { font-size: 11px; line-height: 1.45; }
+}
+
+/* ============================================================
+   CUENTACLARA — Ajustes moviles y controles (ronda 3)
+   ============================================================ */
+
+/* ===== Botones expandir/contraer todo (modulos) ===== */
+.btn-expand-all, .btn-collapse-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.btn-expand-all svg, .btn-collapse-all svg { width: 16px; height: 16px; }
+.btn-expand-all {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #fff;
+}
+.btn-expand-all:hover { background: var(--accent-primary); filter: brightness(1.15); color: #fff; }
+.btn-collapse-all {
+  background: var(--bg-card);
+  border: 1.5px solid var(--accent-primary);
+  color: var(--accent-primary);
+}
+.btn-collapse-all:hover { background: var(--bg-hover); color: var(--accent-primary); }
+
+/* ===== Nombre de la app: tipografia con mas caracter ===== */
+.home-hero h1 {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  background: linear-gradient(115deg, var(--accent-primary) 15%, var(--accent-secondary) 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== Desplegables del mapa de materias y leyenda ===== */
+summary.ng-group-heading, summary.ng-legend-summary {
+  cursor: pointer;
+  list-style: none;
+}
+summary.ng-group-heading::-webkit-details-marker,
+summary.ng-legend-summary::-webkit-details-marker { display: none; }
+details.ng-group > summary.ng-group-heading::after {
+  content: '▾';
+  margin-left: auto;
+  padding-left: 12px;
+  color: var(--accent-primary);
+  font-size: 14px;
+}
+details.ng-group:not([open]) > summary.ng-group-heading::after { content: '▸'; }
+.ng-legend-wrap {
+  margin: 16px 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+summary.ng-legend-summary {
+  padding: 14px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--accent-primary);
+}
+summary.ng-legend-summary::after { content: '▾'; float: right; color: var(--accent-primary); }
+.ng-legend-wrap:not([open]) > summary.ng-legend-summary::after { content: '▸'; }
+.ng-legend-wrap > .ng-legend { margin: 0; padding: 0 16px 16px; }
+
+/* ===== Movil: pie completo, rutas en una linea, arbol desplazable ===== */
+@media (max-width: 768px) {
+  .app-footer { padding: 14px 12px 20px; }
+  .app-footer-info { font-size: 11px; line-height: 1.55; }
+  .app-footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding-top: 8px;
+  }
+  .app-footer-links .footer-sep { display: none; }
+  .app-footer-links a { font-size: 13px; }
+
+  .topbar { gap: 8px; }
+  .topbar-left { flex: 1 1 auto; min-width: 0; }
+  .breadcrumb {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  .breadcrumb::-webkit-scrollbar { display: none; }
+  .breadcrumb > * { flex: 0 0 auto; }
+
+  #plan-content > .card, #clasificador-content > .card { overflow-x: auto; }
+  .tree-node { min-width: max-content; }
+  .tree-label { overflow: visible; text-overflow: unset; }
+  .tree-row { padding-right: 12px; }
+
+  .home-hero h1 { font-size: 24px; }
 }

@@ -17,8 +17,8 @@ window.PlanMunicipal = {
             <button class="btn btn-sm ${this.viewMode === 'tree' ? 'btn-primary' : 'btn-secondary'}" id="btn-tree">Árbol</button>
             <button class="btn btn-sm ${this.viewMode === 'flat' ? 'btn-primary' : 'btn-secondary'}" id="btn-flat">Índice</button>
             ${this.viewMode === 'tree' ? `
-            <button class="btn btn-sm btn-secondary" id="btn-expand-all" title="Expandir todo">⏷</button>
-            <button class="btn btn-sm btn-secondary" id="btn-collapse-all" title="Colapsar todo">⏵</button>
+            <button class="btn btn-sm btn-expand-all" id="btn-expand-all" title="Expandir todo" aria-label="Expandir todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <button class="btn btn-sm btn-collapse-all" id="btn-collapse-all" title="Colapsar todo" aria-label="Colapsar todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg></button>
             <button class="btn btn-sm ${getTreeColorPref() ? 'btn-primary' : 'btn-secondary'}" id="btn-color-nivel" aria-pressed="${getTreeColorPref()}" title="Activar o retirar el color de fondo por nivel">Color nivel</button>
             ` : ''}
           </div>
@@ -211,7 +211,7 @@ window.PlanMunicipal = {
     const wrap = document.createElement('div');
     wrap.className = 'card';
     wrap.style.padding = '0';
-    wrap.style.overflow = 'hidden';
+    wrap.style.overflowX = 'auto';
 
     const table = document.createElement('table');
     table.className = 'data-table';

@@ -127,7 +127,7 @@ window.Normativa = {
     heading.append(eyebrow, title);
     if (subtitle) heading.appendChild(this.el('p', 'ng-lead', subtitle));
     const meta = this.el('div', 'ng-meta-row');
-    meta.appendChild(this.statusBadge(topic));
+    if (topic.tema_id !== 'glosario-normativo') meta.appendChild(this.statusBadge(topic));
     meta.appendChild(this.el('span', 'ng-meta', `${formatNumber(topic.unidades_oficiales.length)} unidades · ${this.pagesLabel(topic.paginas_pdf)}`));
     heading.appendChild(meta);
     const side = this.el('div', 'ng-heading-side');
@@ -294,7 +294,10 @@ window.Normativa = {
     searchSection.appendChild(this.buildSearchForm());
     container.appendChild(searchSection);
 
-    const legend = this.el('section', 'ng-legend');
+    const legendWrap = this.el('details', 'ng-legend-wrap');
+    if (!window.matchMedia('(max-width: 768px)').matches) legendWrap.open = true;
+    legendWrap.appendChild(this.el('summary', 'ng-legend-summary', 'Leyenda de contenidos'));
+    const legend = this.el('div', 'ng-legend');
     [['oficial', 'Texto oficial', 'Transcripción literal de la base canónica, con unidad y página.'], ['explicacion', 'Explicación pedagógica', 'Contenido elaborado para esta aplicación y vinculado a sus fuentes.'], ['ejemplo', 'Ejemplo pedagógico', 'Situación hipotética que ilustra una regla; no es un caso real ni una instrucción de la CGR.']].forEach(([kind, heading, text]) => {
       const item = this.el('article', `ng-legend-item ng-legend-${kind}`);
       item.appendChild(this.contentKindBadge(kind));
@@ -302,7 +305,8 @@ window.Normativa = {
       item.appendChild(this.el('p', '', text));
       legend.appendChild(item);
     });
-    container.appendChild(legend);
+    legendWrap.appendChild(legend);
+    container.appendChild(legendWrap);
     const precedence = this.el('p', 'ng-precedence', 'Este módulo es una herramienta de estudio y consulta, no una certificación jurídica. Ante cualquier diferencia, prevalece el documento oficial.');
     container.appendChild(precedence);
 
@@ -315,9 +319,10 @@ window.Normativa = {
       const principal = this.topicById.get(group.tema_principal_id);
       // Orientación y documento es un contenedor del documento preliminar: no se presenta como materia del mapa.
       if (principal && principal.tipo_materia === 'documento') return;
-      const section = this.el('section', 'ng-group');
+      const section = this.el('details', 'ng-group');
       section.id = `grupo-${group.grupo_id}`;
-      const heading = this.el('div', 'ng-group-heading');
+      if (!window.matchMedia('(max-width: 768px)').matches) section.open = true;
+      const heading = this.el('summary', 'ng-group-heading');
       const copy = this.el('div');
       copy.appendChild(this.el('h3', '', group.titulo));
       copy.appendChild(this.el('p', '', group.descripcion));
@@ -352,7 +357,11 @@ window.Normativa = {
     this.setBreadcrumb([{ label: topic.titulo_oficial, href: this.topicRoute(topic.tema_id) }]);
     const firstUnit = topic.unidades_oficiales[0];
     const quickOfficial = this.link('Lectura oficial segmentada', this.unitRoute(topic.tema_id, firstUnit), 'btn btn-secondary ng-official-quick');
-    container.appendChild(this.topicHeader(topic, topic.resumen_orientacion, quickOfficial));
+    const isGlossary = topic.tema_id === 'glosario-normativo';
+    const subtitle = isGlossary
+      ? 'Índice de definiciones oficiales con conexión directa a la lectura oficial segmentada de cada término.'
+      : topic.resumen_orientacion;
+    container.appendChild(this.topicHeader(topic, subtitle, quickOfficial));
     const layout = this.el('div', 'ng-topic-layout');
     const aside = this.el('aside', 'ng-local-index');
     aside.setAttribute('aria-label', 'Índice local de la materia');
@@ -386,7 +395,10 @@ window.Normativa = {
       });
       aside.appendChild(nav);
     } else {
-      aside.appendChild(this.el('p', 'ng-index-note', 'No hay secciones explicativas en esta materia. Puede consultar cada unidad oficial.'));
+      const noteText = topic.tema_id === 'glosario-normativo'
+        ? 'Índice directo de definiciones oficiales. Abra una entrada para consultar su texto literal, página y referencias.'
+        : 'No hay secciones explicativas en esta materia. Puede consultar cada unidad oficial.';
+      aside.appendChild(this.el('p', 'ng-index-note', noteText));
     }
     layout.appendChild(aside);
     if (content) {
@@ -407,6 +419,11 @@ window.Normativa = {
 
   renderPendingTopic(topic) {
     const wrap = this.el('div');
+    if (topic.tema_id === 'glosario-normativo') {
+      // El glosario es un listado de definiciones oficiales: no requiere pestana explicativa.
+      wrap.appendChild(this.glossaryIndex(topic));
+      return wrap;
+    }
     if (topic.tema_id === 'orientacion-documento') {
       const intro = this.el('section', 'card ng-orientation');
       intro.appendChild(this.contentKindBadge('oficial'));
@@ -441,7 +458,6 @@ window.Normativa = {
       childSection.appendChild(list);
       wrap.appendChild(childSection);
     }
-    if (topic.tema_id === 'glosario-normativo') wrap.appendChild(this.glossaryIndex(topic));
     return wrap;
   },
 
