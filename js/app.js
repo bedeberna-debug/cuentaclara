@@ -179,6 +179,7 @@ function router() {
 
   document.title = `${cfg.title} — CuentaClara`;
   document.getElementById('main-content').scrollTop = 0;
+  window.scrollTo(0, 0);
 }
 
 function navigateTo(route) {

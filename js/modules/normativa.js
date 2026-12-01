@@ -900,7 +900,14 @@ window.Normativa = {
       requestAnimationFrame(() => {
         targetRecord.node.classList.add('ng-deep-target');
         targetRecord.node.tabIndex = -1;
-        targetRecord.node.scrollIntoView({ block: 'center', behavior: 'auto' });
+        // Desplazar SOLO el contenedor interno (.content-scroll); scrollIntoView
+        // tambien desplaza la ventana y en moviles oculta la barra superior.
+        const scroller = targetRecord.node.closest('.content-scroll') || document.getElementById('main-content');
+        if (scroller) {
+          const nodeRect = targetRecord.node.getBoundingClientRect();
+          const scrollerRect = scroller.getBoundingClientRect();
+          scroller.scrollTop += (nodeRect.top - scrollerRect.top) - (scroller.clientHeight / 2) + (nodeRect.height / 2);
+        }
         targetRecord.node.focus({ preventScroll: true });
         window.setTimeout(() => targetRecord.node.classList.remove('ng-deep-target'), 2400);
       });
